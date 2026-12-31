@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Alien_creatures_02_Amphibious_alien_Storyboard.pdf",
+  "sourcePdfSha256": "f18d513a8923d900017b829d7858e4693e86bdfd4e2ed95b4d16a034765d9cfa",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Amphibious alien / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nAmphibious alien / turnaround\nPrimary modelling reference | four consistent views of the proposed original identity\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n01 / 10\nFront / silhouette\nLeft profile / depth\nRear / continuity\nThree-quarter / volume\nOriginal identity\nOriginal stocky amphibious humanoid with wide rounded teal-gray salamander-like head, two prominent amber eyes\nset laterally, paired short feathery coral-red external gill fans behind jaw (one fan each side), exactly two powerful\narms and two squat legs, four webbed fingers per hand and four webbed toes per foot. One broad flattened muscular\ntail behind, dark teal mottled smooth skin, lighter pearly belly, no clothes or equipment. Creature is clearly\nnon-human and not a known franchise.\nProposed scene dimensions\n1.68 m standing height; 0.85 m shoulder width; 0.95 m tail;\n0.36 m webbed foot length\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nAnatomy & material detail\nEnlarged component evidence | preserve clear limb topology, material separation and distinctive anatomy\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n02 / 10\nWide rounded face, amber eyes and paired coral-red gill fans\nTeal mottled body and pearly belly, wet-satin skin\nFour webbed fingers and translucent webbing\nFour webbed toes and flattened tail root\nMaterial zones & palette\nWet-satin mottled teal skin with subtle raised nodules, pearly belly with SSS-style material, separate\namber corneas and red gill membranes; translucent webbing and flexible tail fin edge.\n#2A6265\n#508B83\n#B1C6AF\n#B75C56\n#D8AA57\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static state studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nRequired static state studies\nDistinct catalogue configurations | source wording retained in each primary visual label\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n03 / 10\nStanding character pose\nstocky upright stance, two arms relaxed, webbed feet flat,\nflattened tail trailing behind\nSeated resting pose\nhips supported on separate low smooth marine-rock bench,\nboth webbed feet down, hands on thighs, tail curves behind\nbench\nArms-raised display pose\ntwo arms raised, spread four-fingered webbed hands, gill\nfans visible, two feet planted\nAcceptance / state fidelity\nTwo arms, two legs, one tail, two gill fans, four fingers and toes. Preserve organic volume and webbing. Separate support and correct tail clearance.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Contact, clearance & component relationships",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nContact, clearance & component relationships\nIndependent support objects and effects remain separate coordinated components\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n04 / 10\nSeated side view\nlow marine-rock bench separate, both feet grounded, tail clearance behind\nSeated resting pose\nhips supported on separate low smooth marine-rock bench, both webbed feet down, hands on\nthighs, tail curves behind bench\nSupport hierarchy / load transfer\nRoot / centre of mass\nHip or knee contact\nProp or ground collider\nFoot / toe locks\nIndependent support mesh. The pelvis or grounded knee bears weight; foot locks preserve contact without linking support geometry to character topology.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nWalking cycle\nContact/pass pose geometry; precise left/right assignments and proposed timing are established in the native phase diagram.\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n05 / 10\n01 / Left contact\n02 / Left support and pass\n03 / Right contact\n04 / Right support and pass\nProposed motion character\nLow grounded alternating biped steps, webbed feet land flat toe fan spread, knees bend and recover, tail sweeps\nsubtly opposite pelvis yaw; shoulders counterrotate, gill fans respond with secondary lag.\nTiming\n1.35 s at 30 fps (41 frames, nominal)\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion control & loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nMotion control & loop closure\nNative schematic establishes intended contacts and phase channels; generated stills are visual concepts, not sampled motion data.\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n06 / 10\nFour normalized phases / schematic\n0%\nL contact / R release\n25%\nL support / R swing\n50%\nR contact / L release\n75%\nR support / L swing\nReturn to 0% at 100%; match first / last root and control states.\nProposed normalized channel schedule\n0%\n25%\n50%\n75%\nLeft foot\nCONTACT\nSUPPORT\nRELEASE\nSWING\nRight foot\nRELEASE\nSWING\nCONTACT\nSUPPORT\nPelvis / COG\nSHIFT L\nOVER L\nSHIFT R\nOVER R\nArms / secondary\nCOUNTER\nPASS\nCOUNTER\nPASS\nPlant the contact foot in world space; transfer body weight over it. Alternate support and swing. IK / FK matching, toe roll, COM guide and root displacement must be validated in\n3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig & modular component architecture",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nRig & modular component architecture\nProposed Blender / Unreal asset organization | no armature, weights, cache or animation clips have been created\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n07 / 10\nControl topology / native schematic\nROOT\nIK foot / ground\nTeal = core / controls\nGold = sockets / contacts / FX\nComponent hierarchy / editable parts\nBody / pelvis / belly\nOrganic skin, root and COG\nHead / eyes / jaw\nWide skull, eye and lid controls\nGill fans L/R\nFlexible independent filament chains\nArms / 4 webbed fingers\nIK, separate spread and web blend\nLegs / 4 webbed toes\nFoot IK and toe web deformation\nFlattened tail\nSpline FK with tip fin edge\nRig, deformation and export checks\nPelvis and fleshy spine, arms four-digit webs, biped crouched leg IK / toe rolls; webbing deformation driven by finger spread. One tail spline with base pivot, paired gill fans\neach 3–4 flexible rays, eye lids and jaw controls. Separate wetness material mask. Proposed export: consistent metric scale and root axis, separate geometry and FX assets,\nstable UVs/material IDs, baked animation or procedural effect controls as appropriate. Two arms, two legs, one tail, two gill fans, four fingers and toes. Preserve organic\nvolume and webbing. Separate support and correct tail clearance.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nVisual styles 01–05\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n08 / 10\nPhotorealistic\nPBR microtexture and physically credible materials.\nSemi-realistic\nCredible form with simplified surface detail.\nStylized\nArt-directed shapes and clear value grouping.\nCartoon\nBold rounded or graphic simplified forms.\nAnime\nCel shading, strong contours and flat-value regions.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nVisual styles 06–10\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n09 / 10\nLow-poly art\nVisible polygon facets; economical silhouette.\nVoxel\nCubic grid construction and stepped silhouette.\nClay / claymation\nSculpted matte clay and tactile seams.\nPaper-craft / origami\nFolded or layered paper planes and creases.\nToy-like / miniature\nMolded collectible, discrete parts and finishes.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue brief & coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nExact catalogue brief & coverage\nVerbatim source explanations | production design, references and timing are proposals pending approval\n02  Amphibious alien   •   Original concept storyboard / proposed production targets\n10 / 10\nCatalogue variant / Amphibious alien\nSUBVARIANT / SOURCE LINE\nEXACT EXPLANATION\nPAGE(S)\nStanding character pose\nLine 2867\nStatic character configuration: amphibious alien in the standing character pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\n01, 03\nWalking cycle\nLine 2868\nAnimated sequence: amphibious alien in the walking cycle configuration. The specified limb-contact sequence and\nbody-weight shift drive the rig; appendages follow the movement.\n05–06\nSeated resting pose\nLine 2869\nStatic character configuration: amphibious alien in the seated resting pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03–04\nArms-raised display pose\nLine 2870\nStatic character configuration: amphibious alien in the arms-raised display pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\n03\nProposed model / motion targets\n1.68 m standing height; 0.85 m shoulder width; 0.95 m tail; 0.36 m webbed foot length\n1.35 s at 30 fps (41 frames, nominal)\nLow grounded alternating biped steps, webbed feet land flat toe fan spread, knees bend\nand recover, tail sweeps subtly opposite pelvis yaw; shoulders counterrotate, gill fans\nrespond with secondary lag.\nSource, design status & validation\nAurora_Dreamiverse_Portal_Catalogue.adoc / revision 0.7 (2026-12-12) / Library\nversion 6. Heading line 2857; style list line 546. All 10 styles on pages 08–09. Original\nfictional design. Generated artwork is conceptual (not calibrated orthographic\ndrawings or animated frames). Scale, form, material, contact and technical targets\nneed 3D production validation. Awaiting approval.\n"
+    }
+  ]
+}

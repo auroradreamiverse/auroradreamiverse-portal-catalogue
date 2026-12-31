@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Birds_of_Prey_and_Owls_07_Great_horned_owl_Storyboard.pdf",
+  "sourcePdfSha256": "dabee21c4f04b073fb5f26f61a8829a314d4c888cad947a04230f1dded312259",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Great horned owl / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nGreat horned owl / turnaround\nAdult great horned owl, eastern warm-gray/brown morph  |  Bubo virginianus\n07 Great horned owl • Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nPerched wings-folded pose\nStatic bird gripping a separate perch with wings folded and head upright.\nLarge tufted owl with yellow eyes, rust-brown facial disk, white throat bib, mottled brown-gray barring,\nrounded wings and heavily feathered feet.\nProposed scene dimensions\nLength, head to tail\n0.57 m\nExtended wingspan\n1.35 m\nPerch diameter\n0.065 m\nHead-to-tail length; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nIdentity and anatomy details\nGreat horned owl  |  head • flight feathers • tail • gripping feet\n07 Great horned owl • Original concept storyboard / proposed production targets\n02 / 10\nHead / bill and plumage\nExtended wing / feather layering\nTail fan / rectrices\nPerch grip / feet and claws\nMaterial construction\nLayered contour, covert, primary and secondary feather groups; tail rectrices; keratin bill and claws; scaled foot skin. UV masks preserve dorsal/ventral patterns.\nFacial disk, throat bib, mobile feather tufts and feathered feet.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Wings-open flight pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nWings-open flight pose\nGreat horned owl  |  static catalogue configuration\n07 Great horned owl • Original concept storyboard / proposed production targets\n03 / 10\nAirborne / frontal view\nAirborne / dorsal-rear view\nExact catalogue requirement\nStatic airborne bird with both wings extended and tail feathers spread.\nModel and rig intent\nBroad rounded wings, soft leading-edge and fringed feather construction; strong measured stroke, mobile tufts follow the head. Both wings extended, tail open, feet tucked;\nno perch.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Preening pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nPreening pose\nGreat horned owl  |  static catalogue configuration\n07 Great horned owl • Original concept storyboard / proposed production targets\n04 / 10\nShoulder grooming / full pose\nAlternate grooming angle\nEnlarged shoulder contact\nExact catalogue requirement\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\nModel and rig intent\nStable perch contact; neck bends/rotates, bill touches shoulder coverts, folded wings remain attached. Use feather-contact corrective.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nWingbeat flight cycle\nGreat horned owl  |  intended flight keys • continuous loop\n07 Great horned owl • Original concept storyboard / proposed production targets\n05 / 10\nA / high recovery (0%)\nB / extended power stroke (25%)\nC / low stroke (50%)\nD / folded return (75%)\nCycle intent • 0.53 s nominal loop / 64 frames at 120 fps (proposed)\nBroad rounded wings, soft leading-edge and fringed feather construction; strong measured stroke, mobile tufts follow the head. High recovery, outward power\nstroke, low stroke, then wrist/elbow flex for return. Close loop with continuous body rise, matching seam positions and velocities; keep primary roots attached.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Flight phase and perch contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nFlight phase and perch contact logic\nGreat horned owl  |  proposed controller curves • schematic, not measured kinematics\n07 Great horned owl • Original concept storyboard / proposed production targets\n06 / 10\nFoot / contact reference\nDigit orientation / top schematic\nFour digits; owl perching grip II/III forward and I/IV rearward; IV reverses to\na three-forward configuration.\nII\nIII\nI\nIV\nFRONT\nREAR\nOne foot shown: toe direction, not measured shape.\nDigit IV: reversible for grip control.\nWingbeat controller proposal\nShoulder elevation drives the major stroke; feather spread and flex are\nphase-linked. Normalize time to the cycle.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nShoulder elevation\nWing extension / spread\nContact and loop closure\nPerch remains independent. Feet grip in static and preening poses; retract in\nflight. Control head/torso stabilization and slight upward body movement;\navoid primary intersections. Match positions and velocities at the loop seam.\nValidate in 3D.\n0.53 s nominal loop / 64 frames at 120 fps (proposed)\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nModular build and rig specification\nGreat horned owl  |  proposed Sarga / DCC production handoff\n07 Great horned owl • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, feather groups, limbs and\nclaws. Keep perch on its own object root. Use articulated feather\narrays or cards suited to the target LOD.\nCreature root / scale\nBody mesh + armature\nHead / ear tufts\nBill + tuft / disk controls\nWing L/R\nShoulder / elbow / wrist\nRemiges / coverts\nFeather spread + overlap\nTail\nRectrix pitch + fan\nFeet L/R\nTarsus + four digit curls\nSeparate perch\nContact targets only\nRig and deformation\nCreature root at body mass center; neck/head + jaw, bilateral\nshoulder/elbow/wrist chains, feather fan/overlap controls per wing, tail pitch/fan,\npaired hip/hock/tarsus + four digit curl chains; perch acquired with IK contact\ntargets. Facial disk and reversible outer digit IV. Two flexible ear-tuft controls.\nMaterial palette / production targets\n#6A5545\n#AA8B65\n#E8DDCB\n#DFAE35\nLayered contour, covert, primary and secondary feather groups; tail rectrices;\nkeratin bill and claws; scaled foot skin. UV masks preserve dorsal/ventral\npatterns. Facial disk, throat bib, mobile feather tufts and feathered feet.\nSwatches are proposed design targets.\nGame asset acceptance checklist\n• Feather order and rig articulation stay consistent.\n• Independent usable perch, toe curl and neck contact.\n• Preserve pattern and silhouette in style-specific LODs.\n• Validate poses, wingbeat loop and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nVisual styles 01–05\nGreat horned owl  |  exact catalogue style set • identity and perch retained\n07 Great horned owl • Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feathers; keratin and eye detail.\n02 Semi-realistic\nSoftened realistic surface.\n03 Stylized\nDesigned feather masses and color.\n04 Cartoon\nRounded, exaggerated forms.\n05 Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nVisual styles 06–10\nGreat horned owl  |  exact catalogue style set • identity and perch retained\n07 Great horned owl • Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted mesh; economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nTactile sculpted matte surface.\n09 Paper-craft / origami\nFolded or layered paper forms.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nExact catalogue briefs and coverage\nGreat horned owl  |  source traceability • 4 subvariants\n07 Great horned owl • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nPerched wings-folded pose\nStatic bird gripping a separate perch with wings folded and head upright.\n01 / 02 / 06\nLine 2171\nWings-open flight pose\nStatic airborne bird with both wings extended and tail feathers spread.\n03 / 06\nLine 2172\nWingbeat flight cycle\nLooping powered flight with coordinated wing folding, feather spread and body rise.\n05 / 06\nLine 2173\nPreening pose\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\n04 / 06\nLine 2174\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.18\nBirds > Birds of prey and owls • table rows 2171–2174 • subtype style list,\nline 523. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated conceptual artwork and proposed engineering targets.\nNo actual mesh, rig, groom or validated animation clip. Verify the anatomy,\nfeather deformation, digit contact and phase closure in 3D. Awaiting user\napproval.\n"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Birds_of_Prey_and_Owls_01_Bald_eagle_Storyboard.pdf",
+  "sourcePdfSha256": "16a394dc073ea1b8534d3c9bb75e341dbedd4a8ae54ed73fe97d5585c6db6e3d",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Bald eagle / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nBald eagle / turnaround\nMature adult bald eagle  |  Haliaeetus leucocephalus\n01 Bald eagle • Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nPerched wings-folded pose\nStatic bird gripping a separate perch with wings folded and head upright.\nHeavy dark chocolate body; snow-white head and tail, yellow hooked bill and exposed scaly tarsi, robust\nblack talons, broad fingered wings.\nProposed scene dimensions\nLength, head to tail\n0.83 m\nExtended wingspan\n2.04 m\nPerch diameter\n0.11 m\nHead-to-tail length; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nIdentity and anatomy details\nBald eagle  |  head • flight feathers • tail • gripping feet\n01 Bald eagle • Original concept storyboard / proposed production targets\n02 / 10\nHead / bill and plumage\nExtended wing / feather layering\nTail fan / rectrices\nPerch grip / feet and claws\nMaterial construction\nLayered contour, covert, primary and secondary feather groups; tail rectrices; keratin bill and claws; scaled foot skin. UV masks preserve dorsal/ventral patterns.\nWhite head and tail masks; yellow cere and bill.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Wings-open flight pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nWings-open flight pose\nBald eagle  |  static catalogue configuration\n01 Bald eagle • Original concept storyboard / proposed production targets\n03 / 10\nAirborne / frontal view\nAirborne / dorsal-rear view\nExact catalogue requirement\nStatic airborne bird with both wings extended and tail feathers spread.\nModel and rig intent\nBroad nearly level wings, deeply separated primary tips and compact white tail; deliberate powerful wingbeats. Both wings extended, tail open, feet tucked; no perch.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Preening pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nPreening pose\nBald eagle  |  static catalogue configuration\n01 Bald eagle • Original concept storyboard / proposed production targets\n04 / 10\nShoulder grooming / full pose\nAlternate grooming angle\nEnlarged shoulder contact\nExact catalogue requirement\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\nModel and rig intent\nStable perch contact; neck bends/rotates, bill touches shoulder coverts, folded wings remain attached. Use feather-contact corrective.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nWingbeat flight cycle\nBald eagle  |  intended flight keys • continuous loop\n01 Bald eagle • Original concept storyboard / proposed production targets\n05 / 10\nA / high recovery (0%)\nB / extended power stroke (25%)\nC / low stroke (50%)\nD / folded return (75%)\nCycle intent • 0.72 s nominal loop / 86 frames at 120 fps (proposed)\nBroad nearly level wings, deeply separated primary tips and compact white tail; deliberate powerful wingbeats. High recovery, outward power stroke, low stroke,\nthen wrist/elbow flex for return. Close loop with continuous body rise, matching seam positions and velocities; keep primary roots attached.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Flight phase and perch contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nFlight phase and perch contact logic\nBald eagle  |  proposed controller curves • schematic, not measured kinematics\n01 Bald eagle • Original concept storyboard / proposed production targets\n06 / 10\nFoot / contact reference\nDigit orientation / top schematic\nAnisodactyl grip: digits II/III/IV forward and I rearward, four toes per foot.\nII\nIII\nIV\nI\nFRONT\nREAR\nOne foot shown: toe direction, not measured shape.\nWingbeat controller proposal\nShoulder elevation drives the major stroke; feather spread and flex are\nphase-linked. Normalize time to the cycle.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nShoulder elevation\nWing extension / spread\nContact and loop closure\nPerch remains independent. Feet grip in static and preening poses; retract in\nflight. Control head/torso stabilization and slight upward body movement;\navoid primary intersections. Match positions and velocities at the loop seam.\nValidate in 3D.\n0.72 s nominal loop / 86 frames at 120 fps (proposed)\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nModular build and rig specification\nBald eagle  |  proposed Sarga / DCC production handoff\n01 Bald eagle • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, feather groups, limbs and\nclaws. Keep perch on its own object root. Use articulated feather\narrays or cards suited to the target LOD.\nCreature root / scale\nBody mesh + armature\nNeck / head\nHead rotation + bill\nWing L/R\nShoulder / elbow / wrist\nRemiges / coverts\nFeather spread + overlap\nTail\nRectrix pitch + fan\nFeet L/R\nTarsus + four digit curls\nSeparate perch\nContact targets only\nRig and deformation\nCreature root at body mass center; neck/head + jaw, bilateral\nshoulder/elbow/wrist chains, feather fan/overlap controls per wing, tail pitch/fan,\npaired hip/hock/tarsus + four digit curl chains; perch acquired with IK contact\ntargets.\nMaterial palette / production targets\n#412D20\n#F4F1E8\n#D8AA33\n#252426\nLayered contour, covert, primary and secondary feather groups; tail rectrices;\nkeratin bill and claws; scaled foot skin. UV masks preserve dorsal/ventral\npatterns. White head and tail masks; yellow cere and bill. Swatches are proposed\ndesign targets.\nGame asset acceptance checklist\n• Feather order and rig articulation stay consistent.\n• Independent usable perch, toe curl and neck contact.\n• Preserve pattern and silhouette in style-specific LODs.\n• Validate poses, wingbeat loop and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nVisual styles 01–05\nBald eagle  |  exact catalogue style set • identity and perch retained\n01 Bald eagle • Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feathers; keratin and eye\ndetail.\n02 Semi-realistic\nSoftened realistic surface.\n03 Stylized\nDesigned feather masses and\ncolor.\n04 Cartoon\nRounded, exaggerated forms.\n05 Anime\nGraphic cel tones and\nlinework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nVisual styles 06–10\nBald eagle  |  exact catalogue style set • identity and perch retained\n01 Bald eagle • Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted mesh; economical\ngeometry.\n07 Voxel\nCubic grid-aligned\nconstruction.\n08 Clay / claymation\nTactile sculpted matte\nsurface.\n09 Paper-craft /\norigami\nFolded or layered paper\nforms.\n10 Toy-like / miniature\nMolded collectible; part\nseams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.18  /  BIRDS  /  BIRDS OF PREY AND OWLS\nExact catalogue briefs and coverage\nBald eagle  |  source traceability • 4 subvariants\n01 Bald eagle • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nPerched wings-folded pose\nStatic bird gripping a separate perch with wings folded and head upright.\n01 / 02 / 06\nLine 2147\nWings-open flight pose\nStatic airborne bird with both wings extended and tail feathers spread.\n03 / 06\nLine 2148\nWingbeat flight cycle\nLooping powered flight with coordinated wing folding, feather spread and body rise.\n05 / 06\nLine 2149\nPreening pose\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\n04 / 06\nLine 2150\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.18\nBirds > Birds of prey and owls • table rows 2147–2150 • subtype style list,\nline 523. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated conceptual artwork and proposed engineering targets.\nNo actual mesh, rig, groom or validated animation clip. Verify the anatomy,\nfeather deformation, digit contact and phase closure in 3D. Awaiting user\napproval.\n"
+    }
+  ]
+}

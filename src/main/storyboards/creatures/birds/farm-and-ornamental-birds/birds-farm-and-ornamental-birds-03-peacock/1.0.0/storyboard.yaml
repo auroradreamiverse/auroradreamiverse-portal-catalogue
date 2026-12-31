@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-farm-and-ornamental-birds-03-peacock
+  title: Peacock
+  description: Peacock — original Birds Farm and Ornamental Birds production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Peacock — original Birds Farm and Ornamental Birds production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-03-peacock
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-farm-and-ornamental-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Secondary poses & component contact'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Strutting cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion timing & contact plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig, modules & export specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style exploration I'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual style exploration II'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Catalogue coverage & production notes'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 3aae8741da78a5bb9af29bfd7d84c2ecd0ac6c732b6fe09974f935014261579b
+    mediaSha256: 86ddc37a8b2f7df09e2fb480415392d2ea33aa01512116732b7c6cec0abacc92
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 2d633ed1d53e2c9ac61dd90aa4b263d665ed5476de6a918f871b8e96a0dffbef
+    mediaSha256: 523339d62dddd7652413f5ae4bb8f3b0b2c48f1977be88ce2b15e976d316b109
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 9bc603d1febf7813e4f9048aa578c40c407dab46a293109f5e61b28808390acc
+    mediaSha256: 181ee07258a0f18040576cc418a865a09eaa0700ae27e672b38a69a646eacd67
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Secondary poses & component contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 5aaca6f44880363df9f4f91fd3e09535a72139c05b4048f3de57267e578a6f51
+    mediaSha256: e9eeebc1472e8f3882631c1a9321445c6968efeb978b255c4ee41262c2ad55f7
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Strutting cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 1ed5c333c737c7f37dd74e930790d0bb7b50179d71075d0c26b0fabbf9ed421d
+    mediaSha256: 1f3d7f687e6f1a89225697d5195dc4951155afa57ce8dd1cd5b6036486f5075a
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion timing & contact plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 6017739a8db8205b51b56597ef0e41622622483221e91539bb6f3203e16b75e1
+    mediaSha256: a7fa48e411b2781a6b7000200638ef57091329d52c9916fd24d157e66209cd19
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig, modules & export specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: f6dd78dab36cb9deae96a4e1a83c608558c8d3579369a7a670308338a6a08c9e
+    mediaSha256: 433cb6dd55426ab68efbdb7fa5b43ddc2d5750182e624795ad3ff65dc5d73c96
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style exploration I'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 37a698499cd8b17a0d8e3ea2eb45aac9761d750010d7da0141e6fdb6fcb779e2
+    mediaSha256: ef7f5b27969cf6d2519c98308e2c89361fb829dbf5c8638bfec34ce5e3392814
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual style exploration II'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 3fa7097d01675c77aa52c9119d10d3de5897fc52ccdd4d1b00562362ddd93b65
+    mediaSha256: 04064070400dd5535048a1d59d8686af037b28de71137016e5a69ebc0604fe8d
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Catalogue coverage & production notes'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    renderedRgb8Sha256: 223da2bee5ac385cdc7c5e522444f0ae5bc0a9100614223601de20feb6182366
+    mediaSha256: 1c88f6d153489a8579beb4ec81f54812920dd06c6a9a74d185c537af69ec5cd2
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 0810fe128553bb8faef27e92861d4426c477f771435b3f393d90c9a4a19a3fdb
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Ffarm-and-ornamental-birds/birds-farm-and-ornamental-birds-03-peacock/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 0810fe128553bb8faef27e92861d4426c477f771435b3f393d90c9a4a19a3fdb
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Farm_and_Ornamental_Birds_03_Peacock_Storyboard.pdf
+    sha256: 4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

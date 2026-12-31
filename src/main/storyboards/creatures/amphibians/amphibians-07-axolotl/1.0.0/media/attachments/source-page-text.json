@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Amphibians_07_Axolotl_Storyboard.pdf",
+  "sourcePdfSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Axolotl / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / identity and turnaround\nAmbystoma mexicanum | Proposed adult leucistic captive morph; pale ivory-pink skin, dark small eyes, prominent feathery red-pink external gills.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nBottom-standing pose / profile\nProposed scene dimensions\nTotal length\n0.25 m\nSnout to vent\n0.12 m\nTail length\n0.13 m\nSubstrate footprint\n0.40 x 0.24 m\n1 Blender unit = 1 m\nBroad flat head, three paired feathery gill stalks,\nelongated aquatic trunk with costal grooves, full\ntail fin, four delicately digitated limbs. No\nmovable eyelids.\nDorsal / silhouette\nFront three-quarter / anatomy\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Axolotl / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / anatomy and materials\nEnlarged anatomical reference, species-specific skin and independent material boundaries.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nBroad head / three paired gills\nFore and hind digits\nExternal gill filaments\nCostal grooves / caudal fin\nFoot articulation\nFour fore digits and five hind digits; slender soft\ntoes, no claws. Independent bottom-contact\nmarkers and gentle webbing deformation if present.\nMaterial plan\nSoft pale translucent moist skin with subtle\nsubsurface shading; separately controlled six gill\nstalks and feathered filaments, pale thin tail fin,\ndark eyes.\nProposed material palette\nIvory pink\nGill stalks\nGill\nfilaments\nTail fin\nEyes\nPreserve anatomical boundaries, roughness\ntransitions and pigment masks across poses.\nMesh components\nBody, skull, jaw, dark eyes; six gill stalks/filament groups, four articulated limbs, digits and flexible finned tail, independent substrate and water.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Axolotl / turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / turning pose\nTurning pose | Static curved torso and tail forming a gentle underwater turn.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nTurning pose / full body\nRear three-quarter\nAlternate contact / action study\nStatic pose and contact requirements\nBottom stand: all feet make separate substrate contacts, gills flare.\nTurning: gentle curved torso and tail with fins relaxed; gills and limb\nclearance under water.\nIndependent geometry and clearance\nIndependent pale sand base, water volume and waterline; root may move\nvertically free of bottom IK when swimming. No substrate merged into toes\nor body. Keep exactly three external stalks each side with many fine\nfilaments, small dark eyes and full caudal fin. Leucistic pale pink design is\na morph rather than wild type.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Axolotl / tail-propelled swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / tail-propelled swimming loop\nTail-propelled swimming loop | Looping side-to-side tail flexion with limbs held near the body.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 1.5 s tail-propelled loop, 0.20 m forward. Traveling lateral tail wave, limbs held near torso, feathered gills exhibit gentle delayed motion. No\nhindleg frog kick. Stills are illustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Axolotl / contact and independent surfaces",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / contact and independent surfaces\nProp ownership, clearance and contact design for both static requirements.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\nBottom-standing pose\nTurning pose\nSupport and placement\nBottom stand: all feet make separate substrate contacts, gills flare.\nTurning: gentle curved torso and tail with fins relaxed; gills and limb\nclearance under water.\nIndependent props\nIndependent pale sand base, water volume and waterline; root may\nmove vertically free of bottom IK when swimming. No substrate\nmerged into toes or body.\nAcceptance criterion\nKeep exactly three external stalks each side with many fine filaments, small dark eyes and full caudal fin. Leucistic pale pink design is a morph rather than wild type.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Axolotl / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / motion timing and mechanics\nNative editable vector control sketches; normalized phases are proposed animation targets, not measured footage.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan\n0%\nLateral bend A\n25%\nCross neutral\n50%\nLateral bend B\n75%\nCounter-bend / return\nGold = active movement; 100%: match 0% local transforms and tangents.\nSupport / root\nBottom stand: all feet make separate substrate contacts, gills flare.\nTurning: gentle curved torso and tail with fins relaxed; gills and limb\nclearance under water.\nAsset contact surfaces\nIndependent pale sand base, water volume and waterline; root may\nmove vertically free of bottom IK when swimming. No substrate\nmerged into toes or body.\nMotion 1 / implementation\nProposed 1.5 s tail-propelled loop, 0.20 m forward. Traveling lateral tail\nwave, limbs held near torso, feathered gills exhibit gentle delayed\nmotion. No hindleg frog kick.\nMotion 2 / loop or transition\nReturn to the first local pose and match root velocity and deformation\ntangents at the cycle seam. Validate skin and independent prop collision.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Axolotl / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nTail chain\nPelvis\nSpine\nSkull / eye\nHind IK\nFore IK\nJoint hierarchy suggestion; digit count and species-specific anatomy defined in material notes.\nCore hierarchy\nROOT > pelvis > flexible torso > neck > skull > jaw; four\nlimb chains > wrists/ankles > digits; eye controls;\nindependent ground and water. Tail chain and separate\nprop contacts. Six external gill controls and fin deformation.\nSpecies-specific controls\nTail spline with 10–14 suggested joints and fin\ndeformation, broad trunk flex; four IK/FK legs; six\nindependently deformable gill stalks with filament\nfollow. No blinking eyelid rig.\nModel / material delivery\nMetric scale, articulated joints, independently editable components. PBR\nmaterials, regional roughness and pigment masks; preserve silhouette\nand distinctive head/limb features. Bake micro-detail to normal and\nroughness maps for optimized LODs.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Axolotl / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nDetailed anatomy and realistic physically based surface\nshading.\n02 / Semi-realistic\nRefined natural forms and simplified rendered surface\ndetail.\n03 / Stylized\nDeliberate shape language and color blocks; preserve\nidentity.\n04 / Cartoon\nExaggerated forms, readable silhouette and key species\ntraits.\n05 / Anime\nGraphic shapes and cel-shaded regions; preserve\nmarkings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Axolotl / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nFaceted topology and compact materials; silhouette\nfirst.\n07 / Voxel\nGrid-aligned clusters; retain head, limb and body\nidentity.\n08 / Clay / claymation\nTactile sculpted clay, matte finish and modeled details.\n09 / Paper-craft / origami\nFolded or layered paper facets, structural creases.\n10 / Toy-like / miniature\nMolded collectible finish and recognizable proportions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Axolotl / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nAxolotl / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n07 Axolotl | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2417\nBottom-standing pose\nStatic aquatic amphibian with four feet touching a separate substrate and gills spread.\n01\n2418\nTail-propelled swimming loop\nLooping side-to-side tail flexion with limbs held near the body.\n04\n2419\nTurning pose\nStatic curved torso and tail forming a gentle underwater turn.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel;\nClay / claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species scale, palette, timing and rig are\nproposed, not measurements or tested assets. Motion stills do not validate\nskeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2394-2419; style line 532.\nSan Diego Zoo describes lifelong aquatic form, retained external gills, fin and lack of movable eyelids; NZ Herpetological Society describes leucistic morph\nand three paired gills.\nhttps://animals.sandiegozoo.org/animals/axolotl\nhttps://www.reptiles.org.nz/herpetofauna/exotic-pet/ambystoma-mexicanum\n"
+    }
+  ]
+}

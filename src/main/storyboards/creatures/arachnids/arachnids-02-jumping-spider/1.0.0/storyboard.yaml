@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: arachnids-02-jumping-spider
+  title: Jumping spider
+  description: Jumping spider — original Arachnids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Jumping spider — original Arachnids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: arachnids-02-jumping-spider
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - arachnids
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Jumping spider / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Forelegs-raised pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Control, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Jumping spider / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: 9af29cc4eacd42372946a2158ee3f8977f4d843b6dd9d9bd81117b406dc8e03b
+    mediaSha256: a688edf22d28f04054a25cee6b407191cd6a28a817df06208ff17fafacee69bc
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: 27f410109a6a251e30920410073501db5e1558f85dbb88ec729c56fb94c3cc0f
+    mediaSha256: 9c79fa8671a41138abffe910cc2a07bbe84ed4de2ff1ce0be84e5bb07e919900
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Forelegs-raised pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: e8b63872ee74fb227ffc9badfdfba50c9d4b7497e0254f739cb522494ae27b0c
+    mediaSha256: 3d3417b9a2d6a32a9927dca8bff67ef007d6caa8db729e0cd08099f551217295
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Control, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: c9734eb41f2881384d8572f66a24a9bb2624e30a4b755c08f214c1496e5ed98a
+    mediaSha256: 1ffd17c1f54c45fd90638b3922bc0367753eba764499da78514bf1a702d53ac6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: f7882ba5ecf5b66b14893b1c34ecb50f25b9e14e8d35f378fe4e77b8494e7a06
+    mediaSha256: 53e5381e39c9a749cf1b8a5816480458c89b3ffc30bb26a1c7d91ae0639507b9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: bd1154bd77abb256151c7cd66d40c5838fceba42f779353b4c3b399d4bf5085d
+    mediaSha256: 5f8b8f56bcd8d26919c5bde7cba53013f212517bf47b90d1392841b1f3118dbd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: 9a4eb28d36c85ae27347cfa142b8a8a3724fcbc986459cb00ed74ef9e3192e0f
+    mediaSha256: b9a669b27c5862f4e0689187c8b490d576ebab54d01c0162c2eafc58de728354
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: cf702ee6d92043fd44bcae6d5a9aa41412343d69ce169fcf7017a8643a320a9a
+    mediaSha256: 84109a02e8be107e4565a672d8100eda840750372ad8e326196be3b31722faed
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: 7865e2f340acfdb31f1b7c35605a55f3941707375535f135cc184cba08c95bcd
+    mediaSha256: e6e325cf782c80e6cc23182778ee4a8a5d6d5163fec05aad4c4cf68d7a5ca8c5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    renderedRgb8Sha256: b038b0c1ac66adc732e9e06f5f1da2a6a0992c3979d5e078a68e25e0a4bda1f3
+    mediaSha256: 92c1bd736cda5339f9fdac50c8560aedc16c6ea9ae5a0839fc1e43f7394c71d4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 2a2c96481426851e42f3fa54a7d2f1930bd2497601613981002387d53d83cab3
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Farachnids/arachnids-02-jumping-spider/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 2a2c96481426851e42f3fa54a7d2f1930bd2497601613981002387d53d83cab3
+    mimeType: application/json
+source:
+  pdf:
+    path: Arachnids_02_Jumping_spider_Storyboard.pdf
+    sha256: de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

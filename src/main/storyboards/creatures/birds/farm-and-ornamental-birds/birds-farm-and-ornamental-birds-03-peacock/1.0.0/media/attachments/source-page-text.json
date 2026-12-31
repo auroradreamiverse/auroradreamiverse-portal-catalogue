@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_03_Peacock_Storyboard.pdf",
+  "sourcePdfSha256": "4e620414335cbb0fb585fe7e00907a63a979c38f7acab12edcd2f8bae006a369",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nSpecies identity & turnaround\nPavo cristatus • Adult male Indian peafowl • cobalt neck, bronze-green eyespot train, raised crest\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 10\nFront\ncobalt breast, crest and legs\nProfile\nfull closed-train length\nRear\nclosed train draped behind rump\nThree-quarter\nmantle and trailing silhouette\nPROPOSED MODEL SCALE\n0.95 m head height  |  1.65 m train length  |  2.3 m display span target\nSlender cobalt head/neck; pale facial markings, crest, metallic green mantle, brown flight feathers, long upper-tail covert\ntrain; short supporting true tail.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 10\nHead / crest, pale face markings and neck\nMantle / scales and folded wing layers\nFoot / grey toes and claws\nTrain / enlarged eyespot covert feathers\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 10\nClosed-train standing pose\nKeep full train behind the body; allow feather tips to trail without intersecting ground.\nFull-train display pose\nBroad raised fan of long eyespot coverts; short true tail supports fan from behind; head\nand feet visible.\nPOSE ACCEPTANCE\nClosed train trails behind body and stays narrow. Full-train display is a broad raised eyespot fan with complete outer tips visible; feet remain grounded and\nits blue neck stays in front of fan.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 10\nFull-train display • rear structure\nShorter true tail under train; check rear feather shafts, overlaps and fan sweep.\nTrain base / layered attachment\nKeep separate long covert feather groups and true-tail fan support; use radial controls\nat rump.\nSEPARATION / CONTACT\nSeparate short supporting true tail from elongated eyespot coverts. Use a central rump fan control, stagger feather roots and test closed-train ground\nclearance, opening arc and overlapping vanes.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Strutting cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nStrutting cycle\nFour key visual beats • illustrative frames; board 06 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 10\n01 First step contact\nFront foot touches ground; rear leg completes prior push-off.\n02 First passing pose\nOne foot swings beneath body while the other supports weight.\n03 Opposite step contact\nOther foot lands forward; opposite side is shown for clarity.\n04 Opposite passing pose\nOther passing pose; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nMotion timing & contact plan\nStrutting cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.10 s / ~26 frames at 24 fps\nROOT MOTION\n0.44 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R swing\n03  R contact\n04  L swing\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody\nTransfer\nAdvance\nTransfer\nAdvance\nHead / neck\nSet\nHold → thrust\nSet\nHold → thrust\n0%\n100% → repeat\nDORSAL CONTACT MAP • head faces left; gold = moving / toe-off, teal = planted\nR\nL\n01  L contact\nR\nL\n02  R swing\nR\nL\n03  R contact\nR\nL\n04  L swing\nMOTION LOGIC / LOOP CLOSURE\nClosed train follows the pelvis with delayed small feather flex; never open the fan during the cycle. Test train-ground clearance and planted toes. End pose\nequals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + COM; low vertical bob and cautious turns\nNeck/head/crest chain; crest sway and gaze controls\nPaired foot IK, toe curls and planted foot targets\nWing fold FK; feather groups beneath metallic mantle\nTrue-tail elevation/spread plus long covert train radial array\nTrain secondary flex, drag collision proxy and soft feather overlap\nASSET MODULES\nWeighted body, separate flight-feather regions and crest\nTrue tail support and individually controllable or grouped\nlong train coverts\nEyespot atlas / consistent UV layout; separate train and\nground collision proxy\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nClosed train trails in standing and strut; no accidental fan.\nFull fan uses eyespot upper-tail coverts, not turkey tail feathers.\nDisplay fan should retain complete silhouette; no shaft crossings or ground clips.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  03  PEACOCK\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nClosed-train standing pose\nLine 2033\nStatic bird with folded train trailing behind the body.\n03\nFull-train display pose\nLine 2034\nStatic male peacock with train raised into a broad fan.\n03\nStrutting cycle\nLine 2035\nLooping grounded walk with closed train following the body.\n05 / 06\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nSmithsonian National Zoo • Indian peafowl and train anatomy\nhttps://nationalzoo.si.edu/animals/common-peafowl\n"
+    }
+  ]
+}

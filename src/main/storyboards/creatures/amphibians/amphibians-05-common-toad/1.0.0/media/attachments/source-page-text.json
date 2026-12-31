@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Amphibians_05_Common_toad_Storyboard.pdf",
+  "sourcePdfSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Common toad / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / identity and turnaround\nBufo bufo | Adult European common toad, squat olive-brown warty skin, copper eyes and prominent parotoid glands.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nCrouched resting pose / profile\nProposed scene dimensions\nSnout to vent\n0.085 m\nBody height, crouched\n0.047 m\nExtended length\n0.16 m\nHop distance\n0.14 m\n1 Blender unit = 1 m\nWide low stocky body, blunt head, shorter legs\nthan frogs, bumpy dorsal skin, prominent paired\nglands behind eyes. Copper iris and horizontal\npupils.\nDorsal / silhouette\nFront three-quarter / anatomy\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Common toad / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / anatomy and materials\nEnlarged anatomical reference, species-specific skin and independent material boundaries.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nCopper eye / parotoid gland\nShort fore and hind digits\nWarty dorsal skin\nShort hindleg / folded joint\nFoot articulation\nFour fore and five hind toes; shorter hindlegs and\nmodest webbing. Broad forefoot support; do not\nmodel tree frog discs or long frog-like limb\nproportions.\nMaterial plan\nIrregular raised warts and rougher matte-moist skin\nwith subtle mottling; separate copper iris and dark\nhorizontal pupil. Prominent parotoid glands behind\nthe eyes.\nProposed material palette\nBrown\nWart edges Shadows\nCopper iris\nUnderside\nPreserve anatomical boundaries, roughness\ntransitions and pigment masks across poses.\nMesh components\nBody and bumpy skin, head, eyes, eyelids, jaw, parotoids; shorter limb chains and digits, independent soil and water.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Common toad / jumping pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / jumping pose\nJumping pose | Static airborne configuration with hindlegs extended and forelimbs reaching forward.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nJumping pose / full body\nRear three-quarter\nAlternate contact / action study\nStatic pose and contact requirements\nCrouch: low broad body and folded short hindlegs with stable\nforefeet. Jump: modest airborne extension and forelimb reach: short\nhop, not a long frog leap.\nIndependent geometry and clearance\nIndependent soil/leaf litter and shallow water. Short hop and swim are\nrequested asset states; ordinary common toad locomotion often involves\nwalking or crawling. Maintain rough warts, copper horizontal pupils and\nthick paired glands. Do not convert into a smooth-skinned frog or extend\nthe legs to bullfrog proportions.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Common toad / hop-and-land motion",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / hop-and-land motion\nHop-and-land motion | Single hindleg push-off followed by forefoot and hindfoot landing.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 0.55 s short hop, 0.14 m advance. Compress shallowly, push off shorter hindlegs, briefly reach forward, then land forefeet followed by rear feet.\nStills are illustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Common toad / shallow-water swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / shallow-water swimming loop\nShallow-water swimming loop | Looping hindleg kicks with forelimbs stabilizing the body.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 1.12 s shallow-water kick loop, restrained hindlimb extension and glide; forelimbs stabilize, recover near body. Stills are illustrative; exact phase\ntargets on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Common toad / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / motion timing and mechanics\nNative editable vector control sketches; normalized phases are proposed animation targets, not measured footage.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan\n0%\nCompression\n25%\nHindleg push-off\n50%\nAirborne / reach\n75%\nForefoot then hindfoot contact\nGold = power limb. 100%: settle into crouch (single action, not a loop).\nProposed normalized phase plan\n0%\nRecovery / fold\n25%\nSymmetric kick\n50%\nLeg extension / glide\n75%\nReturn / fold\nGold = active movement; 100%: match 0% local transforms and tangents.\nMotion 1 / implementation\nProposed 0.55 s short hop, 0.14 m advance. Compress shallowly, push off\nshorter hindlegs, briefly reach forward, then land forefeet followed by\nrear feet.\nMotion 2 / loop or transition\nProposed 1.12 s shallow-water kick loop, restrained hindlimb extension\nand glide; forelimbs stabilize, recover near body.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Common toad / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nPelvis\nSpine\nSkull / eye\nHind IK\nFore IK\nJoint hierarchy suggestion; digit count and species-specific anatomy defined in material notes.\nCore hierarchy\nROOT > pelvis > flexible torso > neck > skull > jaw; four\nlimb chains > wrists/ankles > digits; eye controls;\nindependent ground and water.\nSpecies-specific controls\nShorter limb IK/FK, modest body squash, short-hop\ntrajectory and toe release, parotoid/skin shape\ncorrectives; retain rounded body mass and eye\ngeometry.\nModel / material delivery\nMetric scale, articulated joints, independently editable components. PBR\nmaterials, regional roughness and pigment masks; preserve silhouette\nand distinctive head/limb features. Bake micro-detail to normal and\nroughness maps for optimized LODs.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Common toad / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nDetailed anatomy and realistic physically based surface\nshading.\n02 / Semi-realistic\nRefined natural forms and simplified rendered surface\ndetail.\n03 / Stylized\nDeliberate shape language and color blocks; preserve\nidentity.\n04 / Cartoon\nExaggerated forms, readable silhouette and key species\ntraits.\n05 / Anime\nGraphic shapes and cel-shaded regions; preserve\nmarkings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Common toad / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nFaceted topology and compact materials; silhouette\nfirst.\n07 / Voxel\nGrid-aligned clusters; retain head, limb and body\nidentity.\n08 / Clay / claymation\nTactile sculpted clay, matte finish and modeled details.\n09 / Paper-craft / origami\nFolded or layered paper facets, structural creases.\n10 / Toy-like / miniature\nMolded collectible finish and recognizable proportions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Common toad / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nCommon toad / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n05 Common toad | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2410\nCrouched resting pose\nStatic amphibian with hindlegs folded and forefeet supporting the body.\n01\n2411\nJumping pose\nStatic airborne configuration with hindlegs extended and forelimbs reaching forward.\n03\n2412\nHop-and-land motion\nSingle hindleg push-off followed by forefoot and hindfoot landing.\n04\n2413\nShallow-water swimming loop\nLooping hindleg kicks with forelimbs stabilizing the body.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel;\nClay / claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species scale, palette, timing and rig are\nproposed, not measurements or tested assets. Motion stills do not validate\nskeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2394-2419; style line 532.\nWoodland Trust describes copper horizontal pupils, variable olive-brown color, warty skin, shorter legs and typical crawling/walking.\nhttps://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/reptiles-and-amphibians/common-toad/\n"
+    }
+  ]
+}

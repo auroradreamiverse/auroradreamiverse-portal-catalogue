@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Alien_creatures_01_Insectoid_alien_Storyboard.pdf",
+  "sourcePdfSha256": "ce2b67e7f8498699bdcf667066caf288617e02a2fb9029231b7359185d9cba4f",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Insectoid alien / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nInsectoid alien / turnaround\nPrimary modelling reference | four consistent views of the proposed original identity\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n01 / 10\nFront / silhouette\nLeft profile / depth\nRear / continuity\nThree-quarter / volume\nOriginal identity\nOriginal slender upright alien biped with arthropod-inspired bronze-green chitin plates, narrow elongated mantis-like\ndiamond head, two large dark multifaceted copper eyes and exactly two short antennae. Exactly two long primary\narms each ending in three jointed chitin digits, exactly two digitigrade legs with two forward toes apiece. Segmented\nnarrow abdomen behind torso, no wings, no extra limbs, no human face, no weapons. Jade/bronze shell and dark\nmaroon flexible membranes.\nProposed scene dimensions\n2.15 m head height; 2.38 m antenna height; 0.74 m\nshoulder span; 0.42 m foot length\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nAnatomy & material detail\nEnlarged component evidence | preserve clear limb topology, material separation and distinctive anatomy\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n02 / 10\nDiamond head, two compound eyes and two antennae\nSegmented thorax and maroon shoulder membrane\nThree jointed chitin digits and wrist\nDigitigrade ankle with two forward toes\nMaterial zones & palette\nMatte iridescent olive-bronze chitin, ribbed dark maroon joint membranes, separate reflective compound\neyes, fine chitin texture and antennae. Exoskeletal plates rigid, vents non-emissive.\n#384B3A\n#7F8150\n#AA8452\n#442D39\n#241C23\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static state studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nRequired static state studies\nDistinct catalogue configurations | source wording retained in each primary visual label\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n03 / 10\nStanding character pose\nupright, two arms relaxed at sides, two digitigrade feet\nplanted\nSeated resting pose\nhips resting on a separate narrow rectangular perch, knees\nbent and two feet grounded, elongated abdomen hangs\nbehind the perch clear of floor\nArms-raised display pose\nboth arms raised overhead, twin antennae visible, two feet\nplanted\nAcceptance / state fidelity\nExactly two arms, two legs, two antennae and three digits/hand. No wings or hidden extra limbs. Seated abdomen clear of perch. Toe locks and hock limits.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Contact, clearance & component relationships",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nContact, clearance & component relationships\nIndependent support objects and effects remain separate coordinated components\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n04 / 10\nSide view of seated pose\nexact perch, hip contact, feet planted and abdomen clearance\nSeated resting pose\nhips resting on a separate narrow rectangular perch, knees bent and two feet grounded,\nelongated abdomen hangs behind the perch clear of floor\nSupport hierarchy / load transfer\nRoot / centre of mass\nHip or knee contact\nProp or ground collider\nFoot / toe locks\nIndependent support mesh. The pelvis or grounded knee bears weight; foot locks preserve contact without linking support geometry to character topology.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nWalking cycle\nContact/pass pose geometry; precise left/right assignments and proposed timing are established in the native phase diagram.\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n05 / 10\n01 / Left contact\n02 / Left support and pass\n03 / Right contact\n04 / Right support and pass\nProposed motion character\nAlternating digitigrade biped walk with two forward toes contacting first, flexing hock and knee; abdomen balances\ntrunk and two arms counter-swing. Antennae lag slightly and settle; plate boundaries remain rigid.\nTiming\n1.05 s at 30 fps (32 frames, nominal)\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion control & loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nMotion control & loop closure\nNative schematic establishes intended contacts and phase channels; generated stills are visual concepts, not sampled motion data.\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n06 / 10\nFour normalized phases / schematic\n0%\nL contact / R release\n25%\nL support / R swing\n50%\nR contact / L release\n75%\nR support / L swing\nReturn to 0% at 100%; match first / last root and control states.\nProposed normalized channel schedule\n0%\n25%\n50%\n75%\nLeft foot\nCONTACT\nSUPPORT\nRELEASE\nSWING\nRight foot\nRELEASE\nSWING\nCONTACT\nSUPPORT\nPelvis / COG\nSHIFT L\nOVER L\nSHIFT R\nOVER R\nArms / secondary\nCOUNTER\nPASS\nCOUNTER\nPASS\nPlant the contact foot in world space; transfer body weight over it. Alternate support and swing. IK / FK matching, toe roll, COM guide and root displacement must be validated in\n3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig & modular component architecture",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nRig & modular component architecture\nProposed Blender / Unreal asset organization | no armature, weights, cache or animation clips have been created\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n07 / 10\nControl topology / native schematic\nROOT\nIK foot / ground\nTeal = core / controls\nGold = sockets / contacts / FX\nComponent hierarchy / editable parts\nThorax / pelvis / abdomen\nRigid segmented chitin; COG\nHead / eyes / 2 antennae\nHead pivot, paired antennal spline\n2 arms / 3 digits each\nShell plates, hinges and deform membranes\n2 legs / 2 forward toes each\nDigitigrade leg IK and toe roll\nMembranes\nDeformable joint cuff meshes\nPerch / ground\nSeparate contacts\nRig, deformation and export checks\nPelvic root and narrow segmented abdomen FK, two arms with three digits and digitigrade leg chains with two toe controls; thorax shell follows rigid groups, membranes\ndeform. Antennal spline controls, eye materials independent, seat contact on rear pelvis not abdomen tip. Proposed export: consistent metric scale and root axis, separate\ngeometry and FX assets, stable UVs/material IDs, baked animation or procedural effect controls as appropriate. Exactly two arms, two legs, two antennae and three\ndigits/hand. No wings or hidden extra limbs. Seated abdomen clear of perch. Toe locks and hock limits.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nVisual styles 01–05\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n08 / 10\nPhotorealistic\nPBR microtexture and physically credible materials.\nSemi-realistic\nCredible form with simplified surface detail.\nStylized\nArt-directed shapes and clear value grouping.\nCartoon\nBold rounded or graphic simplified forms.\nAnime\nCel shading, strong contours and flat-value regions.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nVisual styles 06–10\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n09 / 10\nLow-poly art\nVisible polygon facets; economical silhouette.\nVoxel\nCubic grid construction and stepped silhouette.\nClay / claymation\nSculpted matte clay and tactile seams.\nPaper-craft / origami\nFolded or layered paper planes and creases.\nToy-like / miniature\nMolded collectible, discrete parts and finishes.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue brief & coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nExact catalogue brief & coverage\nVerbatim source explanations | production design, references and timing are proposals pending approval\n01  Insectoid alien   •   Original concept storyboard / proposed production targets\n10 / 10\nCatalogue variant / Insectoid alien\nSUBVARIANT / SOURCE LINE\nEXACT EXPLANATION\nPAGE(S)\nStanding character pose\nLine 2863\nStatic character configuration: insectoid alien in the standing character pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01, 03\nWalking cycle\nLine 2864\nAnimated sequence: insectoid alien in the walking cycle configuration. The specified limb-contact sequence and\nbody-weight shift drive the rig; appendages follow the movement.\n05–06\nSeated resting pose\nLine 2865\nStatic character configuration: insectoid alien in the seated resting pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03–04\nArms-raised display pose\nLine 2866\nStatic character configuration: insectoid alien in the arms-raised display pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\n03\nProposed model / motion targets\n2.15 m head height; 2.38 m antenna height; 0.74 m shoulder span; 0.42 m foot length\n1.05 s at 30 fps (32 frames, nominal)\nAlternating digitigrade biped walk with two forward toes contacting first, flexing hock\nand knee; abdomen balances trunk and two arms counter-swing. Antennae lag slightly\nand settle; plate boundaries remain rigid.\nSource, design status & validation\nAurora_Dreamiverse_Portal_Catalogue.adoc / revision 0.7 (2026-12-12) / Library\nversion 6. Heading line 2857; style list line 546. All 10 styles on pages 08–09. Original\nfictional design. Generated artwork is conceptual (not calibrated orthographic\ndrawings or animated frames). Scale, form, material, contact and technical targets\nneed 3D production validation. Awaiting approval.\n"
+    }
+  ]
+}

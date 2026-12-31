@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Flightless_Land_Birds_04_Kiwi_Storyboard.pdf",
+  "sourcePdfSha256": "87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Kiwi / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nKiwi / turnaround\nAdult North Island brown kiwi  |  Apteryx mantelli\n04 Kiwi  •  Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nStanding bill-forward pose\nStatic flightless bird with long bill angled toward the ground. Adult North Island brown kiwi, pear-shaped compact\nbody with chestnut-brown and buff hair-like feathers, tiny dark eyes, long lightly decurved ivory-tan bill with\nnostrils at tip, short gray legs with three forward toes and one small raised hind toe, concealed vestigial wings,\nno external tail.\nProposed scene dimensions\nStanding height\n0.42 m\nLength / head to rump\n0.50 m\nBody width\n0.24 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nIdentity and anatomy details\nKiwi  |  Head, plumage, feet and reduced-wing region\n04 Kiwi  •  Original concept storyboard / proposed production targets\n02 / 10\nLong bill / tip and sensory bristles\nFeather surface and layering\nGround foot / toe structure\nTail-free body / alternate angle\nMaterial construction\nSingle-shaft unlinked hair-like feather groups; subtle bill bristles; tan horn bill and tip nostrils; gray scaly feet, dark claw tips; no external tail. Vestigial wing hidden\nunder contour plumage; no visible wing extension or external tail.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Ground-probing motion",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround-probing motion\nKiwi  |  Intended repeated probe stages / proposed 0.80 s loop\n04 Kiwi  •  Original concept storyboard / proposed production targets\n03 / 10\nA / search above patch (0%)\nB / touch and aim (25%)\nC / tip insertion (50%)\nD / withdraw (75%)\nExact catalogue requirement\nRepeated small head movements inserting the bill into a separate soft-soil patch.\nContact intent\nHead moves through small approach–insert–withdraw cycle; bill tip enters only deformable soft-soil region. Feet stay fixed; soil is separate, not an attached object.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Ground contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround contact and prop separation\nKiwi  |  Controlled support and independent scene geometry\n04 Kiwi  •  Original concept storyboard / proposed production targets\n04 / 10\nEnlarged head-to-ground contact\nIndependent contact interfaces\nA / Body and neck rig\nB / Independent soft-soil patch and collision surface\nSeparate ground / collider\nInsertion volume\nBill tip / local contact\nDiagram: constraint target and prop ownership, not a measured skeletal section.\nScene assembly\nIndependent soft-soil patch and collision surface. Keep bird root and props independent, at ground-level origin; do not bind food or soil to the bill. Head moves\nthrough small approach–insert–withdraw cycle; bill tip enters only deformable soft-soil region. Feet stay fixed; soil is separate, not an attached object.\nProposed 0.80 s loop (96 frames at 120 fps); return to A at 100% with continuous head motion.\nAcceptance checks\nBoth feet remain supported for the static or probing action; no floor intersections except intended bill insertion in soft soil. Preserve all body features. Validate\nprop clearance, bill reach and neck deformation in the actual 3D asset.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nWalking cycle\nKiwi  |  Intended locomotion pose keys / continuous loop\n04 Kiwi  •  Original concept storyboard / proposed production targets\n05 / 10\nA / double support / initial contact\nB / toe-off release\nC / single support / passing\nD / swing reach before contact\nCycle intent  |  0.95 s / 114 frames at 120 fps (proposed)\nLooping short steps with low body and small tail-free silhouette. Short walking steps with low pear-shaped body. Keep forward/down bill angle and compact tail-free\nrump, with shallow body sway.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion contact and balance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nLocomotion contact and balance\nKiwi  |  Toe arrangement, foot IK and phase constraints\n04 Kiwi  •  Original concept storyboard / proposed production targets\n06 / 10\nToe and plantar contact reference\nDigit layout / left foot from above\nSchematic only; forward is up, medial is toward the other leg.\nFRONT\nLATERAL\nMEDIAL\nII\nIII\nIV\nI\nThree forward toes II/III/IV with claws; small elevated hind toe I; do not make a\nperching grip. Broad toe contact on ground.\nNormalized locomotion contact schedule\nNative control proposal; not measured kinematics. Left and right contacts offset by\nhalf a cycle.\n0%\n25%\n50%\n75%\n100%\nLEFT\nSTANCE\nRIGHT\nSTANCE\nColored = ground contact; pale = swing. Overlap provides brief double support; no\naerial phase.\nLocomotion rig intent\nShort walking steps with low pear-shaped body. Keep forward/down bill angle\nand compact tail-free rump, with shallow body sway. Vestigial wing hidden\nunder contour plumage; no visible wing extension or external tail.\nLoop closure and contact validation\nSet ground-relative IK targets; use toe-roll and lift channels with no skating in\nstance. At 100%, match 0% pose and velocity after root displacement. Check\noverlap during double support. Validate on slopes and turns in 3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nModular build and rig specification\nKiwi  |  Proposed Sarga / DCC production handoff\n04 Kiwi  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, legs and toes, feather groups, props\nand pivots. Maintain independent local transforms, material slots and\nconsistent meter units.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nCenter of mass / tilt / bob\nNeck / bill / head\nProbe aim and head translation\nReduced wing L/R\nShoulder pivot + feather sway\nLegs L/R\nHip, knee, hock, foot IK\nFeet L/R\nDigit chains + toe roll\nIndependent prop\nGround + separate origin\nRig and deformation\nRoot motion and in-place variants proposed; pelvis controller, bilateral\nhip/knee/hock/ankle digitigrade leg chains, IK/FK switching with pole vectors,\ntoe-roll; segmented neck with stabilized gaze. Vestigial wing hidden under\ncontour plumage; no visible wing extension or external tail.\nMaterial palette / production targets\n#65462F\n#AB835A\n#C5AF87\n#71665D\nSingle-shaft unlinked hair-like feather groups; subtle bill bristles; tan horn bill and\ntip nostrils; gray scaly feet, dark claw tips; no external tail.\nAsset acceptance checklist\n• Species silhouette, toe count and wing placement preserved. • Separate\nprops, consistent scale and UV/material regions. • Validate gait, head aim and\ncontact; no unintended clipping. • Test style-specific LODs, retargeting and\nexport in DCC.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 01–05\nKiwi  |  Exact catalogue style set / identity retained\n04 Kiwi  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feather, scales and keratin.\n02 Semi-realistic\nSoftened surface detail;\nbelievable form.\n03 Stylized\nGrouped feather masses and\ndesigned shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic\noutlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 06–10\nKiwi  |  Exact catalogue style set / identity retained\n04 Kiwi  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft /\norigami\nLayered paper and folded\nsurfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nExact catalogue briefs and coverage\nKiwi  |  Source traceability / three exact subvariants\n04 Kiwi  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding bill-forward pose\nStatic flightless bird with long bill angled toward the ground.\n01 / 02\nLine 2263\nGround-probing motion\nRepeated small head movements inserting the bill into a separate soft-soil patch.\n03 / 04\nLine 2264\nWalking cycle\nLooping short steps with low body and small tail-free silhouette.\n05 / 06\nLine 2265\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.21\nBirds > Flightless land birds • rows 2263–2265 • subtype style list, line 526. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\ntoe placement, contact, silhouette, feather deformation and loop continuity in\n3D. Awaiting user approval.\n"
+    }
+  ]
+}

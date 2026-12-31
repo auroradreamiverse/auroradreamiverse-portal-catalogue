@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_04_Turkey_Storyboard.pdf",
+  "sourcePdfSha256": "53c08212a3d01c697e7a9a2aa748268421b535c21ebcd44a7e6c521b1b39a965",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nSpecies identity & turnaround\nMeleagris gallopavo (domestic) • Adult male bronze-type domestic turkey • metallic dark feathers, bare red/blue head\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 10\nFront\nhead skin, breast mass and beard\nProfile\nfolded tail, body mass and legs\nRear\nclosed true tail feather stack\nThree-quarter\nbronze feather layers and snood\nPROPOSED MODEL SCALE\n0.85 m head height  |  1.00 m beak-to-tail  |  1.10 m fanned tail span\nLarge ground bird; bronze-black iridescent plumage, barred wing feathers, red caruncles, snood and throat wattle, short\nbeard tuft, buff-banded brown tail.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 10\nHead / snood, bare skin and wattle\nBreast / bronze contours and beard\nFoot / pink-grey scaled toes and claws\nTail / broad brown feathers and terminal band\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 10\nFolded-tail standing pose\nHead upright, legs grounded, true tail folded behind; chest feathers at neutral volume.\nFanned-tail display pose\nTrue tail opens into a broad radial fan with buff edge; body feathers lift; grounded\nstance.\nPOSE ACCEPTANCE\nStanding: neck upright, tail folded, feathers relaxed. Display: true tail forms a radial fan; body feathers lift and wings may lower slightly without lifting feet\nfrom the ground.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 10\nFanned-tail display • rear study\nView the actual tail from behind; control ray-to-ray spacing and keep shafts anchored\nat rump.\nTail fan / radial root detail\nLayer individual true tail feathers and preserve continuous feather tips. No eyespot\ntrain.\nSEPARATION / CONTACT\nGroup actual tail feathers into a radial true-tail fan; do not model an eyespot train. Keep feather shafts locked at tail root. A body puff shape should\npreserve attached wing layers and avoid gaps.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Ground-feeding motion",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nGround-feeding motion\nFour key visual beats • illustrative frames; board 06 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 10\n01 Ready / searching\nStart standing with folded tail and both feet supporting.\n02 Short neck dip\nExtend neck and lower the head toward grain.\n03 Beak touches feed\nBoth feet support weight; beak reaches a small grain scatter.\n04 Small step / reset\nRaise head; alternate a short step before repeating.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nMotion timing & contact plan\nGround-feeding motion • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.00 s / 24 frames at 24 fps\nROOT MOTION\n0.12 m forward per repeat\nPHASE / LIMB STATE\n01  Ready\n02  Dip\n03  Peck\n04  Step\nLeft foot\nPlant\nPlant\nPlant\nSupport\nRight foot\nPlant\nPlant\nPlant\nSwing / plant\nHead / neck\nRaised\nDescend\nLowest\nRise\nBeak tip\nClear\nApproach\nTouch\nClear\n0%\n100% → repeat\nSIDE CONTACT MAP • peck with two planted feet, then short stepping reset\n01  Ready\n02  Dip\n03  Peck\n04  Step\nMOTION LOGIC / LOOP CLOSURE\nPeck then take a small step; unlike stationary chicken pecks, allow root to progress. Switch foot constraints only during the step. End pose equals start\npose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + COM; slight forward shift for feeding step\nNeck/head chain + beak hinge for short repeated dips\nSnood, caruncles and throat wattle; soft-joint follow\nFoot IK with toe-off and alternating short step targets\nWing fold FK and feather lift; body puff/relax shape\nRadial true-tail fan controls, tail pitch and individual feather groups\nASSET MODULES\nWeighted torso and folded-wing groups; raised body\nfeather shape\nTrue tail feather fan modules; head skin, bill, beard and\nleg materials\nIndependent ground-feed scatter and collision target\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nFolded tail for standing and feeding; fanned true tail for display.\nDo not mix peacock eyespots, rooster comb or sickle tail.\nBody feather puff should enlarge silhouette; ensure planted contacts at beak dip.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  04  TURKEY\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nFolded-tail standing pose\nLine 2036\nStatic grounded bird with tail folded and head upright.\n03\nFanned-tail display pose\nLine 2037\nStatic display with tail fanned and body feathers raised.\n03\nGround-feeding motion\nLine 2038\nRepeated short beak dips and small grounded steps.\n05 / 06\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nLivestock Conservancy • Standard Bronze domestic turkey\nhttps://livestockconservancy.org/bronze-turkey/\nCornell Lab • wild turkey display and coloration\nhttps://www.allaboutbirds.org/guide/Wild_Turkey/id/\n"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Amphibians_01_Red-eyed_tree_frog_Storyboard.pdf",
+  "sourcePdfSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Red-eyed tree frog / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / identity and turnaround\nAgalychnis callidryas | Adult leaf-green tree frog, bright red eyes, blue and yellow flanks and orange toe pads.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nCrouched resting pose / profile\nProposed scene dimensions\nSnout to vent\n0.060 m\nBody height, crouched\n0.030 m\nExtended length\n0.145 m\nHop distance\n0.26 m\n1 Blender unit = 1 m\nSlender arboreal body with large raised eyes,\nlong folded hindlegs and enlarged round adhesive\ntoe pads. The narrow torso and bright flanks\ndistinguish this adult.\nDorsal / silhouette\nFront three-quarter / anatomy\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Red-eyed tree frog / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / anatomy and materials\nEnlarged anatomical reference, species-specific skin and independent material boundaries.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nEyes / red iris and vertical pupil\nFore and hind toe pads\nFlank / blue and yellow pigment\nFolded hindleg / skin and joint\nFoot articulation\nFour fore digits, five rear digits; circular distal pads\nand webbing. Use articulated finger spread, pad\ncontact targets and toe curl for leaf/ground contact.\nMaterial plan\nSmooth moist green skin, fine specular detail rather\nthan reptile scales; distinct red iris, black vertical\npupil, blue/yellow flank masks and orange digital\ndiscs. Wet skin parameters vary by scene.\nProposed material palette\nLeaf green\nRed iris\nBlue flank\nYellow\nstripe\nOrange\ntoes\nPreserve anatomical boundaries, roughness\ntransitions and pigment masks across poses.\nMesh components\nBody, skull, jaw, eyes and eyelids; two forelimbs/four digits each and two hindlimbs/five digits each; adhesive pad geometry, independent ground and water.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Red-eyed tree frog / jumping pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / jumping pose\nJumping pose | Static airborne configuration with hindlegs extended and forelimbs reaching forward.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nJumping pose / full body\nRear three-quarter\nAlternate contact / action study\nStatic pose and contact requirements\nCrouch: fold rear limbs tightly and support through forepads. Jump:\nhindlegs extended rearward, forelimbs reach forward, all feet clear;\nuse proper airborne root arc.\nIndependent geometry and clearance\nGround and water independent of animal; optional broad leaf support as\nseparate editable prop. No fused toes or substrate. The shallow-water loop\nis an authored catalogue motion, not the typical arboreal gait. Do not\nsubstitute generic green frog: retain vivid red iris and dark vertical pupil,\nblue and yellow flanks, bright orange adhesive pads. Distinct from other\nfrog models.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Red-eyed tree frog / hop-and-land motion",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / hop-and-land motion\nHop-and-land motion | Single hindleg push-off followed by forefoot and hindfoot landing.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 0.62 s single hop, 0.26 m advance. Compress, extend rear legs, arc forward, forepads contact first, then hindlegs fold back to stable crouch. Stills\nare illustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Red-eyed tree frog / shallow-water swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / shallow-water swimming loop\nShallow-water swimming loop | Looping hindleg kicks with forelimbs stabilizing the body.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 0.9 s shallow-water kick loop. Forelimbs stabilize; fold hindlegs, sweep and extend, glide then recover. Keep skin wet and limbs coordinated. Stills\nare illustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Red-eyed tree frog / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / motion timing and mechanics\nNative editable vector control sketches; normalized phases are proposed animation targets, not measured footage.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan\n0%\nCompression\n25%\nHindleg push-off\n50%\nAirborne / reach\n75%\nForefoot then hindfoot contact\nGold = power limb. 100%: settle into crouch (single action, not a loop).\nProposed normalized phase plan\n0%\nRecovery / fold\n25%\nSymmetric kick\n50%\nLeg extension / glide\n75%\nReturn / fold\nGold = active movement; 100%: match 0% local transforms and tangents.\nMotion 1 / implementation\nProposed 0.62 s single hop, 0.26 m advance. Compress, extend rear legs,\narc forward, forepads contact first, then hindlegs fold back to stable\ncrouch.\nMotion 2 / loop or transition\nProposed 0.9 s shallow-water kick loop. Forelimbs stabilize; fold hindlegs,\nsweep and extend, glide then recover. Keep skin wet and limbs\ncoordinated.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Red-eyed tree frog / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nPelvis\nSpine\nSkull / eye\nHind IK\nFore IK\nJoint hierarchy suggestion; digit count and species-specific anatomy defined in material notes.\nCore hierarchy\nROOT > pelvis > flexible torso > neck > skull > jaw; four\nlimb chains > wrists/ankles > digits; eye controls;\nindependent ground and water.\nSpecies-specific controls\nIK/FK four limbs, long folded hindleg chain (hip, knee,\nankle, digits); foot/adhesive pad corrections; eyeball\naiming, eyelids, jaw and throat controls; squash\ncorrectives over hip/thigh.\nModel / material delivery\nMetric scale, articulated joints, independently editable components. PBR\nmaterials, regional roughness and pigment masks; preserve silhouette\nand distinctive head/limb features. Bake micro-detail to normal and\nroughness maps for optimized LODs.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Red-eyed tree frog / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nDetailed anatomy and realistic physically based surface\nshading.\n02 / Semi-realistic\nRefined natural forms and simplified rendered surface\ndetail.\n03 / Stylized\nDeliberate shape language and color blocks; preserve\nidentity.\n04 / Cartoon\nExaggerated forms, readable silhouette and key species\ntraits.\n05 / Anime\nGraphic shapes and cel-shaded regions; preserve\nmarkings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Red-eyed tree frog / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nFaceted topology and compact materials; silhouette\nfirst.\n07 / Voxel\nGrid-aligned clusters; retain head, limb and body\nidentity.\n08 / Clay / claymation\nTactile sculpted clay, matte finish and modeled details.\n09 / Paper-craft / origami\nFolded or layered paper facets, structural creases.\n10 / Toy-like / miniature\nMolded collectible finish and recognizable proportions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Red-eyed tree frog / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nRed-eyed tree frog / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n01 Red-eyed tree frog | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2394\nCrouched resting pose\nStatic amphibian with hindlegs folded and forefeet supporting the body.\n01\n2395\nJumping pose\nStatic airborne configuration with hindlegs extended and forelimbs reaching forward.\n03\n2396\nHop-and-land motion\nSingle hindleg push-off followed by forefoot and hindfoot landing.\n04\n2397\nShallow-water swimming loop\nLooping hindleg kicks with forelimbs stabilizing the body.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel;\nClay / claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species scale, palette, timing and rig are\nproposed, not measurements or tested assets. Motion stills do not validate\nskeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2394-2419; style line 532.\nAnimal Diversity Web describes the small green body, red eyes, orange webbed feet and yellow/blue streaks. Scale and performances are proposed.\nhttps://animaldiversity.org/accounts/Agalychnis_callidryas/\n"
+    }
+  ]
+}

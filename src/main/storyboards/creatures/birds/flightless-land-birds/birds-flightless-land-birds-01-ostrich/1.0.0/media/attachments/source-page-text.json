@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Flightless_Land_Birds_01_Ostrich_Storyboard.pdf",
+  "sourcePdfSha256": "98ddf87fe8cba744cd51e5f8a4cf14b246f892780a5b88ca75df2a044c1fa15d",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Ostrich / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nOstrich / turnaround\nAdult male common ostrich  |  Struthio camelus\n01 Ostrich  •  Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nStanding alert pose\nStatic tall flightless bird with neck upright and wings folded. Adult male common ostrich, black body plumage,\nloose white wing and tail plumes, bare pink-gray long neck and legs, two forward toes with long main inner claw\nand shorter outside toe.\nProposed scene dimensions\nStanding height\n2.40 m\nLength / head to rump\n1.55 m\nBody width\n0.68 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nIdentity and anatomy details\nOstrich  |  Head, plumage, feet and reduced-wing region\n01 Ostrich  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / bill and eye\nFeather surface and layering\nGround foot / toe structure\nBody / wing and rear silhouette\nMaterial construction\nBlack loose body feather groups; soft white wing and tail plumes; fine neck down; matte scaled bare skin; keratin bill and main toe claw. Folded white plumes at\nflanks; during running, small outward/backward wing extension for balance, never flight.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Ground-feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround-feeding pose\nOstrich  |  Static catalogue configuration\n01 Ostrich  •  Original concept storyboard / proposed production targets\n03 / 10\nLowered head / side study\nLowered head / alternate view\nExact catalogue requirement\nStatic bent-neck stance with beak at ground level.\nContact intent\nBeak reaches ground with neck bend; feet fixed; seed scatter is independent. Upper body remains supported and no wing extension is required.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Ground contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround contact and prop separation\nOstrich  |  Controlled support and independent scene geometry\n01 Ostrich  •  Original concept storyboard / proposed production targets\n04 / 10\nEnlarged head-to-ground contact\nIndependent contact interfaces\nA / Body and neck rig\nB / Separate seed and leaf scatter; planar ground collider\nSeparate ground / collider\nBill tip / local contact\nDiagram: constraint target and prop ownership, not a measured skeletal section.\nScene assembly\nSeparate seed and leaf scatter; planar ground collider. Keep bird root and props independent, at ground-level origin; do not bind food or soil to the bill. Beak\nreaches ground with neck bend; feet fixed; seed scatter is independent. Upper body remains supported and no wing extension is required.\nAcceptance checks\nBoth feet remain supported for the static or probing action; no floor intersections except intended bill insertion in soft soil. Preserve all body features. Validate\nprop clearance, bill reach and neck deformation in the actual 3D asset.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Running cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nRunning cycle\nOstrich  |  Intended locomotion pose keys / continuous loop\n01 Ostrich  •  Original concept storyboard / proposed production targets\n05 / 10\nA / leading toe contact\nB / stance compression and passing\nC / trailing toe push-off\nD / aerial recovery (both feet clear)\nCycle intent  |  0.70 s / 84 frames at 120 fps (proposed)\nLooping long-stride bipedal run with toes contacting the ground and wings used for balance. Long running stride. Neck inclines forward; hips translate and rise;\ntwo-toe support with digit III thrust and slight wing splay for balance.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion contact and balance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nLocomotion contact and balance\nOstrich  |  Toe arrangement, foot IK and phase constraints\n01 Ostrich  •  Original concept storyboard / proposed production targets\n06 / 10\nToe and plantar contact reference\nDigit layout / left foot from above\nSchematic only; forward is up, medial is toward the other leg.\nFRONT\nLATERAL\nMEDIAL\nIII\nIV\nTwo forward toes: large medial III bears load and pushes off; short lateral IV\nsupports balance; no hind toe. Long digit III claw.\nNormalized locomotion contact schedule\nNative control proposal; not measured kinematics. Left and right contacts offset by\nhalf a cycle.\n0%\n25%\n50%\n75%\n100%\nLEFT\nSTANCE\nRIGHT\nSTANCE\nColored = ground contact; pale = swing. Brief aerial intervals between support\nphases.\nLocomotion rig intent\nLong running stride. Neck inclines forward; hips translate and rise; two-toe\nsupport with digit III thrust and slight wing splay for balance. Folded white\nplumes at flanks; during running, small outward/backward wing extension for\nbalance, never flight.\nLoop closure and contact validation\nSet ground-relative IK targets; use toe-roll and lift channels with no skating in\nstance. At 100%, match 0% pose and velocity after root displacement. Test\nboth feet clear during suspension. Validate on slopes and turns in 3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nModular build and rig specification\nOstrich  |  Proposed Sarga / DCC production handoff\n01 Ostrich  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, legs and toes, feather groups, props\nand pivots. Maintain independent local transforms, material slots and\nconsistent meter units.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nCenter of mass / tilt / bob\nNeck / skull / bill\nSegmented neck + jaw / gaze\nReduced wing L/R\nShoulder pivot + feather sway\nLegs L/R\nHip, knee, hock, foot IK\nFeet L/R\nDigit chains + toe roll\nIndependent prop\nGround + separate origin\nRig and deformation\nRoot motion and in-place variants proposed; pelvis controller, bilateral\nhip/knee/hock/ankle digitigrade leg chains, IK/FK switching with pole vectors,\ntoe-roll; segmented neck with stabilized gaze. Folded white plumes at flanks;\nduring running, small outward/backward wing extension for balance, never\nflight.\nMaterial palette / production targets\n#242324\n#ECE4D5\n#A78F83\n#69675E\nBlack loose body feather groups; soft white wing and tail plumes; fine neck down;\nmatte scaled bare skin; keratin bill and main toe claw.\nAsset acceptance checklist\n• Species silhouette, toe count and wing placement preserved. • Separate\nprops, consistent scale and UV/material regions. • Validate gait, head aim and\ncontact; no unintended clipping. • Test style-specific LODs, retargeting and\nexport in DCC.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 01–05\nOstrich  |  Exact catalogue style set / identity retained\n01 Ostrich  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feather, scales and keratin.\n02 Semi-realistic\nSoftened surface detail;\nbelievable form.\n03 Stylized\nGrouped feather masses and\ndesigned shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic\noutlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 06–10\nOstrich  |  Exact catalogue style set / identity retained\n01 Ostrich  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft /\norigami\nLayered paper and folded\nsurfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nExact catalogue briefs and coverage\nOstrich  |  Source traceability / three exact subvariants\n01 Ostrich  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding alert pose\nStatic tall flightless bird with neck upright and wings folded.\n01 / 02\nLine 2254\nRunning cycle\nLooping long-stride bipedal run with toes contacting the ground and wings used for balance.\n05 / 06\nLine 2255\nGround-feeding pose\nStatic bent-neck stance with beak at ground level.\n03 / 04\nLine 2256\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.21\nBirds > Flightless land birds • rows 2254–2256 • subtype style list, line 526. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\ntoe placement, contact, silhouette, feather deformation and loop continuity in\n3D. Awaiting user approval.\n"
+    }
+  ]
+}

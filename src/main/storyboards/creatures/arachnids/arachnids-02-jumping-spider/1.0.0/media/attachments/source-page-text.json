@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Arachnids_02_Jumping_spider_Storyboard.pdf",
+  "sourcePdfSha256": "de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Jumping spider / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nJumping spider / turnaround\nAdult bold jumping spider, black-and-white morph  |  Phidippus audax\nDorsal / eight walking legs\nAnterior three-quarter / ocular pattern\nLateral / compact raised prosoma\nPosterior three-quarter / abdominal spots\nEight-leg standing pose\nStatic spider with eight feet grounded and balanced body. Small compact upright salticid, black furry broad\nhigh prosoma, slightly smaller oval abdomen with one large white triangular dorsal patch and two smaller\nwhite posterior spots, white flecks on legs, iridescent blue-green chelicerae. Eight walking legs from\nprosoma, four each side; two short furry frontal pedipalps. Eight eyes arranged in three rows, dominant\nlarge forward pair plus smaller lateral eyes, no antennae.\nProposed scene dimensions\nBody length\n12 mm\nLeg span\n24 mm\nStanding height\n9 mm\nProsoma width\n6 mm\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n01 / 10\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nIdentity and anatomy details\nJumping spider  |  Species-specific modeling and material close-ups\nLarge anterior median eyes, smaller eyes\nIridescent chelicerae / short palps\nLeg segment and setae\nDorsal white triangle and two spots\nMaterial and anatomy construction\nVelvety black chitin and short black/white setae, iridescent green-blue chelicerae, glossy black optical eye surfaces. White abdomen patches\nintegrated as texture and groom regions; separate reflective eye shells.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n02 / 10\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Forelegs-raised pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nForelegs-raised pose\nJumping spider  |  Exact catalogue configuration study\nFront pair raised / frontal three-quarter\nForeleg display / dorsal-oblique\nRaised pair / lateral with six supports\nRaised pair / rear three-quarter\nExact catalogue requirement\nStatic spider supporting its body on rear legs with the front pair raised.\nConfiguration intent\nLift precisely the FIRST pair of long walking legs, one left one right, in an upward spread display. Remaining SIX segmented walking legs stay on the ground, short\npedipalps remain near mouth; compact torso may pitch a little. Large frontal eyes remain anatomically correct.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n03 / 10\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nControl, contact and clearance\nJumping spider  |  Independent elements and pose constraints\nConfiguration / supporting reference\nContact and control schematic\nProposed control model, not calibrated biomechanics.\nL1\nL2\nL3\nL4\nR1\nR2\nR3\nR4\nGold dot: planted; dashed: support\nHollow: raised pair I\nScene assembly\nSupport polygon from six planted tips while pair I rises. Ground is independent, leg I IK switches to airborne pose control. Eyes remain on prosoma;\npalps and chelicerae separate from raised legs. Avoid stance-too-wide and feet penetrating floor.\nAcceptance checks\nExactly eight walking legs, no antennae, large front eye pair and smaller eyes, three dorsal white spots, green-blue chelicerae. Front pair lifted with six\ncontacts; preserve dark coat and optical eye material; no foot skating.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n04 / 10\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nWalking cycle\nJumping spider  |  Four illustrated movement states / intended loop keys\nA / set A planted, set B lifts\nB / set B reaches and touches\nC / set B planted, set A lifts\nD / set A reaches and touches\nCycle intent  |  0.80 s / 96 frames at 120 fps (proposed)\nLooping alternating leg contacts with stable torso motion. Alternating tetrapod proposal: set A L1,R2,L3,R4 and set B R1,L2,R3,L4. Small measured\nforward steps with a relatively stable compact prosoma, subtle abdominal follow-through; maintain low body. No jump in this catalogue motion.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n05 / 10\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nLocomotion mechanics and loop closure\nJumping spider  |  Proposed gait phase / contact constraints\nFoot contact timing / native schematic\nPhases are engineering targets, not motion capture. L/R = animal left/right. I–IV\n= front to back.\nCycle phase\n0%\n25%\n50%\n75%\n100%\nL1 / R2 / L3 / R4\nR1 / L2 / R3 / L4\nPlanted / IK lock\nSwing / free\nIllustrative timing. Frame 100% repeats 0% after root stride.\nMotion and deformation intent\nAlternating tetrapod proposal: set A L1,R2,L3,R4 and set B\nR1,L2,R3,L4. Small measured forward steps with a relatively stable\ncompact prosoma, subtle abdominal follow-through; maintain low\nbody. No jump in this catalogue motion.\nPrimary movement reference\nLoop closure and contact validation\nAt 100%, match the cycle start after the intended forward root offset.\nKeep planted feet locked to the ground during stance; smoothly lift\nand place swinging feet. Preserve appendage clearance, balanced\nweight, torso movement and shape. Reference art shows illustrative\nkeys; exact foot timing must be checked in 3D.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n06 / 10\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nModular build and rig specification\nJumping spider  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulations, surfaces and scene\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nRoot / scale\nProsoma + abdomen\nPedicel\nAbdomen pitch/yaw\nWalking legs I-IV L/R\nEight separate joint chains + foot IK\nPalps / chelicerae\nIndependent short appendages\nEyes\nEight distinct eye surfaces\nSetae / pattern\nGroom and white markings\nFloor / support\nSeparate scene geometry\nRig and deformation\nRoot, prosoma, pedicel and abdomen; 8 segmented leg chains with\nseparate foot IK, knee and swing controls, independent paired palps,\nchelicera pivots, visual eye materials, optional spinneret controls.\nPreserve head shape and eye sockets.\nMaterial palette / production targets\n#1F2428\n#555D61\n#E7E1D2\n#299B86\nVelvety black chitin and short black/white setae, iridescent green-blue\nchelicerae, glossy black optical eye surfaces. White abdomen patches\nintegrated as texture and groom regions; separate reflective eye shells.\nAsset acceptance checklist\nExactly eight walking legs, no antennae, large front eye pair and smaller\neyes, three dorsal white spots, green-blue chelicerae. Front pair lifted with\nsix contacts; preserve dark coat and optical eye material; no foot skating.\nValidate clean UVs, LODs, material interchange and DCC export.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n07 / 10\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nVisual styles 01–05\nJumping spider  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n08 / 10\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nVisual styles 06–10\nJumping spider  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n09 / 10\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nExact catalogue briefs and coverage\nJumping spider  |  Source traceability / three exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nEight-leg standing pose\nStatic spider with eight feet grounded and balanced body.\n01 / 02\nLine 2611\nWalking cycle\nLooping alternating leg contacts with stable torso motion.\n05 / 06\nLine 2612\nForelegs-raised pose\nStatic spider supporting its body on rear legs with the front pair raised.\n03 / 04\nLine 2613\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.34\nArachnids • rows 2611–2613 • subtype style list, line 539. Ten illustrated styles\non pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No actual\nmesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity and surface detail in 3D.\nAwaiting user approval.\n02 Jumping spider  •  Original concept storyboard / proposed production targets\n10 / 10\n"
+    }
+  ]
+}

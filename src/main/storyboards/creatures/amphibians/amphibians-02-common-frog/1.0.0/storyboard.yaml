@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: amphibians-02-common-frog
+  title: Common frog
+  description: Common frog — original Amphibians production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Common frog — original Amphibians production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-02-common-frog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - amphibians
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Common frog / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Common frog / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Common frog / jumping pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Common frog / hop-and-land motion'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Common frog / shallow-water swimming loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Common frog / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Common frog / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Common frog / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Common frog / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Common frog / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Common frog / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: bd5c59cd28cdab05293e24b6f58c0d7e2d95b5efe2aaab34f14b9818a3a76bf6
+    mediaSha256: bf93869c01555de9db494df1dffed5d165fe8d365aad9dd42faf298439ea9f7c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Common frog / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 03cf6ade2b2905b652e664d150466de91834a5fffdcdbfb6d7adf0c3fcdbb9d1
+    mediaSha256: e259a28dcb9a75769c02884b1453a954a89f1759f82dc90bce01a15633c84dfe
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Common frog / jumping pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: be502a7a10a9f43541225b35511795ebe07297770a932ce44067ab6302160f3a
+    mediaSha256: 269b04a5f3e7203eafaf2f208c13c5aad13d7038f8381abe9ebaa91d690bc7f5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Common frog / hop-and-land motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 3f6bcd5ffca5ada68bc51bef65bf13f6dfc7ab97006d59c1671be0d21efb3ae4
+    mediaSha256: 77e3dda47ab45a7acb7c891906b7672ddf3f71f41ca6d410e705d8b7677b4a12
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Common frog / shallow-water swimming loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: d0b7cb8244df76864e7e1793b270a3ba2e4d3395c52b4eb2a3ab1a671b176bcb
+    mediaSha256: e416889476160c7bd6194abb366fad22b9b10cf17ebfa0822461163d8b761f29
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Common frog / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 05348dfe5b066cd3776f12b70d9fb79eb09272245a73f6309fb1d0454a95054a
+    mediaSha256: 3684e0b60d33c777f98d65c6e895262c83ff043f203d67d9fa4a3b52afe7c926
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Common frog / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 0ad0d2e0b74a5c52ede23f65b105114ffd24076896e427b9dd5978157dda3921
+    mediaSha256: f83a6c685b7089cfe8a9cfcdee2284780ed53d45616cd0deb94e2eb2ceb327a5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Common frog / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 1e13ecf22c22863d2eadcc98d3719b208e73685db43437586e6a9890f86a07f4
+    mediaSha256: 20a42af28561c7fd4fb445707726e6c63be2993e0d9abe9c5d5c622c57a5e9a2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Common frog / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 66e9c9c8da88667e1f97ca0739ac251b23a059e0fd0e3da83a0313f81b369da0
+    mediaSha256: 9fe9bde289dc369a8285f05eddb3729eb1f9bddf7ecda090001c4b4cdfc39373
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Common frog / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    renderedRgb8Sha256: 14410a5ee141bc9ac75800d2f620155bfc02276c11656751d2d543570b9440ef
+    mediaSha256: afe38af467a2b55270d0fefea43e83e807453f6641a491d3db58cb004355b810
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: d228f306fcaa74323fbc3a7746339b146e7cea5bed5f985ea078b185313a205b
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Famphibians/amphibians-02-common-frog/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: d228f306fcaa74323fbc3a7746339b146e7cea5bed5f985ea078b185313a205b
+    mimeType: application/json
+source:
+  pdf:
+    path: Amphibians_02_Common_frog_Storyboard.pdf
+    sha256: dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

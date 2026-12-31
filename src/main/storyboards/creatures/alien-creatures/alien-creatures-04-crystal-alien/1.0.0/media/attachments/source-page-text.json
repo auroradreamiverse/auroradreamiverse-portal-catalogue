@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Alien_creatures_04_Crystal_alien_Storyboard.pdf",
+  "sourcePdfSha256": "94079bb492e43428c328e35930779a474d0ebbec54ec468ba0a920d64180428f",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Crystal alien / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nCrystal alien / turnaround\nPrimary modelling reference | four consistent views of the proposed original identity\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n01 / 10\nFront / silhouette\nLeft profile / depth\nRear / continuity\nThree-quarter / volume\nOriginal identity\nOriginal thin, angular silicon-based biped with smoky amethyst matrix, aquamarine chest and temple inclusions,\nelongated three-plane head and ONE horizontal cyan sensory slit. Exactly two arms and two legs, three tapered\nfingers and two flat foot lobes. Crystal crest on character-right shoulder only, small dorsal ridge, dark purple flexible\njoint lattice. No frost, ice or human face.\nProposed scene dimensions\n2.28 m head height; 0.98 m shoulder width; 0.44 m foot\nlength; 2.95 m raised-arm height\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nAnatomy & material detail\nEnlarged component evidence | preserve clear limb topology, material separation and distinctive anatomy\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n02 / 10\nThree-plane head and ONE horizontal cyan sensory slit\nRight shoulder crest and smoky-purple chest with cyan crystals\nThree tapered crystal fingers and lattice joint\nTwo-lobed crystalline foot and dark matrix knee\nMaterial zones & palette\nSmoky violet quartz matrix, vivid aquamarine crystal inclusions, asymmetric crystalline crest, internal\ncyan emission channel; rigid facets with dark violet elastic lattice at joints; no snow/frost.\n#3B2E50\n#74568C\n#3B999D\n#80D9D3\n#BCECE4\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static state studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nRequired static state studies\nDistinct catalogue configurations | source wording retained in each primary visual label\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n03 / 10\nStanding character pose\ntall narrow biped, both feet flat, two arms relaxed, right\ncrest visibly asymmetric\nSeated resting pose\npelvis on separate flat rectangular slate perch, both feet\ndown, hands resting on knees, right crest clear\nArms-raised display pose\ntwo arms raised clearly overhead, crest and dorsal ridge\nunobstructed, two feet planted\nAcceptance / state fidelity\nTwo arms and two legs, 3 fingers, 2 toe lobes, one visor slit and asymmetric right crest. No ice-like frost. Separate seat and rigid mineral clearance.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Contact, clearance & component relationships",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nContact, clearance & component relationships\nIndependent support objects and effects remain separate coordinated components\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n04 / 10\nSeated side view\nexact perch support and joint gap, no interpenetrating crystal shards\nSeated resting pose\npelvis on separate flat rectangular slate perch, both feet down, hands resting on knees, right\ncrest clear\nSupport hierarchy / load transfer\nRoot / centre of mass\nHip or knee contact\nProp or ground collider\nFoot / toe locks\nIndependent support mesh. The pelvis or grounded knee bears weight; foot locks preserve contact without linking support geometry to character topology.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nWalking cycle\nContact/pass pose geometry; precise left/right assignments and proposed timing are established in the native phase diagram.\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n05 / 10\n01 / Left contact\n02 / Left support and pass\n03 / Right contact\n04 / Right support and pass\nProposed motion character\nDeliberate alternating humanoid walk, narrow pelvis shifts over each planted two-lobed foot; small counter-swing of\nthin rigid arms, dark lattice cuffs flex. Right shoulder crest and chest crystals stay fixed to parent plates, no shearing.\nTiming\n1.45 s at 30 fps (44 frames, nominal)\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion control & loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nMotion control & loop closure\nNative schematic establishes intended contacts and phase channels; generated stills are visual concepts, not sampled motion data.\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n06 / 10\nFour normalized phases / schematic\n0%\nL contact / R release\n25%\nL support / R swing\n50%\nR contact / L release\n75%\nR support / L swing\nReturn to 0% at 100%; match first / last root and control states.\nProposed normalized channel schedule\n0%\n25%\n50%\n75%\nLeft foot\nCONTACT\nSUPPORT\nRELEASE\nSWING\nRight foot\nRELEASE\nSWING\nCONTACT\nSUPPORT\nPelvis / COG\nSHIFT L\nOVER L\nSHIFT R\nOVER R\nArms / secondary\nCOUNTER\nPASS\nCOUNTER\nPASS\nPlant the contact foot in world space; transfer body weight over it. Alternate support and swing. IK / FK matching, toe roll, COM guide and root displacement must be validated in\n3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig & modular component architecture",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nRig & modular component architecture\nProposed Blender / Unreal asset organization | no armature, weights, cache or animation clips have been created\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n07 / 10\nControl topology / native schematic\nROOT\nIK foot / ground\nTeal = core / controls\nGold = sockets / contacts / FX\nComponent hierarchy / editable parts\nMatrix torso / pelvis\nRigid chunks, root and COG\nHead / single sensory slit\nNeck pivot, cyan light insert\nRight crest / dorsal ridge\nRigid asymmetric crystal clusters\nArms L/R / 3 fingers\nJointed lattice membrane\nLegs L/R / 2 toe lobes\nFoot IK and ankle roll\nChest inclusions\nSeparate translucent mineral instances\nRig, deformation and export checks\nPelvic root and articulated rigid matrix skeleton, separate crystalline chest inclusions and right crest. Arm/leg IK with flexible lattice gap proxy, 3 finger hinges, 2 toe lobes,\none horizontal sensory slit. Joint limits prevent crystal collision; material emissions optional. Proposed export: consistent metric scale and root axis, separate geometry and\nFX assets, stable UVs/material IDs, baked animation or procedural effect controls as appropriate. Two arms and two legs, 3 fingers, 2 toe lobes, one visor slit and asymmetric\nright crest. No ice-like frost. Separate seat and rigid mineral clearance.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nVisual styles 01–05\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n08 / 10\nPhotorealistic\nPBR microtexture and physically credible materials.\nSemi-realistic\nCredible form with simplified surface detail.\nStylized\nArt-directed shapes and clear value grouping.\nCartoon\nBold rounded or graphic simplified forms.\nAnime\nCel shading, strong contours and flat-value regions.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nVisual styles 06–10\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n09 / 10\nLow-poly art\nVisible polygon facets; economical silhouette.\nVoxel\nCubic grid construction and stepped silhouette.\nClay / claymation\nSculpted matte clay and tactile seams.\nPaper-craft / origami\nFolded or layered paper planes and creases.\nToy-like / miniature\nMolded collectible, discrete parts and finishes.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue brief & coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.6 / ALIEN CREATURES\nExact catalogue brief & coverage\nVerbatim source explanations | production design, references and timing are proposals pending approval\n04  Crystal alien   •   Original concept storyboard / proposed production targets\n10 / 10\nCatalogue variant / Crystal alien\nSUBVARIANT / SOURCE LINE\nEXACT EXPLANATION\nPAGE(S)\nStanding character pose\nLine 2875\nStatic character configuration: crystal alien in the standing character pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01, 03\nWalking cycle\nLine 2876\nAnimated sequence: crystal alien in the walking cycle configuration. The specified limb-contact sequence and\nbody-weight shift drive the rig; appendages follow the movement.\n05–06\nSeated resting pose\nLine 2877\nStatic character configuration: crystal alien in the seated resting pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03–04\nArms-raised display pose\nLine 2878\nStatic character configuration: crystal alien in the arms-raised display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03\nProposed model / motion targets\n2.28 m head height; 0.98 m shoulder width; 0.44 m foot length; 2.95 m raised-arm\nheight\n1.45 s at 30 fps (44 frames, nominal)\nDeliberate alternating humanoid walk, narrow pelvis shifts over each planted two-lobed\nfoot; small counter-swing of thin rigid arms, dark lattice cuffs flex. Right shoulder crest\nand chest crystals stay fixed to parent plates, no shearing.\nSource, design status & validation\nAurora_Dreamiverse_Portal_Catalogue.adoc / revision 0.7 (2026-12-12) / Library\nversion 6. Heading line 2857; style list line 546. All 10 styles on pages 08–09. Original\nfictional design. Generated artwork is conceptual (not calibrated orthographic\ndrawings or animated frames). Scale, form, material, contact and technical targets\nneed 3D production validation. Awaiting approval.\n"
+    }
+  ]
+}

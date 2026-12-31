@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Amphibians_06_Fire_salamander_Storyboard.pdf",
+  "sourcePdfSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Fire salamander / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / identity and turnaround\nSalamandra salamandra | Adult spotted fire salamander; shiny jet-black skin, irregular yellow patches and robust rounded head.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nFour-foot standing pose / profile\nProposed scene dimensions\nTotal length\n0.22 m\nSnout to vent\n0.12 m\nTail length\n0.10 m\nLog length\n0.35 m\n1 Blender unit = 1 m\nLow elongated trunk, four short sturdy legs,\nrounded snout, prominent glands behind eyes\nand a tapered near-cylindrical tail shorter than\ntrunk. No exposed gills.\nDorsal / silhouette\nFront three-quarter / anatomy\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Fire salamander / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / anatomy and materials\nEnlarged anatomical reference, species-specific skin and independent material boundaries.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nHead / round snout and glands\nFour fore and five hind digits\nGlossy black and yellow patches\nTail / near-cylindrical shape\nFoot articulation\nFour fore and five hind digits; short soft toes\nwithout claws. Stable foot pads and toe splay,\nsubtle skin deformation at limb roots.\nMaterial plan\nSmooth glossy moist black skin, sharp irregular\nyellow patches, gland detail and subtle dorsal\npores. Independent bark material with roughness,\nnot fused to skin.\nProposed material palette\nJet black\nYellow\npatches\nSkin sheen\nBark\nEye\nPreserve anatomical boundaries, roughness\ntransitions and pigment masks across poses.\nMesh components\nBody, skull, eyes, jaw, parotoid glands; four limb chains, digits, tapered tail; independent shelter log and ground.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Fire salamander / shelter-resting pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / shelter-resting pose\nShelter-resting pose | Static curled body beneath a separate small log.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nShelter-resting pose / full body\nRear three-quarter\nSeparate shelter prop\nStatic pose and contact requirements\nFour-foot stand: head raised, tail stretched, all four feet supported.\nShelter rest: body curls beneath standalone log, no interpenetration,\nenough visible space.\nIndependent geometry and clearance\nSeparate bark log with independent origin at base, collision proxy and\nshelter gap. Proposed 0.35 m length; position to allow 0.045 m clearance,\nadjust after rig test. Distinct natural black and yellow individual patch\npattern; no frilled gills, aquatic fin, reptile scales or claws. Do not combine\nshelter mesh and body.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Fire salamander / walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / walking cycle\nWalking cycle | Looping alternating limb steps with lateral torso flexion.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 1.4 s low alternating four-foot cycle, 0.11 m advance. Lift and place one limb at a time, lateral torso flex and delayed soft tail follow. Stills are\nillustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Fire salamander / contact and independent surfaces",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / contact and independent surfaces\nProp ownership, clearance and contact design for both static requirements.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\nFour-foot standing pose\nShelter-resting pose\nSupport and placement\nFour-foot stand: head raised, tail stretched, all four feet supported.\nShelter rest: body curls beneath standalone log, no interpenetration,\nenough visible space.\nIndependent props\nSeparate bark log with independent origin at base, collision proxy and\nshelter gap. Proposed 0.35 m length; position to allow 0.045 m\nclearance, adjust after rig test.\nAcceptance criterion\nDistinct natural black and yellow individual patch pattern; no frilled gills, aquatic fin, reptile scales or claws. Do not combine shelter mesh and body.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Fire salamander / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / motion timing and mechanics\nNative editable vector control sketches; normalized phases are proposed animation targets, not measured footage.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan\n0%\nLH release / reach\n25%\nLF release / reach\n50%\nRH release / reach\n75%\nRF release / reach\nGold = active movement; 100%: match 0% local transforms and tangents.\nSupport / root\nFour-foot stand: head raised, tail stretched, all four feet supported.\nShelter rest: body curls beneath standalone log, no interpenetration,\nenough visible space.\nAsset contact surfaces\nSeparate bark log with independent origin at base, collision proxy and\nshelter gap. Proposed 0.35 m length; position to allow 0.045 m\nclearance, adjust after rig test.\nMotion 1 / implementation\nProposed 1.4 s low alternating four-foot cycle, 0.11 m advance. Lift and\nplace one limb at a time, lateral torso flex and delayed soft tail follow.\nMotion 2 / loop or transition\nReturn to the first local pose and match root velocity and deformation\ntangents at the cycle seam. Validate skin and independent prop collision.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Fire salamander / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nTail chain\nPelvis\nSpine\nSkull / eye\nHind IK\nFore IK\nJoint hierarchy suggestion; digit count and species-specific anatomy defined in material notes.\nCore hierarchy\nROOT > pelvis > flexible torso > neck > skull > jaw; four\nlimb chains > wrists/ankles > digits; eye controls;\nindependent ground and water. Tail chain and separate\nprop contacts.\nSpecies-specific controls\nDistributed torso and tail joints, small lateral flex; four\nindependent IK legs, toe splay, eye and jaw controls.\nKeep stable pattern and no deformed log.\nModel / material delivery\nMetric scale, articulated joints, independently editable components. PBR\nmaterials, regional roughness and pigment masks; preserve silhouette\nand distinctive head/limb features. Bake micro-detail to normal and\nroughness maps for optimized LODs.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Fire salamander / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nDetailed anatomy and realistic physically based surface\nshading.\n02 / Semi-realistic\nRefined natural forms and simplified rendered surface\ndetail.\n03 / Stylized\nDeliberate shape language and color blocks; preserve\nidentity.\n04 / Cartoon\nExaggerated forms, readable silhouette and key species\ntraits.\n05 / Anime\nGraphic shapes and cel-shaded regions; preserve\nmarkings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Fire salamander / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nFaceted topology and compact materials; silhouette\nfirst.\n07 / Voxel\nGrid-aligned clusters; retain head, limb and body\nidentity.\n08 / Clay / claymation\nTactile sculpted clay, matte finish and modeled details.\n09 / Paper-craft / origami\nFolded or layered paper facets, structural creases.\n10 / Toy-like / miniature\nMolded collectible finish and recognizable proportions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Fire salamander / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.27 / AMPHIBIANS\nFire salamander / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n06 Fire salamander | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2414\nFour-foot standing pose\nStatic low amphibian with head raised and tail extended.\n01\n2415\nWalking cycle\nLooping alternating limb steps with lateral torso flexion.\n04\n2416\nShelter-resting pose\nStatic curled body beneath a separate small log.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel;\nClay / claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species scale, palette, timing and rig are\nproposed, not measurements or tested assets. Motion stills do not validate\nskeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2394-2419; style line 532.\nBirdLife Hungary amphibian atlas identifies shiny black/yellow individual pattern, cylindrical body and nape glands. EAZA guidelines corroborate smooth\nskin and short tail.\nhttps://herpterkep.mme.hu/keteltu.php?id=13&lang=en\nhttps://eazawebsite-prod.s3.nl-ams.scw.cloud/uploads/2021_Fire_Salamander_EAZA_Best_Practice_Guidelines_Approved_cbc35d4f52.pdf\n"
+    }
+  ]
+}

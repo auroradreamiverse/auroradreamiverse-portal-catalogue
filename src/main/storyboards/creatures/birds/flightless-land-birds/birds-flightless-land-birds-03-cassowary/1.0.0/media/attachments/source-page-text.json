@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Flightless_Land_Birds_03_Cassowary_Storyboard.pdf",
+  "sourcePdfSha256": "7ddf11b8db74865878a518dbe28d7e403a3c6977577075eb244d7e4b229b97d6",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Cassowary / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nCassowary / turnaround\nAdult southern cassowary  |  Casuarius casuarius\n03 Cassowary  •  Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nStanding casque profile\nStatic flightless bird in a three-quarter stance emphasizing casque, throat and legs. Adult southern cassowary,\nbroad coarse black body, reduced concealed wings, deep blue/cyan naked head and neck, red lower rear neck\nand two red throat wattles, brown wedge-shaped casque and thick gray legs. Three forward toes each, long\ninner claw, no rear toe.\nProposed scene dimensions\nStanding height\n1.62 m\nLength / head to rump\n1.10 m\nBody width\n0.64 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nIdentity and anatomy details\nCassowary  |  Head, plumage, feet and reduced-wing region\n03 Cassowary  •  Original concept storyboard / proposed production targets\n02 / 10\nCasque / bill / throat\nFeather surface and layering\nGround foot / toe structure\nRear neck and plumage transition\nMaterial construction\nCoarse black filamentous feather groups; blue/cyan head and neck skin; two red wattles, rear red skin; hornlike casque; scaly legs and keratin claws. Reduced wings\nstay close and concealed in plumage; optional quill controls; no flight.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Fruit-feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nFruit-feeding pose\nCassowary  |  Static catalogue configuration\n03 Cassowary  •  Original concept storyboard / proposed production targets\n03 / 10\nLowered head / side study\nLowered head / alternate view\nExact catalogue requirement\nStatic neck lowered toward separate fallen-fruit props.\nContact intent\nHead and casque tilt as one skull; bill approaches fallen fruit. Each fruit is a separate editable prop; no pickup animation implied.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Ground contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround contact and prop separation\nCassowary  |  Controlled support and independent scene geometry\n03 Cassowary  •  Original concept storyboard / proposed production targets\n04 / 10\nEnlarged head-to-ground contact\nIndependent contact interfaces\nA / Body and neck rig\nB / Independent fallen-fruit objects, round fruit scales proposed 35–55 mm\nSeparate ground / collider\nBill tip / local contact\nDiagram: constraint target and prop ownership, not a measured skeletal section.\nScene assembly\nIndependent fallen-fruit objects, round fruit scales proposed 35–55 mm. Keep bird root and props independent, at ground-level origin; do not bind food or soil\nto the bill. Head and casque tilt as one skull; bill approaches fallen fruit. Each fruit is a separate editable prop; no pickup animation implied.\nAcceptance checks\nBoth feet remain supported for the static or probing action; no floor intersections except intended bill insertion in soft soil. Preserve all body features. Validate\nprop clearance, bill reach and neck deformation in the actual 3D asset.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nWalking cycle\nCassowary  |  Intended locomotion pose keys / continuous loop\n03 Cassowary  •  Original concept storyboard / proposed production targets\n05 / 10\nA / double support / initial contact\nB / trailing toe roll\nC / single support / passing\nD / swing reach before contact\nCycle intent  |  1.20 s / 144 frames at 120 fps (proposed)\nLooping deliberate bipedal steps with wings kept close to the body. Deliberate walking steps with low body oscillation. Keep casque fixed to skull and wings tucked;\nflex hock and roll toes through stance.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion contact and balance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nLocomotion contact and balance\nCassowary  |  Toe arrangement, foot IK and phase constraints\n03 Cassowary  •  Original concept storyboard / proposed production targets\n06 / 10\nToe and plantar contact reference\nDigit layout / left foot from above\nSchematic only; forward is up, medial is toward the other leg.\nFRONT\nLATERAL\nMEDIAL\nII\nIII\nIV\nThree forward toes II/III/IV; digit II inner claw elongated; III longest toe; IV lateral\nsupport. No hind toe.\nNormalized locomotion contact schedule\nNative control proposal; not measured kinematics. Left and right contacts offset by\nhalf a cycle.\n0%\n25%\n50%\n75%\n100%\nLEFT\nSTANCE\nRIGHT\nSTANCE\nColored = ground contact; pale = swing. Overlap provides brief double support; no\naerial phase.\nLocomotion rig intent\nDeliberate walking steps with low body oscillation. Keep casque fixed to skull\nand wings tucked; flex hock and roll toes through stance. Reduced wings stay\nclose and concealed in plumage; optional quill controls; no flight.\nLoop closure and contact validation\nSet ground-relative IK targets; use toe-roll and lift channels with no skating in\nstance. At 100%, match 0% pose and velocity after root displacement. Check\noverlap during double support. Validate on slopes and turns in 3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nModular build and rig specification\nCassowary  |  Proposed Sarga / DCC production handoff\n03 Cassowary  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, legs and toes, feather groups, props\nand pivots. Maintain independent local transforms, material slots and\nconsistent meter units.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nCenter of mass / tilt / bob\nNeck / skull / casque\nSkull rigid casque; wattle flex\nReduced wing L/R\nShoulder pivot + feather sway\nLegs L/R\nHip, knee, hock, foot IK\nFeet L/R\nDigit chains + toe roll\nIndependent prop\nGround + separate origin\nRig and deformation\nRoot motion and in-place variants proposed; pelvis controller, bilateral\nhip/knee/hock/ankle digitigrade leg chains, IK/FK switching with pole vectors,\ntoe-roll; segmented neck with stabilized gaze. Reduced wings stay close and\nconcealed in plumage; optional quill controls; no flight. Casque rigidly parented\nto skull; secondary wattle controls.\nMaterial palette / production targets\n#202427\n#204F9F\n#B13232\n#987454\nCoarse black filamentous feather groups; blue/cyan head and neck skin; two red\nwattles, rear red skin; hornlike casque; scaly legs and keratin claws.\nAsset acceptance checklist\n• Species silhouette, toe count and wing placement preserved. • Separate\nprops, consistent scale and UV/material regions. • Validate gait, head aim and\ncontact; no unintended clipping. • Test style-specific LODs, retargeting and\nexport in DCC.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 01–05\nCassowary  |  Exact catalogue style set / identity retained\n03 Cassowary  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feather, scales and keratin.\n02 Semi-realistic\nSoftened surface detail;\nbelievable form.\n03 Stylized\nGrouped feather masses and\ndesigned shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic\noutlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 06–10\nCassowary  |  Exact catalogue style set / identity retained\n03 Cassowary  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft /\norigami\nLayered paper and folded\nsurfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nExact catalogue briefs and coverage\nCassowary  |  Source traceability / three exact subvariants\n03 Cassowary  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding casque profile\nStatic flightless bird in a three-quarter stance emphasizing casque, throat and legs.\n01 / 02\nLine 2260\nWalking cycle\nLooping deliberate bipedal steps with wings kept close to the body.\n05 / 06\nLine 2261\nFruit-feeding pose\nStatic neck lowered toward separate fallen-fruit props.\n03 / 04\nLine 2262\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.21\nBirds > Flightless land birds • rows 2260–2262 • subtype style list, line 526. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\ntoe placement, contact, silhouette, feather deformation and loop continuity in\n3D. Awaiting user approval.\n"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_07_Domestic_duck_Storyboard.pdf",
+  "sourcePdfSha256": "3030a785b0be9bbddf26ae5a4088608b30953eb776db2533a1ccd0df06228435",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nSpecies identity & turnaround\nAnas platyrhynchos domesticus • Adult male Rouen-type domestic duck • emerald head, chestnut breast and grey body\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 10\nFront\nbroad bill, collar and paired feet\nProfile\nlow body, chestnut breast, folded wing\nRear\nmale tail curl and wing edges\nThree-quarter\ngreen head, grey flank and webbed feet\nPROPOSED MODEL SCALE\n0.39 m standing height  |  0.64 m beak-to-tail  |  0.85 m wing span target\nLow stout body, shorter neck than goose, emerald head, white collar, broad yellow-olive bill, blue-violet wing speculum\nand curled male tail feathers.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 10\nHead / green iridescence, broad bill and collar\nFolded wing / blue violet speculum and white edge\nFoot / three webbed forward toes and hallux\nTail / curled drake feathers and grey rump\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 10\nShore standing pose\nBoth orange webbed feet grounded near separate bank; wings folded and bill forward.\nWings-open pose\nExactly two wings extended while grounded; preserve wing tips and the blue violet\nspeculum.\nPOSE ACCEPTANCE\nGround stance uses two webbed feet; wings-open pose has exactly two attached wings and primary feathers open while feet remain planted. Preserve the\nlow duck silhouette and contrasting speculum.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 10\nPreening pose\nShort neck bends backward and bill contacts shoulder plumage; keep feet grounded.\nShore + water • independent modules\nBank target 1.1 × 0.8 m; separate flat water plane at Z = 0, adjustable waterline.\nSEPARATION / CONTACT\nPreening uses a backward neck bend and broad bill contact with shoulder. Keep speculum material on secondary wing feathers. Shore collision and water\nsurface are separate for land and swim modes.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Surface paddling loop",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nSurface paddling loop\nFour illustrative cutaway studies • use board 06 for exact left/right stroke order; visible foot sides are not anatomically tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 10\n01 First foot reaches\nOne foot extends forward beneath body; other leg returns.\n02 First power stroke\nWebbing spreads while the propulsive foot sweeps aft.\n03 Opposite foot reaches\nOpposite foot reaches forward; first foot recovers.\n04 Opposite power stroke\nOpposite power stroke; maintain buoyant body and waterline.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nMotion timing & contact plan\nSurface paddling loop • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n0.82 s / ~20 frames at 24 fps\nROOT MOTION\n0.37 m forward per loop\nPHASE / LIMB STATE\n01  L reach\n02  L power\n03  R reach\n04  R power\nLeft foot\nReach\nPower\nFold / recover\nRecover\nRight foot\nFold / recover\nRecover\nReach\nPower\nWing pair\nFolded\nFolded\nFolded\nFolded\nBody / water\nFloat\nFloat\nFloat\nFloat\n0%\n100% → repeat\nCUTAWAY STROKE MAP • gold = active foot, teal = recovering; horizontal waterline\nwater\n01  L reach\nwater\n02  L power\nwater\n03  R reach\nwater\n04  R power\nMOTION LOGIC / LOOP CLOSURE\nAlternate webbed feet below the separate waterline. Open for power, fold for recovery. Keep head stable, body low, wings folded and tail slightly above\nwater. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot + COM / buoyancy trim and land-mode controller\nShort neck/head controls; preen shoulder target and gaze\nBill hinge, eyes and nostril material details\nPaired leg FK/IK, webbing spread/fold shape keys and toe roll\nTwo wing FK chains with primary/secondary feather spread; speculum UV\nCurled tail feather group, wake emitter and wet/dry blending\nASSET MODULES\nWeighted torso and separate controllable wing/tail\nfeather groups\nBill, eye, feet/webbing materials; metallic green head\nand speculum atlas\nShore mesh, independent water plane and optional wake\neffect\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nKeep distinct from tall white goose; short neck, broad bill, green head.\nSurface swimming uses webbed feet, no wing propulsion.\nWing-open pose remains grounded; preen beak must reach shoulder.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  07  DOMESTIC DUCK\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nShore standing pose\nLine 2046\nStatic bird with wings folded and webbed feet grounded.\n03\nSurface paddling loop\nLine 2047\nLooping leg paddles beneath a separate waterline with folded wings.\n05 / 06\nWings-open pose\nLine 2048\nStatic wings extended while the bird remains grounded.\n03\nPreening pose\nLine 2049\nStatic bird bending its neck to groom shoulder feathers.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nLivestock Conservancy • Rouen domestic duck\nhttps://livestockconservancy.org/rouen-duck/\nCornell Lab • mallard-pattern plumage and speculum\nhttps://www.allaboutbirds.org/guide/Mallard/id/\n"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-flightless-land-birds-04-kiwi
+  title: Kiwi
+  description: Kiwi — original Birds Flightless Land Birds production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Kiwi — original Birds Flightless Land Birds production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-flightless-land-birds-04-kiwi
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-flightless-land-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Kiwi / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Ground-probing motion'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Ground contact and prop separation'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion contact and balance'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Kiwi / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 004a25b9d78778c2298499601e4f0d8f94b99c11be540e4b09aeb92a97cd2257
+    mediaSha256: e174d12627fd7b5e9b700306d22089b8cf93e8acd2d504d08cd4b372c53a16c0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 67995c6dc081e40cc6bb8586324c789d81dbfa9703c6f9c79a01dc7cd3db0154
+    mediaSha256: 901a791f7f0f532089b81af38d2053462caf1fe04f4426d56fd4cbe72f393431
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Ground-probing motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 7bf1776c0646dc68e6ef222020b7bddf38a1708242d884eccf817222fa94fcd5
+    mediaSha256: 23266c655555b0cb58e3f4dc63a1148d481ae0cbcd4145667215a160490ff73b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Ground contact and prop separation'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 9fa25fffc20c65e239e21503886759698fbc65469ff0724fb255104907c2c275
+    mediaSha256: 067054b80b63b9ce1757d20046436084444c3211b3ffee6e490f054271c3e98d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 16e8cc6780c418dc71812892594e8abdf6b73fd6877386a5ea0b5878be19fb57
+    mediaSha256: d131b163803e0e1cc9966b0b47ec351a5512b17d8ce6b96d1c714bef2d9220c1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion contact and balance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 1e038a785af8039f7e41453ae3e907e7c5ab4c9bbb172741ccc9afbac902a5ef
+    mediaSha256: dc7e02864e6fc86bedf62d99e20fe58ec64353cdc6e5b6d34351d0f32c7ef2f3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: a0744419d3b827f5076f480ee9d01c51bfe7530cb42d5374fa93b99d30f4bebd
+    mediaSha256: 34765c88de9d1164761cd64a39694f16b2e56a1de9320f7c410af897b0a0e1dc
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 75112c5575e91f831a3e01995d0632503c96687b72b161e098064970e2391c3c
+    mediaSha256: 6177665218480654bbbac776dc365806e159f209fba6689420666fd1d45fffd4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 4a917de8cdcb970ea9366c7c3d40fbb4f49522d7cce9be880789303cc07e0b2e
+    mediaSha256: 80776e1a47b3db2eeb70156a5e90102dab3368f20c3569e11ee0b4f4570ea75f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    renderedRgb8Sha256: 2d2f3170f139d5ed3db24fe67156f5221161b3cfc231fa152c8662b03845f8d8
+    mediaSha256: 8fc6ecd5237878dd6532d36bc1fad87d04f4ff03f04da683a57f1ec545bdfe51
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: a4d5c926332bdfc6269441a3ccc6edf6bed24a2474ddfef17cf4aee1b4d978d3
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Fflightless-land-birds/birds-flightless-land-birds-04-kiwi/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: a4d5c926332bdfc6269441a3ccc6edf6bed24a2474ddfef17cf4aee1b4d978d3
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Flightless_Land_Birds_04_Kiwi_Storyboard.pdf
+    sha256: 87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

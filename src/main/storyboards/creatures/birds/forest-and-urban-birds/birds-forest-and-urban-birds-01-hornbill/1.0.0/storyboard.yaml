@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-forest-and-urban-birds-01-hornbill
+  title: Hornbill
+  description: Hornbill — original Birds Forest and Urban Birds production storyboard. All 10 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Hornbill — original Birds Forest and Urban Birds production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-01-hornbill
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-forest-and-urban-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Preening, grip & separate perch'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Wingbeat flight cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Wingbeat mechanics & cycle closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig, constraints & component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 020b53175a3c3fa8ebf4dc503135794ee181eb5c6d326ef43e6900c77bb4b8d3
+    mediaSha256: 7021137de124d1ed81c8914631a417b93f9aee280c743889991ccc809b71adc0
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 5728cd78473f80bcfdab9188a2b279cf1bb695282514725d4409a71276ee3b67
+    mediaSha256: fc6884d15ac397b0fcf26f6de0c5621b36434f4bf4f50873f53f353abc9b8bc8
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 25703df2e2e009e61c24b63aa69c54b9afe746da5dd6a3ff83e48c78578510a4
+    mediaSha256: cf7357ec360ea6654a285fd2aaa8593cf262ebf261abfdbcb5de5b1430f3d836
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Preening, grip & separate perch'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 336aaa8d7b831d925b7fb792af71d68d07c8ec10d0ecdec0f73c45bf0fdceb8c
+    mediaSha256: b928fe630fcf1397788fbfdbcd8470fd7076c605ee98562e4ead9f22f72b9d83
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Wingbeat flight cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 530ff6d6bf0d39bcf428e0d102e410523aca507bd349860c059c1225c517e094
+    mediaSha256: 04a81207db673651dd71bc1afb99eb0fe2cccf98f1c487c9197ecf464ae8cec5
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Wingbeat mechanics & cycle closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: a8c85adacb48f91c7d1da3d4f89909bb72afee9fb49ef613ae07e579248be539
+    mediaSha256: 408ee514e0e6dfbe6202fa4440b09fcc2b2ddc0638bc54837fcb0ea7e3983db1
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig, constraints & component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: c43b18c8c1f252ca3045434143ce08c9c86cd31a3f559f46ef5dee05144b09b1
+    mediaSha256: cbea2900efc01844f4cf38063fc2621b4ca38d2c3b0573616053a44d28c678bd
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 63744061f6dc9c4b4bd23d8f980a6a8a6f6233c8c4992c9b3365a3ef6c3a5c08
+    mediaSha256: b6793e419f6b7e1811a6b8c8c52e40c3d2376571a80122389e155a32c0f80704
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: af9861ba5d7b857a48e2f1ed286a929b80911bedaa75e2d6391ef874ee761908
+    mediaSha256: 7fb80c276daea123333ba86643b3a8a8a27dd5f3aece2240ce2da733e14d0348
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    renderedRgb8Sha256: 5a94551f8f1cadd2e61457859b16b1bcdef44d58ef2f5483b7f354fbefeb6660
+    mediaSha256: e1dd5f001212c18f94b74adb92a7920c022f90413e348a7f529774c9a3be28c9
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 222838690a779be64c112bef2d412ed79aa0eee93bf4102f2cccb5dd75d9cb60
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Fforest-and-urban-birds/birds-forest-and-urban-birds-01-hornbill/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 222838690a779be64c112bef2d412ed79aa0eee93bf4102f2cccb5dd75d9cb60
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Forest_and_Urban_Birds_01_Hornbill_Storyboard.pdf
+    sha256: e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

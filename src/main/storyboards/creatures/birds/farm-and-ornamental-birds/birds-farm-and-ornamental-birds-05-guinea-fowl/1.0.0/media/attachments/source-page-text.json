@@ -1,0 +1,66 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_05_Guinea_fowl_Storyboard.pdf",
+  "sourcePdfSha256": "266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nSpecies identity & turnaround\nNumida meleagris • Adult helmeted guinea fowl • pearl-white spotted charcoal plumage, bare pale-blue face\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 12\nFront\nrounded chest, bare face and casque\nProfile\nshort sloping tail, folded wing\nRear\ndensely spotted rump and tiny tail\nThree-quarter\ncasque, face and pearl pattern\nPROPOSED MODEL SCALE\n0.42 m head height  |  0.52 m beak-to-tail  |  0.075 m foot length\nRounded slate body, individual pearl-white spots, short sloping tail, bare blue face, small reddish wattles and horny\nhelmet casque; scaly grey feet.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 12\nHead / helmet casque, pale face and wattles\nContour / individual pearl spots on feathers\nFoot / grey scales and clawed toes\nRump / short tail and layered speckled feathers\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 12\nStanding speckled-plumage pose\nBoth feet planted, head raised, folded wings and evenly speckled body.\nAlert stance • alternate view\nCheck helmet and white-spotted silhouette; preserve short tail and bare face.\nPOSE ACCEPTANCE\nA rounded grounded bird with white pearl spots, small helmet and raised bare blue head; wings folded. No long sickle tail or red chicken comb.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 12\nSeed scatter • independent prop\nUse separate mesh or instanced small grains; set ground-level target.\nSpeckled-plumage surface\nKeep spot scale tied to individual feathers; maintain density and contrast on body UVs.\nSEPARATION / CONTACT\nFeed scatter has a ground-level origin; peck target is independent. Paint white spots per feather or across an atlas rather than rescaling dots arbitrarily\nbetween wings, back and torso.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Ground-pecking motion",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nGround-pecking motion\nFour key visual beats • illustrative frames; board 06 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 12\n01 Ready / head up\nHead raised; establish baseline posture and two grounded contacts.\n02 Approach / head down\nExtend neck forward and lower beak; flex body slightly.\n03 Contact / beak at grain\nBeak tip reaches grain or ground; no beak penetration.\n04 Recover / head rises\nLift neck and return to ready posture before next peck.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nMotion timing & contact plan\nGround-pecking motion • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 12\nCYCLE LENGTH\n0.65 s / ~16 frames at 24 fps\nROOT MOTION\n0 m; stationary foot targets\nPHASE / LIMB STATE\n01  Ready\n02  Approach\n03  Contact\n04  Recover\nLeft foot\nPlant\nPlant\nPlant\nPlant\nRight foot\nPlant\nPlant\nPlant\nPlant\nHead / neck\nRaised\nDescend\nLowest\nRise\nBeak tip\nClear\nApproach\nTouch\nClear\n0%\n100% → repeat\nSIDE CONTACT MAP • both feet planted; beak approaches independent seed target\n01  Ready\n02  Approach\n03  Contact\n04  Recover\nMOTION LOGIC / LOOP CLOSURE\nMove neck and beak through short rapid dips; feet remain planted through the peck. Settle the head at the loop seam. End pose equals start pose in local\nspace. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Walking cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nWalking cycle\nFour key visual beats • illustrative frames; board 08 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 12\n01 First step contact\nFront foot touches ground; rear leg completes prior push-off.\n02 First passing pose\nOne foot swings beneath body while the other supports weight.\n03 Opposite step contact\nOther foot lands forward; opposite side is shown for clarity.\n04 Opposite passing pose\nOther passing pose; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nMotion timing & contact plan\nWalking cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 12\nCYCLE LENGTH\n0.82 s / ~20 frames at 24 fps\nROOT MOTION\n0.27 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R swing\n03  R contact\n04  L swing\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody\nTransfer\nAdvance\nTransfer\nAdvance\nHead / neck\nSet\nHold → thrust\nSet\nHold → thrust\n0%\n100% → repeat\nDORSAL CONTACT MAP • gold = changing foot; head thrust then world-space hold as body advances\nTHRUST\nR\nL\n01  L contact\nHOLD\nR\nL\n02  R swing\nTHRUST\nR\nL\n03  R contact\nHOLD\nR\nL\n04  L swing\nMOTION LOGIC / LOOP CLOSURE\nShort steps with a distinct head hold/thrust pattern. During hold, neck counter-translates against body; head advances rapidly before next contact. Avoid\nlarge neck swing. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 12\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + COM; short stride and balanced posture\nNeck/head chain with head hold and forward thrust controller\nBeak hinge, rigid casque and subtle wattle secondary motion\nTwo foot IK chains; planted toe contact and toe-off\nWing fold FK, contour feather groups, consistent spot UVs\nShort tail FK; modest feather follow and optional puff\nASSET MODULES\nWeighted body with wing and short-tail groups\nBare head/casque, eye, beak, wattle, leg material regions\nPearl-spot feather atlas + separate seed scatter mesh\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nKeep white spots consistent across pose and style variants.\nNo rooster comb or long tail; retain characteristic casque.\nWalking cycle must include short alternating steps and head-bob plan.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 12\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n11 / 12\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 12,
+      "heading": "Page 12: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  05  GUINEA FOWL\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n12 / 12\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nStanding speckled-plumage pose\nLine 2039\nStatic grounded bird with head raised and wings folded.\n03\nGround-pecking motion\nLine 2040\nRepeated beak-to-ground feeding movement.\n05 / 06\nWalking cycle\nLine 2041\nLooping short grounded steps with head-bob motion.\n07 / 08\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nUniversity of Michigan Animal Diversity Web • helmeted guinea fowl\nhttps://animaldiversity.org/accounts/Numida_meleagris/\n"
+    }
+  ]
+}

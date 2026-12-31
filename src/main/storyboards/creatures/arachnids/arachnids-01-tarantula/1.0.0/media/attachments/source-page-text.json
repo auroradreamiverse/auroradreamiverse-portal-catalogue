@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Arachnids_01_Tarantula_Storyboard.pdf",
+  "sourcePdfSha256": "f2adb7ae64aae0e8b18d007a45b64f18f524552865d73ca049e925f20554d9b8",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Tarantula / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nTarantula / turnaround\nAdult female Mexican red-kneed tarantula  |  Brachypelma hamorii\nDorsal / eight legs visible\nAnterior three-quarter / balanced\nLateral / contact plane\nPosterior three-quarter / spinnerets\nEight-leg standing pose\nStatic spider with eight feet grounded and balanced body. Stocky black-brown tarantula; warm orange\npatellae and distal tibial patches, pale joint rings, long grey setae, dark oval abdomen with scattered rusty\nhairs, black carapace with tan edge. Exactly eight walking legs, four attaching to each side of the prosoma,\nplus two short frontal pedipalps (not legs); two body regions, small central eye mound, posterior spinnerets;\nno antennae or wings.\nProposed scene dimensions\nBody length\n55 mm\nLeg span\n135 mm\nStanding height\n36 mm\nAbdomen max width\n27 mm\n01 Tarantula  •  Original concept storyboard / proposed production targets\n01 / 10\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nIdentity and anatomy details\nTarantula  |  Species-specific modeling and material close-ups\nEye mound, chelicerae and short palps\nOrange patella / black femur, setae\nProsoma and narrow pedicel\nAbdomen / spinnerets and guard hairs\nMaterial and anatomy construction\nDark micro-rough chitin with orange/pale cuticle bands; dense short coat, longer directional grey and reddish setae; glossy tiny eyes, darker mouth\nparts. Groom curves separated from deforming body and limbs for LOD.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n02 / 10\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Forelegs-raised pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nForelegs-raised pose\nTarantula  |  Exact catalogue configuration study\nRaised pair I / frontal three-quarter\nRaised pair I / anterior view\nRaised forelegs / lateral support\nRear six feet / oblique lateral\nExact catalogue requirement\nStatic spider supporting its body on rear legs with the front pair raised.\nConfiguration intent\nForeleg I on both sides lifted clearly into air, only the front pair raised, other SIX long walking legs with their foot tips planted on a common floor. Pedipalps stay\nshort and separate. Body slightly pitched up but abdomen does not touch floor; no antennae.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n03 / 10\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nControl, contact and clearance\nTarantula  |  Independent elements and pose constraints\nConfiguration / supporting reference\nContact and control schematic\nProposed control model, not calibrated biomechanics.\nL1\nL2\nL3\nL4\nR1\nR2\nR3\nR4\nGold dot: planted; dashed: support\nHollow: raised pair I\nScene assembly\nShow the six-leg support polygon, the raised pair I, low abdomen clearance and correct tarsus contacts. Independent ground plane; front pair\nreleased from IK while rear three pairs hold planted contacts. Avoid abdomen-floor collision.\nAcceptance checks\nCount eight legs, four on each side, and two short palps; correct orange patella/tibia zones; no extra appendages. Verify foreleg raised pose retains six\nplanted tips; alternate contacts without skate; clearance and groom attachment.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n04 / 10\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nWalking cycle\nTarantula  |  Four illustrated movement states / intended loop keys\nA / set A planted, set B lifts\nB / set B reaches and touches\nC / set B planted, set A lifts\nD / set A reaches and touches\nCycle intent  |  1.20 s / 144 frames at 120 fps (proposed)\nLooping alternating leg contacts with stable torso motion. Alternating tetrapod proposal: set A L1,R2,L3,R4 and set B R1,L2,R3,L4. Forward stepping with\nalternating planted contacts; foot lift localized to tarsus, stable low body with restrained roll and pitch. Pedipalps do not participate in gait.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n05 / 10\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nLocomotion mechanics and loop closure\nTarantula  |  Proposed gait phase / contact constraints\nFoot contact timing / native schematic\nPhases are engineering targets, not motion capture. L/R = animal left/right. I–IV\n= front to back.\nCycle phase\n0%\n25%\n50%\n75%\n100%\nL1 / R2 / L3 / R4\nR1 / L2 / R3 / L4\nPlanted / IK lock\nSwing / free\nIllustrative timing. Frame 100% repeats 0% after root stride.\nMotion and deformation intent\nAlternating tetrapod proposal: set A L1,R2,L3,R4 and set B\nR1,L2,R3,L4. Forward stepping with alternating planted contacts; foot\nlift localized to tarsus, stable low body with restrained roll and pitch.\nPedipalps do not participate in gait.\nPrimary movement reference\nLoop closure and contact validation\nAt 100%, match the cycle start after the intended forward root offset.\nKeep planted feet locked to the ground during stance; smoothly lift\nand place swinging feet. Preserve appendage clearance, balanced\nweight, torso movement and shape. Reference art shows illustrative\nkeys; exact foot timing must be checked in 3D.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n06 / 10\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nModular build and rig specification\nTarantula  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulations, surfaces and scene\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nRoot / scale\nProsoma + abdominal mesh\nPedicel\nAbdomen pitch/yaw\nWalking legs I-IV L/R\nEight separate joint chains + foot IK\nPedipalps and chelicerae\nIndependent mouth controls\nEyes / spinnerets\nEye surfaces, spinneret pivots\nSetae / hair\nGroom curves + LOD cards\nFloor / support\nSeparate scene geometry\nRig and deformation\nRoot with prosoma and abdomen controls, pedicel pitch/yaw; 8\nseven-segment leg chains with coxa yaw, femur elevation, knee and\ndistal tarsus controls, pole vectors and contact IK. Two independent\npedipalps, chelicerae, spinnerets and groom weighting.\nMaterial palette / production targets\n#27242A\n#684436\n#D28A42\n#9B8C78\nDark micro-rough chitin with orange/pale cuticle bands; dense short coat,\nlonger directional grey and reddish setae; glossy tiny eyes, darker mouth\nparts. Groom curves separated from deforming body and limbs for LOD.\nAsset acceptance checklist\nCount eight legs, four on each side, and two short palps; correct orange\npatella/tibia zones; no extra appendages. Verify foreleg raised pose\nretains six planted tips; alternate contacts without skate; clearance and\ngroom attachment. Validate clean UVs, LODs, material interchange and\nDCC export.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n07 / 10\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nVisual styles 01–05\nTarantula  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n08 / 10\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nVisual styles 06–10\nTarantula  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n09 / 10\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nExact catalogue briefs and coverage\nTarantula  |  Source traceability / three exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nEight-leg standing pose\nStatic spider with eight feet grounded and balanced body.\n01 / 02\nLine 2608\nWalking cycle\nLooping alternating leg contacts with stable torso motion.\n05 / 06\nLine 2609\nForelegs-raised pose\nStatic spider supporting its body on rear legs with the front pair raised.\n03 / 04\nLine 2610\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.34\nArachnids • rows 2608–2610 • subtype style list, line 539. Ten illustrated styles\non pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No actual\nmesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity and surface detail in 3D.\nAwaiting user approval.\n01 Tarantula  •  Original concept storyboard / proposed production targets\n10 / 10\n"
+    }
+  ]
+}

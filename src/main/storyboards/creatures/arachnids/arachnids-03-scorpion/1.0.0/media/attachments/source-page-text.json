@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Arachnids_03_Scorpion_Storyboard.pdf",
+  "sourcePdfSha256": "ef4e572710b03a68fe75a61b9e92103b0acd8be3dc6c0167ed4d9e285d10246f",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Scorpion / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nScorpion / turnaround\nAdult emperor scorpion, black chitin  |  Pandinus imperator\nDorsal / tail extended, eight legs\nAnterior three-quarter / arched tail\nLateral / tail arc and foot contacts\nPosterior three-quarter / segmented tail\nTail-arched standing pose\nStatic scorpion with claws extended and segmented tail arched over the body. Robust shiny nearly black\nscorpion, broad granulated oval pincers on two forward pedipalps, eight slender jointed walking legs (four\neach side, not including claws), dorsally segmented mesosoma, five narrow articulated metasomal\nsegments and one curved reddish-black telson with sting. Two tiny median eyes; no antennae, no extra\nclaws, no wings. Physically grounded balanced body.\nProposed scene dimensions\nBody + extended tail\n190 mm\nMesosoma width\n37 mm\nClaw span (alert)\n125 mm\nArched tail height\n76 mm\n03 Scorpion  •  Original concept storyboard / proposed production targets\n01 / 10\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nIdentity and anatomy details\nScorpion  |  Species-specific modeling and material close-ups\nGranulated chela and two pincer fingers\nMedian eyes / carapace\nLeg segments and mesosoma plate\nFive metasomal joints / telson\nMaterial and anatomy construction\nDark blue-black semi-gloss chitin with microgranules on broad pincers, smoother segment plates and thin intersegment membranes; subtle dark\nbrown telson and sparse sensory hairs, glossy small eyes.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n02 / 10\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Tail-lowered resting pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nTail-lowered resting pose\nScorpion  |  Exact catalogue configuration study\nTail lowered behind / lateral\nTail lowered / dorsal-oblique\nLow claws / anterior three-quarter\nGrounded rest / posterior three-quarter\nExact catalogue requirement\nStatic body with tail lowered behind and claws close to the ground.\nConfiguration intent\nTail LOWERED behind along or just above straight floor, NOT curled over back. Five tail segments visible with telson at far rear, pincer pair lowered near floor in\nfront. Eight long walking legs remain grounded (4 each side), body low and relaxed. Maintain no additional limbs.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n03 / 10\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nControl, contact and clearance\nScorpion  |  Independent elements and pose constraints\nConfiguration / supporting reference\nContact and control schematic\nProposed control model, not calibrated biomechanics.\nFive tail segments\nTelson\nL1\nL2\nL3\nL4\nR1\nR2\nR3\nR4\nGold dot: planted; dashed: support\nScene assembly\nTwo claws are articulated pedipalps rather than walking feet. Rest state brings claw tips near floor while metasoma lowers behind; maintain tail joint\nlimits, no interpenetration with floor or body. Support on eight walking feet, independent ground.\nAcceptance checks\nEight visible leg roots plus two separate large claws, not ten legs. Five metasoma segments plus telson, broad pincers, no antennae; tail can arch and lower\nwithout collisions; four-pair walk with claws forward. Verify foot lock and UV/material seams.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n04 / 10\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nWalking cycle\nScorpion  |  Four illustrated movement states / intended loop keys\nA / set A planted, set B lifts\nB / set B reaches and touches\nC / set B planted, set A lifts\nD / set A reaches and touches\nCycle intent  |  1.35 s / 162 frames at 120 fps (proposed)\nLooping eight-leg walking sequence with claws held forward. Alternating tetrapod proposal: A L1,R2,L3,R4 and B R1,L2,R3,L4. Walking legs cycle at\nground level with alternating contacts. Both claws remain extended forward, tail stays arched with subtle compliant lag. Claws never used as walking\nlegs.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n05 / 10\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nLocomotion mechanics and loop closure\nScorpion  |  Proposed gait phase / contact constraints\nFoot contact timing / native schematic\nPhases are engineering targets, not motion capture. L/R = animal left/right. I–IV\n= front to back.\nCycle phase\n0%\n25%\n50%\n75%\n100%\nL1 / R2 / L3 / R4\nR1 / L2 / R3 / L4\nPlanted / IK lock\nSwing / free\nIllustrative timing. Frame 100% repeats 0% after root stride.\nMotion and deformation intent\nAlternating tetrapod proposal: A L1,R2,L3,R4 and B R1,L2,R3,L4.\nWalking legs cycle at ground level with alternating contacts. Both\nclaws remain extended forward, tail stays arched with subtle compliant\nlag. Claws never used as walking legs.\nPrimary movement reference\nLoop closure and contact validation\nAt 100%, match the cycle start after the intended forward root offset.\nKeep planted feet locked to the ground during stance; smoothly lift\nand place swinging feet. Preserve appendage clearance, balanced\nweight, torso movement and shape. Reference art shows illustrative\nkeys; exact foot timing must be checked in 3D.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n06 / 10\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nModular build and rig specification\nScorpion  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulations, surfaces and scene\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nRoot / scale\nProsoma + segmented mesosoma\nWalking legs I-IV L/R\n8 joint chains; tip IK\nPedipalps L/R\nIndependent claw chains\nChelae\nPincer hinge and limits\nMetasoma\nFive articulating segments\nTelson / sting\nTerminal controlled pivot\nFloor / support\nSeparate scene geometry\nRig and deformation\nRoot, prosoma, segmented mesosoma; eight articulated walking leg\nchains with contact IK, two pedipalp chains and independent chela\nfingers; five metasoma segment pivots plus telson control; pectines\noptional underside modeling. Attachment pivots inside carapace.\nMaterial palette / production targets\n#1D2427\n#3E4949\n#65645D\n#614139\nDark blue-black semi-gloss chitin with microgranules on broad pincers,\nsmoother segment plates and thin intersegment membranes; subtle dark\nbrown telson and sparse sensory hairs, glossy small eyes.\nAsset acceptance checklist\nEight visible leg roots plus two separate large claws, not ten legs. Five\nmetasoma segments plus telson, broad pincers, no antennae; tail can\narch and lower without collisions; four-pair walk with claws forward. Verify\nfoot lock and UV/material seams. Validate clean UVs, LODs, material\ninterchange and DCC export.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n07 / 10\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nVisual styles 01–05\nScorpion  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n08 / 10\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nVisual styles 06–10\nScorpion  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n09 / 10\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.34 / ARACHNIDS\nExact catalogue briefs and coverage\nScorpion  |  Source traceability / three exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nTail-arched standing pose\nStatic scorpion with claws extended and segmented tail arched over the body.\n01 / 02\nLine 2614\nWalking cycle\nLooping eight-leg walking sequence with claws held forward.\n05 / 06\nLine 2615\nTail-lowered resting pose\nStatic body with tail lowered behind and claws close to the ground.\n03 / 04\nLine 2616\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.34\nArachnids • rows 2614–2616 • subtype style list, line 539. Ten illustrated styles\non pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No actual\nmesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity and surface detail in 3D.\nAwaiting user approval.\n03 Scorpion  •  Original concept storyboard / proposed production targets\n10 / 10\n"
+    }
+  ]
+}

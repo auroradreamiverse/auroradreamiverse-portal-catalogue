@@ -1,0 +1,66 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_01_Rooster_Storyboard.pdf",
+  "sourcePdfSha256": "0d8537b4096773c4e9111943776b28326ecb25cf5efc93c13ebf5892ce3ec981",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nSpecies identity & turnaround\nGallus gallus domesticus • Adult male farm chicken • copper hackles, deep mahogany body, black-green sickle tail\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 12\nFront\nproud chest, comb and paired feet\nProfile\nneck posture, arched sickles and hocks\nRear\npaired tail sickles and layered saddle\nThree-quarter\ncharacteristic male silhouette\nPROPOSED MODEL SCALE\n0.56 m head height  |  0.62 m beak-to-tail  |  0.075 m foot length\nUpright chest, long pointed hackles and saddle, single crimson comb, red wattles, pale beak, yellow scales; elongated\narched sickle feathers.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 12\nHead / comb, wattles and beak\nHackles and folded wing feather layers\nFoot / scaly shank, claws and spur\nTail / curved sickles and saddle plumage\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 12\nStanding crowing pose\nRaise neck, open beak, balance on two planted feet with tail arched.\nCrowing pose • alternate view\nCheck chest expansion, wattle silhouette and neck line; do not extend wings.\nPOSE ACCEPTANCE\nCrowing pose: both feet grounded and beak visibly open; profile neck reaches upward without detached beak, widened wing or implausible tail bend. Keep\nweight over the two feet.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 12\nFeed grains • separate scatter\nSmall grain scatter with individual origin at ground; use collision-free beak contact.\nOpen beak / crow contact\nSeparate hinged lower mandible; keep tongue and beak gap inside mouth silhouette.\nSEPARATION / CONTACT\nFeed is independent from bird; set ground-level grain target and avoid beak/ground penetration. Mandible hinge sits near the rear of the bill; model paired\nwattles with restrained secondary flex.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Ground-pecking motion",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nGround-pecking motion\nFour key visual beats • illustrative frames; board 06 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 12\n01 Ready / head up\nHead raised; establish baseline posture and two grounded contacts.\n02 Approach / head down\nExtend neck forward and lower beak; flex body slightly.\n03 Contact / beak at grain\nBeak tip reaches grain or ground; no beak penetration.\n04 Recover / head rises\nLift neck and return to ready posture before next peck.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nMotion timing & contact plan\nGround-pecking motion • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 12\nCYCLE LENGTH\n0.60 s / ~14 frames at 24 fps\nROOT MOTION\n0 m; stationary foot targets\nPHASE / LIMB STATE\n01  Ready\n02  Approach\n03  Contact\n04  Recover\nLeft foot\nPlant\nPlant\nPlant\nPlant\nRight foot\nPlant\nPlant\nPlant\nPlant\nHead / neck\nRaised\nDescend\nLowest\nRise\nBeak tip\nClear\nApproach\nTouch\nClear\n0%\n100% → repeat\nSIDE CONTACT MAP • both feet planted; beak approaches independent seed target\n01  Ready\n02  Approach\n03  Contact\n04  Recover\nMOTION LOGIC / LOOP CLOSURE\nRepeated short pecks; lock both feet to the floor. Aim the neck at an editable feed target; root translation stays zero. End pose equals start pose in local\nspace. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Strutting cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nStrutting cycle\nFour key visual beats • illustrative frames; board 08 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 12\n01 First step contact\nFront foot touches ground; rear leg completes prior push-off.\n02 First passing pose\nOne foot swings beneath body while the other supports weight.\n03 Opposite step contact\nOther foot lands forward; opposite side is shown for clarity.\n04 Opposite passing pose\nOther passing pose; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nMotion timing & contact plan\nStrutting cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 12\nCYCLE LENGTH\n0.86 s / ~21 frames at 24 fps\nROOT MOTION\n0.34 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R swing\n03  R contact\n04  L swing\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody\nTransfer\nAdvance\nTransfer\nAdvance\nHead / neck\nSet\nHold → thrust\nSet\nHold → thrust\n0%\n100% → repeat\nDORSAL CONTACT MAP • head faces left; gold = moving / toe-off, teal = planted\nR\nL\n01  L contact\nR\nL\n02  R swing\nR\nL\n03  R contact\nR\nL\n04  L swing\nMOTION LOGIC / LOOP CLOSURE\nMaintain raised curved tail, stagger foot contacts and avoid foot skating. Head thrust is modest; no flight or wing flap. End pose equals start pose in local\nspace. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 12\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + COM; maintain balance above contact line\nNeck/head multi-joint chain; look, crow and peck controllers\nBeak hinge with jaw open; comb/wattles secondary deform\nPaired tarsus/foot IK; toe curls, toe-off and planted targets\nWing fold FK: humerus, radius/ulna, wrist, feather groups\nTail spread/pitch and separate sickle shafts with restrained follow\nASSET MODULES\nBody / weighted feathered shell; modular layered wing\nand tail group\nEyes, beak, comb, wattles, shank and spur material\nzones\nFeed grains / independent low-poly scatter prop\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nCrowing pose clearly has open beak and lifted neck.\nPreserve 2 legs, 2 wings and 3 forward toes + 1 rear on this design.\nLock both feet for pecks; alternate grounded footfalls for strut.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 12\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n11 / 12\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 12,
+      "heading": "Page 12: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  01  ROOSTER\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n12 / 12\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nStanding crowing pose\nLine 2027\nStatic rooster with raised neck, open beak and arched tail.\n03\nGround-pecking motion\nLine 2028\nRepeated beak-down pecks while both feet support the body.\n05 / 06\nStrutting cycle\nLine 2029\nLooping grounded walk with raised tail and alternating footfalls.\n07 / 08\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nUniversity of Kentucky / Extension • external chicken anatomy\nhttps://poultry.extension.org/articles/poultry-anatomy/external-anatomy-of-chickens/\n"
+    }
+  ]
+}

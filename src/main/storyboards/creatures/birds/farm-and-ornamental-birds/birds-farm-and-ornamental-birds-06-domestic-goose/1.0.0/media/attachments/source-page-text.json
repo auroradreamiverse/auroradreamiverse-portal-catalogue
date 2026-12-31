@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_06_Domestic_goose_Storyboard.pdf",
+  "sourcePdfSha256": "47accf0e1e6f59e470b7d7797c78f812cd68994545a3a33dfdca1b57297f4f7d",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nSpecies identity & turnaround\nAnser anser domesticus • Adult white Embden-type goose • long neck, white body, orange bill and feet\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 10\nFront\ntall neck, chest and paired webbed feet\nProfile\nlong neck and low broad body\nRear\nshort layered white tail\nThree-quarter\nwhite wings and orange bill\nPROPOSED MODEL SCALE\n0.90 m head height  |  0.86 m beak-to-tail  |  1.60 m wing span target\nLong S-curved neck and plump white body, pale blue eyes, orange wedge bill without knob, orange webbed feet; wings\nfold along flanks.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 10\nHead / orange bill, eye and neck\nFolded wing / coverts and flight feather layers\nFoot / three webbed forward toes and hallux\nOpen wing / primaries and secondaries\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 10\nShore standing pose\nTwo webbed feet planted on dry bank, wings folded, long neck raised.\nWings-open pose\nExactly two wings fully extended while both feet support weight on ground; retain full\nwing tips.\nPOSE ACCEPTANCE\nGround stance and wings-open pose use two planted webbed feet. Neck remains upright, both wings attached at shoulders, primaries spread without\noverlap; no flight pose.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 10\nPreening pose\nLong neck arcs back; bill touches shoulder feather zone while feet remain planted and\nwings folded.\nShore + water • independent modules\nBank target 1.6 × 1.1 m; separate flat water plane at Z = 0, feather/body waterline\nadjustable.\nSEPARATION / CONTACT\nPreening bill contacts the shoulder feather zone, not the wing tip. Bank and water plane are separate; place their origins at ground and water level\nrespectively. Weight body to buoyancy root.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Surface paddling loop",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nSurface paddling loop\nFour illustrative cutaway studies • use board 06 for exact left/right stroke order; visible foot sides are not anatomically tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 10\n01 First foot reaches\nOne foot extends forward beneath body; other leg returns.\n02 First power stroke\nWebbing spreads while the propulsive foot sweeps aft.\n03 Opposite foot reaches\nOpposite foot reaches forward; first foot recovers.\n04 Opposite power stroke\nOpposite power stroke; maintain buoyant body and waterline.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nMotion timing & contact plan\nSurface paddling loop • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.10 s / ~26 frames at 24 fps\nROOT MOTION\n0.55 m forward per loop\nPHASE / LIMB STATE\n01  L reach\n02  L power\n03  R reach\n04  R power\nLeft foot\nReach\nPower\nFold / recover\nRecover\nRight foot\nFold / recover\nRecover\nReach\nPower\nWing pair\nFolded\nFolded\nFolded\nFolded\nBody / water\nFloat\nFloat\nFloat\nFloat\n0%\n100% → repeat\nCUTAWAY STROKE MAP • gold = active foot, teal = recovering; horizontal waterline\nwater\n01  L reach\nwater\n02  L power\nwater\n03  R reach\nwater\n04  R power\nMOTION LOGIC / LOOP CLOSURE\nAlternate underwater feet. Open webbing for power and fold on recovery; keep wings folded, long neck stable and torso floating. The water plane is\nindependent. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot + COM / separate buoyancy and land-mode controller\nLong multi-joint neck and head with preen shoulder-target space\nBeak hinge, eye look and small bill curl where appropriate\nPaired leg FK/IK, webbing spread and recovery shape keys\nWing fold/extend chain with primary-secondary feather fan controls\nTail trim, body feather compression and wet/dry material blending\nASSET MODULES\nWeighted body/neck and separately controllable wing\nfeather groups\nOrange bill and webbed feet membranes; eye and white\nfeather materials\nShore mesh, bank collision and independent water plane\n/ wake emitter\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nLand poses keep two planted webbed feet; no flying wing-open pose.\nSurface paddle uses feet beneath waterline with wings folded.\nPreen bill reaches shoulder without neck/body penetration.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  06  DOMESTIC GOOSE\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nShore standing pose\nLine 2042\nStatic bird with wings folded and webbed feet grounded.\n03\nSurface paddling loop\nLine 2043\nLooping leg paddles beneath a separate waterline with folded wings.\n05 / 06\nWings-open pose\nLine 2044\nStatic wings extended while the bird remains grounded.\n03\nPreening pose\nLine 2045\nStatic bird bending its neck to groom shoulder feathers.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nOklahoma State University • Embden geese\nhttps://breeds.okstate.edu/poultry/geese/embden-geese\nUniversity of Michigan BioKIDS • waterfowl locomotion\nhttps://www.biokids.umich.edu/critters/Anseriformes/\n"
+    }
+  ]
+}

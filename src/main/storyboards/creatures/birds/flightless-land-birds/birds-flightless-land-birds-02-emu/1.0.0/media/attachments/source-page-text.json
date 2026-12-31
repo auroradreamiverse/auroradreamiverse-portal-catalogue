@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Flightless_Land_Birds_02_Emu_Storyboard.pdf",
+  "sourcePdfSha256": "9dfff3bd283841a241f45e2d4ac8caa63c58294623a2cce3a4809b1341f3dad6",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Emu / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nEmu / turnaround\nAdult common emu  |  Dromaius novaehollandiae\n02 Emu  •  Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nStanding alert pose\nStatic tall flightless bird with neck upright and small wings near the torso. Adult common emu, gray brown\nshaggy double-shaft feathers, sparse black neck plumage and blue-gray skin, long gray legs, three forward toes\neach, tiny concealed wings, no white plumes.\nProposed scene dimensions\nStanding height\n1.76 m\nLength / head to rump\n1.18 m\nBody width\n0.48 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nIdentity and anatomy details\nEmu  |  Head, plumage, feet and reduced-wing region\n02 Emu  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / bill and eye\nFeather surface and layering\nGround foot / toe structure\nBody / wing and rear silhouette\nMaterial construction\nShaggy paired-shaft feather groups with long draping tips; subtle sparse neck feathers; slate-blue facial skin; textured gray scales and dark keratin bill/claws. Tiny\nreduced wings stay near body, subtle shoulder controls only. Use neck/body counterbalance.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Ground-feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround-feeding pose\nEmu  |  Static catalogue configuration\n02 Emu  •  Original concept storyboard / proposed production targets\n03 / 10\nLowered head / side study\nLowered head / alternate view\nExact catalogue requirement\nStatic neck lowered toward a separate food patch.\nContact intent\nNeck lowers forward toward an independent little patch of shoots and seeds; head stays clear of soil; feet remain planted.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Ground contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nGround contact and prop separation\nEmu  |  Controlled support and independent scene geometry\n02 Emu  •  Original concept storyboard / proposed production targets\n04 / 10\nEnlarged head-to-ground contact\nIndependent contact interfaces\nA / Body and neck rig\nB / Independent small patch of shoots and seeds on ground\nSeparate ground / collider\nBill tip / local contact\nDiagram: constraint target and prop ownership, not a measured skeletal section.\nScene assembly\nIndependent small patch of shoots and seeds on ground. Keep bird root and props independent, at ground-level origin; do not bind food or soil to the bill. Neck\nlowers forward toward an independent little patch of shoots and seeds; head stays clear of soil; feet remain planted.\nAcceptance checks\nBoth feet remain supported for the static or probing action; no floor intersections except intended bill insertion in soft soil. Preserve all body features. Validate\nprop clearance, bill reach and neck deformation in the actual 3D asset.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Running cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nRunning cycle\nEmu  |  Intended locomotion pose keys / continuous loop\n02 Emu  •  Original concept storyboard / proposed production targets\n05 / 10\nA / leading toe contact\nB / stance compression and passing\nC / trailing toe push-off\nD / aerial recovery (both feet clear)\nCycle intent  |  0.78 s / 94 frames at 120 fps (proposed)\nLooping bipedal run with elongated strides and body counterbalance. Long running stride. Forward neck and trunk counterbalance rapid leg recovery. Reduced\nwings stay tucked, feet extend three toes at contact.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion contact and balance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nLocomotion contact and balance\nEmu  |  Toe arrangement, foot IK and phase constraints\n02 Emu  •  Original concept storyboard / proposed production targets\n06 / 10\nToe and plantar contact reference\nDigit layout / left foot from above\nSchematic only; forward is up, medial is toward the other leg.\nFRONT\nLATERAL\nMEDIAL\nII\nIII\nIV\nThree forward toes II/III/IV; central III longest, other digits support lateral balance.\nNo rear toe.\nNormalized locomotion contact schedule\nNative control proposal; not measured kinematics. Left and right contacts offset by\nhalf a cycle.\n0%\n25%\n50%\n75%\n100%\nLEFT\nSTANCE\nRIGHT\nSTANCE\nColored = ground contact; pale = swing. Brief aerial intervals between support\nphases.\nLocomotion rig intent\nLong running stride. Forward neck and trunk counterbalance rapid leg\nrecovery. Reduced wings stay tucked, feet extend three toes at contact. Tiny\nreduced wings stay near body, subtle shoulder controls only. Use neck/body\ncounterbalance.\nLoop closure and contact validation\nSet ground-relative IK targets; use toe-roll and lift channels with no skating in\nstance. At 100%, match 0% pose and velocity after root displacement. Test\nboth feet clear during suspension. Validate on slopes and turns in 3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nModular build and rig specification\nEmu  |  Proposed Sarga / DCC production handoff\n02 Emu  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, legs and toes, feather groups, props\nand pivots. Maintain independent local transforms, material slots and\nconsistent meter units.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nCenter of mass / tilt / bob\nNeck / skull / bill\nSegmented neck + jaw / gaze\nReduced wing L/R\nShoulder pivot + feather sway\nLegs L/R\nHip, knee, hock, foot IK\nFeet L/R\nDigit chains + toe roll\nIndependent prop\nGround + separate origin\nRig and deformation\nRoot motion and in-place variants proposed; pelvis controller, bilateral\nhip/knee/hock/ankle digitigrade leg chains, IK/FK switching with pole vectors,\ntoe-roll; segmented neck with stabilized gaze. Tiny reduced wings stay near\nbody, subtle shoulder controls only. Use neck/body counterbalance.\nMaterial palette / production targets\n#544941\n#857665\n#5D7379\n#3C3835\nShaggy paired-shaft feather groups with long draping tips; subtle sparse neck\nfeathers; slate-blue facial skin; textured gray scales and dark keratin bill/claws.\nAsset acceptance checklist\n• Species silhouette, toe count and wing placement preserved. • Separate\nprops, consistent scale and UV/material regions. • Validate gait, head aim and\ncontact; no unintended clipping. • Test style-specific LODs, retargeting and\nexport in DCC.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 01–05\nEmu  |  Exact catalogue style set / identity retained\n02 Emu  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feather, scales and keratin.\n02 Semi-realistic\nSoftened surface detail;\nbelievable form.\n03 Stylized\nGrouped feather masses and\ndesigned shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic\noutlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nVisual styles 06–10\nEmu  |  Exact catalogue style set / identity retained\n02 Emu  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft /\norigami\nLayered paper and folded\nsurfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.21 / BIRDS / FLIGHTLESS LAND BIRDS\nExact catalogue briefs and coverage\nEmu  |  Source traceability / three exact subvariants\n02 Emu  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding alert pose\nStatic tall flightless bird with neck upright and small wings near the torso.\n01 / 02\nLine 2257\nRunning cycle\nLooping bipedal run with elongated strides and body counterbalance.\n05 / 06\nLine 2258\nGround-feeding pose\nStatic neck lowered toward a separate food patch.\n03 / 04\nLine 2259\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.21\nBirds > Flightless land birds • rows 2257–2259 • subtype style list, line 526. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\ntoe placement, contact, silhouette, feather deformation and loop continuity in\n3D. Awaiting user approval.\n"
+    }
+  ]
+}

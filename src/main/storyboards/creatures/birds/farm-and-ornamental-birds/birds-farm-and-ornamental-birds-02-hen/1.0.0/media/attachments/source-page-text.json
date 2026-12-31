@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Farm_and_Ornamental_Birds_02_Hen_Storyboard.pdf",
+  "sourcePdfSha256": "b694aff06e0f79fc98b88bd53631e67818e979357c384a9fc6ebaba443f7fda2",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nSpecies identity & turnaround\nGallus gallus domesticus • Adult female farm chicken • buff-gold and caramel plumage, short red comb\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n01 / 10\nFront\nround breast, small comb and legs\nProfile\nlow short tail, compact folded wing\nRear\nrounded rump and short tail\nThree-quarter\nbuff gold feathered form\nPROPOSED MODEL SCALE\n0.37 m head height  |  0.49 m beak-to-tail  |  nest Ø 0.36 m\nRounded body and head, modest comb and wattles, short tail without long rooster sickles, orange-yellow shanks and\nsoftly layered feathers.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n02 / 10\nHead / modest comb and wattles\nFolded wing / warm layered contour feathers\nFoot / orange scaly toes and claws\nRump / short tail, rounded feather edges\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nRequired static poses\nRead the body mass, grounded contact, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n03 / 10\nStanding wings-folded pose\nBoth feet planted; wings lie close to rounded body. Tail short, relaxed and not fanned.\nNesting pose\nBreast and belly lowered into separate straw nest; feather edge covers rim, feet folded\nbeneath.\nPOSE ACCEPTANCE\nWing-folded stance must keep both feet planted. Nesting: both wings remain folded, belly and flank feathers rest over the nest rim; feet fold under the\nbody instead of passing through straw.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nSecondary poses & component contact\nShow independent props where required, feather attachments and visible contact relationships.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n04 / 10\nEmpty nest • separate modular asset\nTarget outer diameter 0.36 m, rim height 0.10 m; rounded straw bowl with\nindependent origin.\nNesting pose • rim contact\nFeathers spread across nest rim; collision proxy supports body without visible\nintersections.\nSEPARATION / CONTACT\nNest is a separate straw bowl, with center origin at its base and low collision proxy at the rim. Nesting controls fold legs under body; smooth feather\ncompression without revealing intersections.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Ground-pecking motion",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nGround-pecking motion\nFour key visual beats • illustrative frames; board 06 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n05 / 10\n01 Ready / head up\nHead raised; establish baseline posture and two grounded contacts.\n02 Approach / head down\nExtend neck forward and lower beak; flex body slightly.\n03 Contact / beak at grain\nBeak tip reaches grain or ground; no beak penetration.\n04 Recover / head rises\nLift neck and return to ready posture before next peck.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nMotion timing & contact plan\nGround-pecking motion • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n0.70 s / ~17 frames at 24 fps\nROOT MOTION\n0 m; stationary foot targets\nPHASE / LIMB STATE\n01  Ready\n02  Approach\n03  Contact\n04  Recover\nLeft foot\nPlant\nPlant\nPlant\nPlant\nRight foot\nPlant\nPlant\nPlant\nPlant\nHead / neck\nRaised\nDescend\nLowest\nRise\nBeak tip\nClear\nApproach\nTouch\nClear\n0%\n100% → repeat\nSIDE CONTACT MAP • both feet planted; beak approaches independent seed target\n01  Ready\n02  Approach\n03  Contact\n04  Recover\nMOTION LOGIC / LOOP CLOSURE\nAdd small torso dips and head reach. Keep feet fixed during this loop; layer separate forward steps only as needed. End pose equals start pose in local\nspace. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + COM; crouch / nest offset controller\nNeck/head chain with short feed reaches and neck counter-motion\nBeak hinge; small comb and wattles deform subtly\nPaired foot IK and folded-leg nesting pose; toe roll and curl\nWing fold FK, feather layering; breast/rump volume shapes\nShort tail and flank feather spread for nesting silhouette\nASSET MODULES\nWeighted feathered shell; wing and short-tail groups\nEye/beak/comb/leg materials; feather LOD cards for\ngame\nNest / independent straw bowl and optional separate\nfeed scatter\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nNest and hen remain separate; no straw through body.\nMaintain female short comb, rounded feathers, no male sickles.\nGround pecks show forward body dip and distinct beak contact.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.15  /  FARM & ORNAMENTAL BIRDS  /  02  HEN\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.15  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nStanding wings-folded pose\nLine 2030\nStatic hen with both feet planted and wings folded.\n03\nGround-pecking motion\nLine 2031\nRepeated feeding pecks with short forward body dips.\n05 / 06\nNesting pose\nLine 2032\nStatic seated hen with feathers spread over a separate nest.\n03\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2021; visual styles line 520. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nUniversity of Kentucky / Extension • sex differences and feather anatomy\nhttps://poultry.extension.org/articles/poultry-anatomy/external-anatomy-of-chickens/\n"
+    }
+  ]
+}

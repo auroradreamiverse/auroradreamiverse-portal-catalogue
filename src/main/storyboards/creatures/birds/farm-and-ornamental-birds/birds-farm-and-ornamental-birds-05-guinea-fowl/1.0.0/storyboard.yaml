@@ -1,0 +1,274 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-farm-and-ornamental-birds-05-guinea-fowl
+  title: Guinea fowl
+  description: Guinea fowl — original Birds Farm and Ornamental Birds production storyboard. All 12 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Guinea fowl — original Birds Farm and Ornamental Birds production storyboard. All 12 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-05-guinea-fowl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-farm-and-ornamental-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Secondary poses & component contact'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Ground-pecking motion'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion timing & contact plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Motion timing & contact plan'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Rig, modules & export specification'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual style exploration I'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Visual style exploration II'
+  parent: null
+  description: ''
+- id: group-root-page-012
+  title: 'Page 12: Catalogue coverage & production notes'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 50b1dc41446bd8e927d806e2ebdeb526e3b696359aba63d595d52e60d1570ded
+    mediaSha256: eae4722d458e1d521d7f9584d7f6d325fbf57d55e97ee88c9389a6204e04d993
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 304f9c50f01be058633470e43377debb1244dd03d5d433e03f6764b251cc2917
+    mediaSha256: dba41a3c995b65f31c2346ed8cb7df2aa7a3e571a1dfa57a07d50748694ffc49
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 371b5f46884c6cecb158db2c0cf128eebd3d7e7fc14f68be9d14179f9a1a3df7
+    mediaSha256: 0b3f8f962df1758e8ae56a58f0c5b617b32e8760817e094dc217bd167fbe6c92
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Secondary poses & component contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: df8b255121c335f4378cb5ba3630badbb25c2ab8e8645edc84680b5b080c3b86
+    mediaSha256: 2609deca2a3099c88808213fded308aa09aa02d5e233ba571fc00a2f95118266
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Ground-pecking motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 0a8ba08bef287dde9647aab79a0390b6b172b170ecf76e99346fa4520eb437c9
+    mediaSha256: eeef11b71b5a6653bd1fe7d023ff8ddfc672aa6cead8f1fa7125dd073e4caa06
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion timing & contact plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 6137b7b7e4a698125762b162042d2e3bb77294e8826696f4cdecc314ab8cbfd1
+    mediaSha256: ea8c4cfd37f4c43fed70b2aa30df031c656bdb33d0e3b476a88a7e8c70eeeb35
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 634b64be31322d35d0a1e70547af4c5a8e396c59272de23bc8f32caf262212d6
+    mediaSha256: 948b5d10d60621f0f492bf4ef6b05b1d3658537ae67f16f390010fc2ba0fa880
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Motion timing & contact plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: d04da2a8ae17b617c4f99039ab78430fb0f1d461a41acbbffa90b4db4d2fd4e9
+    mediaSha256: fe54da0d409dbcfca05ab7c3f3c8e4d2c61d739d96de13f499283f0597897af5
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Rig, modules & export specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 31b1d9721598d5d8fb929d52c343f8c950cadcc452ed99dbb42d9cd1f995a2d6
+    mediaSha256: 6b9fb1562a3bdf263efdd061066b66752d979ce5892dbbb59ef584cccf49b8bd
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual style exploration I'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 44838f80f46d2c273ed708518cc3d146dfa0b4b5d2d207faedc810f9acc5ef96
+    mediaSha256: f98bb298d1d670c804396de0f7d96280bdc610f6da89051ef2c246a59c524fd6
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Visual style exploration II'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 024c64b4e921058b6185aafd56f8628289bc5633969c87907db224b8aacc1ecd
+    mediaSha256: 0acc96e1f587d3c2b97a48df21ad98502c5debbbc25a46f7c65c2d4e774d4a5d
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0012-page-012-image
+  group: group-root-page-012
+  image: media/page-012.avif
+  caption: 'Page 12: Catalogue coverage & production notes'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 12
+    originalSha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    renderedRgb8Sha256: 232cf5d3767498d9adcdcb54612aff79489983f354245b1e76384f1d6404c67c
+    mediaSha256: c7b5224d05964981ba88a54bfee4330439c351841d6decddd5ee4a4543fcc646
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: cd76491e490f677aceaeaccac1bd45926e430771fa65f53d4690b3a192f86bd2
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Ffarm-and-ornamental-birds/birds-farm-and-ornamental-birds-05-guinea-fowl/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: cd76491e490f677aceaeaccac1bd45926e430771fa65f53d4690b3a192f86bd2
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Farm_and_Ornamental_Birds_05_Guinea_fowl_Storyboard.pdf
+    sha256: 266d88ae2cc6f70708029705d9bf2fbe076b8bb33304b6b51a309b78ea53f3f2
+    pageCount: 12
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue
