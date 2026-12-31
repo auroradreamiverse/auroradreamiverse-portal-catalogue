@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-lizards-02-green-iguana
+  title: Green iguana
+  description: Green iguana — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Green iguana — original Reptiles Lizards production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-02-green-iguana
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-lizards
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Green iguana / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Green iguana / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Green iguana / rock-basking pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Green iguana / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Green iguana / contact and independent props'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Green iguana / gait timing and contact mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Green iguana / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Green iguana / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Green iguana / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Green iguana / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Green iguana / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 7d3a45ccee112bb5908211fd1cfdd0b645c57e0bfa68d05464013d9b1b5ec1f2
+    mediaSha256: 485032c3bf5217a7c838d75d01cfe1a73cab45e7668270a4251a04cf852a805e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Green iguana / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 82ec6ff413deed446ae571190320f729d036025f53faca6fb38965c15e6d6036
+    mediaSha256: 2a8b5bfd53b4f93677e7434072b4237f81284652e056c3483894735d8c2a72d3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Green iguana / rock-basking pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 71a9bf2cc15c2303c81ba6299f8180cb2288e37e020f17e1d843c11f4f372762
+    mediaSha256: 18d998628677ec13fdd1f15b3ed8c6e3bbc4abdd9e2f7f946c56abd87ebf9144
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Green iguana / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 4112453d918fc66fa1c0ecf1f0681c482e2aad061ab7a0ddfb3798e9bf90438d
+    mediaSha256: 74825885262141f8a322d62b4f197fdd1137af64cc573e8b21ad8899e16bfd89
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Green iguana / contact and independent props'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: f07766cfe805c6bdff4fdd7a262b7bbd61fd62c3104450e37c3c5430d59c18ec
+    mediaSha256: 0993b6ee41cb18015019dadfd9d1143f220a74f47d85f3d1014d857354d9cb8a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Green iguana / gait timing and contact mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 852ebd965c8098d8dd41a62532d41b5e3ad12b1a9dbfcb11308467e2f4f8d9ec
+    mediaSha256: 5395d5f5eec4d685bda503ecfd9558aa6895914ee1ca075effb94460bf7c3104
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Green iguana / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: e1ecf802ddcc840981e7b9fa396bf5017a9eb1ba4ea933203e214155e8516814
+    mediaSha256: b955c86d992ad8f77fce396a685f44d7a4d7782641d4513e1458684606ab331f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Green iguana / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: e9d305d9ca37e1cfe3647d469b4292418c0fed57d8fdc2eb07e25cfa7109ec0f
+    mediaSha256: 63e507e998ccb6c14a5ebeb51186d0bd4360e2e729505a781ea0031fbd8b4008
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Green iguana / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 051aba6ae98ccb7c061ebba1667458c37c43d6ab19bd3d320c6a97a8980a844b
+    mediaSha256: 1f391f0f37351e0990856429f93a7982db558208b05c26ab1fb1de9a51139b57
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Green iguana / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    renderedRgb8Sha256: 41016355f0590aaa8d2556de1df589927b9ef4cf3397f7888369550aeb10c88c
+    mediaSha256: b9e96cd91cf2e9f4582ef4be1ab535b3813652003a310fa22c684b99921971ba
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: bc32e63b6b023d4d9769f6f4c5c2571f2a39524ae060f333487e63ff3a99cd33
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Flizards/reptiles-lizards-02-green-iguana/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: bc32e63b6b023d4d9769f6f4c5c2571f2a39524ae060f333487e63ff3a99cd33
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Lizards_02_Green_iguana_Storyboard.pdf
+    sha256: 4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

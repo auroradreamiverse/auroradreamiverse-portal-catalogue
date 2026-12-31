@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Reptiles_Snakes_04_Green_anaconda_Storyboard.pdf",
+  "sourcePdfSha256": "b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Green anaconda / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nGreen anaconda / turnaround\nGreen anaconda / adult olive and dark ovals  |  Eunectes murinus\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n01 / 10\nRaised / anterior three-quarter\nDorsal / overhead\nExtended / lateral profile\nOpposite three-quarter\nLoose coil pose\nStatic serpent with overlapping coils and raised head. Very stout olive trunk, dark oval dorsal spots and\nsmaller yellow-centered flank spots, eyes and nostrils high on head, dark postocular stripe and yellow\nmottled ventral scutes.\nProposed scene dimensions\nTotal centerline length\n4.80 m\nMaximum trunk diameter\n0.29 m\nBranch diameter\n0.52 m\nbranch top above floor\n0.55 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nIdentity and anatomy details\nGreen anaconda  |  Head structure, scale pattern, belly and tail\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n02 / 10\nHigh-set eyes and nostrils\nOlive dorsal oval spots\nYellow-mottled ventral scutes\nTail taper / lateral spots\nMaterial and anatomy construction\nOlive smooth reflective scales with dark oval spots; subtle yellow-centered lateral markings, creamy yellow/black belly; no python-like saddle chain.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Branch-draped pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nBranch-draped pose\nGreen anaconda  |  Static catalogue configuration\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n03 / 10\nLow branch drape / three-quarter\nDrape / opposite side\nDrape / profile with support contacts\nHeavy belly / timber support\nExact catalogue requirement\nStatic body draped around a separate thick branch with multiple support contacts.\nConfiguration intent\nLow, very thick independent branch carrying a heavy body at multiple points; shallow hanging loops and grounded portions limit unsupported length. Not a high thin perch.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Support, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSupport, contact and clearance\nGreen anaconda  |  Independent elements and controls\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n04 / 10\nContact / attachment detail\nSupport and control schematic\nNative diagram of intended scene assembly, not anatomical or physics simulation.\nINDEPENDENT GROUND COLLIDER\nSEPARATE TIMBER\nBelly contact A\nBelly contact B\nLarge independent low timber support with collider; ground plus broad contact\nanchors carry mass. Preserve low sag and thick-body clearance.\nScene assembly\nLarge independent low timber support with collider; ground plus broad contact anchors carry mass. Preserve low sag and thick-body clearance. Low, very thick\nindependent branch carrying a heavy body at multiple points; shallow hanging loops and grounded portions limit unsupported length. Not a high thin perch.\nAcceptance checks\nHigh-set eyes/nostrils, oval spots, lateral spots and massive trunk distinguish the anaconda. Keep load-bearing branch thick and independent. All supports and\ncontact targets must be checked in 3D; use self-collision envelopes, prevent interpenetration, preserve body length and roll continuity.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Slithering cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSlithering cycle\nGreen anaconda  |  Four intended pose studies / ground-plane undulation\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n05 / 10\nA / ground wave study\nB / shifted bend study\nC / alternating curve study\nD / return curve study\nCycle intent  |  3.00 s / 360 frames at 120 fps (proposed)\nLooping lateral undulation with body contact against the ground. Slow and weighty ground lateral undulation, shallow wide waves and continuous belly contact.\nMaintain trunk girth and avoid abrupt head oscillation. Exact phase order and continuity are specified by the native diagram on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and body contact",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nLocomotion mechanics and body contact\nGreen anaconda  |  Spline phases, ground plane and loop closure\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n06 / 10\nTraveling bend / dorsal centerline keys\nNative schematic in the ground plane. Head at left, tail at right; the bend wave\npropagates toward the tail. No measured kinematics.\nTravel\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold dots = illustrative sampled control stations, not feet or measured friction\nanchors. A at 100% repeats the shape of A at 0% with root translation applied.\nExtended ground-contact artwork\nContinuous contact / length lock\nSlow and weighty ground lateral undulation, shallow wide waves and\ncontinuous belly contact. Maintain trunk girth and avoid abrupt head oscillation.\nUse arc-length resampling to maintain the rest centerline length; fit belly\ncontact to terrain normals without rigid footfall or vertical hopping.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after root displacement. Keep\nsmoothly migrating lateral bends (not vertical humps); validate friction-based\nforward motion, belly clearance, self-collision and tail follow-through in 3D.\nIn-place and root-motion versions proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nModular build and rig specification\nGreen anaconda  |  Proposed Sarga / DCC production handoff\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nOne continuous body skin, separate eyes, mouth interior, tongue and any\nindependent prop. Preserve metric scale and continuous UV seams throughout\ndeformation.\nCreature root / scale\nBody mesh + full armature\nArc-length spine\nSpline IK/FK + local roll\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nTongue\nSeparate forked tongue control\nBelly surface\nGround and contact constraints\nSpecialized control\nBranch drape / contact pins\nIndependent scene\nGround + separate branch\nRig and deformation\nRoot + 128 deform joints; spline IK length lock, head/jaw, tongue and eye\ncontrols, weighty sag curve, large self-collision envelopes, branch and ground\ncontact anchors.\nMaterial palette / production targets\n#697247\n#343D27\n#A69B55\n#D1B965\nOlive smooth reflective scales with dark oval spots; subtle yellow-centered lateral\nmarkings, creamy yellow/black belly; no python-like saddle chain.\nAsset acceptance checklist\n• High-set eyes/nostrils, oval spots, lateral spots and massive trunk distinguish\nthe anaconda. Keep load-bearing branch thick and independent. • Separate\nprops and consistent UV/material regions. • Validate spline length, contact,\nself-collision and loop. • Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 01–05\nGreen anaconda  |  Exact catalogue style set / identity retained\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR scales, pigments and keratin.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped scales and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 06–10\nGreen anaconda  |  Exact catalogue style set / identity retained\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nExact catalogue briefs and coverage\nGreen anaconda  |  Source traceability / three exact subvariants\n04 Green anaconda  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLoose coil pose\nStatic serpent with overlapping coils and raised head.\n01 / 02\nLine 2344\nSlithering cycle\nLooping lateral undulation with body contact against the ground.\n05 / 06\nLine 2345\nBranch-draped pose\nStatic body draped around a separate thick branch with multiple support contacts.\n03 / 04\nLine 2346\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.24\nReptiles > Snakes • rows 2344–2346 • subtype style list, line 529. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nscale patterns, topology, hood and tail mechanics, body contact and length\ncontinuity in 3D. Awaiting user approval.\n"
+    }
+  ]
+}

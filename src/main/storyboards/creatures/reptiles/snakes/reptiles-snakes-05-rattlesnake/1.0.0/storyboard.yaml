@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-snakes-05-rattlesnake
+  title: Rattlesnake
+  description: Rattlesnake — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Rattlesnake — original Reptiles Snakes production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-05-rattlesnake
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-snakes
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Rattlesnake / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Rattle motion'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Support, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Slither cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and body contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Rattlesnake / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: 29c60d5be15a8db0a09a8ad77298bba1150b8477f765781d8c646a0ec6791c61
+    mediaSha256: c3f391d5a5594be58fa656b34d5e128df3ed7869d59b63edaf1b36a6df1c70a2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: 4478ebc9bc226e71fa61729d5d373e7f46fe2aefc3b03b55d235964b9937b165
+    mediaSha256: 45f64e93d426ae93b16cd3addbfa32c79378706c56a4b39c65f3aee3ef07fe28
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Rattle motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: 43379eec43eaaff8d08a103f0c94cb321b1111e2cf30dc8b9cab3371c7e5bf5a
+    mediaSha256: 9e6cf8adedc08335a80a84bd8420a8fb721e817cb7f57f88f42d422529771620
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Support, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: e4e87294f9f7a46ff0cde74461003341570101b613449c9a3d3d9174b97bd5c2
+    mediaSha256: a4db728c50ff12311ccb1fa3a9744b6198d0f5538bb789538099f1f2c32b882d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Slither cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: c58b828bf9257d13c355e0ca31ec675bddf72d2ecb51d987c6a255ee08b289ee
+    mediaSha256: b085d91f9ffde6ce1543cffc0d3279422b4cfa09e85fe741e153b6c8bb8d7a55
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and body contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: 2471d935ffd614cbdd9e136a7c0bdbd64e9604f9d189357b573ad16e7722b101
+    mediaSha256: a977ba22ec222ce8079f53243c86ff4d7eaf418663cc70eb97a65575e53945ce
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: 0d4e9a1a2394f62227d13b10074a4f259a2499cbf34a174d6bb044fe370a1653
+    mediaSha256: 6488d8310322edfc7510ea319d35ce8b9ed7fe03284bbd2301bd65ed6d0230f4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: f9e9c3c7ca8c7607fef2550adceb3197eac15ba40d1a004c3870f7e2f83fead9
+    mediaSha256: f0ece8448d900616dc070542ceda42fff5d71e1c572ea1dc458a600f2eed6abd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: 04491732f469bba97c5e9a55f2a4ce800a1b00eb6eb3b933b1d19829dc359f29
+    mediaSha256: ac1236b70cb0d0dabeda17d11d3efaf9cdf2631401d2419f0dd7499f3145939b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    renderedRgb8Sha256: cc0fc0f36d0e03d4638e8966b75b6704928ca3f5abafe29578bb7a015a12b373
+    mediaSha256: 4de3257cc402d21c153d484dabde456b10b1cbe546ac1859b6ba1df4fcc2db48
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 197fac92a7dc9ff7435ee3db358ac935d27d7968a2c73af705b8c8f1ebc7a6ac
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Fsnakes/reptiles-snakes-05-rattlesnake/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 197fac92a7dc9ff7435ee3db358ac935d27d7968a2c73af705b8c8f1ebc7a6ac
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Snakes_05_Rattlesnake_Storyboard.pdf
+    sha256: 6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-snakes-01-king-cobra
+  title: King cobra
+  description: King cobra — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: King cobra — original Reptiles Snakes production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-01-king-cobra
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-snakes
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: King cobra / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Relaxed coil pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Support, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Forward slither cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and body contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: King cobra / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: df5307a8f786c6fd431d6a8c9ca4f3d2fa8ad2409c3e15775c8328f2ff64962c
+    mediaSha256: edee50fb8e3ee1379a2a0ac018f06cab7dec16595eefd313a2df11ab2e1f8c07
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: d4de08c794bb914a809d9280c09245d86bbf60d30c070435f27db1203bd7c521
+    mediaSha256: e5e4b42122dfe00ea95cb9a5dba7e137595136ab5addb18cc0214f5f186d1359
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Relaxed coil pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 69132064e28216f896ae25cf43dfd8af8dff4697726abdf26ed8babc7caf512c
+    mediaSha256: d793d71c2c9dd330af6bd40472ad6e5b0dae59d84491df4bbd77c283a74824e9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Support, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 585ca197af5ff6373935181ac2da0186651bc0baf09ca3cb00f09904d16e9992
+    mediaSha256: c5ee21f7535dbc7bbe940be6f96e7df5890ba677d42ce59a3aea5a8a20a887be
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Forward slither cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 01ba2898e6b90f201d35004187fba13607b12325e984629d46d7e0deb547e0be
+    mediaSha256: bd570c2ec03a4139e7e1e7c497c819ad5dfdb5811d9631b09faca1488987d813
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and body contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 892d65b9ddbc8d91a0c9fda4fb259d6a3749a3893f4d9de8e6a31a3718ee2e23
+    mediaSha256: 47fc0acdda9b17a0da1c3dbdafb2e2c7902cf542a845f9ece9b703f4847f4fcd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 276d8da5bcd112ba2f681fb04012e7661c2c3e5a255b6d7780de48a78174dbb8
+    mediaSha256: bde151d79d0c3cd480df5b98f72581eb0d74190999120d3ab3c0ff7673fdff2c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: dec83851b7351397e4830199150193f5b3dee508c770a25f5eddb9099c6af6b0
+    mediaSha256: baca9cab442242905dc45eda9983bb2e917a06dadad1786d090fdd70b9fffdc9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 53b8230dcbcdce9edf350aba99bf0bec9db6892831f5acca7968282df6b682f0
+    mediaSha256: 84d09781520ee0c51b30f6ba53ce1d51e48db0e567eff20e5cbb7190eb69e223
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    renderedRgb8Sha256: 4ffedf0d93c5871cd75a3eee5f84e6f94203faa455737f4fd0933de6b4013a4d
+    mediaSha256: 86a18753d758f44ffd051ca4aa397f4285934484f2e5838ce3bc8b5be2103156
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 45740ac9903946ab16cc1b156bb813f913408b6ad1834576efa841653398ce21
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Fsnakes/reptiles-snakes-01-king-cobra/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 45740ac9903946ab16cc1b156bb813f913408b6ad1834576efa841653398ce21
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Snakes_01_King_cobra_Storyboard.pdf
+    sha256: 810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

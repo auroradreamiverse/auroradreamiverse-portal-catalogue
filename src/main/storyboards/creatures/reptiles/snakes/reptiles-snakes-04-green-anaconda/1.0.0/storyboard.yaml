@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-snakes-04-green-anaconda
+  title: Green anaconda
+  description: Green anaconda — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Green anaconda — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-04-green-anaconda
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-snakes
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Green anaconda / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Branch-draped pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Support, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Slithering cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and body contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Green anaconda / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: ab1da16b97f34a788cf6afd369fe5e9f0c2a04e10364186bd295b13f7d384ba6
+    mediaSha256: 50facb79dbfd020f3e0ddf89e3486ce2d988c9636701257aae0ea96269f2020b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: 26f33a883000484593f7dda6f3e235499938cce10a1186994a91b49f477f25cd
+    mediaSha256: 74fd397d9cca5bf85ba4a961c8b714ec4fb60e4d4691f0326bcf43ef6a7afc0f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Branch-draped pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: 7b033ab810c84cf001ce087e71401bed5aefb28281e9b28c2a5ba5a94a467e97
+    mediaSha256: d1608c024bbf88d3172e16982c4066a4fa5345f8a19c705534dc7e41ccd825a1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Support, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: 18d387fe9b2e48533646cff3ad46bd9e0777e43bb6c3869e44e0db99949fdf06
+    mediaSha256: de3fb33f242a0889542f6a0c3bddc55e7ecb435ecde0287ec67055b4a477f473
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Slithering cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: 9dc6ba583832626c027f23c63889e05d6337aad9ae1f15b881ce596372adfdd1
+    mediaSha256: 98341d48a9da9fb1ecba6de669cfd79d1c99c10796caf6c2a4c0e0a7aca31c96
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and body contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: bf82eb1f891ee5ee33f26bfa0f45878c2173f44d6b07be17d9cab3cea946773f
+    mediaSha256: 746814428ce06ffe7563e651946bf0a77c028fbdef20e0fe306a135e89453e75
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: 590b89db3391d81e8f9761ec4e9d5878c440497da9de8d7d1961d23b0749e673
+    mediaSha256: cbf3ca030348742648080c870e996608fb849ed0aac187ffa7d27518fe941c8a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: 168ea9d77263b2bfb4b3e835fd2343e1ab964fc79252c216e2c0ec5faeaeb3d9
+    mediaSha256: f0f4690537e42433bcb1f2edb6ada07e9bc30a283cb80ed590cae4955d9575cb
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: a32f5d33211305e21b9aa4d85a7567169409d9009c12bcc690ada52af940f95c
+    mediaSha256: 633c58d473e5aab9c6079fb01567ded7f4b1e70c7067f5f7a8f984ced2980e17
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    renderedRgb8Sha256: ab6da4f1113f8601ac21e6c37f40a11693fc00bb05a9979a68e0f28a6032cadd
+    mediaSha256: c7ce7903b4d58754dd72bc6a1ec7b76e55dbb24df9934661b1a9774d232cc338
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 7fabf337be4915a879def60e87312d6c1aff8c458f4d034b91e49dd4b69af742
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Fsnakes/reptiles-snakes-04-green-anaconda/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 7fabf337be4915a879def60e87312d6c1aff8c458f4d034b91e49dd4b69af742
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Snakes_04_Green_anaconda_Storyboard.pdf
+    sha256: b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

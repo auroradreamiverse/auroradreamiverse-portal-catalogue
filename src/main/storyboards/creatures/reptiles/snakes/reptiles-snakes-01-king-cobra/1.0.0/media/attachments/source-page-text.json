@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Reptiles_Snakes_01_King_cobra_Storyboard.pdf",
+  "sourcePdfSha256": "810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: King cobra / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nKing cobra / turnaround\nNorthern Indian king cobra / adult olive-brown  |  Ophiophagus hannah\n01 King cobra  •  Original concept storyboard / proposed production targets\n01 / 10\nRaised / anterior three-quarter\nDorsal / overhead\nExtended / lateral profile\nOpposite three-quarter\nCoiled hood-raised pose\nStatic grounded coils with raised forebody and expanded hood. Long lean trunk, smooth olive-brown scales\nwith subdued pale crossbars, elongated narrow hood, round pupil, broad occipital shields and pale throat.\nThe hood has no spectacle marking.\nProposed scene dimensions\nTotal centerline length\n3.80 m\nMaximum trunk diameter\n0.085 m\nHood width\n0.24 m\nalert height\n0.95 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nIdentity and anatomy details\nKing cobra  |  Head structure, scale pattern, belly and tail\n01 King cobra  •  Original concept storyboard / proposed production targets\n02 / 10\nHead shields / round pupil\nExpanded hood / ventral plates\nDorsal scales / crossbars\nTail taper / terminal scales\nMaterial and anatomy construction\nSmooth overlapping dorsal scales; cream ventral scutes; olive-brown pigment and restrained pale bars; glossy eyes. Hood UV must expand without smearing\nmarkings.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Relaxed coil pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nRelaxed coil pose\nKing cobra  |  Static catalogue configuration\n01 King cobra  •  Original concept storyboard / proposed production targets\n03 / 10\nLow coil / three-quarter\nRelaxed head above trunk\nLow coil / top view\nFolded hood / side silhouette\nExact catalogue requirement\nStatic low coils with hood folded and head resting above the body.\nConfiguration intent\nRelaxed low coil, head rests lightly above trunk. Hood folds smoothly into the neck; keep jaw, neck and body continuously connected.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Support, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSupport, contact and clearance\nKing cobra  |  Independent elements and controls\n01 King cobra  •  Original concept storyboard / proposed production targets\n04 / 10\nContact / attachment detail\nSupport and control schematic\nNative diagram of intended scene assembly, not anatomical or physics simulation.\nINDEPENDENT GROUND COLLIDER\nHood spread\nFolded hood\nFan\nGround collider, self-collision, hood rib fan and neck controls; no additional scene\nprop.\nScene assembly\nGround collider, self-collision, hood rib fan and neck controls; no additional scene prop. Relaxed low coil, head rests lightly above trunk. Hood folds smoothly into\nthe neck; keep jaw, neck and body continuously connected.\nAcceptance checks\nPreserve elongated hood, paired occipital shields, correct round pupil and pale band placement. No spectacle markings. Validate body length, hood fold and\nground support. All supports and contact targets must be checked in 3D; use self-collision envelopes, prevent interpenetration, preserve body length and roll\ncontinuity.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward slither cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nForward slither cycle\nKing cobra  |  Four intended pose studies / ground-plane undulation\n01 King cobra  •  Original concept storyboard / proposed production targets\n05 / 10\nA / ground wave study\nB / shifted bend study\nC / alternating curve study\nD / return curve study\nCycle intent  |  1.60 s / 192 frames at 120 fps (proposed)\nLooping lateral undulation moving the body along a ground surface. Long lean S-waves; hood folded during translation. Use progressive bends from neck to tail while\nthe head leads along the ground. Exact phase order and continuity are specified by the native diagram on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and body contact",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nLocomotion mechanics and body contact\nKing cobra  |  Spline phases, ground plane and loop closure\n01 King cobra  •  Original concept storyboard / proposed production targets\n06 / 10\nTraveling bend / dorsal centerline keys\nNative schematic in the ground plane. Head at left, tail at right; the bend wave\npropagates toward the tail. No measured kinematics.\nTravel\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold dots = illustrative sampled control stations, not feet or measured friction\nanchors. A at 100% repeats the shape of A at 0% with root translation applied.\nExtended ground-contact artwork\nContinuous contact / length lock\nLong lean S-waves; hood folded during translation. Use progressive bends from\nneck to tail while the head leads along the ground. Use arc-length resampling to\nmaintain the rest centerline length; fit belly contact to terrain normals without\nrigid footfall or vertical hopping.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after root displacement. Keep\nsmoothly migrating lateral bends (not vertical humps); validate friction-based\nforward motion, belly clearance, self-collision and tail follow-through in 3D.\nIn-place and root-motion versions proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nModular build and rig specification\nKing cobra  |  Proposed Sarga / DCC production handoff\n01 King cobra  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nOne continuous body skin, separate eyes, mouth interior, tongue and any\nindependent prop. Preserve metric scale and continuous UV seams throughout\ndeformation.\nCreature root / scale\nBody mesh + full armature\nArc-length spine\nSpline IK/FK + local roll\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nTongue\nSeparate forked tongue control\nBelly surface\nGround and contact constraints\nSpecialized control\nHood rib fan / fold\nIndependent scene\nGround collider / separate origin\nRig and deformation\nRoot + 96 deform joints; independent head/jaw, eye aim and forked tongue;\nhood ribs as paired controls with corrective skin shapes. Neck lift and hood\nspread independent; prevent folded hood from clipping.\nMaterial palette / production targets\n#746D41\n#3E3D29\n#C9B775\n#B4A684\nSmooth overlapping dorsal scales; cream ventral scutes; olive-brown pigment\nand restrained pale bars; glossy eyes. Hood UV must expand without smearing\nmarkings.\nAsset acceptance checklist\n• Preserve elongated hood, paired occipital shields, correct round pupil and\npale band placement. No spectacle markings. Validate body length, hood fold\nand ground support. • Separate props and consistent UV/material regions. •\nValidate spline length, contact, self-collision and loop. • Test style-specific\nLODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 01–05\nKing cobra  |  Exact catalogue style set / identity retained\n01 King cobra  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR scales, pigments and\nkeratin.\n02 Semi-realistic\nSoftened surface detail;\nbelievable form.\n03 Stylized\nGrouped scales and designed\nshape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic\noutlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 06–10\nKing cobra  |  Exact catalogue style set / identity retained\n01 King cobra  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft /\norigami\nLayered paper and folded\nsurfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nExact catalogue briefs and coverage\nKing cobra  |  Source traceability / three exact subvariants\n01 King cobra  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nCoiled hood-raised pose\nStatic grounded coils with raised forebody and expanded hood.\n01 / 02\nLine 2335\nForward slither cycle\nLooping lateral undulation moving the body along a ground surface.\n05 / 06\nLine 2336\nRelaxed coil pose\nStatic low coils with hood folded and head resting above the body.\n03 / 04\nLine 2337\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.24\nReptiles > Snakes • rows 2335–2337 • subtype style list, line 529. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nscale patterns, topology, hood and tail mechanics, body contact and length\ncontinuity in 3D. Awaiting user approval.\n"
+    }
+  ]
+}

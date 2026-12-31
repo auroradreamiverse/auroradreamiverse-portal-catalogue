@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-crocodilians-01-nile-crocodile
+  title: Nile crocodile
+  description: Nile crocodile — original Reptiles Crocodilians production storyboard. All 10 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Nile crocodile — original Reptiles Crocodilians production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-crocodilians-01-nile-crocodile
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-crocodilians
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Nile crocodile / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Nile crocodile / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Nile crocodile / open-jaw pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Nile crocodile / high-walk cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Nile crocodile / surface swimming loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Nile crocodile / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Nile crocodile / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Nile crocodile / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Nile crocodile / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Nile crocodile / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Nile crocodile / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 952f797efa3752dffe2b5364643ff0b259fd920b8dfac6c310d045a25671d373
+    mediaSha256: 7396f9fb3ab6b215749bbc360426d1798866cd199284b2c0f38317f68c90ebe6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Nile crocodile / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: a365cffcc3580f08fa2b5b1770f7400a33fb0d25557b63876c24e70a8736ab30
+    mediaSha256: f586e5efd22d70a22b2e48f86c3cddffd58fb2f89536e908040a84bfd9a329d9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Nile crocodile / open-jaw pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 32f41c9c15ff2998e7cf189d59405f5b3ba8ca2318c4696d978fada321e13207
+    mediaSha256: 19d05d019b3601b4422327f6ba42332f7888512feec251d12068ae1a9adff2de
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Nile crocodile / high-walk cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: de446518fdf6d24fd3a276294de2c4ef1d0e4c437bda51d37639e84f8e94797c
+    mediaSha256: f31c4c573790040f97340d367f77584987f273b4e22c7f84706d1c70f38ce617
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Nile crocodile / surface swimming loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 43463077eb8076e7817422cd39c95d0d003e6e74b80577b4acd12887d89cdce7
+    mediaSha256: fb72a9be0324e9d602e2ca2345b1f1a88e7d5274859d7288885a0d7bd4c0165a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Nile crocodile / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: d90614f3eaaf574737e279b19b26245db481f4f008e83df448b09542784e8976
+    mediaSha256: f34498aa20c52a9805fefa4185ff57adf580bc3b638d66a56800f75e13be4526
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Nile crocodile / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 14a1562e3d96ac8a2c56daa8e631ed132b243f0c0f195e3cd33e949579b760cd
+    mediaSha256: 9939d8f2a0bb6f666292948e18e6d5b4db7103b88e5da4aed05c1caa3beabad8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Nile crocodile / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 6177aa593020c6c572a95a07635eaf71643c4d316f62e3c91467c053de275877
+    mediaSha256: 05d214c57d02ce0370639bf14fb6b18d9013905ab9a5770c664d2716db961eec
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Nile crocodile / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 9ac7db559514c5e32cce988c174286be091dff273daa526021122c36514160bc
+    mediaSha256: b65b511d6a90afb3568d938efc0cdea574d3dc460208068702cdea5c9233841e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Nile crocodile / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    renderedRgb8Sha256: 5652a8c3a5c47b9389680c759b23d8e2ff859f6cbc42073634e0b3f0b417edba
+    mediaSha256: 36a3502aed3899ce9f62506fa7b48bcd7607e5354f3c037274eaeeff444ea058
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 8d63c94e884db8ad0b05aaf387375f1a98e67fb7ce1539e0402598604f30d296
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Fcrocodilians/reptiles-crocodilians-01-nile-crocodile/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 8d63c94e884db8ad0b05aaf387375f1a98e67fb7ce1539e0402598604f30d296
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Crocodilians_01_Nile_crocodile_Storyboard.pdf
+    sha256: 1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

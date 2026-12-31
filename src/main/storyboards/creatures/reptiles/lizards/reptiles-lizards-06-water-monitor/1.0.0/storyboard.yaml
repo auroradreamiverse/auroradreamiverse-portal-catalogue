@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-lizards-06-water-monitor
+  title: Water monitor
+  description: Water monitor — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Water monitor — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-06-water-monitor
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-lizards
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Water monitor / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Water monitor / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Water monitor / rock-basking pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Water monitor / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Water monitor / contact and independent props'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Water monitor / gait timing and contact mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Water monitor / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Water monitor / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Water monitor / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Water monitor / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Water monitor / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 70af5ef0876f20cfe483737ee98a501ed4824ea092f8c745da9c6f76d7c7a615
+    mediaSha256: 1dfb94b96c9ca16b428c31b268b9589cd92c53a2b16e6a579a1458f2fd2001f2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Water monitor / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 4b98621e136801c3a8953563e5342f1564e067f5cf0ba82a730a5f50395eab1e
+    mediaSha256: c7f1c1dde30705c4f7fd31bdec31f1d40e9f8c078938204b8f2f09fbeca6e9fd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Water monitor / rock-basking pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 6a566994cb5a73f24951df9cfc8dfc47181ebe2468e04f372e2877d7bab5543c
+    mediaSha256: fbf316ad577a1bc27ff120f5a73860d21218bd2b3c0899acd20ae9df54a2674f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Water monitor / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: fbc2303a838723297ad2ae9771ff278595e8d74964d6e7fcfe9ecec2ac28e8ed
+    mediaSha256: 418035b1a6a13f62ff781b18a4af6fad882aabcf95c8dd811a0fb08ab01a9b36
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Water monitor / contact and independent props'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: c0c3b5cba4b11641deb82f52336f1f615c531cf89342464f39597ce6835a4118
+    mediaSha256: bfbe7cf9c11852af917192ed4e4ce5d8e99c3d25f7abddc48ce0fa471a455111
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Water monitor / gait timing and contact mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 92ec444fc5259f57b181b4de3d823ef34931080fb238d154fe1daa26ea52136e
+    mediaSha256: 877989d7cd01f80cd8e89c7d0743a6130cff5121c719b9d332567e08714b1f3d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Water monitor / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 4e8cc01131311dda54f5a89906f6f7471bbc74af063d3e92941d305004e1f2b8
+    mediaSha256: 6f5b5a5f826490dad1bc3fab2bcce5f64a1dce91d4c3f143cee34f66bfae78f6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Water monitor / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 7dd6b84aeb8e36ba876f41d98401fe731bce2fc4546d01e936146345ad91d746
+    mediaSha256: 27810fe8123b64213ee9cbda9a7f31076c22e21d2ff9aeb929f5852a65e54a64
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Water monitor / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 30d438a2c6d7cc432ce59db2b1c36a9bdaa64be94b82f35b11cd17f7733fc475
+    mediaSha256: 963ae73ac4d0be9ec93261726727976367e3ef9a45c4d0bcf91589fe10c9a407
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Water monitor / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    renderedRgb8Sha256: 11edb3f316b53e6b6c8303e2ca623aa1025a6c5bbaf3641edb58a143c789e2dd
+    mediaSha256: aa127d8702be61a1ee46613844380a20356b0f0ba63af18b558e5a5b0e5a4093
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: c1867c0d333be8c8160e59c8338c584ebd3852d9fef15b712f31d4b81b98cc9a
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Flizards/reptiles-lizards-06-water-monitor/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: c1867c0d333be8c8160e59c8338c584ebd3852d9fef15b712f31d4b81b98cc9a
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Lizards_06_Water_monitor_Storyboard.pdf
+    sha256: 851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

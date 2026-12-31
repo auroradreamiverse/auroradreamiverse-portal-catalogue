@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-snakes-03-boa-constrictor
+  title: Boa constrictor
+  description: Boa constrictor — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Boa constrictor — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-03-boa-constrictor
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-snakes
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Boa constrictor / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Branch-draped pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Support, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Slithering cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and body contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Boa constrictor / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: dd9933fa58a7871cfc31a21c3e2f754f910b83094fe9a87022902d1adfd735e0
+    mediaSha256: e54a78c6924e25ed27b87ecb3453623ec45268bca5f67a37c3e566782b3abee6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 33ca2a26c1a23c6caa8f9a5049b1bea588082375aeacb3d84447655fac27d33c
+    mediaSha256: 8b1853ee31097847cbd3479d8675e0f32813edacb96758a21a0c163e3ce12e9e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Branch-draped pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 3790cca175cef7e37628b01a6c24e929addf2562d5e65ccf17462c9caf488564
+    mediaSha256: d43b4767db160bd5dee704697b6c61770eae1921d11760c45acbc663f05f7092
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Support, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 39f69fa405c687a9d75d8612582f7366ad5fcb84fc04fe4398c0e4f54337a49a
+    mediaSha256: 538e74018089e512c118128aab247ef1b27ca1ffacbfc91af6915822ff4ffb61
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Slithering cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: ef3f82c2c4e1d9a32a34b065b10026991ee76fa14542f4c9bd700a0671afb92e
+    mediaSha256: 64a48b2969de4abd53547a868c8c9b0a462ffdc265c24940b11b399ebd886da0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and body contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: a538bf79f0296ffc4ea32ef8637137a37c598ed7ba38859b56fbebc9c457b2c9
+    mediaSha256: eed80101809406ab7e735d02bd47285183bf7ba6dd18a4e8fff9d531a12151bc
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 60e5a84fec140a1a65819660dcaa88946f1004a700313a6f16e263b58859b018
+    mediaSha256: 4fbe9e5f29c7bf12c086f658aab31d0859466b3ae58cfe8a764725d864a08f83
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 1a1537a110e47f75379cbb4825d15f2e29e36845366a59c613d2c11c22ae47cc
+    mediaSha256: 7d09877268459baca3f37bc2b333739ace08371ebd157ce62bed7f6169475b96
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 3432c6126e4d4bc8e798078a877a2da65457cf13305849c6c6cdea1a62666032
+    mediaSha256: 48179e10fdf02f35d2ab652c8641cd915b755a24f6f7a029df84b8dcf708b31f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    renderedRgb8Sha256: 2c6b5c80a2a6a1d75c1b92bb73486939b6aa122aa54815712c492cc10694316d
+    mediaSha256: 5bf123467dd82dc051920609a4dca564b27b2ce3a32677d00f4c1fdf17e4c64a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 1e0ecbb92d7d09223befa3e7a0fc5ed6b94d9b35ef5975e1cf48a2f26f322078
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Fsnakes/reptiles-snakes-03-boa-constrictor/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 1e0ecbb92d7d09223befa3e7a0fc5ed6b94d9b35ef5975e1cf48a2f26f322078
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Snakes_03_Boa_constrictor_Storyboard.pdf
+    sha256: 7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

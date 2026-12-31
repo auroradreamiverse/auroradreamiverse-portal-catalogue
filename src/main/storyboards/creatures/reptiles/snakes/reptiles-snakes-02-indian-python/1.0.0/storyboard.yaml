@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-snakes-02-indian-python
+  title: Indian python
+  description: Indian python — original Reptiles Snakes production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Indian python — original Reptiles Snakes production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-02-indian-python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-snakes
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Indian python / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Branch-draped pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Support, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Slithering cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and body contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Indian python / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: b7b7fb49932778d0d89a58fe369fcb7cdd4ca6d0e3b000cdc679761da35b9a9d
+    mediaSha256: 6e974ce82b93fd05019d6b5ab21a04110bbee324b306716ebca7482cc0f4992e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: 2b6d0bdeccd51080fb62262455a5489b89db0f5d7e52bf16813d65a1cf2c6044
+    mediaSha256: 778eccf4f961a577b2423bf6cecdd49fde27f038968f986047b0a27f390a42a8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Branch-draped pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: bf1db8eed698916b0ecd225cd6e0000a1143e51abb2b9ba23e3b2ef7f6a7615b
+    mediaSha256: d43040ac3a179791151e0fd802b8af3b88a547969566092831df8cbbc597d93f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Support, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: 96617da34ed16dabba7532c20c52a9a0ab82db842aad744f07b3219f9d2a0154
+    mediaSha256: b09464b82323b78325e5c0a00d41d5b7fc62ef1dd427888a4fafafaf6a6539cf
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Slithering cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: 14ebc5fcf1be15b143a0da177fb77f715ed7c3558b8fd00593aa1804931c643b
+    mediaSha256: 727e309bccd4d379a0950b080471d25cc26770d9cee5aef17efb20bef7041b55
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and body contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: e4ec9eca61a878150ef3c7c3151f99c34dcfb2e56d371980c1e02399dbeca025
+    mediaSha256: 3402a85842e3795dc331eb0b58a7dbcee68445477a126ae5cc63323223c6ea2d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: 6a9aa712be700533008c1cd9b129b0724e143f0d56a3fd238b8f8387f04ce234
+    mediaSha256: 4a0f9b6bdcae9b79696eaabf3683323f16f9d960b43b8e79ec25f1549bfdc071
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: dc65ad778ec423e6cadc0042fbf74c2538b37f172f3866ee1ed500a9abe35c3a
+    mediaSha256: 8144a435d063409ac08c0a759926b40edd1ef5ec4d75b664a0860472367eef1e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: 53fee4b3c6f13bbc2c94dc170619955f8dc4dc6e8a0299b0edc3e53ff8c0cd7b
+    mediaSha256: 8ea36ddd7544521a605b73bcb7acb0bad4a785ba8b16c6978030ba524b2ec30b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    renderedRgb8Sha256: b4186d2bbee3cc2a78d05362a34e90318c8b3b6309d32af1ed198ee56673bee0
+    mediaSha256: 3a33d6918c7a8f3ac1d3a9aeaf5762cf6b7649bccdea6e9e1a6083afeba963c8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 089df7ebe18115f1e8cc09c14d5a72a81a542deb32b610a8c3ad5dfbb9aa1c8f
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Fsnakes/reptiles-snakes-02-indian-python/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 089df7ebe18115f1e8cc09c14d5a72a81a542deb32b610a8c3ad5dfbb9aa1c8f
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Snakes_02_Indian_python_Storyboard.pdf
+    sha256: 6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

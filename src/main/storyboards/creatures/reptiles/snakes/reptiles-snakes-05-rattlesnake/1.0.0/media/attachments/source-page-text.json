@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Reptiles_Snakes_05_Rattlesnake_Storyboard.pdf",
+  "sourcePdfSha256": "6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Rattlesnake / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nRattlesnake / turnaround\nWestern diamondback / adult dusty tan  |  Crotalus atrox\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n01 / 10\nRaised / anterior three-quarter\nDorsal / overhead\nExtended / lateral profile\nOpposite three-quarter\nCoiled rattle-raised pose\nStatic coils with tail tip raised and head directed forward. Stout gray-tan body, dark cream-edged diamonds;\nrough keeled scales, triangular head, vertical pupils, heat-sensing facial pits, black-white tail rings and a\nsegmented tan terminal rattle.\nProposed scene dimensions\nTotal centerline length\n1.45 m\nMaximum trunk diameter\n0.075 m\nRattle length\n0.08 m\nraised tip height\n0.12 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nIdentity and anatomy details\nRattlesnake  |  Head structure, scale pattern, belly and tail\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n02 / 10\nTriangular head / pit / pupil\nKeeled scales / diamond pattern\nVentral scutes / side transition\nBlack-white tail bands / keratin rattle\nMaterial and anatomy construction\nKeeled dorsal scales, diamond pigmentation, pale belly scutes, high-contrast black and white tail rings, dry interlocking keratin rattle segments; glossy eye.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Rattle motion",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nRattle motion\nRattlesnake  |  Local actuation / static body\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n03 / 10\nCoiled body / neutral rattle\nTail-tip / left deflection\nTail-tip / right deflection\nRattle segments / attachment macro\nExact catalogue requirement\nLocalized repeated tail-tip vibration while the body remains coiled.\nConfiguration intent\nLocalized repeated tail-tip oscillation; body and head remain in the same coiled pose. Rattle links form one terminal assembly with only small local deflections.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Support, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSupport, contact and clearance\nRattlesnake  |  Independent elements and controls\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n04 / 10\nContact / attachment detail\nSupport and control schematic\nNative diagram of intended scene assembly, not anatomical or physics simulation.\nINDEPENDENT GROUND COLLIDER\nLocal tip deflection\nFixed coil\nTip pivot\nGround collider, coil stabilizer, tail-tip angular oscillator and independent rattle\nsegment controls. Preserve terminal attachment.\nScene assembly\nGround collider, coil stabilizer, tail-tip angular oscillator and independent rattle segment controls. Preserve terminal attachment. Localized repeated tail-tip\noscillation; body and head remain in the same coiled pose. Rattle links form one terminal assembly with only small local deflections. Slow-motion preview: 0.20 s\n(24 frames at 120 fps): neutral 0%, left 25%, neutral 50%, right 75%, neutral 100%. Runtime high-frequency secondary motion is a proposed controller, not a\nmeasured clip or audio.\nAcceptance checks\nPreserve keeled scales, facial pit location, dark diamonds, tail rings and one terminal linked rattle. Avoid whole-body oscillation during local rattle loop. All\nsupports and contact targets must be checked in 3D; use self-collision envelopes, prevent interpenetration, preserve body length and roll continuity.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Slither cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSlither cycle\nRattlesnake  |  Four intended pose studies / ground-plane undulation\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n05 / 10\nA / ground wave study\nB / shifted bend study\nC / alternating curve study\nD / return curve study\nCycle intent  |  1.50 s / 180 frames at 120 fps (proposed)\nLooping lateral ground undulation with continuous body contact. Continuous ground lateral undulation, modest S curvature, rattle trails off rear of body without\nscraping; no sidewinding or aerial intervals. Exact phase order and continuity are specified by the native diagram on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and body contact",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nLocomotion mechanics and body contact\nRattlesnake  |  Spline phases, ground plane and loop closure\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n06 / 10\nTraveling bend / dorsal centerline keys\nNative schematic in the ground plane. Head at left, tail at right; the bend wave\npropagates toward the tail. No measured kinematics.\nTravel\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold dots = illustrative sampled control stations, not feet or measured friction\nanchors. A at 100% repeats the shape of A at 0% with root translation applied.\nExtended ground-contact artwork\nContinuous contact / length lock\nContinuous ground lateral undulation, modest S curvature, rattle trails off rear\nof body without scraping; no sidewinding or aerial intervals. Use arc-length\nresampling to maintain the rest centerline length; fit belly contact to terrain\nnormals without rigid footfall or vertical hopping.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after root displacement. Keep\nsmoothly migrating lateral bends (not vertical humps); validate friction-based\nforward motion, belly clearance, self-collision and tail follow-through in 3D.\nIn-place and root-motion versions proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nModular build and rig specification\nRattlesnake  |  Proposed Sarga / DCC production handoff\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nOne continuous body skin, separate eyes, mouth interior, tongue and any\nindependent prop. Preserve metric scale and continuous UV seams throughout\ndeformation.\nCreature root / scale\nBody mesh + full armature\nArc-length spine\nSpline IK/FK + local roll\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nTongue\nSeparate forked tongue control\nBelly surface\nGround and contact constraints\nSpecialized control\nTail-tip oscillator / rattle\nIndependent scene\nGround collider / separate origin\nRig and deformation\nRoot + 72 deform joints; head/jaw, eye aim and tongue; independent last tail\nsegments, rattle pivot and secondary link deflection; local oscillator decoupled\nfrom trunk.\nMaterial palette / production targets\n#B4A48B\n#604C3A\n#302E2A\n#D8C8A7\nKeeled dorsal scales, diamond pigmentation, pale belly scutes, high-contrast\nblack and white tail rings, dry interlocking keratin rattle segments; glossy eye.\nAsset acceptance checklist\n• Preserve keeled scales, facial pit location, dark diamonds, tail rings and one\nterminal linked rattle. Avoid whole-body oscillation during local rattle loop. •\nSeparate props and consistent UV/material regions. • Validate spline length,\ncontact, self-collision and loop. • Test style-specific LODs, material and DCC\nexport.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 01–05\nRattlesnake  |  Exact catalogue style set / identity retained\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR scales, pigments and keratin.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped scales and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 06–10\nRattlesnake  |  Exact catalogue style set / identity retained\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nExact catalogue briefs and coverage\nRattlesnake  |  Source traceability / three exact subvariants\n05 Rattlesnake  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nCoiled rattle-raised pose\nStatic coils with tail tip raised and head directed forward.\n01 / 02\nLine 2347\nSlither cycle\nLooping lateral ground undulation with continuous body contact.\n05 / 06\nLine 2348\nRattle motion\nLocalized repeated tail-tip vibration while the body remains coiled.\n03 / 04\nLine 2349\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.24\nReptiles > Snakes • rows 2347–2349 • subtype style list, line 529. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nscale patterns, topology, hood and tail mechanics, body contact and length\ncontinuity in 3D. Awaiting user approval.\n"
+    }
+  ]
+}

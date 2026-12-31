@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: small-companion-animals-03-hamster
+  title: Hamster
+  description: Hamster — original Small Companion Animals production storyboard. All 9 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Hamster — original Small Companion Animals production storyboard. All 9 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: small-companion-animals-03-hamster
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - small-companion-animals
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Hamster'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy, grooming and component ownership'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Static pose configurations'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Wheel running cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Fit, contact and separate asset study'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Rig, locomotion and control plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Visual style editions  •  01–05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style editions  •  06–10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Catalogue traceability and production checklist'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Hamster'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 855b9c4941183c07cf7482843d091ad966430a4dd8f71e833172e316a480166e
+    mediaSha256: 4b095e90a8e7c050f8982c35e87bc2543a0722a7a0ec7b447387cbc59f8c1239
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy, grooming and component ownership'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 350c7168a0d88334baabd567668fff34c283dd8e92f66d32bd0ca65c57a918c6
+    mediaSha256: 11725df87b52478a73c0c4b5fb0e8ea91a2696283c7f4550a86a4e2f717172a7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Static pose configurations'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 20b454338781d829b25729218759846a33f7b738f6611bdce343f83993b2a0b2
+    mediaSha256: db34bc0d6917fc833335d7f1dcc211dd35c97019ae38ec5311dc06853e92686e
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Wheel running cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 5d74df0ec1d87bb8912c216eead949216f619dc484e968eddaa0ccf0e968a80c
+    mediaSha256: 87af1f0689c19c59bcdf6572d1914c65c75a11c4b5090db93ea5cb7f474cfd8a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Fit, contact and separate asset study'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 29503fdbd6006a81042deb98323839e54ee46730a37815fcb470e1baae3f7005
+    mediaSha256: 7286f6e2bf3833fd0c317a56c789c832a353a8bdc65be3cfd0d52ed3c5285c01
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Rig, locomotion and control plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 89cd922a7424e84254d7b538085f7a077570556c391be7f11226dacce25d9a8e
+    mediaSha256: 5bd2037c5fe6fa77a24c1c416e687e7e58ca6386209a158334445c53fb342553
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Visual style editions  •  01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 974460855e18f4b297551ced732300bdbd5fb255ad0b209855e7903791aea112
+    mediaSha256: 821b13ac213b6d67277d4c1f1b0c5df1d9d7c9e7efa9b1142b6f95a6c7c4b727
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style editions  •  06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: f71ba81c4d28f9750dccd2ca4392755efaee048b2caa8e02de178f1f0f517e67
+    mediaSha256: aa4cf5bda1be9cebe31bfebe7069542b1c36beb6b1883ee6ddb13f5441bd960a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Catalogue traceability and production checklist'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    renderedRgb8Sha256: 18394c5234709dd43cacf32eb0010d5772f9547b1fe4506f37a4534ad17b4db9
+    mediaSha256: 018dca4fe6c485e82d0dc129d4ace3e8bc81a7f27a1d303c2dc99d4bef0b8216
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 74ca347418174e88341d6b050f8667f3f10a0b36123273eb67e51b80e01e3014
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fsmall-companion-animals/small-companion-animals-03-hamster/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 74ca347418174e88341d6b050f8667f3f10a0b36123273eb67e51b80e01e3014
+    mimeType: application/json
+source:
+  pdf:
+    path: Small_Companion_Animals_03_Hamster_Storyboard.pdf
+    sha256: 331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

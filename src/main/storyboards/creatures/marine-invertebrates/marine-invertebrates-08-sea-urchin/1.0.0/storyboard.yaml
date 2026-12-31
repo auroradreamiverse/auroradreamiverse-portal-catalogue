@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: marine-invertebrates-08-sea-urchin
+  title: Sea urchin
+  description: Sea urchin — original Marine Invertebrates production storyboard. All 9 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Sea urchin — original Marine Invertebrates production storyboard. All 9 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-08-sea-urchin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - marine-invertebrates
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Support, clearance & component relationships'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Static forms / articulation and contact'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Rig, constraints & component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: e51c2dfb5f3ec434c5fcad0fcaf84c89afeed54e046b0981e6586100f51ac395
+    mediaSha256: 78331683629eefec284d189451e28b0c112671b270ecb8f33798868ab18750ec
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: 7a5bf1dbb1760011d1292a82f7f4b34ff04574cacf623838cbd00268f039a637
+    mediaSha256: 2ac278bcea5683402d2e762bdf1a07c5dc6b55284ab232215a11d4b5ce71c00f
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: 3697407f7f27afa2369e143aa0496544b872b4f45357b12fbbb1e66f6b4e57de
+    mediaSha256: 39dad9b57c6cabc6b4db5e4275ede2a34a93471ed01bd62d7eaeea2037a6eae2
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Support, clearance & component relationships'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: 4e29553d59325b16dde815b6bac80ba39900c165ebebaa44f357049e6a98a176
+    mediaSha256: 84d3d682d7828788d247308ff6853dd2d4adc6bf628ea5396493fdb9cd06f07f
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Static forms / articulation and contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: 1db637d91b6bc5b132278c6ca7c5d3a5749f2b988d50fa3e91edd8e2d2b492e1
+    mediaSha256: ab2ceb86c4f1773b95437f7d37d0f7b9986e0f5766953953ca509ec07f322844
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Rig, constraints & component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: 237c9b74bf9f7709e371c7c435a3fec23e36a1e70d713c6df588e3913c91b1ba
+    mediaSha256: 88827a3ad1d66567fb6bc8d789f91c61bc0785eb261ed779e717fdd3769148ea
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: c3ddb6aa22c9f95396763eedf80edf0e0603b68536563a4cfcbe4046ec20e04e
+    mediaSha256: dc457767ada7bee3614287635d7f15514df0176b88e655bed22189e2851c9ad2
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: 7ea6409cd29ce695bdfb2b9dba01138449badf90a7eab25d2400db3f0ca27377
+    mediaSha256: cec33ea3de9831ede9c369539135067f094907351447517dbd9c3e7a41d1acdc
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    renderedRgb8Sha256: b8cecac141c0759d06919b2102a56f984ee230c8cf97524bf8d2c062bd52e276
+    mediaSha256: 397378fab782166f4d3cf82a1061d7429b4a47cfa2015ccc2e959711ca544245
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e560b5f28cda655898c00a814c6f628440231adae2da8c0a4b64c48f3d978940
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmarine-invertebrates/marine-invertebrates-08-sea-urchin/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e560b5f28cda655898c00a814c6f628440231adae2da8c0a4b64c48f3d978940
+    mimeType: application/json
+source:
+  pdf:
+    path: Marine_Invertebrates_08_Sea_urchin_Storyboard.pdf
+    sha256: 3b7482dc50c569f4dbcb2709c09815458e2e354dff610c83113e2d4c77af310f
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

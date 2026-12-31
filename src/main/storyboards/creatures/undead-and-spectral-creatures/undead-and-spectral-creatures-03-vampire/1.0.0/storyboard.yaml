@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: undead-and-spectral-creatures-03-vampire
+  title: Vampire
+  description: Vampire — original Undead and spectral creatures production storyboard. All 11 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Vampire — original Undead and spectral creatures production storyboard. All 11 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-03-vampire
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - undead-and-spectral-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Vampire / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and component details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement mechanics and transition timing'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance and attachment'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Vampire / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 339dbc246d6ef500949efdf881055aa7000d063261bb5eee9d09420aa1b47a89
+    mediaSha256: 9abca8aa607d237e58779f6a837731b6b88f0c4dccebcb2b2f9676737f6195eb
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and component details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: ee9a9a5550fbafdd9356a120b548c756829078e67ca8422e8a5f45aaddf35cd2
+    mediaSha256: 80e42825c9319ea7c3a42937d12017f3187673fd0250ef5b695d43cc26769ffa
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 3885400a83cb01c9bd5d79b54bd08f098a7f0c6898fba8f38cb1fb73d184967b
+    mediaSha256: 1f26dc1282c30ee1ec8cd56086f61576050c1f155b7a70e6fc6303f9f2c494f4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 99ec3c3e67080127e869646a9dcbb3360a3b7f3c91a7318308c66e1b9a18821c
+    mediaSha256: 0d4fc58a572941dbf620d51f213f122d55907ab311696ec83cdbe6b09670e9dd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 2d146efd554dc07551797f0fb5047330205b1f38e4d003393519b12d2699a7b2
+    mediaSha256: 1af4195b8045175aacc8c2d8bc38cb896043365563d139c46be667b5eeb2013e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement mechanics and transition timing'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 9cec4eafdc06031334f59da9afbf1c5dd6b98dc954d44a7dc4ec400f6200ceff
+    mediaSha256: 67e5682731f6949c399d79111831660452289737e89e84d41072975cd8dbdf00
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance and attachment'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 4260d8ef745ad9edc630a6665c468af4dcdee7491a79cbba960d456d4aaf0b82
+    mediaSha256: c9f6a7c2df0094ae626d2c7efcc10c499bfeac23ebe45d4a786f4810ad9f94f2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 48b16fc717d525fcd6f525a67837cec9a591d7289a148340a2541f25c59739f9
+    mediaSha256: 3b8bfa5c1bd60a570c2ff6871b66d20cb247f003eec4c19f4821f67dfac7fe0c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 57e55f31a2b169f0e2ce0b7dbaf6230fc672d1c06506fac412e5098f71dc5754
+    mediaSha256: e162d9461da079012df00f32b5936e6eeaa860431a6e4550c9490965c05dbbd9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: adcfc82a82e65ce42ac929109cc73110790d4842e9ca20124900ce63eed1de46
+    mediaSha256: a08e3b92e0cde7a41dcff03f4ba59a4f14fb2fc703976154b3814e9d050b66f9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    renderedRgb8Sha256: 2e5cc432be7fdd95a9870b37b13fc4e08b26fc4b5c47430608252d3d0c0d7aee
+    mediaSha256: 899935e75be29c68100b627f3980d08e81cdc8bdfac246e0b42d89aa3f234450
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e3b4061f6d78199ae55011824566e84e636c7232da27725d4ee5d6ddd184b220
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fundead-and-spectral-creatures/undead-and-spectral-creatures-03-vampire/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e3b4061f6d78199ae55011824566e84e636c7232da27725d4ee5d6ddd184b220
+    mimeType: application/json
+source:
+  pdf:
+    path: Undead_and_spectral_creatures_03_Vampire_Storyboard.pdf
+    sha256: e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

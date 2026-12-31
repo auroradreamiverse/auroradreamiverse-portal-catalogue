@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: mutated-and-parasitic-creatures-01-tendril-parasite
+  title: Tendril parasite
+  description: Tendril parasite — original Mutated and parasitic creatures production storyboard. All 11 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Tendril parasite — original Mutated and parasitic creatures production storyboard. All 11 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mutated-and-parasitic-creatures-01-tendril-parasite
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mutated-and-parasitic-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Tendril parasite / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Coiled resting configuration'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Tendrils-extended display pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Tendril crawling loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement control & loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance & attachments'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Tendril parasite / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: b5c989ca6fe2502c71c3df165b9b58147f860329795c79ce75a1fad1d03b7e9c
+    mediaSha256: ca9196deecd0614573c2b7eb000a174fdd511db5de63d595226022bf680ba4b2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 3b6f6f75e1e21a54529ca1bbc8c7ab3548f3d1a56a7a28a94be70b37108d6fdd
+    mediaSha256: 81533ae2e75c8b6111620dfb6c47b6a006348395cefa22b88c42b80290d1040f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Coiled resting configuration'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 65947a828c335a9bb48fbc7c7a7301b409109d802c718db85fdb5d1601b94485
+    mediaSha256: c87a115105c65ed0c5482e4a55099d604fdaf9bf99ab15623744cbbd86c4c495
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Tendrils-extended display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 0e7c8d1d3881261c0d41ca05ddf1ea7d02fe86ee302ab05f0aaf7c21cd6e6a1c
+    mediaSha256: be3257a92f9e338e21be0c2c6d2cfdd3d60a560d8ecb774bf851869aa2ce7d16
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Tendril crawling loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 17b022b4b6ef205ec3d1521ec9f16fc4d3a853ae6076752c9349bc2d211b86bf
+    mediaSha256: de1acd901452be165bb9c236d70784d75a612bcc89085540283a1448391b919d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement control & loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: e7f001f46534cdc20dedda50c3c33a4f90c311907ba134078e0204d52ffdc52f
+    mediaSha256: d416ddcc090d5fe0ba7ec10e2f8918b827faedcc1905e00566f8a74a9152ddca
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance & attachments'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 56b16f024996da1aa26aef1a7650d4a272bd4979ea7314e854c6fbe9f73a94a0
+    mediaSha256: 1d8441fd0f065457acbe7c49a99c5a7b382058ec616d410fb6bdd9ff2f612154
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 177d5623fea441b0e31b1f6f630c9fcad06481069093d995da547b7c7d34181f
+    mediaSha256: c4644ff59570cf2b8bb03f53930e03b6a71e6cc80b9b554ecd5a3f7910b65fc9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: 738c728bd88f5a112438f83df2e8c8efd27b57ab343dfa787a71195466bac448
+    mediaSha256: 94775fe4af58cf3512c630d52e6f1d792ef65e5bb39e62a7502402b1d40e6015
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: f9ce70a4daf754a5f9178764a106f8ff5b71a4fdf0573dd305d60aecd7166329
+    mediaSha256: bc27b63d6d08244abcbbba0606c3906a8e38c7169fdc2487f7e6233b01841f29
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    renderedRgb8Sha256: ae014775d987ff31cfd09b4af970ce68419210f95ff49764d943feebbad448a0
+    mediaSha256: 11488ab8f7ab75d34d04b3dba727e4d0e941166a4b5e17f4f9dd60b80d30b8fa
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 11e819c06fc946dc99a87d6133f8917b250e2b17882df35279437e8e5b955328
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmutated-and-parasitic-creatures/mutated-and-parasitic-creatures-01-tendril-parasite/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 11e819c06fc946dc99a87d6133f8917b250e2b17882df35279437e8e5b955328
+    mimeType: application/json
+source:
+  pdf:
+    path: Mutated_and_parasitic_creatures_01_Tendril_parasite_Storyboard.pdf
+    sha256: 214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

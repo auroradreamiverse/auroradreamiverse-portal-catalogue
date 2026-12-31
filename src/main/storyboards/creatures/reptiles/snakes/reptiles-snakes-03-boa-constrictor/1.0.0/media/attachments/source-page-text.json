@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Reptiles_Snakes_03_Boa_constrictor_Storyboard.pdf",
+  "sourcePdfSha256": "7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Boa constrictor / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nBoa constrictor / turnaround\nRed-tailed boa / adult tan and mahogany  |  Boa constrictor\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n01 / 10\nRaised / anterior three-quarter\nDorsal / overhead\nExtended / lateral profile\nOpposite three-quarter\nLoose coil pose\nStatic serpent with overlapping coils and raised head. Stout muscular tan-gray body with chocolate saddle\npattern, distinguishing mahogany-red tail saddles separated by pale markings; narrow head, dark eye\nstripe, vertical pupil, cream belly.\nProposed scene dimensions\nTotal centerline length\n2.70 m\nMaximum trunk diameter\n0.13 m\nBranch diameter\n0.29 m\nbranch top above floor\n0.33 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nIdentity and anatomy details\nBoa constrictor  |  Head structure, scale pattern, belly and tail\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / dark eye stripe\nDorsal saddle / smooth scales\nVentral scutes / flank transition\nMahogany tail saddles / tip\nMaterial and anatomy construction\nFine smooth scale surface with tan dorsal saddles; darkening red tail pattern; lighter belly scutes and glossy eye; continuous wrapped pigment boundaries.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Branch-draped pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nBranch-draped pose\nBoa constrictor  |  Static catalogue configuration\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n03 / 10\nBranch-draped / three-quarter\nDrape / opposite side\nDrape / profile with support contacts\nBelly / branch support close-up\nExact catalogue requirement\nStatic body draped around a separate thick branch with multiple support contacts.\nConfiguration intent\nDrape around a separate robust branch with multiple belly supports; preserve red tail and head visibility across graceful hanging curves.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Support, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSupport, contact and clearance\nBoa constrictor  |  Independent elements and controls\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n04 / 10\nContact / attachment detail\nSupport and control schematic\nNative diagram of intended scene assembly, not anatomical or physics simulation.\nINDEPENDENT GROUND COLLIDER\nSEPARATE TIMBER\nBelly contact A\nBelly contact B\nIndependent branch mesh and collider, no permanently fused snake/branch\ngeometry. Controls for trunk support and sag.\nScene assembly\nIndependent branch mesh and collider, no permanently fused snake/branch geometry. Controls for trunk support and sag. Drape around a separate robust branch\nwith multiple belly supports; preserve red tail and head visibility across graceful hanging curves.\nAcceptance checks\nRetain tan saddle markings, conspicuous reddish tail saddles, narrow boa head and rounded muscle mass. Check support pins and tail continuity. All supports\nand contact targets must be checked in 3D; use self-collision envelopes, prevent interpenetration, preserve body length and roll continuity.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Slithering cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nSlithering cycle\nBoa constrictor  |  Four intended pose studies / ground-plane undulation\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n05 / 10\nA / ground wave study\nB / shifted bend study\nC / alternating curve study\nD / return curve study\nCycle intent  |  2.10 s / 252 frames at 120 fps (proposed)\nLooping lateral undulation with body contact against the ground. Lateral ground undulation with broad smooth S-curves, modest amplitude and controlled belly sliding;\ntail follows without sudden whip. Exact phase order and continuity are specified by the native diagram on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and body contact",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nLocomotion mechanics and body contact\nBoa constrictor  |  Spline phases, ground plane and loop closure\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n06 / 10\nTraveling bend / dorsal centerline keys\nNative schematic in the ground plane. Head at left, tail at right; the bend wave\npropagates toward the tail. No measured kinematics.\nTravel\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold dots = illustrative sampled control stations, not feet or measured friction\nanchors. A at 100% repeats the shape of A at 0% with root translation applied.\nExtended ground-contact artwork\nContinuous contact / length lock\nLateral ground undulation with broad smooth S-curves, modest amplitude and\ncontrolled belly sliding; tail follows without sudden whip. Use arc-length\nresampling to maintain the rest centerline length; fit belly contact to terrain\nnormals without rigid footfall or vertical hopping.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after root displacement. Keep\nsmoothly migrating lateral bends (not vertical humps); validate friction-based\nforward motion, belly clearance, self-collision and tail follow-through in 3D.\nIn-place and root-motion versions proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nModular build and rig specification\nBoa constrictor  |  Proposed Sarga / DCC production handoff\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nOne continuous body skin, separate eyes, mouth interior, tongue and any\nindependent prop. Preserve metric scale and continuous UV seams throughout\ndeformation.\nCreature root / scale\nBody mesh + full armature\nArc-length spine\nSpline IK/FK + local roll\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nTongue\nSeparate forked tongue control\nBelly surface\nGround and contact constraints\nSpecialized control\nBranch drape / contact pins\nIndependent scene\nGround + separate branch\nRig and deformation\nRoot + 96 deform joints with spline arc-length preservation; head/jaw, tongue,\neyes, roll controls, branch contact anchors, belly collision and bend\ncorrections.\nMaterial palette / production targets\n#C7AE8C\n#644438\n#9B4D3D\n#E6D7B5\nFine smooth scale surface with tan dorsal saddles; darkening red tail pattern;\nlighter belly scutes and glossy eye; continuous wrapped pigment boundaries.\nAsset acceptance checklist\n• Retain tan saddle markings, conspicuous reddish tail saddles, narrow boa\nhead and rounded muscle mass. Check support pins and tail continuity. •\nSeparate props and consistent UV/material regions. • Validate spline length,\ncontact, self-collision and loop. • Test style-specific LODs, material and DCC\nexport.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 01–05\nBoa constrictor  |  Exact catalogue style set / identity retained\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR scales, pigments and keratin.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped scales and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nVisual styles 06–10\nBoa constrictor  |  Exact catalogue style set / identity retained\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.24 / REPTILES / SNAKES\nExact catalogue briefs and coverage\nBoa constrictor  |  Source traceability / three exact subvariants\n03 Boa constrictor  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLoose coil pose\nStatic serpent with overlapping coils and raised head.\n01 / 02\nLine 2341\nSlithering cycle\nLooping lateral undulation with body contact against the ground.\n05 / 06\nLine 2342\nBranch-draped pose\nStatic body draped around a separate thick branch with multiple support contacts.\n03 / 04\nLine 2343\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.24\nReptiles > Snakes • rows 2341–2343 • subtype style list, line 529. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nscale patterns, topology, hood and tail mechanics, body contact and length\ncontinuity in 3D. Awaiting user approval.\n"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-lizards-05-bearded-dragon
+  title: Bearded dragon
+  description: Bearded dragon — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Bearded dragon — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-05-bearded-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-lizards
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Bearded dragon / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Bearded dragon / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Bearded dragon / rock-basking pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Bearded dragon / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Bearded dragon / contact and independent props'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Bearded dragon / gait timing and contact mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Bearded dragon / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Bearded dragon / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Bearded dragon / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Bearded dragon / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Bearded dragon / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: c58469b6dd56eb48810d542216d552873134d64c6aec8b6fba223f05f65e18a2
+    mediaSha256: 71609b4280bacd9e6164db59aef7da70a10b18c31d42b270700ba7618de95b30
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Bearded dragon / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: ed3a07f9da580d07914bd2126cb9464c37bf513f1bc649594b36b1d48164c061
+    mediaSha256: 846d4578625aec456624b19eb3c3a17919128f1c8f21a3a4c3170c9d211d7bed
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Bearded dragon / rock-basking pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: 4a2388d6d3f5a96f965cdc56a32f921b149ad2a10c75f866637edd1f993fdf70
+    mediaSha256: ece17a603f7404c0e41e9125fa684e126d0233de4e32dcb6cd5761bfdbe25f96
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Bearded dragon / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: b08af1fef73d44657e4b7e8cefe236024f6c2f31db5dd1b2a557e9eb76b8d599
+    mediaSha256: 69a71c9d1a11e7b7881498851bacfc98e63cefd56016eed56e33f37708d9e54a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Bearded dragon / contact and independent props'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: e1befbf1aa46b5bd4afd8f68a3da2cc6b7b401c3f8548db0c53354a1a08a380a
+    mediaSha256: b2d4a5aed21b066808a3fd6a89e4ea4edc4e875863f14ed49969c71577a7b209
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Bearded dragon / gait timing and contact mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: 440fb0e1c32594d5a2c67f22c1b8e57a013692303fedad15422ff6a61c48827e
+    mediaSha256: f63a7c5885f8d30a1bba750ebf93352962c16ae7c18517d51c8ab2b7c3722b85
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Bearded dragon / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: adaaa77adf0af3a7fde8be7717df20c68f25ccc6c81fa277fcae4a428d8246c9
+    mediaSha256: cf5afb3cddb60f32e70ab497b6b010282a715b9e8eddae0dc9a795c580cb808f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Bearded dragon / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: 4a9d84231ede8db8912319c333d8efaa58b2fbc124e2511638f946bd9d797dc0
+    mediaSha256: 0348f3cb6d4320bab5dcc0f2afaf2a8ec631963a3ccf789bc7be761c33e3de37
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Bearded dragon / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: fba68edd62fe241f178ec658b87668585f2ed9a5f280e14dfbdeeb4c0ec7e096
+    mediaSha256: 839ab8bd77e12e799fc42c37dfa3216dfd594c67c38ac89e637c39df280473d8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Bearded dragon / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    renderedRgb8Sha256: c8bd1435f0c7af3868975a388a3921348e8c0f12c766012ab7e58262b9d420d1
+    mediaSha256: 150e8c63dab30b044b497475e7d974bbe1d5ad9254dcaa7730dfaea71e8d7df5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 2b5da3d250a7aa1ea892929457f78a94882e3c82bbe15a1b10d6520b4d023671
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Flizards/reptiles-lizards-05-bearded-dragon/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 2b5da3d250a7aa1ea892929457f78a94882e3c82bbe15a1b10d6520b4d023671
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Lizards_05_Bearded_dragon_Storyboard.pdf
+    sha256: cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

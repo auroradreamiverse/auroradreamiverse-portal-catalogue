@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: reptiles-lizards-01-komodo-dragon
+  title: Komodo dragon
+  description: Komodo dragon — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Komodo dragon — original Reptiles Lizards production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-01-komodo-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - reptiles-lizards
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Komodo dragon / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Komodo dragon / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Komodo dragon / rock-basking pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Komodo dragon / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Komodo dragon / contact and independent props'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Komodo dragon / gait timing and contact mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Komodo dragon / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Komodo dragon / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Komodo dragon / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Komodo dragon / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Komodo dragon / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 22966ab48fe0fdb298099de254cc0a55299c9a7ad413f7713bee2c1a08b13f60
+    mediaSha256: 8a338bb1d6b8a0567ba57e8a47bd97c57d4a030a5100953884a38a5cc49a54cf
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Komodo dragon / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 9e995219f59214906523d4ba7c0b94e03a068ec05d9bb1ccd3a0b53ff0755b89
+    mediaSha256: 91a627ea2b35ad32c2b4222c159dd115b60c2ba46ccda2991305b6ea503d98a5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Komodo dragon / rock-basking pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 3c331e6c00d87062622de0bc6888e90e62092b8c999c90ace5705c628d01250f
+    mediaSha256: 39c0b5c015c57d299b6cd431e52fbbe45fdee14fa499356454d45501650886cc
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Komodo dragon / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 1d8ad7107c9019caa3a43b1d4a8eb200a20a89a89b63f32fd41b7bd64fd9f2f7
+    mediaSha256: 3ceb3ae234bf1d20a0c27a06ba00544509290d2f7446c130007fea9efbdb720d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Komodo dragon / contact and independent props'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 1e6b700e7ee9cf7c4c2c354d9c059f0504c1c545eca3a3ccada2dc3d60d6ef91
+    mediaSha256: 878320d62b4914d76344134b9dc16522fe80f095e12104dc303c16f470df8dc4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Komodo dragon / gait timing and contact mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: dc8afce07d54d253739a85010fc37417995d0f8ab39e1ac6af5d8582bd581384
+    mediaSha256: 7c9ad9ce65262611192e2c3a13b9460983bdd177b2d8db1037a7394fb71a3865
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Komodo dragon / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: be61f1aaf868faf1cfd24cbf3811e1150dd75650960e1dc62aa62a3e4e6805a0
+    mediaSha256: ed32cdff96c7c5dcf0aaec0c949c62918a73aecd50a7f3885d2534e50bb5a85a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Komodo dragon / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 68fcded626acecc63d034e9e08d041f2697b27aa7e8a2371d8cef282c47b22e5
+    mediaSha256: 87cbc43097696cf507e133d6fff4186ef4fa2ce82895d5ad9f0d27e3a8755013
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Komodo dragon / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: fb9de13b4da2428d93fbf9c00b51b7f567dae41f05042c634f7b424b2c694fa8
+    mediaSha256: 76e880f24ed10572c8d295af9f6a92c1ce73333c440a2a7a860dbf4a0e3dcfca
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Komodo dragon / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    renderedRgb8Sha256: 06c843f5b6f38ed9d6cb7cdd5b1f5b86050dfb1abddde339cfcd9c17e226ad86
+    mediaSha256: fc32b2fe4dc7ad4eb460b437ffe4bac0c8e3673b2468e09dd22f383d497b69ef
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4c842a0a11036bdee422bfb6f5ccd38c1817b35d6dbedbc883de5650faaedd75
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Freptiles%2Flizards/reptiles-lizards-01-komodo-dragon/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4c842a0a11036bdee422bfb6f5ccd38c1817b35d6dbedbc883de5650faaedd75
+    mimeType: application/json
+source:
+  pdf:
+    path: Reptiles_Lizards_01_Komodo_dragon_Storyboard.pdf
+    sha256: 542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

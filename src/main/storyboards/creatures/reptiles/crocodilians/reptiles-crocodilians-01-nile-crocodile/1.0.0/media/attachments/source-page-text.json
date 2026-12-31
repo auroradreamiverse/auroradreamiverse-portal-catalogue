@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Reptiles_Crocodilians_01_Nile_crocodile_Storyboard.pdf",
+  "sourcePdfSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Nile crocodile / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / identity and turnaround\nCrocodylus niloticus | Adult olive-bronze exemplar with a relatively tapered snout, exposed lower-jaw teeth, irregular blotches and prominent dorsal armor.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nBank resting pose / profile\nProposed scene dimensions\nTotal length\n4.20 m\nHead and trunk\n2.05 m\nTail length\n2.15 m\nHigh-walk clearance\n0.28 m\n1 Blender unit = 1 m\nLong muscular, laterally compressed tail, low\ntorso and relatively pointed skull. Preserve heavy\nnuchal and dorsal scutes, nostrils above the snout\nand upward-facing eyes.\nDorsal / silhouette\nFront three-quarter / anatomy\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Nile crocodile / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / anatomy and materials\nEnlarged anatomical reference, species-specific skin and independent material boundaries.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nHead / closed snout\nJaw / teeth and hinge\nArmor / scutes and tail\nFoot / digits and webbing\nFoot articulation\nFive front toes, four hind toes. Separate digit splay\nand claw geometry; partial hind webbing. Foot IK\nlocks the pad while toes release and flex.\nMaterial plan\nRegional roughness: dry armored scutes, worn\nscale margins, slick wet skin. Dark tail band masks\nand lighter ventral plates; keep eye, teeth, gums,\ntongue and claw surfaces separately editable.\nProposed material palette\nOlive\nBronze\nDark bars\nVentral\nskin\nTeeth\nPreserve anatomical boundaries, roughness\ntransitions and pigment masks across poses.\nMesh components\nBody + dorsal scutes; skull and mandible; teeth, gum, tongue, eyes; four articulated limbs; digits; compressed tail; independent bank and water.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Nile crocodile / open-jaw pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / open-jaw pose\nOpen-jaw pose | Static grounded animal with the mouth opened and jaw joint clearly articulated.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nOpen-jaw pose / full body\nRear three-quarter\nAlternate contact / action study\nStatic pose and contact requirements\nBank: belly and trunk supported, broad limb spread, extended tail\nalong ground. Open jaw: stable four-foot support, hinge near skull\nrear, no dislocated mandible or penetrating tooth rows.\nIndependent geometry and clearance\nSeparate bank plane/collision and water surface. Set pivot at scene\nground, water level adjustable; never combine either with animal mesh.\nDo not confuse with a gharial: snout tapered relative to alligator, not\nextremely slender. Closed jaw shows lower teeth; maintain olive patterned\nheavy scales.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Nile crocodile / high-walk cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / high-walk cycle\nHigh-walk cycle | Looping quadruped walking motion with the belly raised from the ground.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nHeavy high-walk with elevated torso, subtle counter-yaw and controlled tail drag/clearance. Proposed 1.8 s cycle and 1.0 m advance; tune to feet. Stills are\nillustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Nile crocodile / surface swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / surface swimming loop\nSurface swimming loop | Looping tail undulation with limbs drawn near the torso.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nSurface swim: limbs tucked close, tail sweep produces thrust; broad base movement transitions into a larger lateral wave downstream. Proposed 2.0 s\ncycle, 1.6 m forward. Stills are illustrative; exact phase targets on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Nile crocodile / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / motion timing and mechanics\nNative editable vector control sketches; normalized phases are proposed animation targets, not measured footage.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan\n0%\nLH release / reach\n25%\nLF release / reach\n50%\nRH release / reach\n75%\nRF release / reach\nGold = intended active motion; teal = supporting body / limbs. Illustrative target, not measured biomechanics.\nProposed normalized phase plan\n0%\nLateral bend A\n25%\nCross neutral\n50%\nLateral bend B\n75%\nCounter-bend / return\nGold = intended active motion; teal = supporting body / limbs. Illustrative target, not measured biomechanics.\nMotion 1 / implementation\nHeavy high-walk with elevated torso, subtle counter-yaw and controlled\ntail drag/clearance. Proposed 1.8 s cycle and 1.0 m advance; tune to\nfeet.\nMotion 2 / loop or transition\nSurface swim: limbs tucked close, tail sweep produces thrust; broad base\nmovement transitions into a larger lateral wave downstream. Proposed 2.0\ns cycle, 1.6 m forward.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Nile crocodile / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nTail chain\nPelvis\nSpine\nSkull / eye\nHind IK\nFore IK\nJoint hierarchy suggestion; digit count and species-specific anatomy defined in material notes.\nCore hierarchy\nROOT > pelvis > lumbar spine > thorax > neck > skull >\njaw; four shoulder/hip > elbow/knee > wrist/ankle > digits;\nsegmented tail, eye controls, independent prop origins.\nSpecies-specific controls\nDistributed tail joints (12–16 suggested), yaw waves\nwith diminishing base amplitude, robust limb IK/FK, foot\ncontact markers, skull and lower-jaw hinge, lip and\nthroat correctives; upright eyes and nostrils.\nModel / material delivery\nMetric scale, articulated joints, independently editable components. PBR\nmaterials, regional roughness and pigment masks; preserve silhouette\nand distinctive head/limb features. Bake micro-detail to normal and\nroughness maps for optimized LODs.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Nile crocodile / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nDetailed anatomy and realistic physically based surface shading.\n02 / Semi-realistic\nRefined natural forms and simplified rendered surface detail.\n03 / Stylized\nDeliberate shape language and color blocks; preserve identity.\n04 / Cartoon\nExaggerated forms, readable silhouette and key species traits.\n05 / Anime\nGraphic shapes and cel-shaded regions; preserve markings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Nile crocodile / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nFaceted topology and compact materials; silhouette first.\n07 / Voxel\nGrid-aligned clusters; retain head, limb and body identity.\n08 / Clay / claymation\nTactile sculpted clay, matte finish and modeled details.\n09 / Paper-craft / origami\nFolded or layered paper facets, structural creases.\n10 / Toy-like / miniature\nMolded collectible finish and recognizable proportions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Nile crocodile / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.26 / REPTILES / CROCODILIANS\nNile crocodile / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n01 Nile crocodile | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2377\nBank resting pose\nStatic body resting low with limbs spread and tail extended.\n01\n2378\nHigh-walk cycle\nLooping quadruped walking motion with the belly raised from the ground.\n04\n2379\nSurface swimming loop\nLooping tail undulation with limbs drawn near the torso.\n05\n2380\nOpen-jaw pose\nStatic grounded animal with the mouth opened and jaw joint clearly articulated.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel;\nClay / claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species scale, palette, timing and rig are\nproposed, not measurements or tested assets. Motion stills do not validate\nskeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2377-2384; style line 531.\nUSGS species profile corroborates relatively pointed snout, visible closed-mouth teeth, olive/gray skin and darker tail crossbands.\nhttps://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=2273\nhttps://iucncsg.org/crocodylians/crocodylus-niloticus/\n"
+    }
+  ]
+}

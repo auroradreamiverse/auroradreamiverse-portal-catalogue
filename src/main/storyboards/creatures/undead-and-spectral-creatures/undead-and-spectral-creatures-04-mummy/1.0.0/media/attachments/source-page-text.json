@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Undead_and_spectral_creatures_04_Mummy_Storyboard.pdf",
+  "sourcePdfSha256": "59dfb11a94cd3af1a532a54ac54e859b711d84c13051ceec325f6ab5945b9f95",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Mummy / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nMummy / turnaround\nLinen-wrapped desert revenant  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nStanding character pose\nStatic character configuration: mummy in the standing character pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop. Original\nancient Egyptian-inspired fictional adult mummy, human biped fully covered in aged tan linen strips, only\ndark eyes and small upper face visible through coherent wrappings, golden-brown narrow brow band with\nsubtle blue inset, chest and waist wrapped in plain linen, no exposed flesh, no gore. Loose cloth end at left\nshoulder and waist; exactly two arms, two legs and wrapped fingers/toes.\nProposed scene dimensions\nStanding height\n1.8 m\nShoulder width\n0.47 m\nArm span\n1.84 m\nLoose wrap length\n0.35 m\n04 Mummy  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nIdentity and component details\nMummy  |  Enlarged modeling and material studies\nWrapped face / visible eyes and brow band\nOverlapping linen across shoulder and chest\nWrapped fingers and wrist seams\nKnee / ankle bandage fold and loose end\nMaterial and anatomy construction\nDry aged tan and ochre linen, different strip widths and overlapping seam direction, darkened weave at folds, faded gold/blue brow band, muted\nwrapped soles. No exposed gore; loose cloth ends separate.\n04 Mummy  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nWalking cycle\nMummy  |  Four illustrated intended key poses, not measured animation\nA / Left wrapped foot forward contact\nB / Left support, right foot passes, strips trail\nC / Right wrapped foot reaches contact\nD / Right support, opposite leg passes\nExact catalogue requirement  |  1.85 s / 222 frames at 120 fps\nAnimated sequence: mummy in the walking cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages follow\nthe movement.\nDesign and production intent\nStiff deliberate biped walk proposal, alternate foot contact and pass with reduced elbow swing. Wrapped strips bend with joints; only designated loose ends follow\ncloth secondary animation. Preserve bandage layering and foot locks.\n04 Mummy  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Seated resting pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nSeated resting pose\nMummy  |  Exact static configuration / supporting angles\nSeated resting on separate sandstone bench, wrapped feet grounded\nSeated / side, draped loose linen end and bench contact\nExact catalogue requirement\nStatic character configuration: mummy in the seated resting pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nSeated resting on separate sandstone bench, wrapped feet grounded. Separate sandstone bench and floor support seated pelvis and feet. Raised arms must not\nunravel wrapped shoulder surfaces. Loose wrap ends simulated separately from skin-bound wrap geometry.\n04 Mummy  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Arms-raised display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nArms-raised display pose\nMummy  |  Exact static configuration / supporting angles\nArms raised / frontal with wrapped fingers visible\nArms raised / three-quarter showing shoulder cloth clearance\nExact catalogue requirement\nStatic character configuration: mummy in the arms-raised display pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nArms raised / frontal with wrapped fingers visible. Separate sandstone bench and floor support seated pelvis and feet. Raised arms must not unravel wrapped\nshoulder surfaces. Loose wrap ends simulated separately from skin-bound wrap geometry.\n04 Mummy  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nMovement mechanics and transition timing\nMummy  |  Proposed key timing / contact and loop constraints\nWalking cycle\n1.85 s / 222 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLeft hoof/foot\nRight hoof/foot\nPlanted / IK lock\nSwing / free\nAlternating stance with brief double support.\nMotion and deformation\nStiff deliberate biped walk proposal, alternate foot contact and pass\nwith reduced elbow swing. Wrapped strips bend with joints; only\ndesignated loose ends follow cloth secondary animation. Preserve\nbandage layering and foot locks.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n04 Mummy  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nContact, clearance and attachment\nMummy  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / neck\nArm L\nArm R\nLeg L\nLeg R\nBody / root\nScene assembly and contact\nSeparate sandstone bench and floor support seated pelvis and feet. Raised arms must not unravel wrapped shoulder surfaces. Loose wrap ends\nsimulated separately from skin-bound wrap geometry.\nAcceptance checks\nTwo arms, two legs, fully wrapped non-gory appearance. Clear seated and raised poses, alternating walk contacts. Maintain layered wrappings without\nstretching, avoid prop interpenetration.\n04 Mummy  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nModular build and rig specification\nMummy  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nBody / wraps\nUnderlying mesh and wrapped shell\nHead / eyes\nEyes and brow band locator\nArm wraps L/R\nSkin weights at elbow\nHands\nWrapped finger joints\nLegs L/R\nFoot IK and knee folds\nLoose end strips\nIndependent cloth/spline\nBench / floor\nSeparate support props\nRig and deformation\nHumanoid pelvis root and axial chain, head/eyes, 2 arm/finger IK/FK\nchains, 2 foot IK chains; skin-bound bandage geometry and separate\nloose strips with short bone chains/cloth proxies; bench origin and foot\ncontact.\nMaterial palette / production targets\n#C4A87D\n#897254\n#554D3D\n#B69853\nDry aged tan and ochre linen, different strip widths and overlapping seam\ndirection, darkened weave at folds, faded gold/blue brow band, muted\nwrapped soles. No exposed gore; loose cloth ends separate.\nAsset acceptance checklist\nTwo arms, two legs, fully wrapped non-gory appearance. Clear seated and\nraised poses, alternating walk contacts. Maintain layered wrappings\nwithout stretching, avoid prop interpenetration. Validate clean UVs, LODs,\nmaterial interchange and DCC export.\n04 Mummy  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nVisual styles 01–05\nMummy  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n04 Mummy  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nVisual styles 06–10\nMummy  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n04 Mummy  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.4 / UNDEAD AND SPECTRAL CREATURES\nExact catalogue briefs and coverage\nMummy  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding character pose\nStatic character configuration: mummy in the standing character pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2809\nWalking cycle\nAnimated sequence: mummy in the walking cycle configuration. The specified limb-contact sequence and body-weight shift\ndrive the rig; appendages follow the movement.\n03 / 06\nLine 2810\nSeated resting pose\nStatic character configuration: mummy in the seated resting pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n04 / 07\nLine 2811\nArms-raised display pose\nStatic character configuration: mummy in the arms-raised display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2812\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.4\nUndead and spectral creatures • rows 2809–2812 • subtype style list, line 544.\nTen illustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n04 Mummy  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}
