@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: military-and-tactical-roles-02-reconnaissance-field-scout
+  title: Reconnaissance field scout
+  description: Reconnaissance field scout — original Military and Tactical Roles production storyboard. All 8 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Reconnaissance field scout — original Military and Tactical Roles production storyboard. All 8 source
+    PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: military-and-tactical-roles-02-reconnaissance-field-scout
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - military-and-tactical-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01 RECONNAISSANCE FIELD SCOUT - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02 RECONNAISSANCE FIELD SCOUT - COMPONENT AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03 RECONNAISSANCE FIELD SCOUT - STATIC CONFIGURATIONS'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04 RECONNAISSANCE FIELD SCOUT - RAISE AND LOWER BINOCULARS'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05 RECONNAISSANCE FIELD SCOUT - PROP FIT AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06 RECONNAISSANCE FIELD SCOUT - VISUAL STYLES 01 - 05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07 RECONNAISSANCE FIELD SCOUT - VISUAL STYLES 06 - 10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08 RECONNAISSANCE FIELD SCOUT - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01 RECONNAISSANCE FIELD SCOUT - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: e4b5d9ec63acf7d5a9aa5af608a25642d2d05233c1e04e6eb7f0dd30a86a14ad
+    mediaSha256: 8035ce2843354a6c12650a4bc96d41e6049abb995532d84ea17c091620550be6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02 RECONNAISSANCE FIELD SCOUT - COMPONENT AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: 6bded799c67b8d1f8c67506add19667e5a8d26e5cc9320a8f0313d8a84194b82
+    mediaSha256: 1dd6f828a629012fe97e2e9c571d3f974a5e4c837cc8f950131b5c22ce6790b5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03 RECONNAISSANCE FIELD SCOUT - STATIC CONFIGURATIONS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: 149fad3ee27e5bd770d7a4ea21ee98004438e1ca7b9d445d0f330c48bc44c914
+    mediaSha256: 91ac60157673ec444366a44361e93b01e62d3382071b1ef07640c9448ba308f7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04 RECONNAISSANCE FIELD SCOUT - RAISE AND LOWER BINOCULARS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: f01f0830157cb693d5cbb86f33855b0d78864e1f2df7291b761f2c921198b083
+    mediaSha256: da58d09767febf63cff1570006fc903248ccd8301aa0a965a832c64f17887d44
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05 RECONNAISSANCE FIELD SCOUT - PROP FIT AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: 0dd77e3598578d0f91cc02f692de2c0ade66c55a30b45fbe7e26b6bc08091134
+    mediaSha256: 0de0d23191807ee965633bb1bdb6bc18967fe9e9ffa18bdc82fd9a16a9440949
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06 RECONNAISSANCE FIELD SCOUT - VISUAL STYLES 01 - 05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: e4add6eafd6db8d2332e2bc7e6108e582e9f1a22e661fde846a705a005b05289
+    mediaSha256: 6bd8adf0c00f8beb5c54358a5bd36a38ca1758bc42d28558f3c03838447f468c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07 RECONNAISSANCE FIELD SCOUT - VISUAL STYLES 06 - 10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: bd3f34043b6076a20deb53f04b3ca9d62873273eabe880e53e91cdb7e1ceb681
+    mediaSha256: d63f9f514c1577d78747372e58eface42da75a084fa660578a014a5e436e0396
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08 RECONNAISSANCE FIELD SCOUT - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    renderedRgb8Sha256: 25d3fd60165488aedad1bd2c8c1a32f602df507246a13d66ea242621edb130fe
+    mediaSha256: 2dc759beeb26cc06cf6310a036a5694ce00a338ed6de1e8db82df0eb6bffc3fa
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 30912077e9b2936afc9027cf32a465285c7bf379d247466a82e771a825746611
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fmilitary-and-tactical-roles/military-and-tactical-roles-02-reconnaissance-field-scout/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 30912077e9b2936afc9027cf32a465285c7bf379d247466a82e771a825746611
+    mimeType: application/json
+source:
+  pdf:
+    path: Military_and_Tactical_Roles_02_Reconnaissance_field_scout_Storyboard.pdf
+    sha256: 7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

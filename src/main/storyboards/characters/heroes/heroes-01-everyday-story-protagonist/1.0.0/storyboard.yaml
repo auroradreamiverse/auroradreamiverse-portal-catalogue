@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: heroes-01-everyday-story-protagonist
+  title: Everyday story protagonist
+  description: Everyday story protagonist — original Heroes production storyboard. All 9 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Everyday story protagonist — original Heroes production storyboard. All 9 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-01-everyday-story-protagonist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - heroes
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  Everyday story protagonist — fitted assembly'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  Base pose, expressions and fitted details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  Postures and readable gestures'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  Walk, run and ground contacts'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  Sit down, transfer support and rise'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  Pick up and set down mug'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  Visual style editions — 01 to 05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  Visual style editions — 06 to 10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  Catalogue requirements and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  Everyday story protagonist — fitted assembly'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 4cf5765faea932095e237ebda1d4d2f1281b369e527eeecb278e06ffce314077
+    mediaSha256: 150e0b2cd1816dcaeb2ed2dbcd31465b2a499f0c773bcbed2f61858d611f950e
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  Base pose, expressions and fitted details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 1ad83ef0cdd459371c099e8d95ff6be3f7ccee180edb50a64fab35eb58b8acf3
+    mediaSha256: 11949105605b2638053aef43d1830abca435881b359217322c4306e6f06aeb0a
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  Postures and readable gestures'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 567bb1f1e4f58b3b2628978e38a80bfe5ccc8233b351ea8b902351f46bed251a
+    mediaSha256: b3a7391d4f158287a7914ad70509540ebca51d7b09144203dd8269c05b5035e5
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  Walk, run and ground contacts'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 30d39f1b55930f0e99d80dc7436f4d6de74e0e6bc7480d485dfcf0b9fb0ca683
+    mediaSha256: 58e7ff265fbfdca8e15c1d1b932d1348ef7283b6f7db3d21b3a311434aa9e449
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  Sit down, transfer support and rise'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: c8bfb587e53fa020bb45cd9c38d60f287fe457cf8e656f8217a187e293f2ce21
+    mediaSha256: e76cea3b85f8675b3dba42c2322a5788c38e364146b260a340c0394b32853e69
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  Pick up and set down mug'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 67e50c100c1d10076e29c9dc6af5c4379fc5bb8a57721ffdd47fbeedd009a2c3
+    mediaSha256: 75b6c09862220e09b27748f94b9c6e7d8aa18bd5ae9ae5f954cb4fa5b9d00915
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  Visual style editions — 01 to 05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 5a020d4049b74b6704714ea10e2bc13a97bede7151e7ca6c6b56dab02a5bc781
+    mediaSha256: f629f8f335bf02648c930cd210590bfdac08c80e7632683c5a31e531079e8a2d
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  Visual style editions — 06 to 10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 9f7df60ea747edbbc67f9f4d0c0711e8f77d9f64955276789af18cafe259a10f
+    mediaSha256: 751541cbf1761a45f692414471e238a0c7f285ac712778aa345e4a583848b52f
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  Catalogue requirements and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    renderedRgb8Sha256: 61a840bb174e985afc97380ab59f8e72b0f0c36aeaaba74a6d671f80ef4dba73
+    mediaSha256: ea23f8a6dcdd73bab86b8ac8297a19f2a8bb183cdd3e10db533e8ec22bf66e32
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 33b165771803a581f8909928a4bdf58d95eee8d6eb912fe36e63c99b5366c35e
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fheroes/heroes-01-everyday-story-protagonist/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 33b165771803a581f8909928a4bdf58d95eee8d6eb912fe36e63c99b5366c35e
+    mimeType: application/json
+source:
+  pdf:
+    path: Heroes_01_Everyday_story_protagonist_Storyboard.pdf
+    sha256: 5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

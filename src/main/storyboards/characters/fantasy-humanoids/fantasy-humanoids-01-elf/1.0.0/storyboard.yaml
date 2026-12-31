@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-01-elf
+  title: Elf
+  description: Elf — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Elf — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-01-elf
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Elf / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Elf / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Elf / seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Elf / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Elf / arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Elf / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Elf / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Elf / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Elf / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Elf / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Elf / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: fc0f4939d62acd98af538e4130cb2153f4c432669fe63915fa98b5a31e27ea19
+    mediaSha256: cd264030f18d6a4a92f0b9d727842b3aab67bee609f446dd5cd8090cf5279ef7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Elf / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: 9ca8ee6abb2b68f3bb2e1a7b444e56f0f8fd94963651e27ed7fcfda9a22d2ca6
+    mediaSha256: cfa46a671c185a9496a37579db05752aef111c776af64dcae725ff9545752d6f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Elf / seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: 84089a547e906f32ac6b3281d67db5cd22f7d17c4f870e033213ec377742d022
+    mediaSha256: 05b99b6546d3c3901cdef80b7b49f7b27654bb08712643ad0d60830d75794050
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Elf / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: 7766c03838b3c30588d8758b348a0ad901a19768729e97743b7b6035290d3f7c
+    mediaSha256: d0e1cd46e6d9158e0209e5d5af70a50b02ea37a2351f47fa16348965c656dfe4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Elf / arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: b1dfc0d4ca2e880bd22c97ddba539d7af2242280c3e4a05ae7272e65f4d6e950
+    mediaSha256: 220b912dac146241b2fdcc09d581034b80a2192bfdfe467180972b8df965ed22
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Elf / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: ec9f32fc6d68f858d41df66ad27b7860e627e8490f2c7726d3fc13e4f84ec984
+    mediaSha256: 38914e34cadb21da53376da756109fe10a3f5b061a169cdeabf10445f37760b5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Elf / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: e275d295f4e30f3ea2a14a15c439ee44cb72eaf76abf7a518dabdc62f2676a66
+    mediaSha256: 59b6b9f627ac033a9f3a3fbf59c8024a6c54c64aa25dbe641eae98ff8c5e6b97
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Elf / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: 01eda3eaf4bff5f1cc06b05d7892a0a835345bf9eafe24e265656267e4a051e8
+    mediaSha256: a9f3d392b1d0b57011224c7d70ba14fd2e5a855467b47699ab5294179ab59f4a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Elf / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: 916115986b40ea4fc4e227ebcb3d7259c34b840f1207b5b06f1f765fb399498e
+    mediaSha256: a2117fd56064692c9e0c963ed36fb81bac5e24e05d0d6e3746bab073d5a534c7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Elf / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    renderedRgb8Sha256: 3eeab09f7315a70b100097d1142705c2bab56476e3b33af830afc933715a9d27
+    mediaSha256: 22a9e2a9b94a20c13fc33218bfd1e83e5bb9ba274fdafa821665de48dc08d27a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 0bdd3b337b4168e96a516586b084c5810fadfc93fe25ba0d26a5144a84b4b30f
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-01-elf/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 0bdd3b337b4168e96a516586b084c5810fadfc93fe25ba0d26a5144a84b4b30f
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_01_Elf_Storyboard.pdf
+    sha256: 899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

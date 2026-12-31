@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: babies-and-children-03-toddler
+  title: Toddler
+  description: Toddler — original Babies and Children production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Toddler — original Babies and Children production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-03-toddler
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - babies-and-children
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  TODDLER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  TODDLER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  TODDLER - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  TODDLER - SHORT-STEP WALK CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  TODDLER - SQUAT-TO-STAND MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  TODDLER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  TODDLER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  TODDLER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  TODDLER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: ee5b3b9473a2d0e2c765117f6909f52f191e6e16d9a5bc82c7ec4b3d84485b01
+    mediaSha256: 25abc99a0cf37456dd815cbc0afd419f51a16a228a218ab01b76d720fb2d1362
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  TODDLER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: f1e3d80c8c9c5f5fb944b2dd8c1fef4aec972a38699fd23b0b0b392a1aa07a9f
+    mediaSha256: 6e21c8222af9db3b59b8afd21dfd5c69c315dc6b4446008f3e0efa3dab059c8b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  TODDLER - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: c288296aac1e356868718dc0cb587256f95de44be4982717966199733e7793b8
+    mediaSha256: 6051b1d687485b052e7bf5b34e060b0640a6b3752b9c552c9f4acd43378a380e
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  TODDLER - SHORT-STEP WALK CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: 4bd3a1476e655cd10dbfe516555796485c95dcd32afaeb814b88e811a104acf3
+    mediaSha256: cf0db82293272b8a7e489e08e183d535e8bba67ec4fe8f7b31f27639df761dd4
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  TODDLER - SQUAT-TO-STAND MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: f186971c135660e1eb45751ab9a8fec8eaf23f0cb4f33cc839e86cc5d66e5ef7
+    mediaSha256: 235d6705b5e9dafa5756a89472bbed941b5bf5487585d816832d95cd05a11fad
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  TODDLER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: 4318fe09ead2a42478cf530be470935e0428ac05936e29d08ccbc95c82789ae5
+    mediaSha256: 361eb1a092a9e13b68b2e9f5c39516a569f12b786822f7a7e0ad433339069daa
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  TODDLER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: 892b5901422ff7182deec35a7278244f03664b0915aca01a495aa60fb345c60f
+    mediaSha256: 6e3931686bbeda07566cbdc944f677c3b1ce878068d904b1118959c79633bef9
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  TODDLER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    renderedRgb8Sha256: a6ee49592b6b6950ab604cdfd5298696a41ec5c04682fb920c435c9cd87c02ad
+    mediaSha256: 21ca5ad94d1cc953b887b9a5d07244aa88fa0a36edfd217f1f9a0a878cac0074
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4eb3035d7d1035e69753b1c1497168a7957f1bd1ab7562adb24d956b36d2106d
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fbabies-and-children/babies-and-children-03-toddler/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4eb3035d7d1035e69753b1c1497168a7957f1bd1ab7562adb24d956b36d2106d
+    mimeType: application/json
+source:
+  pdf:
+    path: Babies_and_Children_03_Toddler_Storyboard.pdf
+    sha256: 84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

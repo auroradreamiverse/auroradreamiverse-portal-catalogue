@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-03-dwarf
+  title: Dwarf
+  description: Dwarf — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Dwarf — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-03-dwarf
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Dwarf / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Dwarf / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Dwarf / seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Dwarf / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Dwarf / arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Dwarf / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Dwarf / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Dwarf / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Dwarf / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Dwarf / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Dwarf / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 53f90f051a38eb9f137f0c796d7f5fb27c3ba206c832d6424f4b5f0e20ae74cf
+    mediaSha256: 24f2664269d624b33d74ca2617e1dbff08fb2da07299748df872b5aef4fa89d5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Dwarf / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: e1437b369e03789bb63e44640193dc91057b2714783949e5d0e30cb6732411aa
+    mediaSha256: 54facdbfb6f28ddf4139b34215cc3840d99820b1c24eb001a97322eb4f0b442c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Dwarf / seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 9f618ed5c15a6cfe8d8da82ff6b123228cbccd78e252f2cd19036da9454f448c
+    mediaSha256: 026b009e963a6c2c3ee9754e20c73fa2883bcbf335596e186d2b17ed7365b595
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Dwarf / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 829694269cbeeeca48d8828f35ff8cdc48bad2870e22fe6f7aeb67bbf4490796
+    mediaSha256: a5815de834ae384ab9e2c55cdd6342170b8c3c7a731f07c610cb405b2b03c22a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Dwarf / arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 8260e68ea405543efa372ac1d5a238a4f7bceee4681975a19e412b858faf3a0e
+    mediaSha256: f5e6aba8c697bb7aecbf6738479a2e74c88e4d6b00f7ff73300e6d9102db7240
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Dwarf / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 587038eb7a3c5a839ee791290fcb5f23b28b10d4cf22c9b968d397b15214afaf
+    mediaSha256: 8400c048cfc55e53bd89c051d3195f86e42eeccfe6a4702838c3b7ad85910e38
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Dwarf / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 7d216b7adb40e32f6d839eef810be2f3402adc9d339dc4cd926e4b125a1ece75
+    mediaSha256: 57a0917190e1bf3b20007f4f401e068f1bf1120ff15212b3216bd9ec12895bae
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Dwarf / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 3be899c2006c25c9d8baea2ee8cb861046b3134a650bb6b3da2f29eabcccb25f
+    mediaSha256: c8940ec68176bbe1dca99be090b6fa3f120b5c45fa8601481ef0668955b97fad
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Dwarf / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: 82a5bdefbb5e2e34b4dee674911ea1b6d7fd010f68a1fca11125f5cbae8bb251
+    mediaSha256: e760db5f0714224f01416566cfb83dda5cca394a5cd5025553d737a76af6f3b6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Dwarf / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    renderedRgb8Sha256: e35e232bc4bbe314e0c946e1cea57ffe035c503ed5f7d7c50e5e1ce30410aef5
+    mediaSha256: feba7a8ec00709a3365e31db98781b39fdec93a224821a56edd2947ce3c35667
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: ad2304372177bf6a04ca25e5799ea7f39e5ba7f3171833f5d961924ef01c30fa
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-03-dwarf/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: ad2304372177bf6a04ca25e5799ea7f39e5ba7f3171833f5d961924ef01c30fa
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_03_Dwarf_Storyboard.pdf
+    sha256: 4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

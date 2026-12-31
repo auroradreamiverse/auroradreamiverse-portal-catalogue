@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: historical-character-archetypes-03-court-scholar
+  title: Court scholar
+  description: Court scholar — original Historical Character Archetypes production storyboard. All 8 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Court scholar — original Historical Character Archetypes production storyboard. All 8 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-03-court-scholar
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - historical-character-archetypes
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  COURT SCHOLAR - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  COURT SCHOLAR - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  COURT SCHOLAR - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  COURT SCHOLAR - QUILL WRITING MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  COURT SCHOLAR - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  COURT SCHOLAR - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  COURT SCHOLAR - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  COURT SCHOLAR - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  COURT SCHOLAR - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: 52cbbc7c978ecd6fc4bb8e9fed6e65721732610a3b1cff4de49e08812edece68
+    mediaSha256: 4524b3f68f4701db9f17191f40c85c834ae95f09c4e6bc66c11b996062f300f9
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  COURT SCHOLAR - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: 0214d7c5ad83848a3e9a205f63e56665a058cbaa236bfbb7e11386352605eaa6
+    mediaSha256: 5db7cf05018d49029560686861a48bed9f5516ded45b331904b40884838e99dd
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  COURT SCHOLAR - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: e3e00b91eb970c836daa76ff2cd9d41476b083587ea4dd481055819097119561
+    mediaSha256: 2944959e22e52dce46d120693c785990c2c437e9a8925a9742fa673c6665bcec
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  COURT SCHOLAR - QUILL WRITING MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: a82c5e2f7fb36ca9cc4b19907ea0d98c0883b06264fb6c35c3815d8bfb000c5e
+    mediaSha256: b5823fd0fb62ce103af1c47c06184bffed202192c4bc5da235aa4a22291e0e0c
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  COURT SCHOLAR - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: f5af0dfd0dc00c16f5381c4d674598946ff10336daa87b8980f292512ef3d352
+    mediaSha256: e789c332e296e5728c7fd8f99584aa9f1826aa902875670d377180a4625f6a17
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  COURT SCHOLAR - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: fd64dc661f2f35f6cee0167366055089b348263b81c8f9f80cc2369ca816504a
+    mediaSha256: dffaba05a946c62dd65cb942394bb1799a4e2fb1b5dde7296073d5b423421c49
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  COURT SCHOLAR - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: 3122dd495a0799e1dd73a6e2f8182feaeb47e6bf8e05f02f9bd4054fcac922da
+    mediaSha256: f86f3e0f18868f68e5375d64f6e3b072017b194914c8d2670a3d9599235ae849
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  COURT SCHOLAR - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    renderedRgb8Sha256: 20460b9fadbcef7c9351bd10c719245ef4fe5f897839d5b05e42fe55ca0e5893
+    mediaSha256: 1869fb484cfbe441ce63abb68bb091767e87dcdca4843d4267b999679946e2b7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 2dc06e6d761694ed7fed9cb5133ca0c87156834b90490ee12360b13b0e4f5150
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fhistorical-character-archetypes/historical-character-archetypes-03-court-scholar/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 2dc06e6d761694ed7fed9cb5133ca0c87156834b90490ee12360b13b0e4f5150
+    mimeType: application/json
+source:
+  pdf:
+    path: Historical_Character_Archetypes_03_Court_scholar_Storyboard.pdf
+    sha256: b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

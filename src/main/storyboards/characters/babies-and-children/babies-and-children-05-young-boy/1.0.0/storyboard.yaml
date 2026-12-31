@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: babies-and-children-05-young-boy
+  title: Young boy
+  description: Young boy — original Babies and Children production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Young boy — original Babies and Children production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-05-young-boy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - babies-and-children
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  YOUNG BOY - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  YOUNG BOY - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  YOUNG BOY - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  YOUNG BOY - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  YOUNG BOY - HAND-WAVE MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  YOUNG BOY - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  YOUNG BOY - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  YOUNG BOY - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  YOUNG BOY - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: b17732de379b9a2f1ecdfa3c8c7f7b9b9aa9f201da9d060829e1926f5bed6b44
+    mediaSha256: a33a3ffc2ac2cdfb671fcd13ccdf1949cf56ee70ee0ad69bcdfcb02c1e1582d3
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  YOUNG BOY - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: 79a1cc7c638838f1149d28a9356f0f63ac0ccb11a9c2efe45d6aea9bd41f0341
+    mediaSha256: c8b73109c08358e7cf48effe09f7daa80248ff2492c5bfd525c2264c88aee23f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  YOUNG BOY - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: 655b9f7d9464d59c2aeddb3eb4004010b689cbafbe6941f829add57fb1ae2529
+    mediaSha256: 63d7aa4bc514b7e7205611ab76884ffa2bad41611f28c9648b9abc603c31e360
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  YOUNG BOY - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: f8204ade658f20fea0f4b80dc5fd02e8aa721d23a467432e5e0f256a7ec54243
+    mediaSha256: 9708d59c528029cdc991aa412312a246d665427bc6e5d59ace0a995bab373164
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  YOUNG BOY - HAND-WAVE MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: a9971de5c610379bc60dcb4f8fee53d39310b47aca9aea2e68c548dfe7d1acb4
+    mediaSha256: afc92f933a426906127fca5844bc7a8cf87aee8ce3b2b4a0249daabb91555e22
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  YOUNG BOY - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: efdf46d17a87baa4dc73cf8232e12fd965be2377191072c7de17991b7e866fc1
+    mediaSha256: fbaac87308ddd27fcf0e4d10a07dcbbb3ebc075c84d4507d16ac0894fcf40723
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  YOUNG BOY - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: f49eef9f46cf641ec380764dfa4363dd09453f1dd7f899014d557ea36120c66f
+    mediaSha256: c82d5cac12668cf7c5911616b7895335572a7e3ba9dcd14f8ee662dacebb7f81
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  YOUNG BOY - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    renderedRgb8Sha256: b47bf566c4d7c7f23a0eaee11e0513673509f12d6bdddaf68f88c872f5eadf10
+    mediaSha256: f051e47cca305cd0a96198e3c5281d23cc976f91316978eee4890951fbb57bed
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: c320d15e413dc0037c05fad27ac5e0d0dfff1502dfaa4ba9c6cfa05f9058b648
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fbabies-and-children/babies-and-children-05-young-boy/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: c320d15e413dc0037c05fad27ac5e0d0dfff1502dfaa4ba9c6cfa05f9058b648
+    mimeType: application/json
+source:
+  pdf:
+    path: Babies_and_Children_05_Young_boy_Storyboard.pdf
+    sha256: 200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

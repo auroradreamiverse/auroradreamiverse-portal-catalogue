@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: babies-and-children-07-older-boy
+  title: Older boy
+  description: Older boy — original Babies and Children production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Older boy — original Babies and Children production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-07-older-boy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - babies-and-children
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  OLDER BOY - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  OLDER BOY - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  OLDER BOY - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  OLDER BOY - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  OLDER BOY - HAND-WAVE MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  OLDER BOY - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  OLDER BOY - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  OLDER BOY - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  OLDER BOY - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: d5057118311e8d8047d6bb8e5eb3d76ea73052738dae3ad1b1bf1bc9280bcad6
+    mediaSha256: 45d82c218d4fd9c6e5e7523e994ab0673c22f41e4e57da3c6a39bfac5a7008d4
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  OLDER BOY - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: c19068a1f2427dedda94dcd360ddc3f6a63b4b482f8d4b44233e9e1f86ee6012
+    mediaSha256: b791ef565d8829b5dbca631e8af6cbd3662eb71773accb2b92e02044b37b0b03
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  OLDER BOY - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: a25a0dfe46971d1c5f77f33a75e8d1d8abf897a5a6e280e6fec6ce2f90236afe
+    mediaSha256: 0440d108ad468174d2508d5e75c7e1af4bc3c7566f957e90763c5a222d90d6f9
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  OLDER BOY - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: b8d6d2dd64057d1559115d4bb8b17c5a76f2637f99aa5a825e8402dd76de391b
+    mediaSha256: 9dc1c4208bb9ad6c8272d7530dee00fc81740a0dca6e1a004e6a358e5f17c364
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  OLDER BOY - HAND-WAVE MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: 1421eb9541e444386eca82c80e3c8778851dd16b70ccc7f0174fbc05477f55e3
+    mediaSha256: 907eee645e10c445d56a1686b5efda9fb813d24a68224771f6bb43085d175fdf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  OLDER BOY - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: 9486e1daa7119bb91ff7140a43d435bed93296386035aa6c99971b6468721fb5
+    mediaSha256: 0a8d1635edc8bc5008c6fa68d869d6a2c0e194a9fc5a88f4393656b920905a43
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  OLDER BOY - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: 16ef087d93ad5b9a2c671eb2a9cfb1a6b66ab52e164c7d93821ead085be68abf
+    mediaSha256: da0a5cb324ad8d8a87a1aa8f58aa43215a8ded70765ea03604bcffde6048a6c0
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  OLDER BOY - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    renderedRgb8Sha256: b7b1add652c62987b31c6a63a0d7a08ebeead5144b524574cde65e1703886005
+    mediaSha256: 831e08982e706a558f1f173291e5a62f4a26a9395616b32a74a11d9dddd7fcd3
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 96a8e6dcc4331459f8dcf370a7a310a7366c9867a5011946ddd6315487ef68bf
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fbabies-and-children/babies-and-children-07-older-boy/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 96a8e6dcc4331459f8dcf370a7a310a7366c9867a5011946ddd6315487ef68bf
+    mimeType: application/json
+source:
+  pdf:
+    path: Babies_and_Children_07_Older_boy_Storyboard.pdf
+    sha256: 23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

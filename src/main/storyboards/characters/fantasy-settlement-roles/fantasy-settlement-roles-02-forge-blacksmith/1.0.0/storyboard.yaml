@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-settlement-roles-02-forge-blacksmith
+  title: Forge blacksmith
+  description: Forge blacksmith — original Fantasy Settlement Roles production storyboard. All 8 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Forge blacksmith — original Fantasy Settlement Roles production storyboard. All 8 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-settlement-roles-02-forge-blacksmith
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-settlement-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  FORGE BLACKSMITH — CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  FORGE BLACKSMITH — COMPONENT AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  FORGE BLACKSMITH — STATIC CONFIGURATIONS'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  FORGE BLACKSMITH — HAMMERING PERFORMANCE LOOP'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  FORGE BLACKSMITH — PROP FIT AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  FORGE BLACKSMITH — VISUAL STYLES 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  FORGE BLACKSMITH — VISUAL STYLES 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  FORGE BLACKSMITH — EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  FORGE BLACKSMITH — CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 0ac6760ab189f864e19d38f1c9be93e029bacbd66f356106a2054720f759cb1e
+    mediaSha256: 96c4ac2a0059b0a744e367417275077671ec19cd53c78cc8e9b10f01ffd7cc9d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  FORGE BLACKSMITH — COMPONENT AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 1c014189d0d3df0f500fca4dd1535c5ea58e4263be68f82d4bbe24c471fad72a
+    mediaSha256: b1b4bd6a91ccb303b13676be56645b94884877ece2447b6689fb93dd2ebf9606
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  FORGE BLACKSMITH — STATIC CONFIGURATIONS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 711827969124c9bdb65c96c7b98dd6ad085a42586ab64a6c3a93eef00e744c90
+    mediaSha256: bcaad9358a1d91f795a7f277ae74391156201fce3ab4ea5b86e6b0b2dec5d1e8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  FORGE BLACKSMITH — HAMMERING PERFORMANCE LOOP'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 8061b282eeb70826be5c6e4dbdf9aa1d02d5309a336a748db451cc885301ed3c
+    mediaSha256: 4c173c6c3cf5b4634bb5e28593bc1eee15e090e6a9834403bd5071ecd8a13b9c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  FORGE BLACKSMITH — PROP FIT AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 1f2d0ad9162c163cc00b22073adb89245c13e44c3ba57880914b3dbc5cf53755
+    mediaSha256: b02bdab76fe522e52160eb209a28276f4370d28b4ed9c45b1cd3a3af75bd6901
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  FORGE BLACKSMITH — VISUAL STYLES 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 1658d40fc4d24e9a5514a2e8d09e987b5090a0647ee0e9503d740b6e6d30fde0
+    mediaSha256: 85f1efa0433970a7c82a77e2676a45c7b3cb4910630ccdc0cf7f61334c4c735f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  FORGE BLACKSMITH — VISUAL STYLES 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 26560e97ced5bf3ec53e4be271b63f366b40469fd93c3a386c313abe36f0d502
+    mediaSha256: aa581699502dfb97d3defa052642a1cd782569b0fd554402528033381a22e749
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  FORGE BLACKSMITH — EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    renderedRgb8Sha256: 116f27308d8021be8568db563e0c3b5c7b917c1f2229ef1927fc2e075c3ff647
+    mediaSha256: f99b58816ab6aa9e4dea8db4e9d3167ecf18d41d14a80daa2bd34467062b1729
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 1d917fcce5ee7faf754a8d714fc6d41d4d8985454aa3d9443b0be43bc3c64234
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-settlement-roles/fantasy-settlement-roles-02-forge-blacksmith/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 1d917fcce5ee7faf754a8d714fc6d41d4d8985454aa3d9443b0be43bc3c64234
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_Settlement_Roles_02_Forge_blacksmith_Storyboard.pdf
+    sha256: 723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

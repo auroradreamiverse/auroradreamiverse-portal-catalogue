@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-09-fairy
+  title: Fairy
+  description: Fairy — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Fairy — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-09-fairy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Fairy / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Fairy / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Fairy / hovering pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Fairy / wingbeat hovering loop'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Fairy / seated flower pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Fairy / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Fairy / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Fairy / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Fairy / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Fairy / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Fairy / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: a9b7bd4fa9f0f368ef5841ab6fad6378f79a848386cbcbe1d3032086d471f640
+    mediaSha256: ca7ff58136e8ede6229ed70334344515a6b25ae237747c6b08d16d3aee3f0bf6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Fairy / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: 4d0b1fba35fefca8a53968407ac4ed3614c9767ac5ed9423b3b58867930f018e
+    mediaSha256: 2f0657372c41cc721772382ae0adb962e00c7465317e6db0be0ef249ce0274f9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Fairy / hovering pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: 74f84f0841a74d5f4e2e84151b092c006b4140de4888b72ca96f283359180cba
+    mediaSha256: 9ae24e7babc7cfe28f8957db45a85877470bcb286da2e7e7ea11028d40bc6792
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Fairy / wingbeat hovering loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: f8925ac16b578309efdb97dc6240891fda3aafa5e7cf9df296b83c4477323cae
+    mediaSha256: 40df5ad57c148fdd04884e75525dbc688483209de2e47183a6d0ae2b6b11780b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Fairy / seated flower pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: b69125ab64ae5f1502742b54b724477b8464685190021713c5ca09d81d57fa47
+    mediaSha256: 8ec398d747c5996d2bbb7d1f95d939b8c591d1cd077ea70e9a9b843210d13b1b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Fairy / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: d05c39974ea4a8df2ed26f8397d6b2faa30686e228f55737dd6379d635dea033
+    mediaSha256: a0fafb59c237ebdfeafcb7786efe0b8278d7e1552182ff5adb77bc39aff633b0
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Fairy / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: 54151dda055d515b803d11d6fa5501f442d987812b68adb7c9a18f31dc5e03a8
+    mediaSha256: 31ae79c787b70d7c9efb600b58b57b54d48f3428e3ad85953905ce96180d7886
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Fairy / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: 3fe7eeb18c5c36c8c3b6fc1e9ea97cf5086c7ba4748e4f6bc290c1a8122196be
+    mediaSha256: bdcd5c2852e6620acb54031c4c06fff20d58d2f1c1ecf9940af611afbfc183c3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Fairy / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: eef548c784a243b8ba1ce692903d7f96af6e976cf50816b6708b3ba667daa694
+    mediaSha256: fba158f91c3362c7543196472e16d3375988e3f2858e50e715925a9fbe99032a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Fairy / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    renderedRgb8Sha256: d2237b5474593f7fed3e6d9509054938223289ffc32bfe5e17502567ff447158
+    mediaSha256: a4fc1810eb0cbd14abdb95d91266d9ca86dc5375cec62917205e9f2c25f9404d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 761f04ad5baa3571ff1121e6d600bcf4370249b9ec41ab055cee08167a3cd7a6
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-09-fairy/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 761f04ad5baa3571ff1121e6d600bcf4370249b9ec41ab055cee08167a3cd7a6
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_09_Fairy_Storyboard.pdf
+    sha256: 30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

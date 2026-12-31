@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-05-goblin
+  title: Goblin
+  description: Goblin — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Goblin — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-05-goblin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Goblin / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Goblin / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Goblin / seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Goblin / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Goblin / arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Goblin / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Goblin / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Goblin / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Goblin / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Goblin / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Goblin / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 3f904127950f8cdef72a081feea96e637f0cb661a3e494479cdf59034ecb8eb0
+    mediaSha256: c0329af445c5f703f7d5bded4b629c7b8d391016d700258117e6ab94f077c20f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Goblin / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 9b48bc0b92f300f693539b7d3412e8b43d8775250e2d1754463894e114909015
+    mediaSha256: 01f6f97f5a4a07133fd835d5ce5f5434dba6535c36b94ad6437403e7b83a4cc3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Goblin / seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 99bcd981a8166e4cb3a4d9bb3318d421695d2bcc6982fadbfcd9995d81b66cae
+    mediaSha256: 8c4e6e5a0fec43faa556434e61451abf23160885317fc3736b30042b4c8f138e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Goblin / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 731c87056ade1d97acbae13a213659ec8820be84648a1165ff0453ec0e7da005
+    mediaSha256: d0d0edb55e62e35eb79bd43c935a9be9fe176bd7a4c15ec250c34ef3989ff82a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Goblin / arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 26236170fc3510450b2f7264cf9ef81ce50428dfd037ddea1c9f2f867421d8e9
+    mediaSha256: f4bceafec67bf1386a927b8f92ae83acef9187a192fe7a00df36d82727e6f70f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Goblin / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: f608bf13521edd57df2a438a954970af460d9823d8fe2a9ad7b46afe9f226419
+    mediaSha256: 7956dd7337fe5edf7c739e3ed3a9b9da2e9b0f5ef8bc5b47dba54211a7b181eb
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Goblin / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: c0e985ccb3da147654e957bf3f3ac68db99303e5732e45e254a0c7a38c415be5
+    mediaSha256: 6d73b3a08088eb3e1646e5b2f13c9b89cedb042af73cef228823d7cf5fc02031
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Goblin / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 2ee9d82abfa7229dda4f96b5ae7fd8d986a30c03438410f967ab26f070c07e9e
+    mediaSha256: ea002a5172dce9bad21065700627df0bfcbc88f4123013977950336516f29f2d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Goblin / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: b8fbf41d19ca555bb1199e8c05f6d33e20a4ebb88173444f7a99babea48f32f4
+    mediaSha256: 95b2d7ee46f8285cf99e5fde261e81a6a7db724e1f39bf1631c502808eaf857a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Goblin / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    renderedRgb8Sha256: 8509522425b347072122147787c619b9fa965a06c810befaef7aeac454abe042
+    mediaSha256: a3fd56a8f4d534e60dfc4e9358ccfa809575e24391f7a2ef7d961efbcaafa296
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 5eda4b8a342281381fd9a044c63b4bca4e086983e0c59aa7b2dc5a0b447214ff
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-05-goblin/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 5eda4b8a342281381fd9a044c63b4bca4e086983e0c59aa7b2dc5a0b447214ff
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_05_Goblin_Storyboard.pdf
+    sha256: bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

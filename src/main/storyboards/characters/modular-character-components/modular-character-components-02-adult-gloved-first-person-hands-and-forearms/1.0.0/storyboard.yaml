@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: modular-character-components-02-adult-gloved-first-person-hands-and-forearms
+  title: Adult gloved first-person hands and forearms
+  description: Adult gloved first-person hands and forearms — original Modular Character Components production storyboard.
+    All 9 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Adult gloved first-person hands and forearms — original Modular Character Components production storyboard.
+    All 9 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-02-adult-gloved-first-person-hands-and-forearms
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - modular-character-components
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Base component mesh'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Component anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Gloves-fitted neutral configuration'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Palm-button interaction pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Fit, contact and attachment study'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Technical assembly and control plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Visual style editions  •  01–05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style editions  •  06–10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Catalogue traceability and production checklist'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Base component mesh'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 6696e98b0eba1f1aed7e5c92423999aaa6514ce2a027eef917c7707f8a6777bc
+    mediaSha256: 4fc9975995ae63ef9e9c9ad46111b0defae8c481d0dfa89e3913e4137a0c9e4b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Component anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: ba03a781b1c098d17ec2d8bdde519054be12aca3512c2c722f5c3f87f6a2e0bf
+    mediaSha256: da42447ebc24313aacec68b90982a47ca72c807ec6971759c786e9ea39a6cfb8
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Gloves-fitted neutral configuration'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 25244be4aaad44be3ead00db470757f15cb302a90f41fc4863fad5a4d4914d4e
+    mediaSha256: 968464bb46b1c40ada16b0d3162ce1ff2bdf906e51949efa6d96cb6c4304c704
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Palm-button interaction pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 0a4e90fa184e6172b83a3ae1a4f7f628de72a8bad778f58a6e938e6eabc2a6fe
+    mediaSha256: dd8effc6143e71eba92363d5a111832beb6a9519ea75e36dce9ef3cb87c498e7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Fit, contact and attachment study'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 41c021aae127a8439d0fe300fdada53f5890e6aa4abe99dc3b5e227b790eb1d7
+    mediaSha256: 933c9dd14f3e5cc64a2a02d1886216d0bd4473557e11e18b6868a6a632bd7c7a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Technical assembly and control plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 56357b15ca913838cb2f6fe3b870284e6d9e2ddddfeacd08fd4232fc6e4c6180
+    mediaSha256: 727dbdf944c387e8b5a14eb3a9c6f9eb6296a64416940fdc2221c374ac34d7ae
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Visual style editions  •  01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 53dcff6fb7048771673580a9b5e195570e26efeb1336b80c9c7d711bc2fe9005
+    mediaSha256: f66d024c0fea11a32fd8c3f950bdba70ab0184085bedb1cd38deb77ad7d50c67
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style editions  •  06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: 839dd4d5e061b4fe32c398ca04b9bc45355d082f201012e6bb2494371995dc91
+    mediaSha256: b4bf3ae6b19fdd2a0c2fd4be250471d2a6041355040db72c52f473c4db113b94
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Catalogue traceability and production checklist'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    renderedRgb8Sha256: dc1694b5ab76cbb6e6cb9f1a7486151ad4e7cfdf82f43db499dd290931f718d7
+    mediaSha256: 818b6743da6d7e4973228e08de6771487e313b3dfbdf2deb9e27f9524eebb4c1
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 6d0c8392922e6d2ecc27db4af231e072ee7b1c8d35ab06029855a5ac4119f5a1
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fmodular-character-components/modular-character-components-02-adult-gloved-first-person-hands-and-forearms/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 6d0c8392922e6d2ecc27db4af231e072ee7b1c8d35ab06029855a5ac4119f5a1
+    mimeType: application/json
+source:
+  pdf:
+    path: Modular_Character_Components_02_Adult_gloved_first-person_hands_and_forearms_Storyboard.pdf
+    sha256: 0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

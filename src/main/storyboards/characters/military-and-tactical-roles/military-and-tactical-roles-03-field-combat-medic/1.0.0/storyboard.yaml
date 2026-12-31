@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: military-and-tactical-roles-03-field-combat-medic
+  title: Field combat medic
+  description: Field combat medic — original Military and Tactical Roles production storyboard. All 8 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Field combat medic — original Military and Tactical Roles production storyboard. All 8 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: military-and-tactical-roles-03-field-combat-medic
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - military-and-tactical-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01 FIELD COMBAT MEDIC - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02 FIELD COMBAT MEDIC - COMPONENT AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03 FIELD COMBAT MEDIC - STATIC CONFIGURATIONS'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04 FIELD COMBAT MEDIC - OPEN MEDICAL CASE INTERACTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05 FIELD COMBAT MEDIC - PROP FIT AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06 FIELD COMBAT MEDIC - VISUAL STYLES 01 - 05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07 FIELD COMBAT MEDIC - VISUAL STYLES 06 - 10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08 FIELD COMBAT MEDIC - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01 FIELD COMBAT MEDIC - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: 61abd04efb0775d5102f6ee69916c0a6c7a6b68d356eb8d8933c5a436799c7f0
+    mediaSha256: 26fd835b1db6757e0464692e6e39860a4caebc8aee1d96b443388086e5f519ac
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02 FIELD COMBAT MEDIC - COMPONENT AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: c59edde7ca51f4d446829c8c90d4d1cb08a5afb016d456c9d935ad3c7a98c0c5
+    mediaSha256: 296c4a9f94ef13eb30b2f473faa0d825f575ef61b6ebbf718ea3147bb17341a5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03 FIELD COMBAT MEDIC - STATIC CONFIGURATIONS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: 12ff9268259adbb66e3059c55114fed456a58cfa5f4b107b476e75d0bbb3d96a
+    mediaSha256: c78f801ed9098f90b9caf02ea25605ad04f7e59b66133429f21125122ad8fba1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04 FIELD COMBAT MEDIC - OPEN MEDICAL CASE INTERACTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: 2a96699738cb8b7edf7a29a65bc94cc5b7329104f9e954ae079fbb44638b8916
+    mediaSha256: ecf52a25de52cb9e03775ed560615e15eb71967dd10386eb92b18a64b78e4c82
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05 FIELD COMBAT MEDIC - PROP FIT AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: 0062274a7c0799704cf7116e192c779d32ed9cef19c8d5a1248ec60acca804a1
+    mediaSha256: dd7e1d17fdaddf39b30e923d9698b828636f0a40c5e9a2ab3b9d79df73256e1c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06 FIELD COMBAT MEDIC - VISUAL STYLES 01 - 05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: fc105c9f0f91ea665ba22a288767130b92ac83d1f93eb6ab31cedfc27fe009e8
+    mediaSha256: 2f2867eb3f7b1172bbe23af8b87cc1018cf9b156694f2854faa9f6be76d24d06
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07 FIELD COMBAT MEDIC - VISUAL STYLES 06 - 10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: e950d2df8ed9af5d58dc68dc0035741000a83f3df0da5eab70726d28ffbb417c
+    mediaSha256: dd59ddb036ae480e9b317eca60da6aadea1d31322df92d396b5bcde5882c1a1f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08 FIELD COMBAT MEDIC - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    renderedRgb8Sha256: 500812d669cce5714d9b90576163d2418bb332679a7c85e83799670340b1b781
+    mediaSha256: 405fc19705823176573718a07676be730be80b57dcab9ee7eee1b4c07b3b4252
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 49e43c47dd36f99664d2c15951160b2f2c995f31a6d9601a42786d9408b2b1cf
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fmilitary-and-tactical-roles/military-and-tactical-roles-03-field-combat-medic/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 49e43c47dd36f99664d2c15951160b2f2c995f31a6d9601a42786d9408b2b1cf
+    mimeType: application/json
+source:
+  pdf:
+    path: Military_and_Tactical_Roles_03_Field_combat_medic_Storyboard.pdf
+    sha256: 31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

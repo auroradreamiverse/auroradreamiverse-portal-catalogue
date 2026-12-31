@@ -1,0 +1,272 @@
+---
+schemaVersion: 3
+metadata:
+  id: athletes-04-male-polo-player
+  title: Male polo player
+  description: Male polo player — original Athletes production storyboard. All 12 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Male polo player — original Athletes production storyboard. All 12 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-04-male-polo-player
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - athletes
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  Male polo player - fitted assembly'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  Character, costume and contact details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  Poses and readable configurations'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  Ball Holder  -  reference motion'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  Gallop  -  reference motion'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  Nearside Shooting  -  reference motion'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  Right Shooting  -  reference motion'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  Trot  -  reference motion'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  Forehand swing motion'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: 10  Visual styles - comparison 1 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: 11  Visual styles - comparison 2 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-012
+  title: 'Page 12: 12  Exact catalogue specification'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  Male polo player - fitted assembly'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 54fc0b7965c96c2568dc57df413d563ecfaedbd3d026ec2ca724fc3cb59b0b73
+    mediaSha256: 1f781a2f716b9d47db110c16a12b5abad4f0f7358fc6528259b70ffbe22fa00a
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  Character, costume and contact details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 4a4d07f76f8ea2b1befd42a77971f288048ee910046bab7eb3d39112a0639be6
+    mediaSha256: c68368e6b3060b74e8b77c16e0b1f0f72b05d0222071a8eacf33fe9e7e0070ed
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  Poses and readable configurations'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: cf6c9cc20b89daa61e921e3c052d8a17c557ed075f8a921741f5860d272d1b47
+    mediaSha256: fce4ad0085bf5d451202dd95809e240473c294f4a1e166723a41d8b4f5b5ab8c
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  Ball Holder  -  reference motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 9c79fd724a3249b325d233c83e6804ad09dd4bd26f04474af77851cae61d0c29
+    mediaSha256: 0e5413172ded1687ecaed7cbcae68c57ae6d1d4a39fc747fe3e3394b82960daf
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  Gallop  -  reference motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 628ca66d779e4d29c9dc850901e77c480d403a61cced4445f6ca8b8413514c9b
+    mediaSha256: 951196053b1aa9273f36163ba1cbaa90aa5b30fe7346f3e2adf900457a4318f3
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  Nearside Shooting  -  reference motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: e2123ba54821012e650b5470651c74dbaee4db74d6f22f9d976a2b8e29d60935
+    mediaSha256: 459737e68de9aeb6859b07c763df030055de50bcfbcf76faed3080a5f5013f71
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  Right Shooting  -  reference motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 3669255591c278af58b78ef19bf6f0fdf2a65e2d59a09fa64d4c06ccad8ca355
+    mediaSha256: cd1df6413b7d392fbc8bb0e31359d57f2adfc9f5cfd6a2b62cd69562615e1362
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  Trot  -  reference motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 1e44700cb40d48c37742e187e4998d9459016aad5d148bff9b5da98575ef8579
+    mediaSha256: 2542221054e3477378294e39b01e027e1a1f52e2ff6f8f09f0fcdc9cadf70607
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  Forehand swing motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 5cb68e09388a5ed3f553847f5a2c71fbab5e2029b1c2dc2c5b55d13607de89d5
+    mediaSha256: 5e83012a5b859d3dc2caa9c85e48f5ee5be736e7056c09f703982407022b96bb
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: 10  Visual styles - comparison 1 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: b9539ceadce82b2ca59e18f5d26dd2a589699ab7a45e95354a8e571732141bc2
+    mediaSha256: b30e5bedaeafdc747c33f3669e2190a251642ab0e062d743532158d933507b6c
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: 11  Visual styles - comparison 2 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: 32f8a93cc7d924e970817b73cc69d5541f443d12fec4677e0f0b89c0d1defe8c
+    mediaSha256: 34f660acc946992c7a306557d0c577a10dd686084f2b18eaa54e34bb8818f8d4
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0012-page-012-image
+  group: group-root-page-012
+  image: media/page-012.avif
+  caption: 'Page 12: 12  Exact catalogue specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 12
+    originalSha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    renderedRgb8Sha256: e5559157662d73b26fac804a77bae93777270ef72645d22bd7be2abcd5b3a437
+    mediaSha256: 1bf71c7a1f74499eb6dcfe87725e52c87fa41099397bb80e05e467eb9a7da443
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 450dffbb01dc01a9c4cf7933b38c2e172436ff1edfe9b5d1fb83c32b633ae717
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fathletes/athletes-04-male-polo-player/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 450dffbb01dc01a9c4cf7933b38c2e172436ff1edfe9b5d1fb83c32b633ae717
+    mimeType: application/json
+source:
+  pdf:
+    path: Athletes_04_Male_polo_player_Storyboard.pdf
+    sha256: b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949
+    pageCount: 12
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

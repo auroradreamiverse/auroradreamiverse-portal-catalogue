@@ -1,0 +1,200 @@
+---
+schemaVersion: 3
+metadata:
+  id: athletes-02-cricket-player
+  title: Cricket player
+  description: Cricket player — original Athletes production storyboard. All 8 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Cricket player — original Athletes production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-02-cricket-player
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - athletes
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  Cricket player - fitted assembly'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  Character, costume and contact details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  Poses and readable configurations'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  Forward defensive stroke'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  Overarm bowling motion'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  Visual styles - comparison 1 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  Visual styles - comparison 2 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  Exact catalogue specification'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  Cricket player - fitted assembly'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: 113fadc29285b87878b3214ae62744332200dd336e2ec57f78f5b17ba3c6578c
+    mediaSha256: 42d45b19c97fac187bb02759d185c788bba126030f22a3280ab26ac4b31bd260
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  Character, costume and contact details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: e30d27be579f9e07c9cdf96f46c9775e0e9422eb35b81c413f6acae2fbe5a12c
+    mediaSha256: 3b84aa849a066c6c3c17346d6e7f5546841609cfeb0008783b5a16e970afda1d
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  Poses and readable configurations'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: 8f127e19389457aa67091e52530f48b70898077204a73b25d19cbf181d0882a9
+    mediaSha256: 758d95e2fa54b4dc481ac363d15814eb5bb0f91908d91ba3c1f9a93666e40be5
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  Forward defensive stroke'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: ba85e0bbc18ffdbc40fc5f1b106dac1f523101b665e935c1b56721eb0692d277
+    mediaSha256: 46d85201ee672e25f9d68e82390eac4cb3cde02b38654e93f1ee95477eec5d99
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  Overarm bowling motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: 155f6b72cd1db4afb83732bf406819320ca09cab4cb9d519cb41c915cb7d822d
+    mediaSha256: 18f0f28d7bb74eb0d5b0729c3fe9af38c569b085c29e2a03803387e613e46440
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  Visual styles - comparison 1 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: aaab66bedbe3d6a282b41f3abe72d22501236e1da844b0c8ef5631a67db1fb79
+    mediaSha256: 6773592b44d2842d485d8c1ff546d43a3847c5927a86657745188eb8d812b6ea
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  Visual styles - comparison 2 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: 338465a42efb52899b1d216130988591f5cf3863d15a6e1566d402cb32518f77
+    mediaSha256: daeb069958a91da333939fcbb4a361f80e99d695ee951a3239f2872fab88e8ca
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  Exact catalogue specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    renderedRgb8Sha256: 29f757f273532a3635314837177fe7c958addbd1e5f97983687a1ea708b1d1ec
+    mediaSha256: 8e5115f5854d51c078e56075c465284c4e59d2f77014c8818c9165af5d41b758
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: a21f39e78fe7336a0ebf08a79cf19e0a2ad09a17b841b58b388fc40f13a7df4e
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fathletes/athletes-02-cricket-player/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: a21f39e78fe7336a0ebf08a79cf19e0a2ad09a17b841b58b388fc40f13a7df4e
+    mimeType: application/json
+source:
+  pdf:
+    path: Athletes_02_Cricket_player_Storyboard.pdf
+    sha256: c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

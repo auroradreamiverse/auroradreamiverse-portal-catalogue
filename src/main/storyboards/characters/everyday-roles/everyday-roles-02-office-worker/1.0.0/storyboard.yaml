@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: everyday-roles-02-office-worker
+  title: Office worker
+  description: Office worker — original Everyday Roles production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Office worker — original Everyday Roles production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-02-office-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - everyday-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01 OFFICE WORKER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02 OFFICE WORKER - COMPONENT AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03 OFFICE WORKER - STATIC ROLE POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04 OFFICE WORKER - TYPING MOTION LOOP'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05 OFFICE WORKER - PROP FIT AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06 OFFICE WORKER - VISUAL STYLES 01 - 05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07 OFFICE WORKER - VISUAL STYLES 06 - 10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08 OFFICE WORKER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01 OFFICE WORKER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 77875bbddd1e7892a4552eb9b710bd2fc7c1215848a7da83b117cc6ea8d62071
+    mediaSha256: 45576d5f76e67a9e4cadf5183844ab9ec5521b5bd59459e9aef3cb1314d80c33
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02 OFFICE WORKER - COMPONENT AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 582d4d68aaf2ea634c746472fcbca6557730fce0d72ee5071d3f050ea2836a2f
+    mediaSha256: 4bd17889656dfa42f188307ce345a35a1d69e2eb0fce78c2bb5ec17134eb4f99
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03 OFFICE WORKER - STATIC ROLE POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: b5a3b40cb4e007d546ed333dfca6768d85d6ee2db4aad6e6c70619aab20b8e12
+    mediaSha256: 603f934fcef404fc9e78defd187355c25e6f8c518c72cfb8f4300e471c81a817
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04 OFFICE WORKER - TYPING MOTION LOOP'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 2c2d940fc08228ce4628e34ac3ced59cd8778ba2542ee35baf586efe4be50e68
+    mediaSha256: 98236149c04d55cbde812070bc3cb283cf2d90326c71d06b0084f2e80601719f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05 OFFICE WORKER - PROP FIT AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 66eace2c846ec32fbc1bfeb88dda74dd50ba3f299995c824b94f88ad08457971
+    mediaSha256: ca9f1d8defacac0c835ab8ea561bcf077b0208d14e5ec334c07fc051ce773577
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06 OFFICE WORKER - VISUAL STYLES 01 - 05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 6cc94708bfb99a5a545fc1447877ca6e132da915cc45095fb5d9313395296519
+    mediaSha256: 40ff515b3fd43b87aed20bb4ae7ae35260a05aa892f96efd2270cea1c74a48bf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07 OFFICE WORKER - VISUAL STYLES 06 - 10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 33511d9e5c8d3b373e035c58c130c56a8bc0c484d2878258aa1dd6603073cd1d
+    mediaSha256: 5db1f4eb9a42f46ba59d9d96aca0e02ec4fd027f446e62612c808e84837e951d
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08 OFFICE WORKER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    renderedRgb8Sha256: 424bc8e421febe377cbaeb6969d59ab50afb787eb9d14b2ee5b677402b7bcddb
+    mediaSha256: c14baa86b54ebcabac1dd8f1ce75b3283fa04224ca304758ff760f9e862e688a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 45f6d136523d6150a893ed928a532b00905785ea5b64c4b82cce9e973eb4b046
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Feveryday-roles/everyday-roles-02-office-worker/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 45f6d136523d6150a893ed928a532b00905785ea5b64c4b82cce9e973eb4b046
+    mimeType: application/json
+source:
+  pdf:
+    path: Everyday_Roles_02_Office_worker_Storyboard.pdf
+    sha256: 90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

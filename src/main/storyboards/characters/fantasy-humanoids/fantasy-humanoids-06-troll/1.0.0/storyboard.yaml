@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-06-troll
+  title: Troll
+  description: Troll — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Troll — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-06-troll
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Troll / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Troll / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Troll / seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Troll / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Troll / arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Troll / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Troll / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Troll / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Troll / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Troll / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Troll / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 68b32518ba69628b5a0eb7ed38d2c020700c9bbd8aef952b2eb1fa370ffe9ad0
+    mediaSha256: c9d41e83302afeaed1a7840ca2a6da7750c6f1cb6b969c72e8413915ea933079
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Troll / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 633c1c1e4864a433d35e8c55368ae6dc66cfecb289855cfb65d4af74465e5848
+    mediaSha256: f2bcf9ee1e5764834c77f684492de6d003213427dca5b3824cd7c06e09e2cd59
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Troll / seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 2eec79cac6f1c87f597c2783125f7aeedf90c56db869348a87b136e2b49de6a8
+    mediaSha256: 38b50a78dff13a333cfff552d5f4ee2109588183707806fd05b75d5aaf7c3e69
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Troll / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 2638f20116edf872940af4182f206cdfd58a4406ac0ce79f1a366ce35f9e8890
+    mediaSha256: 26ae992f0a99bdcbc4de3e13a264ba50cf5abf6009606d67509f87b740da9ac3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Troll / arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: bb28902908c952e2069760b4eddcd06ef7539cec84b6b2efa86e161e4c4b7baa
+    mediaSha256: e4676e23b48e101f780efb05c415579f4cf4a9552eb1424a0577f4b44ba7efdd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Troll / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 6c69fc73e3c8d752b6111aeb549aa37e08ed9a3f184576847c7add56511139b5
+    mediaSha256: dd603b5d7c4e972b0b42c436796ba01bea8bbfb3250cf97b396b88b03487c44e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Troll / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: ee6f990741af8ac7ff6b346b70a573c9e28e5053f2a391847e97d2149c1b417d
+    mediaSha256: a7f170b96e88f736f1f81ae96b31037812d0a2a1c910b4b90256105182172249
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Troll / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 770e50a7b7ca6b837320db5fa40b1473a5ba358d265ae82ef43b14299fb32e52
+    mediaSha256: d21e5939fb14f080de85ba649335e3f72efdd11d8d0eb0e788bc337f0f07923b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Troll / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 4d5d45611739cd50b4d4c3953e1ab773969842a9a3a4c51bcc0c6dca9b1c19dc
+    mediaSha256: d342b60d38fcad34b95d638eabd4a7b20cb0cf62feb1c6e0a38cb35b6a1fa0cb
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Troll / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    renderedRgb8Sha256: 6a40d1a540e311fb51932cdb6312652fd1be122d4cb21f7d0ee91471409b35e6
+    mediaSha256: 3fde4f4d230298dd6be53f8d9119b1c46d42c5c7d52c23921ea083c656459143
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 7810d68fe547d08b1c2eed22670ad0939ff3273b4884119bc9dca6e4a12862fd
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-06-troll/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 7810d68fe547d08b1c2eed22670ad0939ff3273b4884119bc9dca6e4a12862fd
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_06_Troll_Storyboard.pdf
+    sha256: e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

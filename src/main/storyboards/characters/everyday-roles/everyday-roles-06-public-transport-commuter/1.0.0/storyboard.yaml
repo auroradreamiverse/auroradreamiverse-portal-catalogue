@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: everyday-roles-06-public-transport-commuter
+  title: Public-transport commuter
+  description: Public-transport commuter — original Everyday Roles production storyboard. All 8 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Public-transport commuter — original Everyday Roles production storyboard. All 8 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-06-public-transport-commuter
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - everyday-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01 PUBLIC-TRANSPORT COMMUTER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02 PUBLIC-TRANSPORT COMMUTER - COMPONENT AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03 PUBLIC-TRANSPORT COMMUTER - STATIC ROLE POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04 PUBLIC-TRANSPORT COMMUTER - BOARDING STEP MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05 PUBLIC-TRANSPORT COMMUTER - PROP FIT AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06 PUBLIC-TRANSPORT COMMUTER - VISUAL STYLES 01 - 05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07 PUBLIC-TRANSPORT COMMUTER - VISUAL STYLES 06 - 10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08 PUBLIC-TRANSPORT COMMUTER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01 PUBLIC-TRANSPORT COMMUTER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: 97c45958e5181b87412f0e9cd321345506929aa2e1f6a26bf1a31c3a984a290d
+    mediaSha256: 20620fdc5a299856b5034bec9ae80a9f1983cfed641b0baf40ad355200bea9d2
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02 PUBLIC-TRANSPORT COMMUTER - COMPONENT AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: a59f3987490ce3f8b200d21f3daa8e15715ee81d8d8d5c80cc4a58a8f9267637
+    mediaSha256: eb14e78c15e3d9e8e30e3784522e3e647768a4c0f923524730f400a541255d61
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03 PUBLIC-TRANSPORT COMMUTER - STATIC ROLE POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: a6de86cfd60965fbaac281ba26be2c220f356a208c3ebca68104fc5e82e93bab
+    mediaSha256: 8753070f1809adabdd6d36eb4960f3a05911e575ef87ac75e4a319de203deafa
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04 PUBLIC-TRANSPORT COMMUTER - BOARDING STEP MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: 258f00887257c107952a1e3f68baea0dfc561fbea35b3ac7463dea7335c41b4f
+    mediaSha256: 9d84ec4cd144931d169ac2a6e5ba6956a6e9db3563b00cb0e2f5303533c4ed40
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05 PUBLIC-TRANSPORT COMMUTER - PROP FIT AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: d505b48dbf8301c8d2f5cd201ca72265909bc5624e68ef4d37bbed6363b56bca
+    mediaSha256: 5a6ab6219d476f4ec2ae6d9d8022356efefe49eb3b8a369ce13cc3a5c58cc51a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06 PUBLIC-TRANSPORT COMMUTER - VISUAL STYLES 01 - 05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: 5e4526ce749b768e96ba7c1c997f65865025b0b65c8226b58f38fd07ffeb6eac
+    mediaSha256: 7f5c172b4912f4164cec33a4f242fc0b1ef681d2082dc6ef521350e0772ea011
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07 PUBLIC-TRANSPORT COMMUTER - VISUAL STYLES 06 - 10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: 1f4486f8de70e29ff60c2ea66bdd934796cd894fe832e0196679b5587ce6c6ac
+    mediaSha256: c191b88d70b8c7236b0a205046aaf7c8cf9914a21f2fc0918b7eb4dffc30f1ea
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08 PUBLIC-TRANSPORT COMMUTER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    renderedRgb8Sha256: f260d9ea089b3f2ddf5a1e9f6a731d389053c83474c8d4bc780a56bdca01c332
+    mediaSha256: 11dccd7c7eff8057213ffb24dbea190c9ba05216760d924eb4174fb4516b2814
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 49e21b8cf2b2fb9a4ce85969cd698b28192005b2d45309180e4192b5539c5230
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Feveryday-roles/everyday-roles-06-public-transport-commuter/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 49e21b8cf2b2fb9a4ce85969cd698b28192005b2d45309180e4192b5539c5230
+    mimeType: application/json
+source:
+  pdf:
+    path: Everyday_Roles_06_Public-transport_commuter_Storyboard.pdf
+    sha256: 8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

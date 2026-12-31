@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-10-gnome
+  title: Gnome
+  description: Gnome — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Gnome — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-10-gnome
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Gnome / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Gnome / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Gnome / seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Gnome / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Gnome / arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Gnome / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Gnome / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Gnome / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Gnome / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Gnome / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Gnome / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 4781fd11e2c2f25c3919e617f2729382d0e0faf636966b09195761bf6da1e2b2
+    mediaSha256: 30b373d5da54bf6d707de533e0bddcd1a8fc0d5f9ba4bdfe453356681823a12d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Gnome / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 8f0aba9dcab6445fbc9340eedca7c3a3ce0a652bf73a073963c116ddadad1657
+    mediaSha256: 1e68bfefb3ac35a297fc20e4ccb7604d77507782d286ecdf1abe5cc135d31040
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Gnome / seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 0b31c0fbe3dd30a6b345f65f16e5a3d1e7c901fdb8588c3c216641c6678deabe
+    mediaSha256: 233f10bec0821ce8f9b1968fe7403c64704bfaaf9558293b33dc6ba9c6310128
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Gnome / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 600072c399f9c610f8007873bd0256105d2f9cb10118212a943927bc6bae7ae1
+    mediaSha256: 2baa807ebdf69629349208dcb6b2619efbe1b8bacdc7b794770b6852f2580139
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Gnome / arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 508bb77d75dd8b22586ca4c6aa40f97bb52ff0ca2d67abe7d462bd3dd5420076
+    mediaSha256: 524e1ebf2cf980058793926478fc10e5f78b739bd8f907c051cff34e779b0e8f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Gnome / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 9571c11756b63fce334bf912427789ebb43ed7fa55a04299fdee042acc43f927
+    mediaSha256: 8a2ccc25e0bf0785065631989f9beb0dda8305ef0fa7fabfa693866d88ca6a06
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Gnome / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 8be52898b80cfdca0fe4b396466a382db1421b1234ad3d036418a9f15e4f34f6
+    mediaSha256: b2f7732b4b8483f06cf84f6bdf161adc9b60a12449b0ceadf338fe652a88811f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Gnome / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: e809f61a933c8abc762d92126fbc86dabfe497aa642d775ee59243a3d19c01a9
+    mediaSha256: 62a645fca86e8971c7a228cbf6d8a387afe246dad7fbe34b5cf2043adc44b358
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Gnome / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: 22ea17117fd8dc84d002e41fc6eda073a4fc6439e58a314d3c490d347b440099
+    mediaSha256: 5a35800449908dd38f3bf92930a1478b26a52571a80c1853f075e78a5e8a5916
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Gnome / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    renderedRgb8Sha256: b8d26adb540c7f48d279850205b2a1cbcca617372bfb391449a19e23a07f0835
+    mediaSha256: ada0e3847181f8abebc47411dd9d6e72b9fad7214e8f56f7daf6948ce9391561
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 6130bf4f74a1952f29be38b373412d169cf57f9c4df241cab8abd35b170b6779
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-10-gnome/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 6130bf4f74a1952f29be38b373412d169cf57f9c4df241cab8abd35b170b6779
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_10_Gnome_Storyboard.pdf
+    sha256: e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: babies-and-children-01-newborn-baby
+  title: Newborn baby
+  description: Newborn baby — original Babies and Children production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Newborn baby — original Babies and Children production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-01-newborn-baby
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - babies-and-children
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  NEWBORN BABY - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  NEWBORN BABY - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  NEWBORN BABY - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  NEWBORN BABY - GENTLE BREATHING LOOP'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  NEWBORN BABY - SUPPORT AND CLEARANCES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  NEWBORN BABY - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  NEWBORN BABY - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  NEWBORN BABY - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  NEWBORN BABY - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: 60f3d1c8cdf8f2f18c62c79511e72c6ffd2bfa94c35a4a33004386bf2fd14cae
+    mediaSha256: ce1153a2beca5a8377260372519afd167d29d81b6479c0d7ea0cc7e93ef1d837
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  NEWBORN BABY - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: 6c1d6ace82e475f987e65c07e759ae1691f45c55fdab415e4eea44a44f1bb7f7
+    mediaSha256: 02e58e5fe88bea864fb162b725d6491f22f38a7751ef849896aa22f18a238758
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  NEWBORN BABY - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: 75ad94f5d5f56be8983d4a4d52a63ef7169f4dd601e752ab105734c19e8f1dbf
+    mediaSha256: daadded18b892923f337ee27caacfb5713d70b450d9813c42993b4a9a00d950f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  NEWBORN BABY - GENTLE BREATHING LOOP'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: d8f020580071d3f5534aceab8611fa3664b369181344aeb200b80601410e80cc
+    mediaSha256: f59cfb7e7efec021690804eeae48cfa023aa80720f0802f2a7f7dfe7d2157e06
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  NEWBORN BABY - SUPPORT AND CLEARANCES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: 78071b7224a6eb6012026223439d91b0e4a46fd63442a67b356332b24101698e
+    mediaSha256: a42f24034e7664c525baa86a0fbd342d022a2eeb64190503a3b39bff6eb6de13
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  NEWBORN BABY - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: 84333f1d234b4e7eca989ff9fc3149e8533610eff1e78c41a31a8388d602634e
+    mediaSha256: 9e0945ff5a6d4a9d548169b92536b0bedf0d2a9f72fb39e4c34a705fb75964cc
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  NEWBORN BABY - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: a533692cafde7a0834a347a83b91fab3ff17c301e47b0c09c46e0339510f8ced
+    mediaSha256: 861a8e2479c80faa8acaff1d80469a40d064395f6b36e1bb41a36f5d06ba6906
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  NEWBORN BABY - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    renderedRgb8Sha256: aa1f72b11cb0329d18e861c9b76fb30134e54b9aa066f7191cbe476195f6064e
+    mediaSha256: a054f9d1d4a2eb4967b6dcb2060a7d1cb0d94e29a565c60ce92e9cc169a36ab2
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 8a0a1473378434579c8dba7b50dcd9c23a47a6fea20d34445c09fb69f5438998
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fbabies-and-children/babies-and-children-01-newborn-baby/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 8a0a1473378434579c8dba7b50dcd9c23a47a6fea20d34445c09fb69f5438998
+    mimeType: application/json
+source:
+  pdf:
+    path: Babies_and_Children_01_Newborn_baby_Storyboard.pdf
+    sha256: 302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

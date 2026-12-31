@@ -1,0 +1,200 @@
+---
+schemaVersion: 3
+metadata:
+  id: athletes-01-football-player
+  title: Football player
+  description: Football player — original Athletes production storyboard. All 8 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Football player — original Athletes production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-01-football-player
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - athletes
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  Football player - fitted assembly'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  Character, costume and contact details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  Poses and readable configurations'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  Dribbling motion'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  Right-foot kick motion'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  Visual styles - comparison 1 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  Visual styles - comparison 2 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  Exact catalogue specification'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  Football player - fitted assembly'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: 54e8324b22a94b6727561753afbbb3aa3e8399d65fbd90f3a996977e27cf016a
+    mediaSha256: 04ee789816d82b385f934e2257482c96c46cbc68cc8b6ae6d3851aafacfc5c1d
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  Character, costume and contact details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: 0edff6dcfbcec5bb395eccab95abf02d1288196fb1b33eff46c7cbc6550411db
+    mediaSha256: f19c55cb2cda164b47cdaa755bed03b7343a8a43276962c4f0d8bb7b1e7c87a9
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  Poses and readable configurations'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: 8bab815ae96ee210ab815c34944a5bc46f53c196b610336449dbca8f8486dfca
+    mediaSha256: 87788ff8575ba200263292a94208970a524b426cc720fdd1ba8bd4d5a7a02be7
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  Dribbling motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: cbd4f99bbf8e0e4b12bdda0e50e0a4248bda19196ce55ad705eb0e629e56cf00
+    mediaSha256: d606d594cdb99815d76ce0087dab23f578cb5de57900f7f7ded106cb2747cd79
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  Right-foot kick motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: c7656bfde3896acb69cb0433c4f111d202a3689c5cb38fa0cfe3a1f1da50470d
+    mediaSha256: 8014e205aa8d99f086aa1537cdbf0e3de23e82bc1d7b6f04b26b3ae244487d0f
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  Visual styles - comparison 1 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: 33edf0c7cafd7f27c7773f2c805cca9e2f59619330379d7940f540da757eb538
+    mediaSha256: 2b3ed126db084a5bda0d7d0a7abbffe2c5182f4829ceb24a7137ae0d9e1e1e7e
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  Visual styles - comparison 2 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: ef2eaea0e54cfe4c7bee82c99b8317cd6c4b0e429128872b056286227ed88138
+    mediaSha256: 70eb6551c0986f51cf1d924daa75d7044ea0d728b8cc1895566f976280ae9a02
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  Exact catalogue specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    renderedRgb8Sha256: da449a33c087e63144f63df3c0423363c2144fb2e8ba891dd6b3dc23a5bac011
+    mediaSha256: 73b95aa53a0009752d03ed4d5013258816e30c736f2f1c0a8c52d35db2f4c32e
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: efe1cb604960b43d34766a84e0fc64fdd54f6134e9e6bec85218e5ee0dd0a498
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fathletes/athletes-01-football-player/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: efe1cb604960b43d34766a84e0fc64fdd54f6134e9e6bec85218e5ee0dd0a498
+    mimeType: application/json
+source:
+  pdf:
+    path: Athletes_01_Football_player_Storyboard.pdf
+    sha256: ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

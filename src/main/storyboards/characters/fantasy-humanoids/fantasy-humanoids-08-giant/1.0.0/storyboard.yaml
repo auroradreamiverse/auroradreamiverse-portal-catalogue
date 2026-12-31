@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: fantasy-humanoids-08-giant
+  title: Giant
+  description: Giant — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Giant — original Fantasy humanoids production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-08-giant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fantasy-humanoids
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Giant / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Giant / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Giant / seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Giant / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Giant / arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Giant / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Giant / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Giant / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Giant / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Giant / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Giant / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: 4bcec1f4118cc11f41a993bb4e8e9e3fcfb5f3c40c393b5556a66bec836b87fd
+    mediaSha256: b61d1ee43799b4d09bf23df14d24efea2eb7db5fed9891cada57507f57a70b2e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Giant / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: 771a7bb3c6b4b80384a2ef035194f44de2dff75815ea067f1b1347897958a525
+    mediaSha256: 7a23c495460cfe0f91fe58b41bc6a23a116403b4094bc1d85d2db303d13b2b1e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Giant / seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: 258a1613cf3fb737bc38a38c43a66704fd710079faaeae72b04f1ea7276454d2
+    mediaSha256: a25cc10a7af2c855fd0570ed798cc408fd5f76161710f3a5fc0ff86d1fa88562
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Giant / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: d26a73de0d8ac68a88f5b8ecfaf9f5164f9c268acc9aa550e6a92cccd57c1e0f
+    mediaSha256: a6001cd0b90bd8b5c52c3cb8f63fc4146e5753c86e10fbe72f4d696d04658324
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Giant / arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: 4045828d251324a400c47d04af092130aa8c17d8111dcd150f2488bc16a78865
+    mediaSha256: c2fcd17fb5000ceb2ccca60ecbfa9ee5828dff40f09ab70b5016a553a66d294b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Giant / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: 5e6a13edede28a574ebe9ed684c2639cc5f13fda902aded4996f44fb51ad7767
+    mediaSha256: 4f099118ad2aab46135d2890e208d09bab684971485000aec5fb61960fff53ee
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Giant / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: a85f4b200ba0cfe9abc294ba51c205cd8732e00f989e7a7a779f14654822f46d
+    mediaSha256: 24bdc36a8f93335ece17e9116d90708905d536439595249b65cafc3e141b0764
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Giant / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: a7a11d789c1e69fce3982dc593cc9ec29f917e64992f4ba418cd4cbcc9d3b2e4
+    mediaSha256: 9fe3b754f8337ed103dcd6efb1d35f8c24edae50f0cf3ac7889340f2917cc557
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Giant / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: b6277a45089dafdf6a82fe3f050e9b8d17f70974dcefb0e969acc06e615f7b1f
+    mediaSha256: a1e8c9c3c83c675875e098dd20f39540ef1d04c1938d9c3c0f6e57b299fa1a6c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Giant / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    renderedRgb8Sha256: dfd0f0990c43b6a543019819729ccc287fc6e13437649f4495cbba192afdd072
+    mediaSha256: 4cc0b8b22e584646a6140b84c9437518fb21e52593da3874f4225d2b7eb034cc
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: d10508b24f509b84a883fd6dd25e769cc397ee75b7f06ad7392acf37100bbbd3
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ffantasy-humanoids/fantasy-humanoids-08-giant/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: d10508b24f509b84a883fd6dd25e769cc397ee75b7f06ad7392acf37100bbbd3
+    mimeType: application/json
+source:
+  pdf:
+    path: Fantasy_humanoids_08_Giant_Storyboard.pdf
+    sha256: 4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

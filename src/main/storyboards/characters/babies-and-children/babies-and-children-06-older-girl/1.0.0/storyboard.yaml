@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: babies-and-children-06-older-girl
+  title: Older girl
+  description: Older girl — original Babies and Children production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Older girl — original Babies and Children production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-06-older-girl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - babies-and-children
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  OLDER GIRL - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  OLDER GIRL - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  OLDER GIRL - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  OLDER GIRL - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  OLDER GIRL - HAND-WAVE MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  OLDER GIRL - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  OLDER GIRL - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  OLDER GIRL - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  OLDER GIRL - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: 20d9dd68bbe458921041126a29f805d15b80ef2c332bd68c24121085f8a2a02e
+    mediaSha256: 4a5e29cc03fa53896770f00534c0066b2e73b5fb937f13b1d444d77265366ccc
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  OLDER GIRL - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: 5a81a64e03331861f640d0dcd4a149b0e1f1c5206750064ce5e71e6c876240b8
+    mediaSha256: 334aac0ab3b0403018dd79401608f1222cd231fbadf68847c064c85c5e019fd6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  OLDER GIRL - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: b4466837fb139252598e5c569e31cddfd4ddde9129983ae2e4815af6f76d834d
+    mediaSha256: 96bababed9ec7e471889624f09e5780632f6209867f13d90906de3f3f440cfcf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  OLDER GIRL - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: c22251f7bdafcd2810f9822e707f7d3fa8bc8ff94468c7147ffec92174fcdc42
+    mediaSha256: 260487922ed2a5646f0e9d7602a1b534a550703ddc433bb09e9c1738d1168102
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  OLDER GIRL - HAND-WAVE MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: 6e45493937cf4e61e98dff027712a2146c7f6b01049f9645150943646a10f440
+    mediaSha256: 1d742ff6ff5007ad66e58e201d1c94818cd19183b3e6b9bb5857a264ea863d90
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  OLDER GIRL - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: de2fe722bdcf49ba82c795da83f63a92c63c16bea8f7686c3503b5979e0cafdf
+    mediaSha256: 0890326d0687a43dfe8711a83c9152313ceaaf625f351d0927a5691a649e3700
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  OLDER GIRL - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: 158a2012ef4bbaf6f5f1a2cd29c0299f5ddcd076a4c097a490b0c48415143c9c
+    mediaSha256: f9ce2c04d2a9953f21d9ae78a29a5151123a937315ea9a06a6c1eb9c80147dcf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  OLDER GIRL - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    renderedRgb8Sha256: b4f85044d87201fd3b1b1554a2653b8b84aa1b536f699fd73546514fa922f131
+    mediaSha256: 6d457b2054595a283715b43c8742b221bea6c68979974ad358ce48a9b4dbc868
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 04b10e9d0d5d63339f25e5e7192a5ad4178c264ffc6ad7142ca55918dd48f9b5
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fbabies-and-children/babies-and-children-06-older-girl/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 04b10e9d0d5d63339f25e5e7192a5ad4178c264ffc6ad7142ca55918dd48f9b5
+    mimeType: application/json
+source:
+  pdf:
+    path: Babies_and_Children_06_Older_girl_Storyboard.pdf
+    sha256: eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

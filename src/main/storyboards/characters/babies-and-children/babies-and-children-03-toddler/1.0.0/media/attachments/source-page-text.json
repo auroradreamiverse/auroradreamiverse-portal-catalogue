@@ -1,0 +1,46 @@
+{
+  "sourcePdf": "Babies_and_Children_03_Toddler_Storyboard.pdf",
+  "sourcePdfSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: 01  TODDLER - CHARACTER ASSEMBLY",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nTURNAROUND / IDENTITY / COMPONENTS\n01  TODDLER - CHARACTER ASSEMBLY\nProposed original character | age-specific proportions and costume | three-view reference\nFRONT VIEW\nPROFILE VIEW\nBACK VIEW\nPROPOSED SCALE AND FORM\nToddler | ~2 years | ~870 mm standing height (proposed) | Warm medium-brown skin; short curly black hair\nModeling guide only. Reference art shows posed clothed forms; final neutral mesh, exact proportions, fit and rig require technical\nreview.\nIDENTITY / MATERIALS\nWarm medium-brown skin; short curly black\nhair. Pale yellow shirt / teal shorts / cream\nsneakers.\nCONNECTION PLAN\nBody root / global\nGlobal control\nHead / hair / face\nBody / limb controls\nT-shirt / shorts\nLeft and right sneakers / play props\nSEPARATE SCENE PROPS\nIndependent stacking blocks and soft ball\nClothing and accessories remain separable from the\nbody mesh. Rigging and material channels are\nproposed.\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  1 / 8\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: 02  TODDLER - BASE & COMPONENT DETAILS",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nMODEL / FIT / RIG GROUPS\n02  TODDLER - BASE & COMPONENT DETAILS\nAsset modeling details | inspect head, clothing, contacts and independent object boundaries\nREFERENCE FORM\nToddler | ~2 years; ~870 mm standing height\n(proposed)\nPose reference shown fully clothed. Do not equate illustration\ndimensions with a finished mesh.\nHead / face / hair\nSide head / neck\nWardrobe / torso\nLower-body / contact detail\nMODELING CHECKPOINTS\n01\nHead proportion remains large relative to short torso and limbs\n02\nCrew neck, sleeve and waistband clear of joint motion\n03\nSeparate sneakers with clear sole contact geometry\n04\nBlocks and ball have independent pivots and contact surfaces\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  2 / 8\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: 03  TODDLER - STATIC POSE STUDIES",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nSTATIC / BODY ALIGNMENT / PROPS\n03  TODDLER - STATIC POSE STUDIES\nCatalogue poses | support, body alignment and separately modeled props\nStanding balance pose\nWide base; arms outward for balance.\nFloor play pose\nSeated on floor, bent legs; separate stacking blocks.\nSUPPORT AND PROP SEPARATION\nWide base of support in neutral balance pose; Floor play: pelvis grounded, legs bent, hands near blocks. Suggested proportions and sequence are concept design choices,\nnot a finished locomotion clip.\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  3 / 8\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: 04  TODDLER - SHORT-STEP WALK CYCLE",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nMOTION / CONTACT / LOOP OR ACTION\n04  TODDLER - SHORT-STEP WALK CYCLE\nThree key-stage studies | proposed sequence, not a finished animation clip\nContact A (left target)\nShort stride, gentle counter-swing and wide base.\n>\nPassing phase\nBody transfers over supporting foot; other foot advances.\n>\nContact B (right target)\nOpposite contact; next mirrored passing returns to start.\nANIMATION CONTROLS\nProposed left/right foot IK, pelvis transfer and arm counter-swing. Illustration is a\nsilhouette study; enforce true alternating contact in rig.\nL contact\n> L stance / R swing\n> R contact\n> R stance / L swing\nProposed contact cycle: repeat from first state\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  4 / 8\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: 05  TODDLER - SQUAT-TO-STAND MOTION",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nMOTION / HAND CONTACT / PROP\n05  TODDLER - SQUAT-TO-STAND MOTION\nProposed pickup action | standing → squat and grasp → rise\nApproach ball\nBoth feet support a stable stance. Ball remains separate.\nSquat and contact\nHips descend, knees flex and both hands reach the ball.\nRise with ball\nHips and knees extend; separate ball follows hand anchors.\nPROP AND RIG HANDOFF\nUse an independent ball origin, two hand contact points, pelvis/leg IK and a temporary hand-parent constraint after pickup. Maintain foot support, avoid intersecting\nhands and ball, and release the prop explicitly for later actions.\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  5 / 8\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: 06  TODDLER - VISUAL STYLES 01-05",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nAPPEARANCE / MATERIAL / STYLE COMPARISON\n06  TODDLER - VISUAL STYLES 01-05\nSame proposed design family | visual identity, costume palette and age silhouette\nPhotorealistic\nPBR skin, fine hair, fabric weave,\nrealistic light\nPROPOSED IMPLEMENTATION\nSkin roughness + subsurface\nscattering; strand or card hair;\nwoven fabric textures.\nSemi-realistic\nSoftened detail, believable\nanatomy, controlled shading\nPROPOSED IMPLEMENTATION\nSimplified skin shader, sculpted hair\nmasses, restrained detail normal\nmap.\nStylized\nDesigned proportions,\nhand-painted shapes and color\nPROPOSED IMPLEMENTATION\nPainted color and value grouping;\nweighted normals; readable hair\nclumps.\nCartoon\nRounded exaggerated features,\nclear silhouette\nPROPOSED IMPLEMENTATION\nRounded geometry, larger facial\ncontrols; simple costume shapes\nand soft shading.\nAnime\nCel-shaded surfaces, graphic\neyes and linework\nPROPOSED IMPLEMENTATION\nCel-ramp material, graphic hair\nmasses; outline treatment and\nexpression shapes.\nStyle conversion changes shape language, topology and material detail while retaining the proposed character age and wardrobe family. Illustrative studies are not\nfinished shader or mesh presets.\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  6 / 8\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: 07  TODDLER - VISUAL STYLES 06-10",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nAPPEARANCE / MATERIAL / STYLE COMPARISON\n07  TODDLER - VISUAL STYLES 06-10\nSame proposed design family | visual identity, costume palette and age silhouette\nLow-poly art\nFaceted forms, simplified\ntopology and materials\nPROPOSED IMPLEMENTATION\nReduced triangle budget; faceted\nsilhouette; flat colors or compact\natlas.\nVoxel\nCubic construction, clean\nstepped silhouettes\nPROPOSED IMPLEMENTATION\nGrid-aligned block geometry;\npalette atlas; modular cube groups\nand pivots.\nClay / claymation\nSculpted tactile forms,\nfingerprint-like surfaces\nPROPOSED IMPLEMENTATION\nSubtle surface noise, sculpted\nseams; baked shape accents and\nmatte clay material.\nPaper-craft / origami\nLayered folds, cut and creased\npaper silhouettes\nPROPOSED IMPLEMENTATION\nFold edges, layered paper\nthickness, flat color regions and\ncrease normals.\nToy-like / miniature\nMolded miniature surfaces and\ntoy-like joints\nPROPOSED IMPLEMENTATION\nPlastic-like roughness, molded\nseams and simplified articulated\npart groups.\nStyle conversion changes shape language, topology and material detail while retaining the proposed character age and wardrobe family. Illustrative studies are not\nfinished shader or mesh presets.\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  7 / 8\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: 08  TODDLER - EXACT CATALOGUE BRIEFS",
+      "text": "AURORA DREAMIVERSE / LIFE STAGES 03\nEXACT SOURCE / COVERAGE / DESIGN STATUS\n08  TODDLER - EXACT CATALOGUE BRIEFS\nSection 4.5 | revision 0.7 | named subvariants and primary storyboard page\nNo.\nSubvariant\nExact catalogue explanation\nPrimary page\n01\nStanding balance pose\nStatic toddler with a wide stance and arms held outward for balance.\n3\n02\nShort-step walk cycle\nLooping toddler gait with short steps and gentle upper-body sway.\n4\n03\nFloor play pose\nStatic seated pose with bent legs and hands reaching toward a separate stacking-block\nprop.\n3\n04\nSquat-to-stand motion\nControlled bend to pick up a soft ball followed by a rise to standing.\n5\nSOURCE AND PRODUCTION STATUS\nSource: Aurora_Dreamiverse_Portal_Catalogue.adoc, section 4.5, catalogue revision 0.7. Exact variant names and explanations are preserved. The dimensions, wardrobe\npalette, character appearance, contacts, control hierarchy and selected key stages are proposed production choices. Artwork is reference-only; final mesh, rig,\nanimations, cloth and LODs are not yet produced or validated.\nCatalogue rev. 0.7  |  Section 4.5  |  Original concept artwork; proposed dimensions and controls\nToddler  |  8 / 8\n"
+    }
+  ]
+}
