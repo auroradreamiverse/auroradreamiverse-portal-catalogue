@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: commercial-service-robots-06-hospital-transport-robot
+  title: Hospital transport robot
+  description: Hospital transport robot — original Commercial service robots production storyboard. All 11 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Hospital transport robot — original Commercial service robots production storyboard. All 11 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-06-hospital-transport-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - commercial-service-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Hospital transport robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical & material details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Supply-locker-open form'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Docked charging form'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Corridor travel loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement control & sequence mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance & attachments'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Hospital transport robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: 8d06b7d81db6c67baa2583b51f4e49e1ae33199a9960985516079776dcc794fe
+    mediaSha256: 45df70774aaa2903c80565da1a7e375a5bd6c33038b5c37eb918a67f21a85d78
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical & material details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: 68d20a27cd3803bba476db3c96c372ad9680e6d287ed3afe6a2788a6574dae1a
+    mediaSha256: eeb60c9c95313c642cca3cefda647de1f80f7411aaf5a84782f6b4a09195e225
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Supply-locker-open form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: 4e9d5067077e5c83101d4fc6fb7fed2f1afe1c772f26b86c1433b7dfe66ee86f
+    mediaSha256: 76ad5f924f0a94e0b4fae35c026ebc4c0476773ede7f6f94e07c0e46a069639b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Docked charging form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: b58f9f705ab45602a834d23bc3d60e803e12270c5617bb2ad27db22efff307f9
+    mediaSha256: 164749712210d995e06971a972c4b08935b553c2dd063cae70d2e80d7d6974cb
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Corridor travel loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: 02a4faa0dc46a0c2eb1d91289ed97cf236d3caf83ea8c87159425e09a3f0db42
+    mediaSha256: 14ac1f76b4529afe0bca2df0310bf7ec304aee1edc5017a5d24783db2b615512
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement control & sequence mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: ae2bc7e12edd3f0eedbd052c29e0bee02b62a52ab25fee86e19a88dc6e300dda
+    mediaSha256: 922c59ad5cda93625a7f8686dfc59a6e822522b6983f19728254cb1511ddddcb
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance & attachments'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: a5b372ab4edbee897f3b6a7cce0f4a656d26f6ab74df7fa8117b171afe215065
+    mediaSha256: a4968e7677b58fa61d70f407e105a8f536fee450ade7c91dbff3c0bd6dc08d49
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: fc61fa232efec38436ee36dc713cee19289c9939e75c95cad9bb93d53c2d656e
+    mediaSha256: 11e6423557ae31a8c61c13195c2b0b4565ad60e0f86d98e165df86e7beeae8e3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: fc86beaa8ede7706469bff94cff18da0bf588c150f6aae457388fbaacf0aed2f
+    mediaSha256: c84e0b521a418e829208532c4f94463156e3d0e7f638bbe820a565dd73f93da0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: e241ab343ed4c499e05fde1b6aae25d6258c1c20ffa204f564f801c223a1790b
+    mediaSha256: 4e2b471e981d618c8cf412f8d21afd4eb6e5da12b9d5be1003fab0d44147062d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    renderedRgb8Sha256: 1448df5d7e0fcc7131049b7a9c0410d7c0a59b10a0379d6b53e8f170cdf84d61
+    mediaSha256: d5cd59f82261623d677a80d5edd9c514a9f6bebf1be5c34870bf02012033e313
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 35e4a47ff953899c7011380b17a65f7f418af04cba90aa185318bcb64ea3a69c
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fcommercial-service-robots/commercial-service-robots-06-hospital-transport-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 35e4a47ff953899c7011380b17a65f7f418af04cba90aa185318bcb64ea3a69c
+    mimeType: application/json
+source:
+  pdf:
+    path: Commercial_service_robots_06_Hospital_transport_robot_Storyboard.pdf
+    sha256: 0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

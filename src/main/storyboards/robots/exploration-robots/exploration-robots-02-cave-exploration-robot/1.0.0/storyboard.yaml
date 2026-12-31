@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: exploration-robots-02-cave-exploration-robot
+  title: Cave exploration robot
+  description: Cave exploration robot — original Exploration robots production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Cave exploration robot — original Exploration robots production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: exploration-robots-02-cave-exploration-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - exploration-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Cave exploration robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical anatomy & materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static state studies'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Contact, clearance & component relationships'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Uneven-ground travel loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion control & phase closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Cave exploration robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: b31b4d2ab22f1cca7f7e4918992c836c5adede3a8d7dca0630d3257e1ea5f8ac
+    mediaSha256: ed38b17d8f974007ef4a53c35353c08cd0a0975ab4e92e9b78001b39d59661d1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical anatomy & materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: 4fa99420707e194e62e68bf009559e55640600a9805a849af598f5ca2634ed3d
+    mediaSha256: 541b90263a9961b5e0813d72b8b3e141d3138d1265ecef45ae8d28f8266018c5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static state studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: c1b27c7f9903c951ce6f6e81205d0c14e95014705772b8004aa41acd8f196814
+    mediaSha256: f00177819e4e8e635690d18f0884c0461d27b0327e3bbce9e79a81006c08919f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Contact, clearance & component relationships'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: b035737e69195c94b567463a85e02601d209bd226475058c98864c681e5526ee
+    mediaSha256: d34b6f747527428adc0cb4ab55879ed0a40abeee096d9492fd34b998830aee64
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Uneven-ground travel loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: 725b4304747bf8a645ee0ff39ab8818753bd569c3447b81453d7788c39180514
+    mediaSha256: 2f1cb38c1ea238b37c78a97131986a214753ee6f19c914ba60eb6e9122a88b29
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion control & phase closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: 4deb1a29b3a36cc99fc22c962028b01117c4c2b55deb6e555b4654d49dc13b35
+    mediaSha256: da81aecf3d6ec1ed920212844c89f48a50179c33a15a73ed695412a0fd5371b4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: ad0475c8bb30d96e33e9d65a145ecb84ea918dc1e2fbdfb6fd88b4c84b7694b7
+    mediaSha256: 84b7fcaa5089871e3f4d91689508f39e43740d45299777ecd02c748052fcb16d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: 93cc03d6fde6d41fd6a2de1ac3a02163ea94f3af5ff5f5d06325ec75c8f26008
+    mediaSha256: 0974c291ae90be718befe2c89ca948636d9c22e891bf0e237b09018dcb5d8822
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: 45f27ce8b39f3049f54e4eaefb1b2486fcc50c625980e4114ecff085e094a8ee
+    mediaSha256: 020eba3293336c53e17445ab0610448b551d6003fef7311cba00640d3c41f465
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    renderedRgb8Sha256: 868095bb7b584d34688bbe5d4288c81c21d0f7575438dd2595e99798330a3172
+    mediaSha256: ce032108fea6a8965b6b718959176e3858bca49a83c644ccecf6d06b50c354ae
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 2d991e3f09d07e5c66987fd33b7026086a5561489158b450b6951fb1c07f600b
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fexploration-robots/exploration-robots-02-cave-exploration-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 2d991e3f09d07e5c66987fd33b7026086a5561489158b450b6951fb1c07f600b
+    mimeType: application/json
+source:
+  pdf:
+    path: Exploration_robots_02_Cave_exploration_robot_Storyboard.pdf
+    sha256: ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

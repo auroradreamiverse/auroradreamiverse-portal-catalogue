@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: humanoid-robots-03-skeletal-humanoid-robot
+  title: Skeletal humanoid robot
+  description: Skeletal humanoid robot — original Humanoid robots production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Skeletal humanoid robot — original Humanoid robots production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-03-skeletal-humanoid-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - humanoid-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Skeletal humanoid robot / chassis identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Skeletal humanoid robot / mechanical details and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Skeletal humanoid robot / mechanical walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Skeletal humanoid robot / arm-extended reach pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Skeletal humanoid robot / folded kneeling pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Skeletal humanoid robot / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Skeletal humanoid robot / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Skeletal humanoid robot / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Skeletal humanoid robot / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Skeletal humanoid robot / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Skeletal humanoid robot / chassis identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: c5f159f8fee5a705d59c10dea7c9b8e6c0fe032fd15e2e02f77e81d213c31af1
+    mediaSha256: a41114d4b51ec9f5746e2d0c626d266b119db85e71ca9ce54a256de489a5ad23
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Skeletal humanoid robot / mechanical details and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: 73815bab6d8f123acd304fc3a223ca2dcf7f9cb8c3a2fb742914d4c9df935e48
+    mediaSha256: e90f2495efe33917814090c236d803a5feae454262a3771a372e55da9d601dd5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Skeletal humanoid robot / mechanical walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: c9a592f4c5b81ce2388bbd4e8602b8581c30d62edea4466c930180d93d17e9dc
+    mediaSha256: 3c22e3927d9b44ddb2cd9478e0bc15cc68cbbd5bc564c30d566303e00b5a91c0
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Skeletal humanoid robot / arm-extended reach pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: bef91816c50ac53e36147acfc69916ffef1f6f603891506f9d81fc3620102f8f
+    mediaSha256: 752c5a3936e92836c0cbaf136ebf8ebb91130d12351a6a9bf61c261ae5e3ec3a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Skeletal humanoid robot / folded kneeling pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: e69752cf6e7ec6e75894200bbda4d7668d6b619fcaeeda8641848ec55c703ba9
+    mediaSha256: 05676c0d7224aa0d7b8db74c83a92bbffe2599a273fb9e1b8c2e6333d54994a0
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Skeletal humanoid robot / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: 0de47f479517f980a1fdb5fec3b995875578a5637827d2ceef960b6fb27cb55b
+    mediaSha256: b544e60d41bf4f494266e97756db79dcecaf23da2128caff6f85a2e68fff4a19
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Skeletal humanoid robot / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: fffbcf150cf015845fe082b0b1a83de28f01b0b6a60edd0e7ea7f499e26a479e
+    mediaSha256: 45add310d28512827f8b118a77bf0c6990c51d4c9789ac73d8cbc6c62a68fd91
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Skeletal humanoid robot / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: 902febc3caf21719b2a1ae600a5feefef4916b8415151393dada60f5357a6627
+    mediaSha256: 9e5397f3a3e5b51d607eb750201ad16abda9250ecc1c792cbeb11a8cd5c8378e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Skeletal humanoid robot / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: f4a619e35d1c02089891fdadabc3f6ccb81baab2ac0168573ae5578e1142175e
+    mediaSha256: c0f27ae0fc3bb0cca6b6efb441ac31dc1b36ce0187b7da81bd1e51132b52c5cf
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Skeletal humanoid robot / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    renderedRgb8Sha256: 21b59c4f7b4d4d1611cce96dd82e610a346439c4fe45445a1fd239a81d4e71d5
+    mediaSha256: 8494bde304010ebfcfc0356e06d1c68e441071e154cc75ccd2d5aa42dd6beaa2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f51aaf9adaffc4a82bafb262bf317e9d064d7292a4f9007aa6a28f6a6d088cfb
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fhumanoid-robots/humanoid-robots-03-skeletal-humanoid-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f51aaf9adaffc4a82bafb262bf317e9d064d7292a4f9007aa6a28f6a6d088cfb
+    mimeType: application/json
+source:
+  pdf:
+    path: Humanoid_robots_03_Skeletal_humanoid_robot_Storyboard.pdf
+    sha256: 983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

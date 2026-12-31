@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: industrial-robots-03-welding-robot
+  title: Welding robot
+  description: Welding robot — original Industrial robots production storyboard. All 11 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Welding robot — original Industrial robots production storyboard. All 11 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-03-welding-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - industrial-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Welding robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical & material details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Torch-contact welding pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Torch-service pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Weld-seam travel motion'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement control & sequence mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance & attachments'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Welding robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: 4c93c138a5ad87d59a04cddaefebfcec15c1f27b6133ee1a62632825ff2922e7
+    mediaSha256: b606d5072841bee9d854c9fbe54b5d2ee40928e9805452e341e610d067da8fef
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical & material details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: f9db6fded1cafc270f7d86ba40dfe2d59633949a4692929fa4b1e4c6bf93a45f
+    mediaSha256: ab73c10df898d706a011af41c70a3764c859410da87ed64ff52b924e8a9995a9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Torch-contact welding pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: 09d090a7f76961280175509e32fcfbeea18b7aa46a4167432ea03726e2950236
+    mediaSha256: 6e48ae221ad2eaa956414efbe642d0f3e3908a31ac67f582124140060ee68dc1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Torch-service pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: 9352d97d13b60255b3089a8a7a6f37b1df3c7ac4dbcc5f190e8a66da4932bd1c
+    mediaSha256: 2ecdee41824c3833312700ff28c04ca47be852f7fdf5adfced1b8c14f58e406b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Weld-seam travel motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: b9e1d31464fb5439cce35ba9b0d426b75b6dbcb8849984c32d65c1bad2421ca6
+    mediaSha256: 4ae49b8670b43cb29cbecc4c660010cfa4cc8a521af9a1096caaa273ef2ddabd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement control & sequence mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: 1176fa8f46722de51833156ce33519da65316ff592ac65866beedb7701f5c8d6
+    mediaSha256: 0a630e4ddc64c9d3e9a561ab2384a598e35be5ab76b3209b594256e909e2997c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance & attachments'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: a6ad582e65b4df2b93be5ebec3d79e417c14c14a163f419525eca0ccc57a41f0
+    mediaSha256: 7cd89c5b7238bb6ddf0d504e129e1fe9e9aecc3c70bfc50f4d09c5d14af43ec5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: d81680ddf3bcc3186f8392aa3cc9547f3f5ad12f0caa2b8607719d3d52d21b98
+    mediaSha256: a763d426b4062487fa37472319066318d59a5d787015fc59e46f158ce8e2369f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: c15dd5cff84c01108f562c0a7f4c88025f205ef777caa457f5cde4135b8ffd31
+    mediaSha256: 9daaa24339a8596813c2468326f71bc9577b476256caf32bdd04bacf68acd332
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: fcb4c8ba1902b35546ffa7e64290cb8d85f4ff918c3c3c25e12bc6ecb7cab3ac
+    mediaSha256: 7a5ff0bd2c4c1078282343a855d4eb08343615b1551d8d1087f9772794dfc8a7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    renderedRgb8Sha256: d1b654d1cc70b2d5d8e192641256aa5b976cecf51453f25f8a7febc03027ffa2
+    mediaSha256: 3a3ab88fb39e537ee733eb6fc00678dfd1ae47bc99b6cf87fbd09642aa760156
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 3a01ad955d0bd3ce7738b046da4d87fa03fd796b5f977da795b5dc3a97265638
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Findustrial-robots/industrial-robots-03-welding-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 3a01ad955d0bd3ce7738b046da4d87fa03fd796b5f977da795b5dc3a97265638
+    mimeType: application/json
+source:
+  pdf:
+    path: Industrial_robots_03_Welding_robot_Storyboard.pdf
+    sha256: 2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

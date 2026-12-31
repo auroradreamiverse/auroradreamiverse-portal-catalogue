@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: domestic-service-robots-06-educational-tabletop-robot
+  title: Educational tabletop robot
+  description: Educational tabletop robot — original Domestic service robots production storyboard. All 10 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Educational tabletop robot — original Domestic service robots production storyboard. All 10 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-06-educational-tabletop-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - domestic-service-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Educational tabletop robot / chassis identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Educational tabletop robot / mechanical details and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Educational tabletop robot / pointing gesture motion'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Educational tabletop robot / screen lesson-display form'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Educational tabletop robot / battery-cover-open form'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Educational tabletop robot / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Educational tabletop robot / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Educational tabletop robot / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Educational tabletop robot / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Educational tabletop robot / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Educational tabletop robot / chassis identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: d2a1d4432cb2cd6ffe7ec52afad304c192d7d18b8c0f81832658c9410ab5b329
+    mediaSha256: ae4f88f3de9c2478f1749a17ab96871b107cc1ae94834ae6d2f50a03eb4ef97b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Educational tabletop robot / mechanical details and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 04c283daa52069d69a8521d194301a2aca52f7d5526c86f98a5b888b75d2043f
+    mediaSha256: dd36e0f0cb46c54d904a5459a35551a6b0f2398e4f48293c0aba753ef98ca021
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Educational tabletop robot / pointing gesture motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 18227ca641dc9f9f6a292540e32232dd14b73e7133a69372f1335d8fd4a0ba39
+    mediaSha256: 13fac200a81e9c75d6465aa498f07c023382c8677835fa60a0a86fc715bc31bc
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Educational tabletop robot / screen lesson-display form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 654cc7cc3f068d26ac8afce3dbe56157f1fc3d0cfb88926568c2b24635176085
+    mediaSha256: 41ce347371f373b41b46431da76dcc21348b52e9fbb77ed99fc285b13140d2c9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Educational tabletop robot / battery-cover-open form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 946049dedd472bfc603a28662e0fd6a8ae2165d6043a9e1562dba93025cfc1af
+    mediaSha256: e37f1be086b7c450a52c5f7ddd8e258e7a67996829d79b7fcd8e8c8b38e87b56
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Educational tabletop robot / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 69e9df71d9f8c9c2c40c54853a08c7828569d6b4365f64488d6f8fc1decd2bb2
+    mediaSha256: 705e65725e6214c5aa045cf2cd2d3b1827816e69f707dc251bec2ad60b9ae9dc
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Educational tabletop robot / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 40f4b30c0d551718b78e775a63486d7b9529a0417dd5a938f952dd2ace90e314
+    mediaSha256: c9f444945538dfdcb81eae0dc2f972d932a09a70e55baa7aeba94bb4a495d319
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Educational tabletop robot / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: 29d1bc1914cb5188344f979bfa02dcc7739b72080b8039b61dd58b226fe0d783
+    mediaSha256: 24fcf57faec7dbc26cd4f0f42d23502dcc7efdc4fe60a39aaa7a40fabbe2f106
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Educational tabletop robot / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: f9b267ec998a6ea4213503946abd3eab179e1c3f9b0d4d5d18663a53df355ada
+    mediaSha256: 6b5164cb018a894cd5135514f1c5f30647983ad95a7d60a60e6311ff85dbff7f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Educational tabletop robot / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    renderedRgb8Sha256: c9fffb1b7f637b9b0e409e93abdfe067ec9aa9b5fa2b4df2cc5fee604fb19408
+    mediaSha256: ffe08ee6a2b48b3dd9c25bd062590125eb8a885b8bb307fe466145db1b31d833
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 6e64f520c6e7b95ffe6fe567664c092271fcfc2f78bddfc86c17fdfbb4715e64
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fdomestic-service-robots/domestic-service-robots-06-educational-tabletop-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 6e64f520c6e7b95ffe6fe567664c092271fcfc2f78bddfc86c17fdfbb4715e64
+    mimeType: application/json
+source:
+  pdf:
+    path: Domestic_service_robots_06_Educational_tabletop_robot_Storyboard.pdf
+    sha256: df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

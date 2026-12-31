@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: humanoid-robots-04-armoured-humanoid-robot
+  title: Armoured humanoid robot
+  description: Armoured humanoid robot — original Humanoid robots production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Armoured humanoid robot — original Humanoid robots production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-04-armoured-humanoid-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - humanoid-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Armoured humanoid robot / chassis identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Armoured humanoid robot / mechanical details and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Armoured humanoid robot / heavy walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Armoured humanoid robot / shoulder-panel-open inspection pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Armoured humanoid robot / kneeling brace pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Armoured humanoid robot / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Armoured humanoid robot / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Armoured humanoid robot / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Armoured humanoid robot / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Armoured humanoid robot / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Armoured humanoid robot / chassis identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: ba52fd9834f4bb336fa48cf0d73a79e6f5e746e888cad0da719573d3595e69fa
+    mediaSha256: 94301c42311f00e8ee101c63a4126cb0e1a2103ab74e6fa0b3c112cf0794b6eb
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Armoured humanoid robot / mechanical details and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: 353a23d8d8c5635d3a1942a011ad0e8c29c002bdd0ea8ed8e45eca1c7ded6aaa
+    mediaSha256: 6fe97d6e2a2090aab0b201d4b21781e9e1a7617e9b54de7be474fda7739a1e08
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Armoured humanoid robot / heavy walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: c97c6fc17940d89967536c3f4dab93219799ad485da91a632d6c16c6de2d633b
+    mediaSha256: 17482fc7c1ec7c163b102d24c75d04ea6193008902ea26bd28d7cf1364ef16fd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Armoured humanoid robot / shoulder-panel-open inspection pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: d444aee07dc2caf7d565ae9000c40bc1c3689547ea6f8f428ece53da005175a6
+    mediaSha256: 8353bf26870bb049e4a768194e99472763b967a1825979eb54309b1e2a696d4a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Armoured humanoid robot / kneeling brace pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: bfad3c9627a74a159e2500a3487b2cb1af3e6e1b1925f329cc1c27a103f8afbe
+    mediaSha256: af47d87ecc50655f918c21ac0ded1d8666014eb961e9c24d80dc12f9a99f8975
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Armoured humanoid robot / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: e0cd9835bec32b69875b011ca39fa88a3d6b88d8d4b8dbfb1b5c631ce9f9c914
+    mediaSha256: 53880be157bb50cae3865b660957dedf6ca9966ad0f41f53ecffe4d5c700b3ff
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Armoured humanoid robot / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: 5e4410f9a6a7f4ae6f6fc302b61fe34692c9547077fe404faa74886c3720ca1c
+    mediaSha256: cc9f3fb1529ad9d0765ab2d80db49f437ad3daba07b80711df4d57f34543ee22
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Armoured humanoid robot / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: 36f123e261e4c2a015162e2b576a2cfeeb09d1014eb30a4a5b13e1eacceb61ac
+    mediaSha256: d205cc7f4b7bce2197f358ed2dbd0b9a1daf2a85bb66d648a14291f23a4db544
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Armoured humanoid robot / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: ead9b5e6123a07a50086ba4b9c935c2ea82d1441481fc7931cd1d4db890a4ea0
+    mediaSha256: bcbbf7655a06c43da837d93c32d49d78a88dc8b214fdd31edde322243789466f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Armoured humanoid robot / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    renderedRgb8Sha256: ace7f8567a01656fce767fd7a3e8fea0da7bf3a0a066e84a8ee1569167e85592
+    mediaSha256: d792c3e25ec0405c1a8bde3cc07ebf0eff4398e0b43be9cf842c1515ef63f18b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 366e95065c7a9ebb1b214f16a544d436419c2481a927a60eaa1a29853baf1374
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fhumanoid-robots/humanoid-robots-04-armoured-humanoid-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 366e95065c7a9ebb1b214f16a544d436419c2481a927a60eaa1a29853baf1374
+    mimeType: application/json
+source:
+  pdf:
+    path: Humanoid_robots_04_Armoured_humanoid_robot_Storyboard.pdf
+    sha256: a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

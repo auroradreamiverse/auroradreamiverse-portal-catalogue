@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: industrial-robots-06-pipe-inspection-robot
+  title: Pipe-inspection robot
+  description: Pipe-inspection robot — original Industrial robots production storyboard. All 11 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Pipe-inspection robot — original Industrial robots production storyboard. All 11 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-06-pipe-inspection-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - industrial-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Pipe-inspection robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical & material details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Wheel-arms-expanded form'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Camera-head-rotated form'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Pipe traversal loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement control & sequence mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance & attachments'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Pipe-inspection robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: b26af5279f41e4d83bff166e926c92c1e3dbc607194720bdf8cd1e0b30873f21
+    mediaSha256: 88663126faaca161705479061be34422248e0d59933ab2c5d68378773d84b224
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical & material details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 38b736270d758d4cde81ae68afd4a87c9ca447a5dbb0542bfcace70ed800d3c8
+    mediaSha256: d748561f287441efa7c14aa070d61ad97f8b7082cfe1684e99a51051a99b0fac
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Wheel-arms-expanded form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: db4ee057c6636f4a433323177f07213cd862604fc302227fc6b2eb7cc927dd6a
+    mediaSha256: a6679815844ba53d0949355a315231b8b80f67f1ee91741158c0776f1b569fb9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Camera-head-rotated form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 9c25569cd4f765e58812d335ed85bb41451153d3f28a1a09d4095e3e8d7caae4
+    mediaSha256: a145c92f63cb9a688d7bd7467220bff91ce5bf1529c15862c61437861130a8a0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Pipe traversal loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 5236cfb3c1bb23ef6408aad337b2fc8ff2fd9e1ee85507fc8a26442023942935
+    mediaSha256: a81345646221af7d2c5cebf849ddf916261816e734aa8c3bab448dac3cd020ea
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement control & sequence mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 9c5424650fbab0484e650fc8fd7aae4bbf771e463f10a68cb7377299416bd263
+    mediaSha256: 7c3d6b47ce16d418cc2ca3766d2b4ebd1c3571c9786c334adb38715d7c65413c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance & attachments'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 608ca5729bffe9c0c13a415ec56e13d2aeed644b8b642ed398cfbd6383ac356d
+    mediaSha256: 9402144a872ffb913bc38d8603b586786f30f1f0a15be516fdc709c680d01c53
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: c213dd65306c39ca502898efc54e8f6a65a51074a17d9e3823f518497b28c3d6
+    mediaSha256: 7b5b9f165f314e4fa37b03fdc196b031e8522b3856d68ae87512a46dfef8129b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 216edee9859c386922a92429e0e5bdc738db23b16b4ec29661bdffbf0f6e4814
+    mediaSha256: b231af3e98564db71f50036a6f9f5688b2411a5b72fa478077dab722376efe1b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 7e354465673dc3224633a8c33cae31db3cc1178cc69a2a9fb052a6432bfd9707
+    mediaSha256: fea504b169c753f9189d11b30714bbcbcf8eb70afdcb08a7ae5a1694d2d930ed
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    renderedRgb8Sha256: 11e91bd49c811413134aa790a2996acb8750d1c0b5d615e1362740f5bcf0e2b9
+    mediaSha256: 3f7edd5af919c485f19fc5d85935f755d22863e38fe0f48a921dff3f16145476
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f22a5f2fabf8e718a1f561a63341a74e830b04496e981ab373f682e629b5806c
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Findustrial-robots/industrial-robots-06-pipe-inspection-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f22a5f2fabf8e718a1f561a63341a74e830b04496e981ab373f682e629b5806c
+    mimeType: application/json
+source:
+  pdf:
+    path: Industrial_robots_06_Pipe-inspection_robot_Storyboard.pdf
+    sha256: ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

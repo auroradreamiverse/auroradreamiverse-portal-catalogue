@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: commercial-service-robots-04-retail-guide-robot
+  title: Retail guide robot
+  description: Retail guide robot — original Commercial service robots production storyboard. All 11 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Retail guide robot — original Commercial service robots production storyboard. All 11 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-04-retail-guide-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - commercial-service-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Retail guide robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical & material details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Product-pointing pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Charging-station form'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Aisle-guidance travel loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement control & sequence mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance & attachments'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Retail guide robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 8d186bd14cb091a0168f53500f042fe9894f151881ac39d8d85ce530c1bf62bb
+    mediaSha256: 2d7fcf70708e68815047e70f33f9558d00d9c013f7d5b4db940f5c1593144374
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical & material details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: f6e17a1b40ae4b891773e97ad7c8caeb5e015e95dd2d814dce24414b4358e2ed
+    mediaSha256: aec8f51656a84c0dbe70eee476cfdd10df3a660993fef46e02b34d5611c600a0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Product-pointing pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 09156f3e88c676419b19b737ab077a24f87c800e5f8c5d35d2fcc1bca3385cd5
+    mediaSha256: cc5fdf21952bbb460028b7c7c474a5850844806cd06d528ecfa0b83a974e46ac
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Charging-station form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 48c12c4ea3b90e5f5fe90221fba62eb206bd587962c4fcdb1f87802256138607
+    mediaSha256: 93942306e0dc3548898f85be076ec57b790e3b7cb1e3142ef4852ad51ebbab4e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Aisle-guidance travel loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: fc480138d99056b4be9f81976fd1c7677b02e31a05efc45d186f35f6848f7730
+    mediaSha256: e86b2ae556cc452b427f11bb69bd5827b3db98a50cc4b18fca7b86669700d5a6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement control & sequence mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: d71354417f64c6e4b4470013f724f5ae3982884958c6bc84dc803ad5b5c304fe
+    mediaSha256: d209e932606a33ebaf308f633e388cf488bac4fa1850a2030ae9b361ed4eacd2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance & attachments'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 553a388cbadf238c58426ecb62ea05655122431f0dec69cd39f290868c005cd9
+    mediaSha256: 07de7af7e5748d6bfdc056d8e60e3c13687cd22dbe559e24bb6f95236f5635c9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 24df922dce4ca1b44c1d5b51f94cd29c89ddd3a0d10c413b7d288ea0f9694245
+    mediaSha256: 9de83b376a4346e6e80d65b1ffc3d2caeda13a77c619171dfa5f723a38611c0b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: f89f6580ecf1777da4d19db9eeed0c61c9fbda925091a2f7222de6d0311a4d3e
+    mediaSha256: 61c34bbd24575580dedfd44f034f4495167921f6ff37de3aa850051b802e50bc
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 2320961322702d8f2fce46f35e08b7ecb55ebb35a9315da8e8319b7b48205e84
+    mediaSha256: 1e8d7efcae14d9aa887b1e28de4ee3aa2e6eed94914d74fc9f9efd50613544a1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    renderedRgb8Sha256: 7fc777040abc5a890691fed48a5fbaa4174cf74045fe3af26d178a86b472536a
+    mediaSha256: 231f69c941c9af4ecee1b7771b84cae03f30ea44d6ab821c8ea5ff4291f5bb4a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e53183af2f66e871e810856d7a7f1c053b5c451b9550cef3a6c797962aa7e3f3
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fcommercial-service-robots/commercial-service-robots-04-retail-guide-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e53183af2f66e871e810856d7a7f1c053b5c451b9550cef3a6c797962aa7e3f3
+    mimeType: application/json
+source:
+  pdf:
+    path: Commercial_service_robots_04_Retail_guide_robot_Storyboard.pdf
+    sha256: f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

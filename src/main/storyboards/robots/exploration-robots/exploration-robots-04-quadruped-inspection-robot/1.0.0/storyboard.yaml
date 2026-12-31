@@ -1,0 +1,274 @@
+---
+schemaVersion: 3
+metadata:
+  id: exploration-robots-04-quadruped-inspection-robot
+  title: Quadruped inspection robot
+  description: Quadruped inspection robot — original Exploration robots production storyboard. All 12 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Quadruped inspection robot — original Exploration robots production storyboard. All 12 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: exploration-robots-04-quadruped-inspection-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - exploration-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Quadruped inspection robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical anatomy & materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static state studies'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Contact, clearance & component relationships'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Diagonal-trot cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion control & phase closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Stair-climbing motion'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Motion control & phase closure'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-012
+  title: 'Page 12: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Quadruped inspection robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: 969b01a269d601817454b1f1a9a21ae899d9094b4cf7fdd9800e7d0812e46d41
+    mediaSha256: 5ff183776c03a3968dec7914d96c475b6aa92eca1edae3054d2507f08d8c793f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical anatomy & materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: 5476cecdafcea11d99bbccc4545406bd75168908900e39580a50bfb085ca1448
+    mediaSha256: 18887b4c53dcb4757a07e636860d67767a9a286605e99caa1fe5ea86a72fa9d9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static state studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: 86fbfb9898a0741aa686a4b31275ec211bb166da66974767f701e5733b5cec78
+    mediaSha256: 8f99c807002538ae1a81213b75e224a4a06239964efc6c7753cd9bdebc54b1bb
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Contact, clearance & component relationships'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: 46606b31d5528000edd4191ebfde2c6268d9649d7a0dce2ab634ca2c66557804
+    mediaSha256: cafe23b16f99e595cb718f549e7fdc1abb3b1cad62b8f1349afad2e0cecc5d30
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Diagonal-trot cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: f39297f7dd552faa42ca2ece22679bc982807938262b4b3d5e42ea42d94c07b2
+    mediaSha256: 0d0b6ecaf686e3ad47ac8b97ee622b5b447b60fde2521b0793f2f771abd1dbd8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion control & phase closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: d85f9f4f305e0536f9351bcb96cb35cf9eb3f1ee7d4d53e05084cae0c7ee7a7f
+    mediaSha256: adbc4271d8277fd9f426a9ad59f8c0ce3b744547f747ae1a320c92c3a3118fd4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Stair-climbing motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: d607333d520449e071fb9c7971948a28cb33941197502ca5515eba170b4e7264
+    mediaSha256: a217f4ceb3f7b260b17e5a475588cc01db020899a7d82a6ed6f2ab4a5d6c40fd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Motion control & phase closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: deb535ed762cda107be1906e9bcd8816a6da6eaa1fe5d2a0a82ea9e0e58635de
+    mediaSha256: d74577fc88ce645f21a7fb35c91b36743fe8614f47efe36418a588fa3faff377
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: 82154108bfa5bd68bdaf5f017bb7ac55c69d814add498ce23425a2e7aa51c93d
+    mediaSha256: 4ed985e9649dd2106a0591a9bcda117f57865c68b3fddcca6af8e825869d6a4a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: aa3c664ca56c5007d32aa49bd18444241dd3e6c759d1b053b96e89bde5a0e6c9
+    mediaSha256: d6da01e67013e8121bd0ddb19f124a3edafecdc332e5d5d10f16a7452d6318cf
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: 19a076dba8d259dc99cfdb651c8aec8d37ef7174ad791f118fb646e8c00e28bb
+    mediaSha256: e01d15ea6dd43f4c97e2929e9190e8257bcecea16ff745b29314f897ed104c6b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0012-page-012-image
+  group: group-root-page-012
+  image: media/page-012.avif
+  caption: 'Page 12: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 12
+    originalSha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    renderedRgb8Sha256: a546fc12d7ee0af0f2e24507e3e922002937507d7aeeb3540209ee98dad74e7b
+    mediaSha256: 59fc3c83d17b1f3001ebd5231f48d6a2a32d16b2058367cc353856b330605560
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 0c6df7aa6a92723ea74ec36ae803564c04da99b105688e48dff64d5643e89b84
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fexploration-robots/exploration-robots-04-quadruped-inspection-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 0c6df7aa6a92723ea74ec36ae803564c04da99b105688e48dff64d5643e89b84
+    mimeType: application/json
+source:
+  pdf:
+    path: Exploration_robots_04_Quadruped_inspection_robot_Storyboard.pdf
+    sha256: 95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8
+    pageCount: 12
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

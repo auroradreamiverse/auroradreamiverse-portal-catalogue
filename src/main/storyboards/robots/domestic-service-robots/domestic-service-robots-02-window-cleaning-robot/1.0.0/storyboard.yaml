@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: domestic-service-robots-02-window-cleaning-robot
+  title: Window-cleaning robot
+  description: Window-cleaning robot — original Domestic service robots production storyboard. All 10 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Window-cleaning robot — original Domestic service robots production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-02-window-cleaning-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - domestic-service-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Window-cleaning robot / chassis identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Window-cleaning robot / mechanical details and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Window-cleaning robot / vertical cleaning travel loop'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Window-cleaning robot / corner-turn cleaning pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Window-cleaning robot / cleaning-pad-removed form'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Window-cleaning robot / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Window-cleaning robot / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Window-cleaning robot / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Window-cleaning robot / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Window-cleaning robot / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Window-cleaning robot / chassis identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 430bdf824a1e6a43bcd20ae66929ae090c5a475f07ce6e782d795b7e883e4e0e
+    mediaSha256: a2fca77f43d861182249904c99788f4ac3e22bfafcdc022e799fc5e2c7888841
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Window-cleaning robot / mechanical details and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: df00ed4bb29e94a89eb7fbc250f93e3573e87bdc47ad4ce06d1965c9a2b5c545
+    mediaSha256: 6258216f04f7c731cbcec674bc3e0fa1bed4a6aac24c279a56038cbe227628c0
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Window-cleaning robot / vertical cleaning travel loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 61ba4e152d7346dbd7244f5d92a65f4a50ff343663d9d55633fa24c5dbc21a8c
+    mediaSha256: c0a56a47a70b4cdc56cf130fd0796c341d9462db6c235277f02d7e09026958db
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Window-cleaning robot / corner-turn cleaning pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 092a379b8694040a881c6143601bb0490292341d83ade27321f7995e5b371320
+    mediaSha256: b43e3022127a132cb4bf3706a863f921a6fc7dd3a1a6e29f713aff78ddd731c6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Window-cleaning robot / cleaning-pad-removed form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 346660e575311c228cbd8afd90bbc4d127abdd3f2ce338800c95e1fc5f65e49b
+    mediaSha256: d21f2c9b20b3736d08692ab9799becd0a63dab0bc4bed62d5e345b5af1f87e79
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Window-cleaning robot / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 99c222c72c80f52602371ff746b24228af2f574c0ed027c9498eb2b88983596e
+    mediaSha256: ce757d1571fbeca20f5aaefaacac551e87838531d78e618a19a4b14a1509125b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Window-cleaning robot / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: b6db022131ab5e95e5bb190fa9e35539e0a6d0fff1d8d506f6c9e35226c9963c
+    mediaSha256: 4a3fa9da3c4ae1ed73023f5728da038aabac3907e8a4e85c2dab3fb09027d03c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Window-cleaning robot / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 4de5edbd8461109449c7d81ef382c7cf02623c222fb0d56d18f1f1a70b6e25f2
+    mediaSha256: 43c0e5aea2d9c4026cc982e5cc5a006fe4b58e2777ddfd0fa2a71783b0c2d1a8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Window-cleaning robot / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: 2d37b6f9ec933eaea7553700dd2552583b08243a2aab4106cd9d83e2a58c4e8a
+    mediaSha256: 0265a97f7ef0c89b81d30262608071b01cd929622d6789a8d1e494ed32828b86
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Window-cleaning robot / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    renderedRgb8Sha256: f4cdd0f7148188eebeeff2abb63d47dd8727799b2dedc149b429431c7adaf52d
+    mediaSha256: 187c96f1aac9ad54b51a33946f625d0b0792f0ae7c58661ac4ddb68f3bd7bd82
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: d36e9479b34420f7378435bcfe7eed3a2b27565cfb8b644b52ae1550b2ee74de
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fdomestic-service-robots/domestic-service-robots-02-window-cleaning-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: d36e9479b34420f7378435bcfe7eed3a2b27565cfb8b644b52ae1550b2ee74de
+    mimeType: application/json
+source:
+  pdf:
+    path: Domestic_service_robots_02_Window-cleaning_robot_Storyboard.pdf
+    sha256: 994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

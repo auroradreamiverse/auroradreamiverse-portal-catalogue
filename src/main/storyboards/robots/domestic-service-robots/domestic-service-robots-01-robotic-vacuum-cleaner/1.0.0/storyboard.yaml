@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: domestic-service-robots-01-robotic-vacuum-cleaner
+  title: Robotic vacuum cleaner
+  description: Robotic vacuum cleaner — original Domestic service robots production storyboard. All 10 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Robotic vacuum cleaner — original Domestic service robots production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-01-robotic-vacuum-cleaner
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - domestic-service-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Robotic vacuum cleaner / chassis identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Robotic vacuum cleaner / mechanical details and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Robotic vacuum cleaner / floor-cleaning travel loop'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Robotic vacuum cleaner / dust-bin-removed form'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Robotic vacuum cleaner / brush-cover-open form'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Robotic vacuum cleaner / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Robotic vacuum cleaner / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Robotic vacuum cleaner / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Robotic vacuum cleaner / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Robotic vacuum cleaner / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Robotic vacuum cleaner / chassis identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 9ed5abd8ea6298988b08bc4b68d685c9f8e7549e210dfb9170e6be8fd5b0ed3d
+    mediaSha256: bc5ff0f54313401dfb02608ddb9291b8192218291fca39ed5217a868a65826e7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Robotic vacuum cleaner / mechanical details and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: a8cdc03030fd336ff369c69874f0ba3d17a0b5f06b1d182754cdcbce05574ff0
+    mediaSha256: 98240fad50ab73a0796d0e68806f7e6aba8e761028b18a4b1a14cd8e6e9c6099
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Robotic vacuum cleaner / floor-cleaning travel loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 3b0fc0f9fa22bc2132755bca7fcb923465b35984924977052d04caa40fde50e3
+    mediaSha256: d4dbf7f180ec1a95bc309ba1734181133f01bc701f50d2fc1ddea96002b28766
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Robotic vacuum cleaner / dust-bin-removed form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 8ed4355f4579da29e73a62cf7bf1c31e83e7b3d36b22b2f790783de6281a43b3
+    mediaSha256: eb8ad8e542f8aa6bffb46473dd0dcef1019f3d0e918571fdd21e8d0c2c773254
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Robotic vacuum cleaner / brush-cover-open form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 8df2b7f3b2ac7d801948bd6dce176cc5820081a65f223444cb06211156d324e6
+    mediaSha256: 44b12f9d471fae482be77fb2c3eb2f56a67fbdcabbe9fed0b6ed61e377287fa1
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Robotic vacuum cleaner / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 99ac4ece0a6abdf8e18b5d02c6eb64c41b4fb0b2e286e67976fdcb477305833d
+    mediaSha256: 9d0e6dc38c14ced115390d72c7222c874f3a3e494d2a5a4d0fcb598b483aa7bd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Robotic vacuum cleaner / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 77f8b1650916fd2b6418ccf6b4564a1e46c4893b67a8fc3ac34e79e8b292df27
+    mediaSha256: 4d9f5f50191880caed2d584cf7fc111f57bb504a13a48711cdced0e5bc0c2929
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Robotic vacuum cleaner / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: cc8a7591acc2bc5f74b62b90282c6704a3152f5058546ffdee0800c033d1b1d8
+    mediaSha256: bcbe832acc1e965e156275d8d65e954a4940cad3328dbc2afe6da5ecd2a37afd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Robotic vacuum cleaner / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: f86f67cb09e36c51150219138cb76c18cb32d38bfbd240188fb62c61426d62cc
+    mediaSha256: 550ca3c529e66daf7ba39f68448c7f209a93effa13e1a7297e6d630ce88486e7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Robotic vacuum cleaner / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    renderedRgb8Sha256: 84a73e92e08e3bf23cf68cc397e6415d5929532a31d61ac06f2c15159cd3e057
+    mediaSha256: a66793620b764ffaac60b28e44bbe3f82f0bbe280c5c66e1fc72287d0fd6e3c7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 3613817b653bb95d08bfe24e4aa0a727d310a69d8a587bc8e25f5e80b53a8b23
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fdomestic-service-robots/domestic-service-robots-01-robotic-vacuum-cleaner/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 3613817b653bb95d08bfe24e4aa0a727d310a69d8a587bc8e25f5e80b53a8b23
+    mimeType: application/json
+source:
+  pdf:
+    path: Domestic_service_robots_01_Robotic_vacuum_cleaner_Storyboard.pdf
+    sha256: 0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

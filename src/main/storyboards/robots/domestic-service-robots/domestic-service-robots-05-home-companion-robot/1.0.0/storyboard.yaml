@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: domestic-service-robots-05-home-companion-robot
+  title: Home companion robot
+  description: Home companion robot — original Domestic service robots production storyboard. All 10 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Home companion robot — original Domestic service robots production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-05-home-companion-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - domestic-service-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Home companion robot / chassis identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Home companion robot / mechanical details and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Home companion robot / display greeting motion'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Home companion robot / following walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Home companion robot / docked charging pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Home companion robot / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Home companion robot / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Home companion robot / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Home companion robot / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Home companion robot / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Home companion robot / chassis identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: ddb96a70c80f9f8538d694ac0c808a34b8184ea6c75021a64b418af20feee31a
+    mediaSha256: 1003a3994c7c15d157a09f8ba0aae24486686b1f575012bc497ab5634b499066
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Home companion robot / mechanical details and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: a191921b24bbb531b705ad423e2e9b713bd54d51ee4f2fd329997a8009607dfe
+    mediaSha256: e0f4e93ddcd82b3a63534b3d250bd0f92032623abb4f894cf15f1e329b08286a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Home companion robot / display greeting motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: bd32721cc970fe02ce300988cff0b10a7a3736716d310b72255458d303724f03
+    mediaSha256: 52dcb10e5a3db5530c87bd20786a29a17849ce0a1ee8d8ecfd9a8ba8198c8ea5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Home companion robot / following walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: 3479fbcd5dfaca0f2147ef4dbd252aaa69e2297f259da1086c04301632986e75
+    mediaSha256: 5bde1b96fe1a36cf4d616ae12ce296e8d0912b4c81273d77eeebc9fd33b28fb7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Home companion robot / docked charging pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: 5be03198030feab13b76b4cd93428bcc1b9e10f0ccbb6caa87e93e982522d0f9
+    mediaSha256: ac5d4c57cdf8ab5e10b5103a9f130ba4dfbdd5ebb8fbfb63c8c47f24bcf9135f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Home companion robot / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: 471b928bf5a30ca3ce459cdd8cfb0a7b4b66add2fdbfb9b90e7fdce730f6fb3a
+    mediaSha256: 766eb50cd787521893162b507c982757e4e82cbddb90adb5547a93fbde74e69b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Home companion robot / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: 2d66a8a2ba307ebd9b387f82a10cebc6ee943d1d4f9ac0fda5a1c0917f1dbd7b
+    mediaSha256: aace8d3c39a30bd73d65a3a682ae6244dc49795ffff6f309819155cd699f649e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Home companion robot / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: 45c888ec665dc938f64897cc84748046aa3514d8e34a82505057974360427116
+    mediaSha256: 5efe5d99b97610140eca2969bf4be95991a1b2555819ef95062cb3e3e9e94a96
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Home companion robot / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: c5c11e85dcc9dc1acb96fbc11285f0e227b619e04751260120f5b9572a4b0f60
+    mediaSha256: b8d2f3fb7b392d3cd4e1da7f21839afae0e7aff481b8940331a6dd8536d0f7a8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Home companion robot / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    renderedRgb8Sha256: cdd06ce8a4494cd23de2fa05c29aced673f1650f3a9285dcad0cdc081796610f
+    mediaSha256: 850b213245b013b0292a523261168be19ccf643af9f8217ec75ab7496af8a5c4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 309f2cb738c583980b85c01b99bfed2d6476bcfe04c429c844cec24d50cc5e14
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Fdomestic-service-robots/domestic-service-robots-05-home-companion-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 309f2cb738c583980b85c01b99bfed2d6476bcfe04c429c844cec24d50cc5e14
+    mimeType: application/json
+source:
+  pdf:
+    path: Domestic_service_robots_05_Home_companion_robot_Storyboard.pdf
+    sha256: e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

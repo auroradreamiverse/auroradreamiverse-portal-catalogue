@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: industrial-robots-05-inspection-crawler
+  title: Inspection crawler
+  description: Inspection crawler — original Industrial robots production storyboard. All 11 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Inspection crawler — original Industrial robots production storyboard. All 11 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-05-inspection-crawler
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - industrial-robots
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Inspection crawler / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical & material details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Camera-mast-raised form'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Camera-head-tilted form'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Forward crawler travel loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement control & sequence mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance & attachments'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Inspection crawler / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: c311b1a86f5ed6d6b0f9049d83b0156c1396ca02a31942e4d9f0ea7e2e6eb37c
+    mediaSha256: 8d9101e4246dbf147de19036f1087deb31959ffae1ca12326f5f443c3b89d73a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical & material details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 88a7c7b5357538f3ca36332c67a386633189809a12ad3adab01ed0b1c5794f39
+    mediaSha256: fbccf6669e3e71113952e4651eeaf301e47c1883ddd9ad81a5e28f70484878c8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Camera-mast-raised form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 4262114a2c180165425c42eb37126cb18e24223f4db2cd6bc338f79867fae9ea
+    mediaSha256: 865c256d1ccdb483bacd354f12dc85088fbe61093ec4c45f15b86b66f5adb144
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Camera-head-tilted form'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 99d2723158612a3f6a5f93e38c479c03ba4be6230b5e29c31149553fb3efefcb
+    mediaSha256: 0037e4f744cabea74a29e95820e9fb81b4ad646c6f8f5e6e5b52be4d2758aaae
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Forward crawler travel loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: a3812e3b4e9f5e4feef3f430f700e4ae48046a94bf9f4c0ebc1ce51b25dfe816
+    mediaSha256: 3ceab6f0064a171d325a77d40362bb9e0916fb2aa139e099a95fce966eafaa72
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement control & sequence mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 0a51eedd2db81b48e22e6251d8d72a48368411808850a5486271161308076090
+    mediaSha256: f6f62d0749dde61f19529be3896c05c3831616274119959ddb9a609b2a814bbd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance & attachments'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: d710c1fcf154ffba313ffa21f5e95a7acf5209152b265bc38ca7a3020c40a86d
+    mediaSha256: 385ac3c9b81fa5754c587e26fba2d3b8f68032dd48d07fdd22239bc44d892893
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: c0d6ae62d47ad38f43f602f694d4c4b69a2072ca553551214f2c149995421afc
+    mediaSha256: aceeb16b99f285c3acc16c3c3dc95dcf29c1b65c5166c5427980c887c61416a1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 7eeabb8f08217ef92f80c890bcdfb65b58ec916055e5cbbd338c7d358a8429c2
+    mediaSha256: 9bba3cac704ea5fed27ff0495668e239366b90bd375c840bf3dd5cee45e1fcad
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 99d647862e4a6e6cb413fa41fdf73772ee766b4098c960375cb72378fb8f5efd
+    mediaSha256: 7aa16f1480723f9f5313cd35eb5fa80c66023a15ba0cafc0cd010114be93ebc2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    renderedRgb8Sha256: 8e4c1929cda4dbeab8fa99fdcbc22c28b23f5f1a7addc7859a3cb9e6c495d5d3
+    mediaSha256: f4e32645b971ef6693f34c13b6adae99efbf175ceaa45303aececce0af0b3722
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 19a65af2dbf974ddf3b65eaead66163d9077bd60ef9803610281256b5625fc24
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Findustrial-robots/industrial-robots-05-inspection-crawler/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 19a65af2dbf974ddf3b65eaead66163d9077bd60ef9803610281256b5625fc24
+    mimeType: application/json
+source:
+  pdf:
+    path: Industrial_robots_05_Inspection_crawler_Storyboard.pdf
+    sha256: f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

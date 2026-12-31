@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: fictional-robot-characters-02-spider-robot
+  title: Spider robot
+  description: Spider robot — original Fictional robot characters production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Spider robot — original Fictional robot characters production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-02-spider-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fictional-robot-characters
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Spider robot / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Mechanical anatomy & materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static state studies'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Contact, clearance & component relationships'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Alternating-leg walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion control & phase closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Spider robot / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: a36f8f1c3a902557cf81b2177b90711c2622cb875621bbac784ac707d6b61232
+    mediaSha256: 0e5e7bf998657754151ae6481ba942734fbe00a8b2a9af8e44e94423de617099
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Mechanical anatomy & materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: 9e4081965e58428b2b1c455422eaf88ad2384c401059cb9acb1e0486093c151b
+    mediaSha256: d8c2b500a3cb237fdb57f12be13494ba3b573c3966a07d8954bcdabd097bc825
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static state studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: 42ca9cdf3b99b7246472a6536cc59588622d6f6fbec59687f0b9011c06c123bd
+    mediaSha256: 3a4ed596cc47e40b79cc8319f3c7a817f92e18c906c0f5d6bc9459d538709f12
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Contact, clearance & component relationships'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: d5c92621a629cfea1ff1f83bea580874a6d46e359f73caa099d73be2d4d06882
+    mediaSha256: a56e4e9fad8923d5327c46d594216eab235850dca8bee26686946ace1e78997e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Alternating-leg walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: a1dec3cd57ca537e171cb7af2de2b9b41f990ac1a12a3501eb0f09d8867c5507
+    mediaSha256: 97a7587a309a2f2f5381308d827b531a94603c5ee8a4dd5a99fa371744e28364
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion control & phase closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: d4c3f60da5b69f8bb5582aed6f9f70121f94d06d8ced05e4fa26b32f62c15917
+    mediaSha256: 2e4146fa8f8d7727631d394f27fc2ff7a7e8f3d789b61a5241abed4594e3c444
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: b5b95e20f4323123fd3bdbed314cdda45ee73fa30dfd4e3444ab03087fa6d7d4
+    mediaSha256: 8561dbfb200c032ec367f913ccfcb0e20fb1f7ec529e394a31a9c57b429f064f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: 5a96ae98006712d90407093633afff642c5e421b2347df49cba32d0b91dea45b
+    mediaSha256: 0a458a3ddf6c64b04816c606f447e8463d1eac7a024ef4fe4390182e606f4c8d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: 67431226a730d207d59dde3e22523280984867abbed1c4887c7250985d733409
+    mediaSha256: ccf2d71f670ffe6d5ea83b1e7cceb99ac635a339434b8567d9438164973b0752
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    renderedRgb8Sha256: 142f5d5c6e46802120e1a288068eda4aec74b55aafbd36ed95c90827505a7c30
+    mediaSha256: 46a3a6728ba65f83ae8b0815c92bf5cfefc84644633a1d77726c747367a4c04a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 38ea3cffe8e743fcf4fb08dbb8aaaf73e66be13129b6ea1a9845fd13dd2548be
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/robots%2Ffictional-robot-characters/fictional-robot-characters-02-spider-robot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 38ea3cffe8e743fcf4fb08dbb8aaaf73e66be13129b6ea1a9845fd13dd2548be
+    mimeType: application/json
+source:
+  pdf:
+    path: Fictional_robot_characters_02_Spider_robot_Storyboard.pdf
+    sha256: 6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue
