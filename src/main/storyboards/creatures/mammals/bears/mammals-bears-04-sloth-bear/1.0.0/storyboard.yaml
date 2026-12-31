@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-bears-04-sloth-bear
+  title: Sloth bear
+  description: Sloth bear — original Mammals Bears production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Sloth bear — original Mammals Bears production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-bears-04-sloth-bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-bears
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Sloth bear / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Sloth bear / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Sloth bear / static body and resting poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Sloth bear / feeding and prop contact'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Sloth bear / walking key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Sloth bear / gait timing and contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Sloth bear / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Sloth bear / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Sloth bear / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Sloth bear / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Sloth bear / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 2a068b096e81b847a2b89e9aea00dadd9bd98a94fbfd6d136f6951dbd3cb6c1f
+    mediaSha256: d69ec34d5a13133ee7f32590c74eee31b4d929163f9dbdcb79270f2dcabeef53
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Sloth bear / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 36c94ffceb780c0bbd6b3ec2b41303ed2a34f89a659375789fe992e10bae46a3
+    mediaSha256: 31e2ac0004ec52c86ca06a628eb39578e4f97e541ce8591ccc2dc17703743a49
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Sloth bear / static body and resting poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 012aadf04440183e40356d7241c0a997b2b01a4c5e6553e5a5f6ada0f53c56cf
+    mediaSha256: 8959682af2df74b5efa76ea60738d1405fbb6e4fc818ebf927c292611e8e289a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Sloth bear / feeding and prop contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: e174f2fcc676ca59d130c20b2c49c8871b3120d84b119c6291b3ce3312798c0a
+    mediaSha256: 5f4636724a8b07e78cc5a576e241f5f9a3d954b0b93560ebbb652aff81c2face
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Sloth bear / walking key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 7e25f161502ccf8a6e6e53357487e5d2ee7c61ab71f44c1f27ddd069dd01d324
+    mediaSha256: 92e022883e438897e18e6eaf9668ea5e347bfc7427a3ae06612b8ceef43f8d97
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Sloth bear / gait timing and contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 19525254f997652db3266aa78edad27d1e35c5ea37d233f5f09186809139625f
+    mediaSha256: 9cebe7775b3f9e1efa4b48572fa8df86e559381bb0af1dc3b6d78e40df136bae
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Sloth bear / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 998608e61952327066ceb756ae1306a9e80c4719994bfdc55a747ed3c0c4d90b
+    mediaSha256: e367668c886ddde8b2beed64fa3545565ceae338e3adb3fd42173dcad88aecb0
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Sloth bear / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 76c7261a8cd5feaca6570d14f578132cb9406f4d80f640e810d3e5ff7d797e5e
+    mediaSha256: dbdd57304b649ae6bbfd07b33ee57b7edb5c74dc668873af52151aa003bd4050
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Sloth bear / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 4ff972f09d8c68b16a45c22d7992df30bb5a012320c73f5a1314c5c48931a543
+    mediaSha256: ba85db77b835c0f03e8fe2a91fe350a6e9e458865a0088baee45eec9d830226e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Sloth bear / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    renderedRgb8Sha256: 82d3e996fffe1dfa8044feb577e1a41dd3214cbf60c0cce1fa27cdf9e90fd5ec
+    mediaSha256: 65c6d800a7cd756fe16aa2d9c3aaaea58546799e37c166bfc5369f3617a43ffe
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 9b3bc6c498a50c801a653777f8e6239c7f9b603e5147b9601cdfe6da4df5171b
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fbears/mammals-bears-04-sloth-bear/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 9b3bc6c498a50c801a653777f8e6239c7f9b603e5147b9601cdfe6da4df5171b
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Bears_04_Sloth_bear_Storyboard.pdf
+    sha256: 92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

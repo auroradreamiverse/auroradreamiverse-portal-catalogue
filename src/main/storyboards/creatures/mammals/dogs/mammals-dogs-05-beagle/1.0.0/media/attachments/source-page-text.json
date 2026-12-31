@@ -1,0 +1,46 @@
+{
+  "sourcePdf": "Mammals_Dogs_05_Beagle_Storyboard.pdf",
+  "sourcePdfSha256": "d907427be5e89c20f02274f46bc413c77fe3ec3a5ea942a52ed9e02f6a77de12",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Breed-specific silhouette and neutral studio model references.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Alert standing pose\nBreed-specific silhouette and neutral studio model references.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  01 / 08\nFront\nSymmetry, chest width, forelimb alignment.\nSide\nMuzzle, topline, body length and tail.\nRear\nRear stance, hocks, tail and pelvis.\nSILHOUETTE\nCompact small hound, rounded moderate-width head, long\ndrooping rounded ears, deep compact chest, moderate legs,\nupright gently curved white-tipped tail\nCOAT AND IDENTIFYING FEATURES\nWhite, warm tan head and legs, black saddle, white muzzle and white tail tip;\nbrown eyes\nSCALE TARGET\nProposed adult withers height 37 cm; scale by shoulder height, then lock individual\nbody length, muzzle, paw size and tail proportions from approved model sheet.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Use consistent proportions and markings across all reference views.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Identity and anatomy\nUse consistent proportions and markings across all reference views.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  02 / 08\nThree-quarter alert stance\nPrimary identity and silhouette target.\nHead • 3/4\nFace form and expression.\nHead • side\nMuzzle and ear silhouette.\nPaw and pad reference\nDigitigrade structure; pad form study.\nHindquarters and tail\nPelvis, tail attachment and groom flow.\nBREED-SPECIFIC RIG FOCUS\nPendulous ear roots, thick ear flaps and white-tipped\ntail; compact trot stride. Retain natural silhouette in\nalert, sitting, resting and moving poses.\nGEOMETRY AND GROOM SEPARATION\nBody and head mesh; upper/lower jaw, eyeballs, eyelids, nose, tongue (optional), left/right\nears, four digitigrade limbs and paws/pads, tail and coat/groom groups; no collar or clothing.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Distinct static subvariants — grounded anatomy and a readable silhouette.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Seated and side-lying poses\nDistinct static subvariants — grounded anatomy and a readable silhouette.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  03 / 08\nSeated attentive pose\nHead raised; forepaws placed; hindquarters supported.\nSide-lying rest pose\nRelaxed one-side rest; limbs loosely flexed.\nSEATED POSE VALIDATION\nCheck pelvis support, hind-leg folds, forepaw contact,\nbalanced head carriage, tail placement and fur compression.\nAvoid paw or shoulder intersections.\nREST POSE VALIDATION\nGround shoulder, ribcage and hip gently; place visible paws naturally; avoid clipping\nlegs into torso or through ground. Keep breathing subtle and tail supported.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Four illustrated stride targets with a separate native timing and contact plan.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Trot cycle\nFour illustrated stride targets with a separate native timing and contact plan.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  04 / 08\nA  •  First diagonal\nB  •  Transfer\nC  •  Other diagonal\nD  •  Return / transfer\nPROPOSED CONTACT STATES (SCHEMATIC, NOT MEASURED FRAMES)\nA   LF + RH\nB   Transfer\nC   RF + LH\nD   Transfer\nLeft fore (LF)\nCONTACT\nTRANSITION\nSWING\nTRANSITION\nRight fore (RF)\nSWING\nTRANSITION\nCONTACT\nTRANSITION\nLeft hind (LH)\nSWING\nTRANSITION\nCONTACT\nTRANSITION\nRight hind (RH)\nCONTACT\nTRANSITION\nSWING\nTRANSITION\nANIMATION TARGET\nLoop A → B → C → D → A. Opposing diagonal pairs alternate; validate actual paw timing, ground clearance, tail, root translation and foot locking in the 3D\nrig.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Suggested asset structure and production checks, independent of style.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Mesh, rig and surface planning\nSuggested asset structure and production checks, independent of style.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  05 / 08\nSide silhouette\nUse side reference to locate joint and volume landmarks.\nPaw / pad study\nSeparate pad material zones.\nTail and hindquarters\nTail joint chain and fur direction.\nMESH GROUPING\nBody and head mesh; upper/lower jaw, eyeballs, eyelids, nose, tongue\n(optional), left/right ears, four digitigrade limbs and paws/pads, tail and\ncoat/groom groups; no collar or clothing.\nBREED-SPECIFIC DEFORMATION\nPendulous ear roots, thick ear flaps and white-tipped tail; compact trot\nstride. Verify elbow, stifle, hock, spine, neck, ears and tail articulation as\nappropriate.\nRIG CONTROLS\nRoot and pelvis; spine and neck; head/jaw; four limb IK/FK chains with\npaw roll; tail chain, eye and ear controls. Keep paw locking and ground\ncontact testable.\nPBR / GEOMETRY CHECKS\nSeparate skin, fur/groom, eyes, nose, claws and pads. Check clean\ntopology, LODs, UV seams, clipping, silhouette preservation and matching\ncoat markings across pose tests.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Five production directions on this page; retain recognizable breed anatomy and selected coat identity.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Visual styles 01–05\nFive production directions on this page; retain recognizable breed anatomy and selected coat identity.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  06 / 08\nPhotorealistic\nNatural proportions, layered physically based fur and\nsubtle surface variation.\nSemi-realistic\nPlausible anatomy with simplified grooming and\nclearer shapes.\nStylized\nDesigned shapes and selective exaggeration,\npreserving breed recognition.\nCartoon\nExpressive simplified silhouette, enlarged readable shapes.\nAnime\nGraphic contours and directional fur accents; controlled color shapes.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Five production directions on this page; retain recognizable breed anatomy and selected coat identity.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Visual styles 06–10\nFive production directions on this page; retain recognizable breed anatomy and selected coat identity.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  07 / 08\nLow-poly art\nFaceted mesh silhouette; economical geometry and\nflat/faceted surfaces.\nVoxel\nBlock-based silhouette, retained coat pattern and limb\nseparation.\nClay / claymation\nHand-shaped clay surface, sculpted volume and soft\ntactile forms.\nPaper-craft / origami\nFolded cut-paper planes, constructed ears, muzzle and tail.\nToy-like / miniature\nCollectible miniature-like finish, clear sculpted anatomy and material.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Exact catalogue subvariants; visual coverage and modeling handoff checks.",
+      "text": "AURORA DREAMIVERSE  |  SECTION 5.1  /  MAMMALS > DOGS\nBeagle  /  Catalogue scope and acceptance\nExact catalogue subvariants; visual coverage and modeling handoff checks.\nOriginal concept storyboard  /  Production reference, not a finished 3D asset\n05  •  08 / 08\nCatalogue subvariant\nExact source brief\nReference\nAlert standing pose\nStatic four-foot stance with head raised and ears responding to the alert\nexpression.\npp. 1–2\nLine 1482\nSeated attentive pose\nStatic seated animal, hindquarters on the ground and front paws planted.\np. 3\nLine 1483\nTrot cycle\nLooping quadruped trot with alternating diagonal support and coordinated tail\nmotion.\np. 4\nLine 1484\nSide-lying rest pose\nStatic relaxed animal on one side with limbs loosely flexed.\np. 3\nLine 1485\nACCEPTANCE CHECKS\nPreserve breed-specific proportions, coat and individual identity across\nviews. Review all four catalogue subvariants, all ten styles, paw-ground\ncontact, loop continuity, topology and deforming parts. Approve concept\nbefore modeling.\nSOURCE AND PRODUCTION STATUS\nAurora_Dreamiverse_Portal_Catalogue.adoc, rev. 0.7, section 5.1. Original\nAI-generated visual studies and proposed art direction. No validated mesh,\nrig or motion capture is supplied. Height is an illustrative scale choice.\n"
+    }
+  ]
+}

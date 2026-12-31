@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: insects-flying-insects-03-dragonfly
+  title: Dragonfly
+  description: Dragonfly — original Insects Flying insects production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Dragonfly — original Insects Flying insects production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-03-dragonfly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - insects-flying-insects
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Dragonfly / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Dragonfly / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Dragonfly / perched wings-visible pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Dragonfly / flying wingbeat loop'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Dragonfly / surface walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Dragonfly / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Dragonfly / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Dragonfly / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Dragonfly / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Dragonfly / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Dragonfly / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: 8b10a341e68c787ef71e932d9adbec68df66281677c7e1d4a21e5cfef5ea3296
+    mediaSha256: 6ddf4240343963fc7499fcbce7f5052882fa6cd903def458a7dbddb08c86cafd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Dragonfly / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: cca8a8d33f5f05fab83daa1e1b205ea42412488ad980ec152613a039aecfcd26
+    mediaSha256: d44773738670d6d081c3540091b541e4db7265696555e47619bd6935748af24e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Dragonfly / perched wings-visible pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: e0e8d303d2e9b9de460758e3d3e6ea5b5fddcd147904efd3c61bcf7eca7c2561
+    mediaSha256: 6094f8095d08e2d23239ce9d4e11736195daa464c15d3db991dd67d13c427cee
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Dragonfly / flying wingbeat loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: b4ccaa8b482bb8519b5c9678d15e83368a7d1cf48a4e28f1071e3bbb496dae59
+    mediaSha256: 23b74579cd24924b362977502fd607aecfc8747abcb424c6320a84ec1ce1b259
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Dragonfly / surface walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: f3d7340789419a239f628b8c180eea2d45ab3b4e1133b46b9ab7b57e96f88167
+    mediaSha256: 333139311fef6b361b1eb70bc444f1bdc6f7772f4b67a195b1d6c96de3be4829
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Dragonfly / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: 012504e73bcd8cc5cd81a0125847081f9ee6684a4b8f3cc66f9b1be941ac7e47
+    mediaSha256: 9f79396f8861b4c761dea0b6aebb9b6ffc5ed1da4deaa484e640255367cc8cd7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Dragonfly / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: 2f855d189ed4b889cce16e69fb33c29a6358a588d750e204fb90fea9b024c88c
+    mediaSha256: 40bfa351245ece20ead2f62bb0d6c3efa8cd1f417e0f5ff1db0d6ce36fb45e2c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Dragonfly / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: 6b4f93495e856bd6c569ee9345137eb732dd5297ac0090148e9e2a41bfac0d84
+    mediaSha256: 675b25c427c5c85d98e5b44c3920055c71ce1f7ed8ae0c529db88f6639eaa293
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Dragonfly / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: c9e4fef81a50f0584525b300934e8570971d77088559b67929ab45a5980c1820
+    mediaSha256: e33328f083f8489cc4e565d0d065735e1c6545df8109478d7cbd47d2c0996074
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Dragonfly / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    renderedRgb8Sha256: b539355fbb960754a0e27fa33fd9b1f2f723b3dd128c013a7a37e138f7421fe9
+    mediaSha256: a92224b00c6c72ae5fd18f94adf5399a19b2fd85de1640f49ded464163d91928
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: fc2b3ab8ad78acf8de96dbd57a76d932d8de066e20113983180b5b489dd5a041
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Finsects%2Fflying-insects/insects-flying-insects-03-dragonfly/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: fc2b3ab8ad78acf8de96dbd57a76d932d8de066e20113983180b5b489dd5a041
+    mimeType: application/json
+source:
+  pdf:
+    path: Insects_Flying_insects_03_Dragonfly_Storyboard.pdf
+    sha256: 18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

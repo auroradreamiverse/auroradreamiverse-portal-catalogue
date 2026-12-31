@@ -1,0 +1,200 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-cats-03-maine-coon
+  title: Maine Coon
+  description: Maine Coon — original Mammals Cats production storyboard. All 8 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Maine Coon — original Mammals Cats production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-03-maine-coon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-cats
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  MAINE COON - QUADRUPED ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  MAINE COON - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  MAINE COON - SEATED AND GROOMING POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  MAINE COON - SLOW WALK CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  MAINE COON - CURLED REST AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  MAINE COON - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  MAINE COON - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  MAINE COON - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  MAINE COON - QUADRUPED ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: d13ab6f015e016c039d5523d419991c35ecb762b21f0b15d0bc684a9bfab02ea
+    mediaSha256: 9612ff2120f354a5f65aa2635b0faa892a44ec0da3f5269693b65f15adbc7a68
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  MAINE COON - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: a0888f1e916e1eb561f6e6df411f6892360caeb17ac3dbb60977cffb41a9f753
+    mediaSha256: 2105b6c3efd2f3938e46551868013ea8a977b322912117f38bd138658dfd366c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  MAINE COON - SEATED AND GROOMING POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: 0647d5442a3e6df23d632ad75f8dc667ac2a587d7a1c5b80d0786c7192c6f236
+    mediaSha256: 6e7f46fcd1a923ef78ba24ed9b626348ef9d9b8a61618844bcd7898be65c2b14
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  MAINE COON - SLOW WALK CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: 7b2d4e1f164d2986be06adb7e646c5eeba21536ee43b238506f050180d65a4a5
+    mediaSha256: ffeba37479f293bc8fe0e0e798cd423b7b57bf92edc392727ca3d8af018f5af7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  MAINE COON - CURLED REST AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: f8cac64ba2e8149a3723094addeac0936473cf9d85268774aec9fb57dbe6ff11
+    mediaSha256: bf683b0632450749a0b7649586e9452b56e87b61ca1c1978c9e3c62764ead884
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  MAINE COON - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: f2c2614e9cf7f5e02fd2e15b5bab85ea49f62fc44b162cb1d09e41931e4bb1a5
+    mediaSha256: 81af2cb0b893e320d8053d1c6b41853732e5e49dd5511b491ca3fdc267733d4f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  MAINE COON - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: 2f2079736b84948f090c0eb8a903493d66dbed5687ab04959cea4d229026307b
+    mediaSha256: 6acb19040f28bce1a8ef785c78504448db8f7f7f44be05cf3a14bbf51ddad6d1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  MAINE COON - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    renderedRgb8Sha256: e47cc92136a6f7de58ad89c9640065219f49bc79dabd64d50c6e00299ec8b90c
+    mediaSha256: c2f2c75852033d06fc16c46d7e94f03e544d09447f5fb50b0e0a60972a5fa544
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 03646d0a4a1ae66af9ce52904b5c949cfaee389467fb90b2b266eb58771d4316
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fcats/mammals-cats-03-maine-coon/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 03646d0a4a1ae66af9ce52904b5c949cfaee389467fb90b2b266eb58771d4316
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Cats_03_Maine_Coon_Storyboard.pdf
+    sha256: e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

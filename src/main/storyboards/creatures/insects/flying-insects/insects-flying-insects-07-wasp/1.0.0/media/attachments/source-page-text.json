@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Insects_Flying_insects_07_Wasp_Storyboard.pdf",
+  "sourcePdfSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Wasp / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / identity and turnaround\nVespula vulgaris | Adult common yellowjacket worker exemplar; smooth bright yellow and black abdominal bands and black/yellow head, slim deep waist, fewer hairs,\nlong dark antennae, clear paired wings and pointed abdomen.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nPerched wings-visible pose / profile\nDorsal / body and appendages\nFront three-quarter / anatomy\nProposed scene dimensions\nBody length\n0.014 m\nWingspan\n0.025 m\nStem diameter\n0.0025 m\nStride\n0.003 m\n1 Blender unit = 1 m\nSix thoracic legs; narrow petiole, two pairs of\nwings coupled in flight, smaller hindwings, paired\nantennae. No honey bee pollen baskets or heavy\nfur.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Wasp / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / anatomy and materials\nEnlarged anatomical reference for exoskeleton, joints, surface zones and component boundaries.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nHead / eyes / antennae\nTransparent fore and hindwing\nSlender petiole and abdominal bands\nSix leg attachment and tarsi\nAnatomical target\nSix thoracic legs; narrow petiole, two pairs of wings\ncoupled in flight, smaller hindwings, paired\nantennae. No honey bee pollen baskets or heavy\nfur.\nMaterial plan\nSemi-gloss black and yellow exoskeleton with clean\nband masks, smooth chitin, sparse hairs, compound\neyes, transparent slender veined wings.\nProposed material palette\n#E6C320\n#1B1E20\n#DCAA32\n#646458\n#CED8D4\nSeparate material IDs for surfaces and thin appendages.\nMesh components\nSix thoracic legs; narrow petiole, two pairs of wings coupled in flight, smaller hindwings, paired antennae. No honey bee pollen baskets or heavy fur. Independent\nbody and supporting props; all articulating parts independently controllable.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Wasp / perched wings-visible pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / perched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nPerched wings-visible pose / full body\nFront three-quarter\nRear three-quarter\nSupport and contact requirements\nTarsi curl around separate stem, wings visible longitudinally, abdomen\nfree. Flight legs fold below, walking contact surface independent.\nIndependent geometry and clearance\nFour wings with coupled fore/hind pairs, stroke and pitch; six IK legs;\nflexible petiole and abdominal articulation; paired antennae and mandible\ncontrol.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Wasp / flying wingbeat loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / flying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed slowed 0.20 s wingbeat cycle, coupled bilateral sweep, pitch reversal, recovery with slightly angled abdomen, legs tucked. Frequency control for\nfinal clip. Stills are illustrative; native phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wasp / surface walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / surface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed ground movement target\nProposed 0.42 s walking loop; alternating tripod contacts, long antennae probing; preserve narrow petiole shape and keep abdomen clear. Stills are\nillustrative; precise support scheme on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Wasp / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / motion timing and mechanics\nNative vector control sketches; normalized phases are proposed animation targets, not measured footage.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan / Flying wingbeat loop\n0%\nRaised stroke\n25%\nOutward sweep\n50%\nDownstroke\n75%\nRecovery\nGold = forewing; teal = hindwing. 100% returns to 0%; proposed schematic targets, not measured footage.\nProposed normalized phase plan / surface walk\n0%\nTripod A support\n25%\nPassing / transfer\n50%\nTripod B support\n75%\nReturn / transfer\nGold feet = proposed support; hollow feet = moving. 100% returns to 0%; proposed schematic targets, not measured footage.\nMotion implementation\nProposed slowed 0.20 s wingbeat cycle, coupled bilateral sweep, pitch\nreversal, recovery with slightly angled abdomen, legs tucked. Frequency\ncontrol for final clip.\nLoop or transition\nProposed 0.42 s walking loop; alternating tripod contacts, long antennae\nprobing; preserve narrow petiole shape and keep abdomen clear.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Wasp / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nSix thoracic leg chains; paired wing pivots where present; proposed joint layout.\nCore hierarchy\nROOT > thorax > head/antennae, abdomen; six\nlegs > coxa > femur > tibia > tarsi; optional four\nwing controls and separate props.\nSpecies-specific controls\nFour wings with coupled fore/hind pairs, stroke and\npitch; six IK legs; flexible petiole and abdominal\narticulation; paired antennae and mandible control.\nModel / material delivery\nMetric scale, articulated parts, independently editable components. PBR\nmaterials and masked pigment or hair zones. Maintain thin wing\nmembrane thickness, independent geometry and straight material seams.\nBuild clean UVs and LODs; bake fine features to normal, roughness and\ntexture maps.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and wing/leg/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Wasp / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nPhysically plausible proportions, micro-surface detail and\nPBR materials.\n02 / Semi-realistic\nNatural anatomy with controlled simplified surface detail.\n03 / Stylized\nDesigned shape language and color grouping; preserve\nsilhouette.\n04 / Cartoon\nReadable exaggerated forms and simple material\ntreatment.\n05 / Anime\nGraphic outlines and cel-shaded regions; preserve markings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Wasp / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nEfficient faceted topology, recognizable silhouettes.\n07 / Voxel\nGrid-aligned cubic construction with readable anatomy.\n08 / Clay / claymation\nTactile matte clay with sculpted detail and subtle seams.\n09 / Paper-craft / origami\nFolded or layered paper, structural creases and planes.\n10 / Toy-like / miniature\nMolded miniature finish and distinct collectible part\nboundaries.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Wasp / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nWasp / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n07 Wasp | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2572\nPerched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n01\n2573\nFlying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n04\n2574\nSurface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel; Clay\n/ claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Sizes, palette, timing and rig targets are\nproposed. Stills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2572-2574; style line 537. UMN distinguishes bright yellow/black yellowjackets from fuzzy bees; specific common\nyellowjacket worker is a proposed exemplar.\nhttps://extension.umn.edu/som/node/16611\n"
+    }
+  ]
+}

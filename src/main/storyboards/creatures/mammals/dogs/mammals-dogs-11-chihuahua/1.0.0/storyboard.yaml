@@ -1,0 +1,204 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-dogs-11-chihuahua
+  title: Chihuahua
+  description: Chihuahua — original Mammals Dogs production storyboard. All 8 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Chihuahua — original Mammals Dogs production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-11-chihuahua
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-dogs
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Breed-specific silhouette and neutral studio model references.'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Use consistent proportions and markings across all reference views.'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Distinct static subvariants — grounded anatomy and a readable silhouette.'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Four illustrated stride targets with a separate native timing and contact plan.'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Suggested asset structure and production checks, independent of style.'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Exact catalogue subvariants; visual coverage and modeling handoff checks.'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Breed-specific silhouette and neutral studio model references.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: 14c2e5d06d2cc4f2b365781df79b9240ca6adde01864cc5f731039ea3d8a1826
+    mediaSha256: bded5a902ee9da56b1f56f30d3f75ab4e8974e92cbe25e3827c5c0f5cb290df6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Use consistent proportions and markings across all reference views.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: d7d6cacffdf334c87ab16e9dc31b2efa5d78eb9409457cb3aa3a99c36f928713
+    mediaSha256: 7f8ec598e1a43fb80e7c2f1b7e17226d53f46ca16e7762ca7d5f14e2ed6ab53a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Distinct static subvariants — grounded anatomy and a readable silhouette.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: cfc1640251df963d78c91329fcd707936e07baedcda4721be6b01da7ad9572d1
+    mediaSha256: 8b20aa6248b0b70022772bd95532389138242b8c50e9dac7c3c68864ddef0442
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Four illustrated stride targets with a separate native timing and contact plan.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: 2cd3c05f8dfe92652a4f1e937bc5e409851c7d0582287e5972c81f4c39d50501
+    mediaSha256: 35ebef7de1ea9374b3d27d4fcd6daee57ccbdc190812432e5260678194fe2bcb
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Suggested asset structure and production checks, independent of style.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: 7608c44e9afc3e439fe5709284275ee22cf20998e8ed7873ba65600b5f9fdf5a
+    mediaSha256: 0d9f6b08f4b00e7b50a9f62618237dcddafe84bc713462935e34764701091b25
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: 189aed31951073247b7b0d9071134d2ff4a61f597ba6d8f3ca20805b9b033dad
+    mediaSha256: dedcd5cc7475c630f199596d3ef5716b6b24ba3c76f35ea5560c2c0e7f37cd5e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: 2edd784d9f4af8e37dd03400ad74c2bd6e3db6aa3b230fbec132fb6f837359b4
+    mediaSha256: a79b271c84cef206d6847542094c4ac1f1eb5f6343ce7724d853489df5fbebdc
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Exact catalogue subvariants; visual coverage and modeling handoff checks.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    renderedRgb8Sha256: 0b6bda8f11600cbbbfd0a8cf0350410b45a0a67407e56986be695f3e12d362f7
+    mediaSha256: 07b1162e1a90a87995c6c8eee98ca11242aca21802eb17c5c89cf611989c7b07
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 3e9e37b95fa093b07f8f33e1b68e6a07c40e79c122c4de31d143d9a3e903e287
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fdogs/mammals-dogs-11-chihuahua/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 3e9e37b95fa093b07f8f33e1b68e6a07c40e79c122c4de31d143d9a3e903e287
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Dogs_11_Chihuahua_Storyboard.pdf
+    sha256: 0b0d3bbbc4ff83efebc7e783524d62f683f8c9756b58ab16f26a5d4f95b3498b
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

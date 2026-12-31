@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: insects-beetles-and-crawling-insects-05-ant
+  title: Ant
+  description: Ant — original Insects Beetles and crawling insects production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Ant — original Insects Beetles and crawling insects production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-05-ant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - insects-beetles-and-crawling-insects
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Ant / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Ant / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Ant / head-raised pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Ant / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Ant / contact and independent surfaces'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Ant / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Ant / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Ant / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Ant / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Ant / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Ant / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: a144c2edf09aa59365c2612d2a33063c29c239d86c3a6b69f682d00007e05258
+    mediaSha256: 3ee021676a374efd39bd8a3d389ff7fff10fdf30e237235c9469e37c8274ad2e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Ant / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: b868355ac0270243680172c95b8231f9c08f7fc69df0ad2ade974e737c1a1bf8
+    mediaSha256: aa85a1389020cffc9dd5d901f915014841632c4bc7686f3701bf9e1e2ee88577
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Ant / head-raised pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: 23258494c11272aa3c743cf17058055485c06746cc31b548c41f1a8f69da0ad8
+    mediaSha256: 9090b3d1b6992d9e20585c5c2457aa87806a50d5ae4153dcea909763a46176e4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Ant / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: 5747b1fbc5b22c62bd6de3c0248be0fac5320acc5d9afa9b20539847dcdc4abd
+    mediaSha256: 478778af76a30c12496d16d0e77790ed5ff20236e4fd8869b8da178cd69d6574
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Ant / contact and independent surfaces'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: 09363a3f99551b7009299d52f71c6ff7f927a4d2e8b9d4a0edaf444ef9b5cf63
+    mediaSha256: 2004984083a5cf8e1272981ff21e7bbd52787e7677e85ba1847332a8e9fdad0f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Ant / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: fa94b0e1cb722b930b0b4ad8d4fbd2917b07c9d0783bb0546203e90edaff9d69
+    mediaSha256: 7ae13055e11c50f27abfc418ca3ed864ec482adc607cecc8e2f6c0aaf81d1c13
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Ant / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: c1c284cfeb9c86fc3fd3048c53088127a7faf3daa748fb7ab1c723b6dfe83749
+    mediaSha256: 417bc9e92d010c965b1da948b1613596a1c02e2819b5a39a354275f9b49c449c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Ant / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: 853951fb633c6e89cd81cf08138c7ae80e866369da3920aba6453eeb2ff4da71
+    mediaSha256: 6f5a0daa2aec2d6729f23548ace02f2c08dfe1fe7d12be9ead9e30b54ff76e81
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Ant / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: 766de307d40ae3e21d1ed6c0c00b36c64d0f2daa2187f2a115cb85bd790cf5d7
+    mediaSha256: b4e22aa760465c79bcee717ec96a70d241612ae498f329bd0ddfe66c611a783b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Ant / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    renderedRgb8Sha256: 4a9c463b138a18abfe5ce692930b9a5bbdcb31fc7904d583b9a3fa54f5bc602d
+    mediaSha256: c81fa51ff52bff8dede2623c40252962d862cdaaf35cb6caeb24efd917c14bff
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 1b2dcdea4b2f2ed97247a9ddbbbde4f0aef679eb66a875b5568e67fc6b399fdd
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Finsects%2Fbeetles-and-crawling-insects/insects-beetles-and-crawling-insects-05-ant/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 1b2dcdea4b2f2ed97247a9ddbbbde4f0aef679eb66a875b5568e67fc6b399fdd
+    mimeType: application/json
+source:
+  pdf:
+    path: Insects_Beetles_and_crawling_insects_05_Ant_Storyboard.pdf
+    sha256: e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,46 @@
+{
+  "sourcePdf": "Mammals_Large_Herbivores_06_Giraffe_Storyboard.pdf",
+  "sourcePdfSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: 01  GIRAFFE - NEUTRAL TURNAROUND",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nTURNAROUND / IDENTITY / SCALE\n01  GIRAFFE - NEUTRAL TURNAROUND\nNeutral modelling views | original individual identity | proposed size\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 1 / 8\nSIDE PROFILE\nFRONT VIEW\nREAR VIEW\nConcept views; camera and scale are illustrative, not calibrated orthographic drawings.\nORIGINAL IDENTITY\nadult Masai giraffe cow, extremely tall neck and\nlegs, irregular jagged chestnut coat patches\nseparated by creamy thin networks, pale lower\nlegs, two small furry ossicones, short dark upright\nmane, long black tufted tail, paired cloven hooves\nSPECIES-SPECIFIC FORM\nLong legs, steeply sloping back, tall neck with\nshort mane, two ossicones, short trunk and narrow\ncloven hooves; Masai-inspired irregular patches.\nPROPOSED ASSET SCALE\nAdult concept: head height 4,700 mm; body\nlength 2,400 mm, excluding long neck/trunk\nwhere applicable. Design targets, not measured\nstandards.\nASSEMBLY\nSeparate body surface, eyes, mouth interior, feet,\ntail and ear regions; species-specific horns, tusks,\nossicones, trunk or hump features where present.\nOrigin at floor. Turnarounds are concepts, not\ncalibrated orthographic scans.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: 02  GIRAFFE - ANATOMY AND SURFACE DETAILS",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nFACE / SKIN / FEET\n02  GIRAFFE - ANATOMY AND SURFACE DETAILS\nHead identity | foot construction | skin / coat detail\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 2 / 8\nHEAD / FACIAL IDENTITY\nPreserve eye shape, nostrils, lips, ear and appendage proportions. Retain the\nchosen individual’s identifying features across all states.\nFOOT / CONTACT\nSURFACE DETAIL\nMATERIALS\nWarm chestnut angular patches/cream\nnetworks, light lower legs, short hairs, darker\nmane and tuft, dark hoof keratin. Preserve\npatch map on deforming neck.\nFOOT CONSTRUCTION\nNarrow two-clawed cloven giraffe hoof,\nelongated pastern, two weight-bearing digits.\nBoth tips plant in drinking stance.\nPRODUCTION CHECKS\nVerify toe/nail number, joints, eyes and muzzle\nidentity, ear and tail attachment,\nhorns/ossicones or trunk if present. Map\nwrinkles/markings without stretching;\nseparate groom where required.\nDEFORMATION FOCUS\nMulti-segment neck with distributed bend and\nmodest sway; shoulder/scapula, hip/hock, toe\ncontrols. Wide foreleg spread at drink; avoid\nneck/body interpenetration in fold.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: 03  GIRAFFE - STATIC POSE STUDIES",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nSTATIC STATES / CONTACT\n03  GIRAFFE - STATIC POSE STUDIES\nDistinct catalogue configurations | independent interactions and grounded support\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 3 / 8\nStanding browsing pose\nFour hooves planted. Neck reaches a separate high leaf branch; do not attach\nfoliage to the muzzle.\nDrinking pose\nSpread forelegs widely, lower neck to independent water surface. Hooves stay\nplanted; check shoulder and neck clearance.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: 04  GIRAFFE - WALKING CYCLE",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nMOTION STUDY / KEY POSES\n04  GIRAFFE - WALKING CYCLE\nFour illustrated key stages | planned continuity and support\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 4 / 8\n01 KEY STAGE\nLong foreleg reaches forward; hind foot swings.\n02 KEY STAGE\nLong legs gather below body; neck steadies.\n03 KEY STAGE\nForefoot lifts under shoulder; opposite feet support.\n04 KEY STAGE\nLong forefoot extension with trailing hind foot.\nIllustrated key poses, not measured footage. Proposed loop duration 1.80 s. See page 5 for contact/rig planning; align final and initial pose in the actual loop.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: 05  GIRAFFE - FOLDED-LEG RESTING POSE / RIG PLAN",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nCONTACT / RIG / TIMING\n05  GIRAFFE - FOLDED-LEG RESTING POSE / RIG PLAN\nIndependent interactions | phase setup | species-specific deformation checks\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 5 / 8\nFolded-leg resting pose\nNeck upright; legs folded under or alongside body on supporting floor.\nPROPOSED LOOP / CONTACT PLAN\nTouchdown order: right hind -> right fore -> left hind -> left fore -> repeat.\n0%\n25%\n50%\n75%\n100%\nRH\nRF\nLH\nLF\nDark = stance; light = swing. Gold = touchdown. Proposed relative contacts, not\nmeasurements from key poses.\nSEPARATE HIGH LEAF BRANCH\nSEPARATE WATER SURFACE\nQUADRUPED RIG / CONTROLS\nRoot, pelvis, segmented spine/neck, jaw and ears; independent fore/hind IK chains\nwith pole controls and foot roll.\nSPECIES-SPECIFIC ARTICULATION\nMulti-segment neck with distributed bend and modest sway; shoulder/scapula,\nhip/hock, toe controls. Wide foreleg spread at drink; avoid neck/body\ninterpenetration in fold.\nINDEPENDENT INTERACTION\nBranch origin at elevated stem; neck reaches leaves. Water plane at ground height;\nspread forefeet outside water patch; muzzle intersects only water surface.\nIndependent branch and water meshes.\nACCEPTANCE CHECKS\nCheck hoof planting, wide drink stance, neck clearance, body support and loop\nseam.\nDELIVERY BOUNDARY\nConcept reference only; no tested mesh, rig or motion.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: 06  GIRAFFE - VISUAL STYLES 01-05",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nVISUAL EXPLORATION\n06  GIRAFFE - VISUAL STYLES 01-05\nSame recognizable species | varied geometry, material and artistic treatment\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 6 / 8\n01 / PHOTOREALISTIC\nAnatomic mesh, fine surface and physically based\nshading.\n02 / SEMI-REALISTIC\nBelievable silhouette; softened fur or skin detail.\n03 / STYLIZED\nArt-directed shapes and deliberately grouped colors.\n04 / CARTOON\nRounded volumes, expressive face and simplified\nsurfaces.\n05 / ANIME\nGraphic linework; cel shading and clear facial forms.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: 07  GIRAFFE - VISUAL STYLES 06-10",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nVISUAL EXPLORATION\n07  GIRAFFE - VISUAL STYLES 06-10\nSame recognizable species | varied geometry, material and artistic treatment\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 7 / 8\n06 / LOW-POLY ART\nAngular facets; polygon-efficient forms and color\nregions.\n07 / VOXEL\nGrid-aligned cubic construction and compact palette.\n08 / CLAY / CLAYMATION\nMatte tactile clay with sculpted ridges and subtle\nmarks.\n09 / PAPER-CRAFT / ORIGAMI\nFolded or layered paper, creases and planar\ncoloration.\n10 / TOY-LIKE / MINIATURE\nMolded collectible shapes, painted parts and material\njoins.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: 08  GIRAFFE - EXACT CATALOGUE BRIEF",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 06\nSOURCE / COVERAGE / VALIDATION\n08  GIRAFFE - EXACT CATALOGUE BRIEF\nCatalogue wording preserved verbatim | visual evidence and production scope\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nGiraffe | 8 / 8\nSUBVARIANT / SOURCE LINE\nEXACT CATALOGUE EXPLANATION\nPAGE\nStanding browsing pose\nLine 1801\nStatic tall stance with neck extended toward a separate high leaf branch.\n3\nWalking cycle\nLine 1802\nLooping giraffe walk with long limb strides and controlled neck sway.\n4\nDrinking pose\nLine 1803\nStatic forelegs spread to lower the muzzle to a separate water surface.\n3\nFolded-leg resting pose\nLine 1804\nStatic body lowered onto folded legs with neck held upright.\n5\nSOURCE / DESIGN STATUS\nAurora_Dreamiverse_Portal_Catalogue.adoc | revision 0.7 | 2026-12-12 | Section 5.8, Mammals > Large herbivores. Original concept views, static poses and key studies;\nall ten styles (pp. 6–7).\nMORPHOLOGY AND GAIT REFERENCES\nhttps://animals.sandiegozoo.org/animals/giraffe | https://pmc.ncbi.nlm.nih.gov/articles/PMC9898309/\nConcept dimensions and timings are proposed; stills do not establish precision limb contact, tested skinning, actual effects or animation.\n"
+    }
+  ]
+}

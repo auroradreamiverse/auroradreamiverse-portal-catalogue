@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Insects_Flying_insects_03_Dragonfly_Storyboard.pdf",
+  "sourcePdfSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Dragonfly / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / identity and turnaround\nAnax imperator | Adult male emperor dragonfly exemplar, robust apple-green thorax, long sky-blue segmented abdomen with dark dorsal midline, large green-blue\ncompound eyes nearly touching, four clear veined wings held spread, broader hindwing bases.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nPerched wings-visible pose / profile\nDorsal / body and appendages\nFront three-quarter / anatomy\nProposed scene dimensions\nBody length\n0.078 m\nWingspan\n0.105 m\nStem diameter\n0.004 m\nStride\n0.008 m\n1 Blender unit = 1 m\nSix jointed thoracic legs, tiny bristle antennae; two\ndistinct wing pairs, hindwings broader at roots;\ncompound eyes nearly meet.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Dragonfly / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / anatomy and materials\nEnlarged anatomical reference for exoskeleton, joints, surface zones and component boundaries.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nCompound eyes and tiny antennae\nFore/hindwing venation and roots\nBlue segmented abdomen\nSix thoracic leg joints\nAnatomical target\nSix jointed thoracic legs, tiny bristle antennae; two\ndistinct wing pairs, hindwings broader at roots;\ncompound eyes nearly meet.\nMaterial plan\nGlossy compound eyes, semi-gloss green chitin and\nblue pigment masks; transparent thin wing\nmembranes, veins and small dark pterostigmata\nwith yellow leading veins.\nProposed material palette\n#63A654\n#54A9D7\n#253B38\n#829E84\n#D4DDCE\nSeparate material IDs for surfaces and thin appendages.\nMesh components\nSix jointed thoracic legs, tiny bristle antennae; two distinct wing pairs, hindwings broader at roots; compound eyes nearly meet. Independent body and supporting\nprops; all articulating parts independently controllable.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Dragonfly / perched wings-visible pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / perched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nPerched wings-visible pose / full body\nFront three-quarter\nRear three-quarter\nSupport and contact requirements\nSix feet grip independent stem; keep wings spread and unobscured. Flying\nlegs tuck beneath thorax; for authored walking cycle use flat independent\nsupport, no wing-ground penetration.\nIndependent geometry and clearance\nSeparate four wing hinge chains with fore/hind phase offset; thin\nbend/twist deformation, thorax six IK legs, tiny antennae, segmented\nflexible abdomen and compound-eye geometry.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Dragonfly / flying wingbeat loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / flying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed 0.24 s slowed wingbeat study; fore and hind wings offset, change angle at stroke reversals; legs tucked, small abdominal compensation. Actual\nwingbeat faster; use frequency parameter. Stills are illustrative; native phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Dragonfly / surface walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / surface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed ground movement target\nProposed 0.60 s surface walking loop, deliberate six-leg contact sequence; use alternating tripod targets as animation proposal, not measured natural gait.\nMatch root velocity and foot locks. Stills are illustrative; precise support scheme on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Dragonfly / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / motion timing and mechanics\nNative vector control sketches; normalized phases are proposed animation targets, not measured footage.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan / Flying wingbeat loop\n0%\nRaised stroke\n25%\nOutward sweep\n50%\nDownstroke\n75%\nRecovery\nGold = forewing; teal = hindwing. 100% returns to 0%; proposed schematic targets, not measured footage.\nProposed normalized phase plan / surface walk\n0%\nTripod A support\n25%\nPassing / transfer\n50%\nTripod B support\n75%\nReturn / transfer\nGold feet = proposed support; hollow feet = moving. 100% returns to 0%; proposed schematic targets, not measured footage.\nMotion implementation\nProposed 0.24 s slowed wingbeat study; fore and hind wings offset, change\nangle at stroke reversals; legs tucked, small abdominal compensation.\nActual wingbeat faster; use frequency parameter.\nLoop or transition\nProposed 0.60 s surface walking loop, deliberate six-leg contact sequence;\nuse alternating tripod targets as animation proposal, not measured natural\ngait. Match root velocity and foot locks.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Dragonfly / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nSix thoracic leg chains; paired wing pivots where present; proposed joint layout.\nCore hierarchy\nROOT > thorax > head/antennae, abdomen; six\nlegs > coxa > femur > tibia > tarsi; optional four\nwing controls and separate props.\nSpecies-specific controls\nSeparate four wing hinge chains with fore/hind\nphase offset; thin bend/twist deformation, thorax\nsix IK legs, tiny antennae, segmented flexible\nabdomen and compound-eye geometry.\nModel / material delivery\nMetric scale, articulated parts, independently editable components. PBR\nmaterials and masked pigment or hair zones. Maintain thin wing\nmembrane thickness, independent geometry and straight material seams.\nBuild clean UVs and LODs; bake fine features to normal, roughness and\ntexture maps.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and wing/leg/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Dragonfly / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nPhysically plausible proportions, micro-surface detail and\nPBR materials.\n02 / Semi-realistic\nNatural anatomy with controlled simplified surface detail.\n03 / Stylized\nDesigned shape language and color grouping; preserve\nsilhouette.\n04 / Cartoon\nReadable exaggerated forms and simple material\ntreatment.\n05 / Anime\nGraphic outlines and cel-shaded regions; preserve markings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Dragonfly / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nEfficient faceted topology, recognizable silhouettes.\n07 / Voxel\nGrid-aligned cubic construction with readable anatomy.\n08 / Clay / claymation\nTactile matte clay with sculpted detail and subtle seams.\n09 / Paper-craft / origami\nFolded or layered paper, structural creases and planes.\n10 / Toy-like / miniature\nMolded miniature finish and distinct collectible part\nboundaries.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Dragonfly / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nDragonfly / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n03 Dragonfly | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2560\nPerched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n01\n2561\nFlying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n04\n2562\nSurface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel; Clay\n/ claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Sizes, palette, timing and rig targets are\nproposed. Stills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2560-2562; style line 537. BDS confirms male colour, length, wing base differences, spread rest wings and\nnear-touching eyes; walking is a catalogue action.\nhttps://british-dragonflies.org.uk/species/emperor-dragonfly/ ; https://british-dragonflies.org.uk/odonata/dragonfly-and-damselfly-identification-help/\n"
+    }
+  ]
+}

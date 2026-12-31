@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-australian-wildlife-01-red-kangaroo
+  title: Red kangaroo
+  description: Red kangaroo — original Mammals Australian Wildlife production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Red kangaroo — original Mammals Australian Wildlife production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-australian-wildlife-01-red-kangaroo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-australian-wildlife
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Modular props & contact details'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Hopping cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion timing & contact plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig, modules & export specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style exploration I'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual style exploration II'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Catalogue coverage & production notes'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 6e5d1a9676d446450f3a5cc5845693ae75f8a1d3c0d181ac2b44b5fb7895d326
+    mediaSha256: 1a129b2422c0f4f3722d3d68ecd48485ff022406352887a114daf8c0de36aa10
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 5b52854ef5307e6cd99e478ea7509cd74ff61a914418bd150c4bb8eeee190021
+    mediaSha256: dfc80e36b124462af44d85eebd068072d2b577a22b16a4040bce37343742e768
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: c4400c0f9d9d29d3a1c7bb01e3fe1cc36da91b3c1398bc09d8431ff5667e0ec6
+    mediaSha256: 6d66924e1d4e24e1c86716d28e2c61f7e6403000a72e9f1e5f1a7492638f2c0f
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Modular props & contact details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 1a1a39aa5869e874bfbaa9c2ed0772759e578de9ead248133593b09ec12470ab
+    mediaSha256: be6cc1ce9673bd70c1a1dc238bdceec783ccb4a7972d549823eee44026baac97
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Hopping cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 17c48e6629ae5a33988a658daa18b3c3a4d95e82445cf7bdca7891c14a43a2c3
+    mediaSha256: c8fe8718dbd891efff8bad75b9f817ba504ee24dea0d11ad69515a30d1e1a9ab
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion timing & contact plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 91a273ac5db14c8b1988375fd1fd03fe0d449f3dbfabd6e3d190378ff3be1394
+    mediaSha256: 69508d7e13aa31c853a76ebd8834648080d514f74df71ad3e1b3401fb537e469
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig, modules & export specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: d7e3a3e393140235b37d27cb619943266bdfd2a930e98fa0893655dcd2a67c0a
+    mediaSha256: 168728f243daa2e18a1ca3d0ab221dce837daf2f636775983fb91c53b9339720
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style exploration I'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 27bfa11b41458002e4f606186e0f7a36a10f7eb06864e4ac36ab735a2c11a651
+    mediaSha256: ed789a0c0937d7b272ba69cad49a61755a047654a2b3e617a1bdbfdb823712c7
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual style exploration II'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 5024615657f7875d547c69800a8a820f256ca0ca92c3169cc71d227153152d64
+    mediaSha256: f79859c00d9417052dcfea6cbf61ce27e26031d5316464069080b66a2c55dfdb
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Catalogue coverage & production notes'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    renderedRgb8Sha256: 84558ab5145bf1be5360cc13e9d17a319047e31a1fcbf07b11d63be2a8098be2
+    mediaSha256: d91de35a96b3fcfcc1598ee327398bf9d5fde1b54700276afff469420474a874
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: fbdd4336ec054b2a2936441e2fefdbbb18b160053e60b131f72224cb83cd6e4a
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Faustralian-wildlife/mammals-australian-wildlife-01-red-kangaroo/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: fbdd4336ec054b2a2936441e2fefdbbb18b160053e60b131f72224cb83cd6e4a
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Australian_Wildlife_01_Red_kangaroo_Storyboard.pdf
+    sha256: 118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

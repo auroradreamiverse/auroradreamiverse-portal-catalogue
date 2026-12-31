@@ -1,0 +1,46 @@
+{
+  "sourcePdf": "Mammals_Large_Herbivores_02_African_elephant_Storyboard.pdf",
+  "sourcePdfSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: 01  AFRICAN ELEPHANT - STANDING EARS-SPREAD POSE",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nTURNAROUND / IDENTITY / SCALE\n01  AFRICAN ELEPHANT - STANDING EARS-SPREAD POSE\nNeutral modelling views | original individual identity | proposed size\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 1 / 8\nSIDE PROFILE / EARS SPREAD\nFRONT VIEW\nREAR VIEW\nORIGINAL IDENTITY\nadult African savanna bull elephant, monumental\nslate grey skin with warm dusty undertone,\nimmense broad fan ears, gently concave back,\nlarge head with single gently sloping forehead,\ntwo long ivory tusks curving forward, trunk with\ntwo terminal fingerlike projections, long tail tuft,\nhigh shoulder\nSPECIES-SPECIFIC FORM\nBroad fan ears, sloping forehead, concave back,\ntusks and long trunk. Tall strong forequarters,\nmassive legs and broad feet.\nPROPOSED ASSET SCALE\nAdult concept: shoulder height 3,200 mm; body\nlength 5,100 mm, excluding long neck/trunk\nwhere applicable. Design targets, not measured\nstandards.\nASSEMBLY\nSeparate body surface, eyes, mouth interior, feet,\ntail and ear regions; species-specific horns, tusks,\nossicones, trunk or hump features where present.\nOrigin at floor. Turnarounds are concepts, not\ncalibrated orthographic scans.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: 02  AFRICAN ELEPHANT - ANATOMY AND SURFACE DETAILS",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nFACE / SKIN / FEET\n02  AFRICAN ELEPHANT - ANATOMY AND SURFACE DETAILS\nHead identity | foot construction | skin / coat detail\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 2 / 8\nHEAD / FACIAL IDENTITY\nPreserve eye shape, nostrils, lips, ear and appendage proportions. Retain the\nchosen individual’s identifying features across all states.\nFOOT / CONTACT\nSURFACE DETAIL\nMATERIALS\nDusty slate-gray wrinkles, thin translucent ear\nrims, ivory tusks, nail keratin, tail-hair tuft.\nDistinguish dust from normal/displacement.\nFOOT CONSTRUCTION\nBroad padded elephant foot, round toe base,\nsmall visible forward-facing toenails; no cloven\nhoof.\nPRODUCTION CHECKS\nVerify toe/nail number, joints, eyes and muzzle\nidentity, ear and tail attachment,\nhorns/ossicones or trunk if present. Map\nwrinkles/markings without stretching;\nseparate groom where required.\nDEFORMATION FOCUS\nSpline trunk controls with grasp and tip curl;\ntwo tip fingers, bilateral ear-base/rim flex,\ntusks parented rigidly to skull. Manage branch\ncontacts and knee rest.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: 03  AFRICAN ELEPHANT - STATIC POSE STUDIES",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nSTATIC STATES / CONTACT\n03  AFRICAN ELEPHANT - STATIC POSE STUDIES\nDistinct catalogue configurations | independent interactions and grounded support\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 3 / 8\nTrunk-feeding pose\nKeep branch separately editable; trunk tip grasps near mouth. Avoid branch–tusk\nand lip intersections.\nKneeling rest pose\nFolded front limbs and supported hindquarters; trunk extends and rests forward.\nCheck knee and toe contacts.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: 04  AFRICAN ELEPHANT - WALKING CYCLE",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nMOTION STUDY / KEY POSES\n04  AFRICAN ELEPHANT - WALKING CYCLE\nFour illustrated key stages | planned continuity and support\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 4 / 8\n01 KEY STAGE\nForefoot reaches ahead while hind foot lifts.\n02 KEY STAGE\nForelimb plants beneath shoulder; rear feet gather.\n03 KEY STAGE\nForefoot raised under chest; trunk lowers.\n04 KEY STAGE\nForefoot extends and hind foot trails in stance.\nIllustrated key poses, not measured footage. Proposed loop duration 2.60 s. See page 5 for contact/rig planning; align final and initial pose in the actual loop.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: 05  AFRICAN ELEPHANT - CONTACT AND RIG PLAN",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nCONTACT / RIG / TIMING\n05  AFRICAN ELEPHANT - CONTACT AND RIG PLAN\nIndependent interactions | phase setup | species-specific deformation checks\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 5 / 8\nINDEPENDENT LEAF BRANCH\nSeparate stem and leaf geometry; tip grip socket follows trunk tip. Animate\ngrip/release as a constraint swap; prevent intersection with mouth/tusks.\nPROPOSED LOOP / CONTACT PLAN\nTouchdown order: right hind -> right fore -> left hind -> left fore -> repeat.\n0%\n25%\n50%\n75%\n100%\nRH\nRF\nLH\nLF\nDark = stance; light = swing. Gold = touchdown. Proposed relative contacts, not\nmeasurements from key poses.\nQUADRUPED RIG / CONTROLS\nRoot and pelvis; segmented spine and neck; skull, jaw, eyelids and ears;\nscapula glide; paired front/hind IK chains with pole controls and foot or toe\nroll. Tail controls and surface correctives.\nSPECIES-SPECIFIC ARTICULATION\nSpline trunk controls with grasp and tip curl; two tip fingers, bilateral\near-base/rim flex, tusks parented rigidly to skull. Manage branch contacts\nand knee rest.\nINDEPENDENT INTERACTION\nSeparate stem and leaf geometry; tip grip socket follows trunk tip. Animate\ngrip/release as a constraint swap; prevent intersection with mouth/tusks.\nACCEPTANCE CHECKS\nAnchor supports throughout stance; verify joint bend/ground clearance; align\npose contacts and prevent interpenetration. Check loop seam, texture\ncontinuity, and secondary motion.\nDELIVERY BOUNDARY\nConcept reference only: no finished mesh, weights, validated animation,\nactual emitter, material graph or simulation delivered.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: 06  AFRICAN ELEPHANT - VISUAL STYLES 01-05",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nVISUAL EXPLORATION\n06  AFRICAN ELEPHANT - VISUAL STYLES 01-05\nSame recognizable species | varied geometry, material and artistic treatment\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 6 / 8\n01 / PHOTOREALISTIC\nAnatomic mesh, fine surface and physically based\nshading.\n02 / SEMI-REALISTIC\nBelievable silhouette; softened fur or skin detail.\n03 / STYLIZED\nArt-directed shapes and deliberately grouped colors.\n04 / CARTOON\nRounded volumes, expressive face and simplified\nsurfaces.\n05 / ANIME\nGraphic linework; cel shading and clear facial forms.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: 07  AFRICAN ELEPHANT - VISUAL STYLES 06-10",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nVISUAL EXPLORATION\n07  AFRICAN ELEPHANT - VISUAL STYLES 06-10\nSame recognizable species | varied geometry, material and artistic treatment\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 7 / 8\n06 / LOW-POLY ART\nAngular facets; polygon-efficient forms and color\nregions.\n07 / VOXEL\nGrid-aligned cubic construction and compact palette.\n08 / CLAY / CLAYMATION\nMatte tactile clay with sculpted ridges and subtle\nmarks.\n09 / PAPER-CRAFT / ORIGAMI\nFolded or layered paper, creases and planar\ncoloration.\n10 / TOY-LIKE / MINIATURE\nMolded collectible shapes, painted parts and material\njoins.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: 08  AFRICAN ELEPHANT - EXACT CATALOGUE BRIEF",
+      "text": "AURORA DREAMIVERSE / MAMMALS > LARGE HERBIVORES 02\nSOURCE / COVERAGE / VALIDATION\n08  AFRICAN ELEPHANT - EXACT CATALOGUE BRIEF\nCatalogue wording preserved verbatim | visual evidence and production scope\nCatalogue rev. 0.7 | Section 5.8 | Original concept artwork; proposed dimensions and controls\nAfrican elephant | 8 / 8\nSUBVARIANT / SOURCE LINE\nEXACT CATALOGUE EXPLANATION\nPAGE\nStanding ears-spread pose\nLine 1785\nStatic four-foot elephant with both ears spread and trunk lowered.\n1\nWalking cycle\nLine 1786\nLooping quadruped walk with trunk swing and broad ear movement.\n4\nTrunk-feeding pose\nLine 1787\nStatic trunk curled toward the mouth holding a separate branch.\n3\nKneeling rest pose\nLine 1788\nStatic supported kneeling body with folded front limbs and trunk resting forward.\n3\nSOURCE / DESIGN STATUS\nAurora_Dreamiverse_Portal_Catalogue.adoc | revision 0.7 | 2026-12-12 | Section 5.8, Mammals > Large herbivores. Original concept views, static poses and key studies;\nall ten styles (pp. 6–7).\nMORPHOLOGY AND GAIT REFERENCES\nhttps://animals.sandiegozoo.org/animals/elephant | https://pmc.ncbi.nlm.nih.gov/articles/PMC7805771/\nConcept dimensions and timings are proposed; stills do not establish precision limb contact, tested skinning, actual effects or animation.\n"
+    }
+  ]
+}

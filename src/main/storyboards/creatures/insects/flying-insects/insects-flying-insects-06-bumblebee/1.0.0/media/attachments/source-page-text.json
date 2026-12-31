@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Insects_Flying_insects_06_Bumblebee_Storyboard.pdf",
+  "sourcePdfSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Bumblebee / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / identity and turnaround\nBombus terrestris | Adult buff-tailed bumblebee worker exemplar, stocky round black furry thorax with golden-yellow collar, golden band on abdomen and off-white tail,\ndense branched pile, clear paired wings, dark eyes and antennae.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nPerched wings-visible pose / profile\nDorsal / body and appendages\nFront three-quarter / anatomy\nProposed scene dimensions\nBody length\n0.017 m\nWingspan\n0.031 m\nStem diameter\n0.004 m\nStride\n0.003 m\n1 Blender unit = 1 m\nSix thoracic legs, two paired wing sets with\nhindwings smaller and coupled in flight; worker\npollen baskets, paired bent antennae. Robust\nfuzzy body distinct from honey bee.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Bumblebee / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / anatomy and materials\nEnlarged anatomical reference for exoskeleton, joints, surface zones and component boundaries.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nBlack compound eyes / antennae\nThin paired wings\nDense black/yellow pale-tail pile\nWorker hindleg basket and tarsi\nAnatomical target\nSix thoracic legs, two paired wing sets with\nhindwings smaller and coupled in flight; worker\npollen baskets, paired bent antennae. Robust fuzzy\nbody distinct from honey bee.\nMaterial plan\nDense black, golden and cream pile with separate\ngroom masks; subtle chitin under fur, iridescent\nthin translucent wings, smooth glossy eyes. Yellow\npollen loads are separate removable accessories.\nProposed material palette\n#272623\n#CFAD38\n#F4E9D1\n#574B3A\n#CBD4D1\nSeparate material IDs for surfaces and thin appendages.\nMesh components\nSix thoracic legs, two paired wing sets with hindwings smaller and coupled in flight; worker pollen baskets, paired bent antennae. Robust fuzzy body distinct from\nhoney bee. Independent body and supporting props; all articulating parts independently controllable.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Bumblebee / perched wings-visible pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / perched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nPerched wings-visible pose / full body\nFront three-quarter\nRear three-quarter\nSupport and contact requirements\nGrip independent stem with tarsi, wings visible behind bulky thorax. Tuck\nsix legs in flight; on flat ground transfer support without fur colliding; keep\nseparate pollen accessories.\nIndependent geometry and clearance\nCoupled wing pairs on thorax, high-frequency stroke drive, six IK legs with\npollen basket points, antennae, abdomen/petiole and independent groom\nsimulation masks.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Bumblebee / flying wingbeat loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / flying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed slowed 0.22 s wingbeat study, synchronous coupled fore/hind stroke on both sides, wing pitch reversal and compact body bob; playback rate\nadjustable. Stills are illustrative; native phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Bumblebee / surface walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / surface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed ground movement target\nProposed 0.55 s grounded tripod walk with body mass transfer; alternating fore/mid/rear foot locks and gentle antenna sweep, match cycle ends. Stills are\nillustrative; precise support scheme on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Bumblebee / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / motion timing and mechanics\nNative vector control sketches; normalized phases are proposed animation targets, not measured footage.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan / Flying wingbeat loop\n0%\nRaised stroke\n25%\nOutward sweep\n50%\nDownstroke\n75%\nRecovery\nGold = forewing; teal = hindwing. 100% returns to 0%; proposed schematic targets, not measured footage.\nProposed normalized phase plan / surface walk\n0%\nTripod A support\n25%\nPassing / transfer\n50%\nTripod B support\n75%\nReturn / transfer\nGold feet = proposed support; hollow feet = moving. 100% returns to 0%; proposed schematic targets, not measured footage.\nMotion implementation\nProposed slowed 0.22 s wingbeat study, synchronous coupled fore/hind\nstroke on both sides, wing pitch reversal and compact body bob; playback\nrate adjustable.\nLoop or transition\nProposed 0.55 s grounded tripod walk with body mass transfer; alternating\nfore/mid/rear foot locks and gentle antenna sweep, match cycle ends.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Bumblebee / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nSix thoracic leg chains; paired wing pivots where present; proposed joint layout.\nCore hierarchy\nROOT > thorax > head/antennae, abdomen; six\nlegs > coxa > femur > tibia > tarsi; optional four\nwing controls and separate props.\nSpecies-specific controls\nCoupled wing pairs on thorax, high-frequency\nstroke drive, six IK legs with pollen basket points,\nantennae, abdomen/petiole and independent\ngroom simulation masks.\nModel / material delivery\nMetric scale, articulated parts, independently editable components. PBR\nmaterials and masked pigment or hair zones. Maintain thin wing\nmembrane thickness, independent geometry and straight material seams.\nBuild clean UVs and LODs; bake fine features to normal, roughness and\ntexture maps.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and wing/leg/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Bumblebee / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nPhysically plausible proportions, micro-surface detail and\nPBR materials.\n02 / Semi-realistic\nNatural anatomy with controlled simplified surface detail.\n03 / Stylized\nDesigned shape language and color grouping; preserve\nsilhouette.\n04 / Cartoon\nReadable exaggerated forms and simple material\ntreatment.\n05 / Anime\nGraphic outlines and cel-shaded regions; preserve markings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Bumblebee / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nEfficient faceted topology, recognizable silhouettes.\n07 / Voxel\nGrid-aligned cubic construction with readable anatomy.\n08 / Clay / claymation\nTactile matte clay with sculpted detail and subtle seams.\n09 / Paper-craft / origami\nFolded or layered paper, structural creases and planes.\n10 / Toy-like / miniature\nMolded miniature finish and distinct collectible part\nboundaries.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Bumblebee / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nBumblebee / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n06 Bumblebee | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2569\nPerched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n01\n2570\nFlying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n04\n2571\nSurface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel; Clay\n/ claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Sizes, palette, timing and rig targets are\nproposed. Stills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2569-2571; style line 537. Bumblebee Conservation Trust verifies golden bands and largely white tails in buff-tailed\nworkers; UMN supports bee/wasp morphology.\nhttps://extension.umn.edu/som/node/16611 ; https://www.bumblebeeconservation.org/learn-about-bumblebees/species-guide/buff-tailed-bumblebee/\n"
+    }
+  ]
+}

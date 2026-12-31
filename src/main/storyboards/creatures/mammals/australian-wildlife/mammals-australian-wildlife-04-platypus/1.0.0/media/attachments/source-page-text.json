@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Australian_Wildlife_04_Platypus_Storyboard.pdf",
+  "sourcePdfSha256": "6bd91ae5780af8dd6dff55c366bcc82c8618c104fd59bd04c25a71723e791588",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nSpecies identity & turnaround\nOrnithorhynchus anatinus • Adult female • dark brown waterproof fur • no male spur\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n01 / 10\nFront\nbroad bill, small eyes\nProfile\nflattened body and furred tail\nRear\nbroad tail and splayed hind feet\nThree-quarter\nfull low silhouette and webbed feet\nPROPOSED MODEL SCALE\n0.47 m bill-to-tail tip  |  0.12 m height  |  bank slope 25°\nLow flattened body; broad, flexible slate-colored bill; tiny eyes, no external ear flaps; large webbed forefeet, smaller\nhindfeet and flat furred tail.\nCOAT / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n02 / 10\nHead / bill, nostrils, tiny eyes\nForefoot / extended flexible webbing\nHindfoot / smaller webbed steering surface\nTail root / flat broad furred tail\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nRequired static poses\nRead the body mass, ground or branch support, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n03 / 10\nBank standing pose\nLow belly, four splayed feet in contact; bill forward and tail lying behind.\nShore entry pose\nAngle low body down bank toward waterline; preserve sufficient front-foot purchase\nand tail clearance.\nPOSE ACCEPTANCE\nCheck entry contacts, waterline transitions, webbing folds and tail clearance. No external ears or scaly beaver tail; webbing stays attached.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Modular props & contact details",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nModular props & contact details\nCreate props as distinct assets; author clear contact positions, independent origins and appropriate surface detail.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n04 / 10\nBank • separate geometry\n0.9 × 0.55 × 0.30 m target; slope about 25°; modular bank and water plane.\nShore contact study\nForefeet meet sloped ground; bill clears bank; waterline should remain separate.\nSEPARATION / CONTACT\nSet animal root independently of prop origin. Use a collision proxy and named contact targets; check clearance at the close-up scale before baking poses.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Underwater swimming loop",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nUnderwater swimming loop\nFour key visual beats • illustrative reference poses. Board 06 defines exact limb-side order, contacts and timing; validate in 3D blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n05 / 10\n01 Recovery / forefeet reach forward\nbring both forefeet forward, webbing reduced\n02 Catch / paired webbing opens\nopen both forefoot webs for the catch\n03 Power / both forefeet sweep back\nsweep paired forefeet backwards; propel body\n04 Return / fold webbing near body\nfold webbing; hindfeet and tail trim heading\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nMotion timing & contact plan\nUnderwater swimming loop • Production targets; adjust after 3D blocking and reference-footage review.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n0.78 s / ~19 frames at 24 fps\nROOT MOTION\n0.45 m forward (root-motion target)\nPHASE / LIMB STATE\n01  Recover\n02  Catch\n03  Power\n04  Return\nFore L\nRecover\nCatch\nPower\nReturn\nFore R\nRecover\nCatch\nPower\nReturn\nHindfeet\nSteer / trim\nSteer / trim\nSteer / trim\nSteer / trim\nTail\nSteer / trim\nSteer / trim\nSteer / trim\nSteer / trim\n0%\n100% → repeat\nDORSAL STROKE MAP • head faces left; paired forefoot paddles\n01  Recover\n02  Catch\n03  Power\n04  Return\nMOTION LOGIC / LOOP CLOSURE\nPaired forefeet supply propulsion. Hindfeet and tail trim direction; do not animate a duck kick, beaver tail slap or dog-paddle. Diagram specifies the\nrequested paired stroke as an animation target. End pose equals start pose in local space; root displacement continues across loop. Check the loop seam.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot / 3D swim translation, pitch and bank roll\nSpine / subtle flattening and pitch on entry\nForelimb FK/IK / synchronized sweep controls\nForefoot web shapes / unfold for power, fold for land\nHindfeet / steering; tail / broad smooth trim\nBill / slight flex only; eyes separate, no external ears\nASSET MODULES\nBody / weighted water-adapted skin, wet/dry material\nvariants\nWebbing / deforming membranes linked to digits\nBank + water / independent props, reusable material and\ncollision\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nForefeet—not tail or hindfeet—drive each stroke.\nNo external ears or scaly beaver tail; webbing stays attached.\nCheck entry contacts, waterline transitions, webbing folds and tail clearance.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR fur, roughness and coherent anatomy.\nSemi-realistic\nSimplify fur detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  04  PLATYPUS\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nBank standing pose\nLine 1946\nStatic low quadruped with bill forward and tail flat behind.\n03\nUnderwater swimming loop\nLine 1947\nLooping propulsion using the webbed forefeet, with hind feet and tail steering.\n05 / 06\nShore entry pose\nLine 1948\nStatic body angled down a separate bank toward the waterline.\n03\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 1930; visual styles line 517. Full ten-style set is shown on boards\n08–09.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nAustralian Museum • Platypus\nhttps://australian.museum/learn/animals/mammals/platypus/\nMuseums Victoria • Platypus species record\nhttps://collections.museumsvictoria.com.au/species/8436\n"
+    }
+  ]
+}

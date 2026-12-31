@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Australian_Wildlife_01_Red_kangaroo_Storyboard.pdf",
+  "sourcePdfSha256": "118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nSpecies identity & turnaround\nOsphranter rufus • Adult male • red-brown coat • mature, healthy build\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n01 / 10\nFront\nnarrow chest, paired hind feet and short forearms\nProfile\nmuscular hip, long hind foot, tapered tail\nRear\nbroad pelvis and centered tail root\nThree-quarter\nalert ear and muzzle silhouette\nPROPOSED MODEL SCALE\n1.65 m upright height  |  1.15 m nose–rump  |  0.95 m tail\nTall pointed ears; small forelimbs; enlarged hindquarters; long, thick tapered tail; pale underside and cheek stripe.\nCOAT / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n02 / 10\nHead / long ears, muzzle and cheek marking\nForepaw / five small clawed digits\nHind foot / elongated central weight-bearing digit\nTail root / broad muscular base, gradual taper\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nRequired static poses\nRead the body mass, ground or branch support, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n03 / 10\nUpright alert pose\nBoth hind feet planted; hips over support; tail behind; relaxed forearms.\nGround grazing pose\nIncline trunk; lower forearms; bring muzzle towards independent grass; tail counters\nweight.\nPOSE ACCEPTANCE\nFull straight tail silhouette retained during alert and movement. Feet fixed relative to ground during stance; tail never penetrates ground.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Modular props & contact details",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nModular props & contact details\nCreate props as distinct assets; author clear contact positions, independent origins and appropriate surface detail.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n04 / 10\nGrass clump • separate mesh\n0.40 × 0.30 × 0.16 m target; roots on ground, blades bend at muzzle.\nGrazing contact study\nKeep nose just above blades; no muzzle or paw clipping; tail may support low posture.\nSEPARATION / CONTACT\nSet animal root independently of prop origin. Use a collision proxy and named contact targets; check clearance at the close-up scale before baking poses.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Hopping cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nHopping cycle\nFour key visual beats • illustrative reference poses. Board 06 defines exact limb-side order, contacts and timing; validate in 3D blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n05 / 10\n01 Compression / both hindfeet planted\nlower pelvis; flex hip, knee and hock\n02 Takeoff / simultaneous toe push\nextend hindlegs together; forearms relaxed\n03 Flight / both hindlegs airborne\nfold both hindlegs forward; tail stabilizes pitch\n04 Landing / paired foot contact\nplant both feet; absorb impact into next compression\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nMotion timing & contact plan\nHopping cycle • Production targets; adjust after 3D blocking and reference-footage review.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n0.78 s / ~19 frames at 24 fps\nROOT MOTION\n1.25 m forward (root-motion target)\nPHASE / LIMB STATE\n01  Compress\n02  Push-off\n03  Flight\n04  Land\nHind L\nPlanted\nPush-off\nAirborne\nPlant\nHind R\nPlanted\nPush-off\nAirborne\nPlant\nTail\nCounterbalance\nCounterbalance\nCounterbalance\nCounterbalance\nForelimbs\nFree\nFree\nFree\nFree\n0%\n100% → repeat\nSIDE VIEW • paired hindfeet represented by one symbol\n01  Compress\n02  Push-off\n03  Flight\n04  Land\nMOTION LOGIC / LOOP CLOSURE\nBoth hind feet share the same stance/flight windows. The tail counterbalances rather than striking the ground during the hop. The two forearms remain\nfree. End pose equals start pose in local space; root displacement continues across loop. Check the loop seam.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot + COM / forward translation and vertical bounce\nSpine / lumbar compression; pelvis lead\nPaired hind IK / synchronized stance, heel-to-toe roll\nTail FK / 6–10 segments, smooth arc and counterpitch\nForearms FK/IK / grasp and relaxed swing\nEar/jaw / independent ear rotations and grazing reach\nASSET MODULES\nBody / single weighted skin\nEyes, claws / separate material regions or meshes\nGrass clump / independent pivot and bend control\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nNo one-foot hopping, no forelimb support in flight.\nFeet fixed relative to ground during stance; tail never penetrates ground.\nFull straight tail silhouette retained during alert and movement.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR fur, roughness and coherent anatomy.\nSemi-realistic\nSimplify fur detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  01  RED KANGAROO\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nUpright alert pose\nLine 1936\nStatic upright kangaroo balanced on hind feet with the tail behind.\n03\nHopping cycle\nLine 1937\nLooping two-foot hopping with synchronized hindlegs and tail counterbalance.\n05 / 06\nGround grazing pose\nLine 1938\nStatic forelimbs lowered toward the ground while muzzle reaches a grass prop.\n03\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 1930; visual styles line 517. Full ten-style set is shown on boards\n08–09.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nAustralian Museum • Red Kangaroo\nhttps://australian.museum/learn/animals/mammals/red-kangaroo/\nUNSW • Tail support during grazing\nhttps://www.unsw.edu.au/newsroom/news/2014/07/kangaroos-use-tail-as-fifth-leg\n"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Insects_Flying_insects_05_Honey_bee_Storyboard.pdf",
+  "sourcePdfSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Honey bee / identity and turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / identity and turnaround\nApis mellifera | Adult western honey bee worker, slender oval amber-and-brown banded abdomen, tawny fine hairs on thorax, black compound eyes, bent antennae,\ntwo pairs translucent wings with smaller hindwings, hindleg pollen basket.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n01 / 10\nPerched wings-visible pose / profile\nDorsal / body and appendages\nFront three-quarter / anatomy\nProposed scene dimensions\nBody length\n0.013 m\nWingspan\n0.023 m\nStem diameter\n0.003 m\nStride\n0.0025 m\n1 Blender unit = 1 m\nSix thoracic legs; four wings paired/coupled at\nflight, hindwings smaller; two antennae and\nworker hind tibial pollen baskets. No wasp-like\nhairless waist.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Honey bee / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / anatomy and materials\nEnlarged anatomical reference for exoskeleton, joints, surface zones and component boundaries.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n02 / 10\nCompound eye / paired antennae\nCoupled fore and smaller hindwing\nAmber banded abdomen and thorax hair\nHind tibial basket and tarsi\nAnatomical target\nSix thoracic legs; four wings paired/coupled at\nflight, hindwings smaller; two antennae and worker\nhind tibial pollen baskets. No wasp-like hairless\nwaist.\nMaterial plan\nFine branched thorax hair, striped amber/brown\nchitin, translucent veined wings, glossy eyes and\nsmooth outer hind tibia; optional detachable pollen\nloads separate. Yellow pollen loads in the concept\nare removable accessories.\nProposed material palette\n#B67F3B\n#4B3323\n#DDB571\n#24231F\n#D7DAD3\nSeparate material IDs for surfaces and thin appendages.\nMesh components\nSix thoracic legs; four wings paired/coupled at flight, hindwings smaller; two antennae and worker hind tibial pollen baskets. No wasp-like hairless waist. Independent\nbody and supporting props; all articulating parts independently controllable.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Honey bee / perched wings-visible pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / perched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n03 / 10\nPerched wings-visible pose / full body\nFront three-quarter\nRear three-quarter\nSupport and contact requirements\nTarsi attach to separate stem, wings swept visibly back; on flight legs\ntuck/angle beneath body. Flat walking support independent, keep\nabdomen clear and optional pollen payload separate.\nIndependent geometry and clearance\nWing hinge roots with coupled fore/hind pairs, frequency-based stroke and\nslight twist; six leg IK, antenna, abdomen/petiole and pollen basket\nattachment transforms.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Honey bee / flying wingbeat loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / flying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n04 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed movement target\nProposed slowed 0.20 s study; coupled wing pairs sweep, reverse pitch, return; legs tucked and abdomen steadied. Actual beat far faster; shader blur or\nsampled playback for final asset. Stills are illustrative; native phase targets on page 6.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Honey bee / surface walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / surface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nProposed ground movement target\nProposed 0.45 s alternating tripod walk cycle; fore and rear on one side plus opposite middle supports, antennae sweep; 50% swap, loop closure. Stills are\nillustrative; precise support scheme on page 6.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Honey bee / motion timing and mechanics",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / motion timing and mechanics\nNative vector control sketches; normalized phases are proposed animation targets, not measured footage.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n06 / 10\nProposed normalized phase plan / Flying wingbeat loop\n0%\nRaised stroke\n25%\nOutward sweep\n50%\nDownstroke\n75%\nRecovery\nGold = forewing; teal = hindwing. 100% returns to 0%; proposed schematic targets, not measured footage.\nProposed normalized phase plan / surface walk\n0%\nTripod A support\n25%\nPassing / transfer\n50%\nTripod B support\n75%\nReturn / transfer\nGold feet = proposed support; hollow feet = moving. 100% returns to 0%; proposed schematic targets, not measured footage.\nMotion implementation\nProposed slowed 0.20 s study; coupled wing pairs sweep, reverse pitch,\nreturn; legs tucked and abdomen steadied. Actual beat far faster; shader\nblur or sampled playback for final asset.\nLoop or transition\nProposed 0.45 s alternating tripod walk cycle; fore and rear on one side plus\nopposite middle supports, antennae sweep; 50% swap, loop closure.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Honey bee / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n07 / 10\nControl skeleton / conceptual dorsal view\nSix thoracic leg chains; paired wing pivots where present; proposed joint layout.\nCore hierarchy\nROOT > thorax > head/antennae, abdomen; six\nlegs > coxa > femur > tibia > tarsi; optional four\nwing controls and separate props.\nSpecies-specific controls\nWing hinge roots with coupled fore/hind pairs,\nfrequency-based stroke and slight twist; six leg IK,\nantenna, abdomen/petiole and pollen basket\nattachment transforms.\nModel / material delivery\nMetric scale, articulated parts, independently editable components. PBR\nmaterials and masked pigment or hair zones. Maintain thin wing\nmembrane thickness, independent geometry and straight material seams.\nBuild clean UVs and LODs; bake fine features to normal, roughness and\ntexture maps.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and wing/leg/prop collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent objects in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Honey bee / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / visual styles 01-05\nFive production approaches preserving species identity, anatomy and markings.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n08 / 10\n01 / Photorealistic\nPhysically plausible proportions, micro-surface detail and\nPBR materials.\n02 / Semi-realistic\nNatural anatomy with controlled simplified surface detail.\n03 / Stylized\nDesigned shape language and color grouping; preserve\nsilhouette.\n04 / Cartoon\nReadable exaggerated forms and simple material\ntreatment.\n05 / Anime\nGraphic outlines and cel-shaded regions; preserve markings.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Honey bee / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / visual styles 06-10\nFive production approaches preserving species identity, anatomy and markings.\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n09 / 10\n06 / Low-poly art\nEfficient faceted topology, recognizable silhouettes.\n07 / Voxel\nGrid-aligned cubic construction with readable anatomy.\n08 / Clay / claymation\nTactile matte clay with sculpted detail and subtle seams.\n09 / Paper-craft / origami\nFolded or layered paper, structural creases and planes.\n10 / Toy-like / miniature\nMolded miniature finish and distinct collectible part\nboundaries.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Honey bee / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.32 / FLYING INSECTS\nHoney bee / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n05 Honey bee | Original concept / proposed production targets | Catalogue rev 0.7\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n2566\nPerched wings-visible pose\nStatic insect supported by its legs on a separate stem, with wings unobscured.\n01\n2567\nFlying wingbeat loop\nLooping wing articulation with legs drawn beneath the body.\n04\n2568\nSurface walking cycle\nLooping six-leg walking sequence across a separate flat surface.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art; Voxel; Clay\n/ claymation; Paper-craft / origami; Toy-like / miniature. All ten individually\nillustrated on pages 8-9.\nDesign status\nGenerated original concept references. Sizes, palette, timing and rig targets are\nproposed. Stills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 2566-2568; style line 537. UMN Extension supports bee and wasp morphology and contrasting body/hair\ncharacteristics; exact worker color design proposed.\nhttps://extension.umn.edu/som/node/16611\n"
+    }
+  ]
+}

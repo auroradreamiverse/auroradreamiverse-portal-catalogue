@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Australian_Wildlife_03_Wombat_Storyboard.pdf",
+  "sourcePdfSha256": "8fa8315cd1733a665cf994a793120cb1bc4567c14d2b2f2769ba6dd336208c96",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nSpecies identity & turnaround\nVombatus ursinus • Adult bare-nosed wombat • coarse umber-grey fur\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n01 / 10\nFront\nbroad bare nose, low stance\nProfile\ncompact barrel torso, stout limbs\nRear\nbroad rump and tiny tail\nThree-quarter\nshort rounded ears and head mass\nPROPOSED MODEL SCALE\n0.95 m nose–rump  |  0.34 m shoulder height  |  grass width 0.26 m\nLow, barrel-shaped torso; broad bare nose; small round ears; sturdy short legs, broad paws and strong digging claws;\ntiny inconspicuous tail.\nCOAT / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n02 / 10\nHead / bare broad nose, small ears\nForepaw / strong digging claws\nHindpaw / wide stable support\nCoat / coarse fur with subtle directional flow\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nRequired static poses\nRead the body mass, ground or branch support, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n03 / 10\nStanding alert pose\nFour feet planted, head lifted slightly; body low, robust and compact.\nResting pose\nLower belly toward ground; limbs comfortably folded or supported; no compressed\nanatomy.\nPOSE ACCEPTANCE\nBelly and flexed joints must not pass through ground during rest. No extended stilt-like limbs; maintain bulky body and short powerful legs.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Modular props & contact details",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nModular props & contact details\nCreate props as distinct assets; author clear contact positions, independent origins and appropriate surface detail.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n04 / 10\nFeeding pose\nHead lowers toward separate grass; keep feet on ground and muzzle close to blades.\nGrass clump • separate mesh\n0.26 m target width; anchored roots, independent geometry and subtle bend.\nSEPARATION / CONTACT\nSet animal root independently of prop origin. Use a collision proxy and named contact targets; check clearance at the close-up scale before baking poses.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nWalking cycle\nFour key visual beats • illustrative reference poses. Board 06 defines exact limb-side order, contacts and timing; validate in 3D blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n05 / 10\n01 Forefoot passing pose\nExample stance and foreleg motion; board 06 specifies LF swing.\n02 Hindfoot passing pose\nExample hindleg motion; board 06 specifies RH swing.\n03 Alternate forefoot pose\nExample opposite side stance; board 06 specifies RF swing.\n04 Alternate hindfoot pose\nExample hindleg recovery; board 06 specifies LH swing.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nMotion timing & contact plan\nWalking cycle • Production targets; adjust after 3D blocking and reference-footage review.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.28 s / ~31 frames at 24 fps\nROOT MOTION\n0.58 m forward (root-motion target)\nPHASE / LIMB STATE\n01  LF swing\n02  RH swing\n03  RF swing\n04  LH swing\nLF\nSwing\nSupport\nSupport\nSupport\nRH\nSupport\nSwing\nSupport\nSupport\nRF\nSupport\nSupport\nSwing\nSupport\nLH\nSupport\nSupport\nSupport\nSwing\n0%\n100% → repeat\nDORSAL CONTACT MAP • head faces left; R / L are animal sides\nR\nL\n01  LF swing\nR\nL\n02  RH swing\nR\nL\n03  RF swing\nR\nL\n04  LH swing\nMOTION LOGIC / LOOP CLOSURE\nA proposed four-beat lateral-sequence walk: LH → LF → RH → RF → LH. Stagger the four foot contacts, retain three-foot support in this slow walk, and avoid\na dog-like long stride. End pose equals start pose in local space; root displacement continues across loop. Check the loop seam.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot + COM / low stable center and slight heave\nSpine / small lateral sway and shoulder/hip opposition\nFour leg IK / independent plant targets and claws\nNeck / short head lift and low grazing posture\nJaw/ear / restrained expression, muzzle reach\nSmall tail / minimal articulation if visible\nASSET MODULES\nBody / weighted low-poly or high-res mesh\nEyes, nose, claws / independent materials\nGrass / separate clump and bend controls\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nAll four distinct contact events, no sliding feet.\nNo extended stilt-like limbs; maintain bulky body and short powerful legs.\nBelly and flexed joints must not pass through ground during rest.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR fur, roughness and coherent anatomy.\nSemi-realistic\nSimplify fur detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  03  WOMBAT\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nStanding alert pose\nLine 1942\nStatic species-proportioned quadruped with four planted feet and a raised head.\n03\nWalking cycle\nLine 1943\nLooping quadruped walk with four distinct limb-contact phases and coordinated torso\nmovement.\n05 / 06\nFeeding pose\nLine 1944\nStatic animal with head lowered toward a separate food or vegetation prop.\n04\nResting pose\nLine 1945\nStatic species-appropriate resting body with limbs folded or supported on the ground.\n03\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 1930; visual styles line 517. Full ten-style set is shown on boards\n08–09.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nAustralian Museum • Bare-nosed Wombat\nhttps://australian.museum/learn/animals/mammals/bare-nosed-wombat/\n"
+    }
+  ]
+}

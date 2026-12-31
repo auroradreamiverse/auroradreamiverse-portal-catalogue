@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Australian_Wildlife_02_Koala_Storyboard.pdf",
+  "sourcePdfSha256": "f42fcc301da8120965b71ad233b371612bde32a50c3591f19d3668548433a4bf",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nSpecies identity & turnaround\nPhascolarctos cinereus • Adult male • ash-grey coat • pale chest and ear fringe\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n01 / 10\nFront\nbroad ears, oval nose and pale chest\nProfile\ncompact rump and grasping limb proportions\nRear\nrounded rump; no projecting tail\nThree-quarter\near fringe and compact torso\nPROPOSED MODEL SCALE\n0.72 m body length  |  0.45 m crouched height  |  trunk Ø 0.26 m\nBroad head, fluffy round ears, dark oval nose, compact torso and powerful grasping paws; no external tail.\nCOAT / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n02 / 10\nHead / fluffy ear rim, dark oval nose\nForepaw / two opposed digits against three\nHind foot / opposed hallux and joined grooming digits\nGrip / curved claws meeting bark\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nRequired static poses\nRead the body mass, ground or branch support, and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n03 / 10\nTree-hugging pose\nSeparate vertical trunk; forearms wrap around bark and both hind feet support the\ntorso.\nBranch sitting pose\nBody settles into the Y fork; fold limbs, keep rump supported, muzzle clear of bark.\nPOSE ACCEPTANCE\nDo not invent a tail; preserve distinctive koala nose and ear silhouette. No floating paws or limb penetration; rump supported in branch fork.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Modular props & contact details",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nModular props & contact details\nCreate props as distinct assets; author clear contact positions, independent origins and appropriate surface detail.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n04 / 10\nModular trunk • separate geometry\nØ 0.26 m × 1.8 m; base pivot and bark relief; leave gripping clearance.\nY-fork • separate geometry\n0.70 m branch span target; broad seat at bifurcation, stable contact on fork.\nSEPARATION / CONTACT\nSet animal root independently of prop origin. Use a collision proxy and named contact targets; check clearance at the close-up scale before baking poses.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Climbing cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nClimbing cycle\nFour key visual beats • illustrative reference poses. Board 06 defines exact limb-side order, contacts and timing; validate in 3D blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n05 / 10\n01 Higher far forepaw grip\nIllustrate high reach and lower support; exact LF target on board 06.\n02 Raised near hindfoot grip\nIllustrate rising pelvis and advanced foot; exact RH target on board 06.\n03 Higher near forepaw grip\nIllustrate alternating forepaw reach; exact RF target on board 06.\n04 Hindfoot regrip / settle\nIllustrate next grip and settled pelvis; exact LH target on board 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nMotion timing & contact plan\nClimbing cycle • Production targets; adjust after 3D blocking and reference-footage review.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.80 s / ~43 frames at 24 fps\nROOT MOTION\n0.38 m upward (root-motion target)\nPHASE / LIMB STATE\n01  LF reach\n02  RH advance\n03  RF reach\n04  LH advance\nLF / hand\nReach\nSupport\nSupport\nSupport\nRH / foot\nSupport\nReach\nSupport\nSupport\nRF / hand\nSupport\nSupport\nReach\nSupport\nLH / foot\nSupport\nSupport\nSupport\nReach\n0%\n100% → repeat\nCONTACT MAP • animal facing trunk; L / R are animal sides\nL\nR\n01  LF reach\nL\nR\n02  RH advance\nL\nR\n03  RF reach\nL\nR\n04  LH advance\nMOTION LOGIC / LOOP CLOSURE\nEach reaching limb releases while the other three stay anchored. This alternating order is an animation planning pattern, not a measured koala gait; verify\nnatural motion in reference footage. End pose equals start pose in local space; root displacement continues across loop. Check the loop seam.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot + COM / upward translation against trunk\nSpine / gentle stretch and flex while climbing\nForelimb IK / grip constraints and contact-space switching\nHindlimb IK / foot wrap, opposed toe control\nHand/foot digit curls / grip release, clamp, bark clearance\nEar/jaw / small expressive shifts; no tail rig\nASSET MODULES\nBody / weighted skin, separate eyes/nose materials\nFur / cards, groom or baked textures by style\nTrunk and Y-fork / reusable independent props\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nEach active grip has a clear release, move, clamp event.\nNo floating paws or limb penetration; rump supported in branch fork.\nDo not invent a tail; preserve distinctive koala nose and ear silhouette.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR fur, roughness and coherent anatomy.\nSemi-realistic\nSimplify fur detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.12  /  AUSTRALIAN WILDLIFE  /  02  KOALA\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.12  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nTree-hugging pose\nLine 1939\nStatic koala gripping a separate trunk with both forelimbs and hind feet.\n03\nBranch sitting pose\nLine 1940\nStatic koala supported in a tree fork with folded limbs.\n03\nClimbing cycle\nLine 1941\nLooping alternating limb grips moving upward along a separate trunk.\n05 / 06\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 1930; visual styles line 517. Full ten-style set is shown on boards\n08–09.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nAustralian Museum • Koala anatomy, publication\nhttps://media.australian.museum/media/dd/Uploads/Documents/38145/ANH_vXX_04%2Blowres.57202ab.pdf#page=17\nAustralian Museum • Koala\nhttps://australian.museum/learn/animals/mammals/koala/\n"
+    }
+  ]
+}

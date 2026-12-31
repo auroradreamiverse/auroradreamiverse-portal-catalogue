@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-bears-01-brown-bear
+  title: Brown bear
+  description: Brown bear — original Mammals Bears production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Brown bear — original Mammals Bears production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-bears-01-brown-bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-bears
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Brown bear / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Brown bear / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Brown bear / static body and resting poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Brown bear / feeding and prop contact'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Brown bear / walking key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Brown bear / gait timing and contact'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Brown bear / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Brown bear / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Brown bear / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Brown bear / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Brown bear / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: a9385a583d5ea1a49a68f8ac5762bf3f192e1e22a443b48608566f0d1176c618
+    mediaSha256: 71c3c1e7466791420c510ff1b8af468f0a8fbf5215fd17b1ccd3d253907a7ea4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Brown bear / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: 94d13875a7fc54089d2e97b537ff52aa3af66626fdb300e631bce1070d3b2ac5
+    mediaSha256: 21b9ffb209b8f3b2e55306c03fa07b040e32d3c4d4177d4847cb16b472d90b67
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Brown bear / static body and resting poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: f347211b1e6bd18365923346183f1a8580e84809d544c0ce218567f5844af6b2
+    mediaSha256: 32744f5f19936532b02acf393e2370dee2de29b12f8da92b0ad7d32234ed3124
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Brown bear / feeding and prop contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: 4e1a215d57ac9d81d471c0465d254389a1d854c5aae75653440ecc4d57f6d13c
+    mediaSha256: e1ff82afbdd1668e3412cfca476e994b15c51877a9d0d00308ee1e40a9746024
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Brown bear / walking key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: c89f0c68d088668b80effe7ffa654a4dc6297dff9b83958890bba50a48a0a1d4
+    mediaSha256: f75190c93ed8ecee44ff4fbc6539b40378e848f0fdadfcf5ee12bcaef5b9a64b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Brown bear / gait timing and contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: d0f69526109ecb4b956a1f8d062a91e0a9275ad258d66f441083d1ec8d6396fd
+    mediaSha256: 5b05561a3516cfa62b1f46298ba3e31cbeab1cafe4237744bdf66867cadc4e5a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Brown bear / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: e42670779a64498bed64df350b79ee349129d80ce2b1e6cb39206e1dd6d7cf12
+    mediaSha256: 234addef402454c40f1213d0b0b0449e67927b2588b1c75d194f8c0da628e547
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Brown bear / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: 5651ea1e636e4e5c6a2489c2e919332b8466aa79bf57a43c9c0b44444442694e
+    mediaSha256: 5ca16b3e7e60a8d352668e04bb3e7d789a7d6028c57989eee65c9e74c6933f23
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Brown bear / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: 669c9c9a7896042b6d353d1e859581abf787ffbe01f0d8604e10816028d01a33
+    mediaSha256: ab1e5784f45972ef09ea0a5b32f3df4cbf6bf9ea63c0630e59ae8d4903012dc1
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Brown bear / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    renderedRgb8Sha256: a40698bcc3c098b7d871d746676d4f89e1d4fcb3c11809f39e8d13f8b606801a
+    mediaSha256: 21ae2eda9fd6d5964115b77f690c37577e5c0b7713f085354e6b90f8fba61201
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: ef1293d4374baf9f5be20f98a0df2fe9312b752f98b670412429dd5056a8a308
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fbears/mammals-bears-01-brown-bear/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: ef1293d4374baf9f5be20f98a0df2fe9312b752f98b670412429dd5056a8a308
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Bears_01_Brown_bear_Storyboard.pdf
+    sha256: 0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

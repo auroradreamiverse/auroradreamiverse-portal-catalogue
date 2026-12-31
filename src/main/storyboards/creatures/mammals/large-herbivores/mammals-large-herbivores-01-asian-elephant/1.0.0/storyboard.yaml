@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-large-herbivores-01-asian-elephant
+  title: Asian elephant
+  description: Asian elephant — original Mammals Large Herbivores production storyboard. All 8 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Asian elephant — original Mammals Large Herbivores production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-01-asian-elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-large-herbivores
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  ASIAN ELEPHANT - STANDING TRUNK-DOWN POSE'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  ASIAN ELEPHANT - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  ASIAN ELEPHANT - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  ASIAN ELEPHANT - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  ASIAN ELEPHANT - CONTACT AND RIG PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  ASIAN ELEPHANT - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  ASIAN ELEPHANT - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  ASIAN ELEPHANT - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  ASIAN ELEPHANT - STANDING TRUNK-DOWN POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: 0e3f21389727b2e150190f267814125b88668fc4ebd5d79c7ceb2a5b2f1efe15
+    mediaSha256: 6500cc673769a9ea3f7051340c71534e12c3408c33d190823690cbbf02109046
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  ASIAN ELEPHANT - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: 94b10f4bb3382ff006e1eb1926544d4f3567e804fedf485569cf42005ef7faea
+    mediaSha256: 11a5564bd85d12c165037decd275bbcc2bb813829f64e1610252eed06abec6f6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  ASIAN ELEPHANT - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: 347b08ec7d01e7bd02fba83794b8a4246a954718daca0b7854ab5f3517d3eba8
+    mediaSha256: 5dfa876ea0109673ae1b7fb9880d295ae68bb51811407ea9fd170c613b865fe1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  ASIAN ELEPHANT - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: 84f26303c5fac1762cf0992ca5c79c8988dd272ff70229216ba0dcbc249828d3
+    mediaSha256: 77c79c44f0696391f40b8518e331a3ddf2f01cf52d4875d7608b16d0c0b5c83c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  ASIAN ELEPHANT - CONTACT AND RIG PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: 7ab5c795ff2d31efeb878282302e25c6f8114a053febbcd1614276dbc0696ad5
+    mediaSha256: 262b15946956b06c18a7baef7fb0c688e26cba4472ddc0f479f52bd173ab7295
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  ASIAN ELEPHANT - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: e1630fd416bf48cee579ce3462221827386586879f57431b70e114f65ea35d9f
+    mediaSha256: 6928997818f9cf9810fa0d1eed09c60fb4d87280701b9e1a42f142192c43cee8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  ASIAN ELEPHANT - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: ba0ce59fdffe3b5e793ef201a0722b0eb4b34994720ef81b2f332cd42afda033
+    mediaSha256: 916170ff5517a4a51529a682311efb309d69667a4aebce40725c8d225d382ca3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  ASIAN ELEPHANT - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    renderedRgb8Sha256: 2381dd918b7ec0383a1387b58f99dcb2dfe2622e855676c485d0737a61f62d0e
+    mediaSha256: a3f583f2b76ac37a73069a8fec3e8e2e0aff18d6d845d796b7e694bc856993e8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 23d883076dbbe2a3f74784184fa97ac66a7fd17c2e8aab75de7efea0b3512838
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Flarge-herbivores/mammals-large-herbivores-01-asian-elephant/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 23d883076dbbe2a3f74784184fa97ac66a7fd17c2e8aab75de7efea0b3512838
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Large_Herbivores_01_Asian_elephant_Storyboard.pdf
+    sha256: 2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

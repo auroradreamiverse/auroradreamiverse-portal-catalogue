@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-large-herbivores-04-indian-rhinoceros
+  title: Indian rhinoceros
+  description: Indian rhinoceros — original Mammals Large Herbivores production storyboard. All 8 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Indian rhinoceros — original Mammals Large Herbivores production storyboard. All 8 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-04-indian-rhinoceros
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-large-herbivores
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  INDIAN RHINOCEROS - STANDING ALERT POSE'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  INDIAN RHINOCEROS - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  INDIAN RHINOCEROS - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  INDIAN RHINOCEROS - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  INDIAN RHINOCEROS - CONTACT AND RIG PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  INDIAN RHINOCEROS - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  INDIAN RHINOCEROS - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  INDIAN RHINOCEROS - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  INDIAN RHINOCEROS - STANDING ALERT POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: a66065ba046ab9ee430bb1443bb4382e2fa3faf224a3fbff91f6c0f784f08125
+    mediaSha256: 875834364bb2da6eaf58edad2e7448952bbdb9095d2647e9b1bb5a5b8a585d6b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  INDIAN RHINOCEROS - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: 2617efb93550e8e89785e7a888058dfcad79829efd512db900274244feef26ca
+    mediaSha256: 2bcd8ae1d773dec8b3b0e65b5a3b9c624ecd397d470ff5df5469b329533750a5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  INDIAN RHINOCEROS - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: 447fb573540eecf48e9e5799ffaf328ec843c6e0aeac1abf9c4c1fad82dded17
+    mediaSha256: 020455b08d9702d5c062a07b101527a324212052b2ef00e656cd9a1bdc68bdf5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  INDIAN RHINOCEROS - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: 9df6466b3803e6b58b6acf384e7620cc9e86f7cb227203a2d10fa33b5e9d8ee6
+    mediaSha256: 108301e296112d0b77199cc449c2edf88900e244b078c25007c9f089dbc917bd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  INDIAN RHINOCEROS - CONTACT AND RIG PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: 818633d9b68c63292b9abdaecf0b867c2c8f37aaccf45b12cf6512aa1304b7c2
+    mediaSha256: ac875191438790ac98a3cf282d3a79a30899901f5afb649794c033832939d797
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  INDIAN RHINOCEROS - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: 374ce838be6c0206203aa3e9d2fc717ba8d93d980348c67b7bf87835538c0c5c
+    mediaSha256: ac118ea7ef4d7e5329203ca5fb8f272348b1a60c51683b82ada4e812e371247a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  INDIAN RHINOCEROS - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: 7c796a46a3cafaef88811856ccbcf42bb03a3b4b74e2fd5615f342c7e1c93fde
+    mediaSha256: f79f341a0083caeb149deb066c3fd4eb0c42bb474959db577e20cbe867569e2a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  INDIAN RHINOCEROS - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    renderedRgb8Sha256: d8c3f9deff1b6b3643511e9bd6836b6ab3cd442bef129400963787a1ffb8ed27
+    mediaSha256: 38d1dca8ed7f1481841b4ad3a18f4f7758e6ecff80a958cd00aab2af8f6b9454
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: cfb9b879dacbb041ab49556c73071f079333e66ce33e4fb9372ec43fc5a0b2bf
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Flarge-herbivores/mammals-large-herbivores-04-indian-rhinoceros/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: cfb9b879dacbb041ab49556c73071f079333e66ce33e4fb9372ec43fc5a0b2bf
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Large_Herbivores_04_Indian_rhinoceros_Storyboard.pdf
+    sha256: 445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

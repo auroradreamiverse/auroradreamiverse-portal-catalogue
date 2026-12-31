@@ -1,0 +1,200 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-cats-02-siamese-cat
+  title: Siamese cat
+  description: Siamese cat — original Mammals Cats production storyboard. All 8 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Siamese cat — original Mammals Cats production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-02-siamese-cat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-cats
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  SIAMESE CAT - QUADRUPED ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  SIAMESE CAT - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  SIAMESE CAT - SEATED AND GROOMING POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  SIAMESE CAT - SLOW WALK CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  SIAMESE CAT - CURLED REST AND CONTACT PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  SIAMESE CAT - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  SIAMESE CAT - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  SIAMESE CAT - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  SIAMESE CAT - QUADRUPED ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: 832e008d3dd44eeab973639a8e098a306879c9bd8a0639cad345f4b2218ad296
+    mediaSha256: a1612d79285570f8c0a2db0f35f1d5c547cae916a48e8cf7be3b2f8a69112ccf
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  SIAMESE CAT - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: a740745467eb18e239c40bf82d1d24c3911dfe20f416cd0589c9aed84e8b27b3
+    mediaSha256: d2d5ab2e87491a19437cc1bb171c106b7fac334b1a0cc1b0494c56388e32b9b7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  SIAMESE CAT - SEATED AND GROOMING POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: 23c3092501b728157cb3dd8ed4f827a1ce37e9fd5645ad32feda598ebe2e9b8d
+    mediaSha256: f4060b33763da087078752faeb677b34f23d80a6b20bc0866c8fd45cabe6c8f4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  SIAMESE CAT - SLOW WALK CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: f99f2f9364d1c04a7621fd097eee5d87e388294c82ad5654d64a2352fd5c3956
+    mediaSha256: d04b9cb8721ddbe821de0fdff26801e73c6f24650c2e3ec44200f6b4d1d8ddf5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  SIAMESE CAT - CURLED REST AND CONTACT PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: b97c441cb85b811d368251311fa43451850e614e75631f1fd05d5ec35e4296a3
+    mediaSha256: 0fae47fa754c7a9cefa459fade9a1cd113a32a2a0f7772ba1e72c85078d58245
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  SIAMESE CAT - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: ba2170329e1474498be1039817155ef57e00cb85766aa01703f379796202bc0d
+    mediaSha256: 501de241683f65a5451a337bcf2ca550aeb4c6ed5bfc4374ec33c205df0a42ab
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  SIAMESE CAT - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: bda4e1b075809dc8182419ab3b639a84f41b1f28a1e7ece3e4bfb977328e33ce
+    mediaSha256: 9f06f5c017588764dec5653f146862d5b5f1d07aec634993828e937913ea9089
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  SIAMESE CAT - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    renderedRgb8Sha256: 119ab37e81440ba166e745bf0555eb725e76cf0deefd13fdb75de6ad65ef380f
+    mediaSha256: 45e3aa188fdeb09e5dca2fc210951a119b7fa4e61c7f9c268c3c3267ba4ede64
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4d14a2ef6b4b88a603874e86cab52dc8e64e1a4fa70ab50e5ae4dde7b8a1fdfa
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fcats/mammals-cats-02-siamese-cat/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4d14a2ef6b4b88a603874e86cab52dc8e64e1a4fa70ab50e5ae4dde7b8a1fdfa
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Cats_02_Siamese_cat_Storyboard.pdf
+    sha256: 9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue
