@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-small-and-medium-wildlife-06-beaver
+  title: Beaver
+  description: Beaver — original Mammals Small and Medium Wildlife production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Beaver — original Mammals Small and Medium Wildlife production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-06-beaver
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-small-and-medium-wildlife
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Beaver / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Beaver / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Beaver / static pose library'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Beaver / contact and prop separation'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Beaver / motion key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Beaver / timing and motion controls'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Beaver / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Beaver / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Beaver / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Beaver / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Beaver / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: b0369707f05fa24eb45a065e8a586f0b3eba46c68853fc5952d1fc98ff54d8b6
+    mediaSha256: 25cf7ff8aac391635ad2db18228adab5f7a45bd2e7816eeeaf897a879d555941
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Beaver / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: bd0677a5875a09a5723a74dd949667f30c52c668bba53fc88137ea8c216d7c25
+    mediaSha256: 46f15c9a5e17e3d30584eb59f58438d97a56712e4f67e74b34d251f97cd37358
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Beaver / static pose library'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: 8f134efec38512f30a89dc1615825e3a164dd557854f93958eace7449f93fac7
+    mediaSha256: 0a743473eec6f76556122e4edce6757b0b736fb2506f181686762132e66c8085
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Beaver / contact and prop separation'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: 6632f89528606f1bfebb8b64aea7e71b7e2a0d0cdb65b42c9144827fa4b35b58
+    mediaSha256: aaeab96397cc4f55f4c814f8cceefd6729f37b2d1e57b91391eda7e24ea2aea4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Beaver / motion key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: 9e60e7fa98a511859424221458f6fc67c9ff8191a80fcfcc04e1732afc52b95a
+    mediaSha256: d59ca344c8fd113f8ef44205b8ed563068e04e10faec94d84b5ca96675b88857
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Beaver / timing and motion controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: df8f32b67b673bbe4a0dcf22fa3f622b8ab3817a84c0ba555cfb409bf73f3172
+    mediaSha256: ffe030c054d5f2435bd749626f2ee44e1e5b20e496e546e330061f294ea673a3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Beaver / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: 4cf7c4773189831709202c577e419e323952efd9ce17366d8fc938eb0741162f
+    mediaSha256: 6406ba9eed51a9e12962f21da9f8da858b9ec887198cb9d77389f76b5c9219c7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Beaver / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: 020d71ba250dcca993f0cb5fa34ab82ad643be8c7bc15684325204e840f5c62e
+    mediaSha256: 008b5668660747572505b3b5a947edc5ed64fa13a05d2d8b4319bf2b760ddbec
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Beaver / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: 1b3c7db49f0fb890c48724c99a3580d1d3d575c515a276e3c2ac37c94099e0fa
+    mediaSha256: 0f10c1ae8649d943d2fa109d6bd05d526dd94ec3722ea5be8ff4f751c7d54d2b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Beaver / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    renderedRgb8Sha256: d3cfcb0363c6066c4898454d035d7dd67177206be898cdca584c9b6c3d0d2e7a
+    mediaSha256: 74d5b7a089ad47ab3bf2fdb9fe112502e45d68499a1653d936c8a607ff40d23f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: ea92b74f114917dea995f3edcb0fa1d86e17201f18e59fed95cc308b25dfaf2b
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fsmall-and-medium-wildlife/mammals-small-and-medium-wildlife-06-beaver/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: ea92b74f114917dea995f3edcb0fa1d86e17201f18e59fed95cc308b25dfaf2b
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Small_and_Medium_Wildlife_06_Beaver_Storyboard.pdf
+    sha256: 7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

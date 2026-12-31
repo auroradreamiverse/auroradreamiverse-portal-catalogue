@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Primates_02_Chimpanzee_Storyboard.pdf",
+  "sourcePdfSha256": "468fcb54d0547b842a927d8ed125b40f35a47eb1d3741198b0d9f4fd3a608e0b",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Chimpanzee / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nChimpanzee / turnaround\nAdult common chimpanzee  |  Pan troglodytes\n02 Chimpanzee • Original concept storyboard / proposed production targets\n01 / 10\nFront three-quarter\nOverall silhouette • forelimbs • seated balance\nLeft profile\nTorso depth • limb proportions • support\nRear three-quarter\nRump • back • limb alignment\nSpecies identity\nProminent ears, dark brown-black coat, softly mottled tan bare face, lean waist\nand long forearms; no tail.\nSeated observation pose\nStatic chimpanzee seated with knees flexed and hands resting in front.\nProposed scene dimensions\nUpright height\n1.25 m\nSeated height\n0.77 m\nArm span\n1.65 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nIdentity and anatomy details\nChimpanzee  |  head • hands • feet • fur\n02 Chimpanzee • Original concept storyboard / proposed production targets\n02 / 10\nFace / front\nSpecies-specific eyes, facial structure and bare skin\nHand construction\nIndependent digit chains and nail/skin zones\nHindfoot construction\nPreserve toe articulation and contact surface\nHead / profile\nFur direction, ear placement, muzzle and material transition\nMaterial construction\nShort dark hair with sparse cheek margins; wrinkled skin, brown mottling, bare hands and soles, matte nails.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Branch-hanging pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nBranch-hanging pose\nChimpanzee  |  static catalogue configuration\n02 Chimpanzee • Original concept storyboard / proposed production targets\n03 / 10\nPrimary pose reference\nFull silhouette and intended support configuration\nSeparate support prop\nContact and clearance\nBoth overhead grips lock to independent\nbranch sockets. Support remains a separate\nobject; use local-space grip or surface targets.\nProposed scale: Branch: 1.60 m long; 0.10 m\ngrip diameter.\nExact catalogue requirement\nStatic chimpanzee suspended from a separate branch by both hands, with knees bent.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Fruit-feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nFruit-feeding pose\nChimpanzee  |  static feeding or food-handling configuration\n02 Chimpanzee • Original concept storyboard / proposed production targets\n04 / 10\nPrimary pose reference\nIndependent food object; show the intended hand-to-food relationship\nIndependent food prop\nAttachment and handling\nIndependent fruit or seed mesh; place\nprimary pivot at object center and grip socket\nin hand. Preserve finger contact, mouth\nclearance and grounded seated balance.\nProposed scale: 0.06 m fruit diameter.\nExact catalogue requirement\nStatic seated chimpanzee holding a separate fruit in one hand.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Knuckle-walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nKnuckle-walking cycle\nChimpanzee  |  illustrative locomotion key poses • travel direction to the right\n02 Chimpanzee • Original concept storyboard / proposed production targets\n05 / 10\nA / initial support\nB / transfer or advance\nC / opposite support\nD / passing or recovery\nCycle intent • 1.30 s / 39 frames at 30 fps\nKeep long arms and visible shoulder roll; foreknuckle contact and sole support, no wrist hyperextension. The stills illustrate the motion; precise contacts and\nloop timing must be checked in a rig.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Contact logic and loop plan",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nContact logic and loop plan\nChimpanzee  |  proposed animation controls • schematic rather than measured gait\n02 Chimpanzee • Original concept storyboard / proposed production targets\n06 / 10\nContact study\nPose and contact acceptance\nBoth overhead grips lock to independent branch sockets; pelvis\nhangs below hand line, knees flex; fruit socket on one palm, other\nhand weight-bearing. Check visible contact, no mesh penetration,\nlimb reach and stable balance at each transition. Contact targets\nare technical proposals.\nController contact schedule\nProposed normalized 0–100% cycle • solid = anchored / holding; pale = moving\nor released.\n0%\n25%\n50%\n75%\n100%\nLeft hand\nRight hand\nLeft foot\nRight foot\n0% / start\n100% / loop closure\nControl rules\nKeep long arms and visible shoulder roll; foreknuckle contact and sole\nsupport, no wrist hyperextension. Resolve actual left/right footfall timing in\nthe rig; match first pose at next stride displacement.\nClip planning target\n1.30 s / 39 frames at 30 fps • IK lock during support; blend release and\nreacquisition.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nModular build and rig specification\nChimpanzee  |  proposed Sarga / DCC production handoff\n02 Chimpanzee • Original concept storyboard / proposed production targets\n07 / 10\nBase mesh and editable assembly\nOne species base mesh with separate eyeballs, lids, jaw/mouth\ncavity, nails, differentiated groom groups and independent props.\nPreserve species silhouette across all LODs.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nNeck + head / face\nShoulder L/R\nArm → wrist → digits\nHip L/R\nLeg → ankle → toes\nGroom / skin\nSeparate material zones\nProp root\nIndependent grip / contact sockets\nRig and deformation\nScapular glide, long forearm twist, finger IK/grip, independent wrist and\nelbow pole controls, toe opposition; no tail bones.\nMaterial palette / production targets\n#292320\n#4D382A\n#9A7866\n#544B45\nShort dark hair with sparse cheek margins; wrinkled skin, brown mottling, bare\nhands and soles, matte nails. Swatches are proposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at joints, eyelids and digit creases.\n• No intersecting fingers, toes, tail, props or groom.\n• UV/material IDs and groom groups persist across LODs.\n• Test static presets, IK contact, clip loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nVisual styles 01–05\nChimpanzee  |  exact catalogue style set • same species and core silhouette\n02 Chimpanzee • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin, fur and microdetail.\n02  Semi-realistic\nReadable anatomy; softened microdetail.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nVisual styles 06–10\nChimpanzee  |  exact catalogue style set • same species and core silhouette\n02 Chimpanzee • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nExact catalogue briefs and coverage\nChimpanzee  |  source traceability • all four subvariants\n02 Chimpanzee • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nSeated observation pose\nStatic chimpanzee seated with knees flexed and hands resting in front.\n01 / 02\nLine 1907\nKnuckle-walking cycle\nLooping grounded locomotion with knuckle and hindfoot support.\n05 / 06\nLine 1908\nBranch-hanging pose\nStatic chimpanzee suspended from a separate branch by both hands, with knees bent.\n03 / 06\nLine 1909\nFruit-feeding pose\nStatic seated chimpanzee holding a separate fruit in one hand.\n04 / 06\nLine 1910\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.11\nMammals > Primates • table rows 1907–1910 • subtype style list, line 516.\nTen styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect identity, grip, joint limits and loop in 3D production. Awaiting user\napproval.\n"
+    }
+  ]
+}

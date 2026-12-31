@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_09_Flying_fox_Storyboard.pdf",
+  "sourcePdfSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Flying fox / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / turnaround\nPteropus vampyrus | Large flying fox; foxlike dark face, orange neck ruff, large membrane wings and two gripping hindfeet.\n09 Flying fox  |  Original concept storyboard / proposed production targets\n01 / 10\nVentral / front\nSide flight\nDorsal / back\nIdentity and silhouette\nCompact furry body and fox-like head with broad leather-like membranes\nspanning elongated finger bones; no long tail.\nShort dark head and body fur with rich golden-russet neck; thin shaded\nmembranes have subtle vascular texture and fold creases, no feathers.\nProposed scene dimensions\nHead and body\n0.32 m\nExtended wingspan\n1.35 m\nBody / wing-root width\n0.12 m\nRoost branch diameter\n0.055 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Flying fox / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n09 Flying fox  |  Original concept storyboard / proposed production targets\n02 / 10\nFoxlike head / ruff\nWing wrist / thumb\nHindfeet / branch grip\nFinger-supported membrane\nLimb and appendage anatomy\nHooked thumb claw at each wrist, long\nfinger-supported membranes and two separate\nrear feet with hooked digits for roost. Do not\nadd bird feathers or a tail.\nMaterial / groom plan\nShort dark head and body fur with rich\ngolden-russet neck; thin shaded membranes\nhave subtle vascular texture and fold creases,\nno feathers.\nProposed material palette\nWing\nmembrane\nWing\ntranslucency\nRufous\nneck\nBody fur\nFace /\nclaws\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody, eyes, mouth, facial/body groom, wing membranes, elongated digit bones, thumb and hindfoot claws, independent roost branch.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Flying fox / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n09 Flying fox  |  Original concept storyboard / proposed production targets\n03 / 10\nUpside-down roost pose\nWings-spread flight pose\nAlternate roost angle\nSeparate roost branch\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Flying fox / contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / contact and prop separation\nLarger reference views with independent contact and balance requirements\n09 Flying fox  |  Original concept storyboard / proposed production targets\n04 / 10\nUpside-down roost pose\nWings-spread flight pose\nHorizontal roost branch\nContact and clearance\nRoost: both hindfeet hooked on branch, head down, wings folded/wrapped. Flight: no support prop,\ntwo extended wings with visibly tensioned membranes and hindfeet trailing.\nSeparate asset / acceptance\n0.055 m diameter; independent horizontal branch, two separately named hindfoot contacts. Maintain\ndistinct transforms and contact targets. Check all connections, skin and groom clearance from\nseveral angles.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Flying fox / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / motion key-pose studies\nWingbeat flight cycle | Illustrative snapshots; phase and contact targets are defined independently on page 6\n09 Flying fox  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / High upstroke\nWings lifted, elbow/wrist and\nlong fingers articulated.\n02 / Mid downstroke\nWings sweep down through\nbroad horizontal extension.\n03 / Low downstroke\nWing tips flex below body,\nmembrane stays supported.\n04 / Recovery\nupstroke\nElbow and wrist partially fold\nto recover upward.\nMotion character\nBilateral wingbeat with coordinated shoulder, elbow, wrist, finger and membrane shape. Keep membranes attached at body and hindlimb; avoid feather-like wing\ndesign. Stills are design references, not verified animation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Flying fox / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n09 Flying fox  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized movement phases / suggested key targets\n0%\nHigh upstroke\nVisual study\nWings lifted, elbow/wrist and long\nfingers articulated.\n25%\nMid downstroke\nVisual study\nWings sweep down through broad\nhorizontal extension.\n50%\nLow downstroke\nVisual study\nWing tips flex below body, membrane\nstays supported.\n75%\nRecovery upstroke\nVisual study\nElbow and wrist partially fold to\nrecover upward.\nCycle duration\n0.34 s\n~10 frames at 30 fps\nRoot travel target\n0.85 m\nwingbeat\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nBilateral wingbeat with coordinated shoulder, elbow, wrist, finger and membrane\nshape. Keep membranes attached at body and hindlimb; avoid feather-like wing\ndesign. Timing and travel are proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Flying fox / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n09 Flying fox  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual front view\nHead\nElbow\nWrist\nFingers\nHindfeet\nWing bones in teal; membrane edge in gold. Both hindfeet separate.\nCore hierarchy\nFlight root > torso > chest > neck/head; left/right\nshoulder, elbow, wrist and multi-joint wing fingers;\nthumb hooks; two hindfoot chains with branch locks;\nmembrane skin/correctives.\nSpecies-specific controls\nPaired wing IK/FK with shoulder, elbow, wrist and\narticulated long digits; membrane stretch/fold\ncorrectives; both hindfeet independently hook branch.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Flying fox / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n09 Flying fox  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Flying fox / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n09 Flying fox  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Flying fox / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nFlying fox / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n09 Flying fox  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1984\nUpside-down roost pose\nStatic bat suspended by its feet with wings wrapped around the body.\n03\n1985\nWings-spread flight pose\nStatic airborne bat with membrane wings fully extended.\n03\n1986\nWingbeat flight cycle\nLooping bat flight with articulated finger-supported membranes.\n05\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nAnimal Diversity Web: large flying fox anatomy, wingspan and fruit-bat morphology.\nhttps://www.animaldiversity.org/accounts/Pteropus_vampyrus/\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}

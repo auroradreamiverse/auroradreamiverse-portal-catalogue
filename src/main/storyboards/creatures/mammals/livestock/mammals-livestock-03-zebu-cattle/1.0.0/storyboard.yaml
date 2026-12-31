@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-livestock-03-zebu-cattle
+  title: Zebu cattle
+  description: Zebu cattle — original Mammals Livestock production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Zebu cattle — original Mammals Livestock production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-03-zebu-cattle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-livestock
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  ZEBU CATTLE - STANDING ALERT POSE'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  ZEBU CATTLE - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  ZEBU CATTLE - FEEDING AND RESTING POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  ZEBU CATTLE - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  ZEBU CATTLE - CONTACT AND RIG PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  ZEBU CATTLE - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  ZEBU CATTLE - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  ZEBU CATTLE - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  ZEBU CATTLE - STANDING ALERT POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 6a5a02fe01c302cdad4bb804a15e79d612b2603e2d60b202ca584104235ba872
+    mediaSha256: 27a8bfebc9c6410640ef3d478e6771be5ab19214f818ad3806ff921b0659ba4b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  ZEBU CATTLE - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 374dc92a01120f83d5b88699c78a2eefd0ba28e694a958a967e1d6f3860052d8
+    mediaSha256: 576a9ac61b6535ebf51534b5ec24cc7cd790cfefb3eb16b9545f2fcaecf76910
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  ZEBU CATTLE - FEEDING AND RESTING POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 0e141823aac201991d40f6fba3a09949ed7a2869d17108e8a637ab391f00b274
+    mediaSha256: 1315e377be116639d3f071da96432355cf2d0b69d95810792c89d463652e13ce
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  ZEBU CATTLE - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 16414f0f8825f4b81c61e98a03cd3233862da548a71c520023df5386e58c5157
+    mediaSha256: b7d696aaae305569e4bfe2eefc9abebe6d9ed7bf5ef4e6fea48471899eb472cb
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  ZEBU CATTLE - CONTACT AND RIG PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 0a4dfce963e39400293e3964e6e80e3c62235c4ee7a7ab6c718a0482299cd707
+    mediaSha256: 874009b890cdd156f3a058a9f33ab78c74273f149e60ac2894272fe38f93b6d0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  ZEBU CATTLE - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 663b89869795444e8d0fe20b9f2f69a59ab8f1043f7abe39db73c25e732d5d36
+    mediaSha256: 512632ffc5499e59f833f3c0b16cd82c210e9f2b7f61fa870cf31335c490a068
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  ZEBU CATTLE - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 7e175b0344af53e61e2ce7fc828eb271e29c9db05f975f40b4f5378b372c0a6f
+    mediaSha256: ebdeab68769a1c0569409ac8ab3dc8f44d8fd6d674541b482026be7d69c323a2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  ZEBU CATTLE - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    renderedRgb8Sha256: 0e0f78e424d18c5486f5212e503d81086b39ef0b843d4a94c032eaea7bdb1858
+    mediaSha256: 95b9e879fecb18010bbcd228bb2a4824b88aa84179702f0e32c3267ba169be06
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: fc5dbd8750d7d2fddb618948303750f53c1c02e80d7a980830d621020d6fe8c1
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Flivestock/mammals-livestock-03-zebu-cattle/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: fc5dbd8750d7d2fddb618948303750f53c1c02e80d7a980830d621020d6fe8c1
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Livestock_03_Zebu_cattle_Storyboard.pdf
+    sha256: 192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

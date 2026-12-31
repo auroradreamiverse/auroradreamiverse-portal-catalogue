@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-livestock-05-domestic-goat
+  title: Domestic goat
+  description: Domestic goat — original Mammals Livestock production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Domestic goat — original Mammals Livestock production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-05-domestic-goat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-livestock
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  DOMESTIC GOAT - STANDING ALERT POSE'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  DOMESTIC GOAT - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  DOMESTIC GOAT - FEEDING AND RESTING POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  DOMESTIC GOAT - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  DOMESTIC GOAT - CONTACT AND RIG PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  DOMESTIC GOAT - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  DOMESTIC GOAT - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  DOMESTIC GOAT - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  DOMESTIC GOAT - STANDING ALERT POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: 244f71f809174a4f01272e299d9ec8e6f92703defd3ccbc985844df2aaec52b1
+    mediaSha256: 79f72bd39b3e95a4d6f4adb73e61f608f0a37f9e3c0862999bf4ee79fac6d6af
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  DOMESTIC GOAT - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: 9fa59f45c668ba25282d90d1a3999f03d85b5080909c939c7a28510a8ea02695
+    mediaSha256: ed3dec36c0e47448dcad242ccc641c39e058cb9e9708df353cfa458a06e13f3b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  DOMESTIC GOAT - FEEDING AND RESTING POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: ddcc698675ab9094c94d3d6cbd6a4679d8592a45af32d8515a2565e55b40af79
+    mediaSha256: cdb5dc946e76b757fd5eca6ad362dd6e40db4b3aa3212788b2328b4796f4c03a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  DOMESTIC GOAT - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: 34a8b20ec5f8fcb84bd9b0c6ad1eccffc374265834cacb1973370bc28b403d2d
+    mediaSha256: 38fb97897ca791753c466b2d5322c6e992034f9aa0d68342821309893839d84a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  DOMESTIC GOAT - CONTACT AND RIG PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: bdca2d563ec7a2f0d61c139a7e504e01840db4cef69c53d3b7a4fc7901cb0a63
+    mediaSha256: 161519d941b480fd6c522bc0e5f28d6a43ea625217492e8ada3778eff14560d2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  DOMESTIC GOAT - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: ad609020560163a998a6579ec1f44dfe2ed6bd8cb01d047e87e8283cc9577de0
+    mediaSha256: 5e8242446ccf2e06e8f1bc816034f4b53db3793b1db8fb97f972297b4a7019ca
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  DOMESTIC GOAT - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: d98d9edb9798dab5f6888e47f290967b1b38d9bd352f8dc5abaef5c8091db69f
+    mediaSha256: f1568dcd577a1ba0a08ff027c88c12ad981c5519dc1e11ab55a018083fd8606f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  DOMESTIC GOAT - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    renderedRgb8Sha256: bae806c0edf23fb01c8ad5ff1af976355b57275a1be1ebe4373de843f19ebc50
+    mediaSha256: 6df52b0b043b90f065a70593e5a4fda8a9098f1b76a7839f5354d41397ded05e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: a62db45a156d3b0c4b7b9eaafd5e155380512862da2ac6062bbd6c60f15b5e50
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Flivestock/mammals-livestock-05-domestic-goat/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: a62db45a156d3b0c4b7b9eaafd5e155380512862da2ac6062bbd6c60f15b5e50
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Livestock_05_Domestic_goat_Storyboard.pdf
+    sha256: 19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

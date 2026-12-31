@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_07_Meerkat_Storyboard.pdf",
+  "sourcePdfSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Meerkat / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / turnaround\nSuricata suricatta | Adult meerkat; sandy grizzled coat, dark eye patches, back bands, tapered dark-tipped tail and digging claws.\n07 Meerkat  |  Original concept storyboard / proposed production targets\n01 / 10\nFront\nSide profile\nRear\nIdentity and silhouette\nSlender mongoose body, upright lookout silhouette, thin pointed muzzle, slim\nlimbs and long tapering tail.\nShort grizzled sandy body coat, darker horizontal dorsal bands and eye\npatches; lighter inner limbs and muzzle.\nProposed scene dimensions\nHead and body\n0.29 m\nTail length\n0.24 m\nLookout height\n0.32 m\nShoulder height\n0.13 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Meerkat / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n07 Meerkat  |  Original concept storyboard / proposed production targets\n02 / 10\nHead / eye patches\nForepaw / digging claws\nHindpaw / pads\nBack bands / tail\nLimb and appendage anatomy\nLong curved foreclaws for digging, four\nfunctional digits per foot. Tail tip can stabilize\nthe upright posture but is not a fifth limb.\nMaterial / groom plan\nShort grizzled sandy body coat, darker\nhorizontal dorsal bands and eye patches; lighter\ninner limbs and muzzle.\nProposed material palette\nSandy coat Belly /\nthroat\nDorsal\nbands\nEye patch\nTail tip\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody, eyes, nose, teeth, digging claws, coat groom, independent sand mesh and optional displacement/particle system.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Meerkat / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n07 Meerkat  |  Original concept storyboard / proposed production targets\n03 / 10\nUpright lookout pose\nAlternate lookout angle\nSeparate sand patch\nDigging stance reference\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Meerkat / digging motion",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / digging motion\nSeparate sandy surface and alternating forepaw scoops; illustrative snapshots with production targets\n07 Meerkat  |  Original concept storyboard / proposed production targets\n04 / 10\n01 / Reach\n02 / Rake\n03 / Opposite reach\n04 / Opposite rake\nDig controls\nLeft reach\nLH + RH planted; right\nfront supports.\nLeft rake\nClaw arcs back; displace\nsand.\nRight reach\nLH + RH planted; left\nfront supports.\nRight rake\nClaw arcs back; restore\nstart.\nDig loop acceptance\nTarget 0.9 s (27 frames at 30 fps). Alternate rake arcs; keep hind-foot locks and separate sand displacement. Do not bake sand into paw geometry.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Meerkat / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / motion key-pose studies\nFour-foot walking cycle | Illustrative snapshots; phase and contact targets are defined independently on page 6\n07 Meerkat  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / Far forepaw\nswing\nFar front reaches, low\nshoulder shift.\n02 / Near hindpaw\nswing\nNear hind moves; head stays\nforward.\n03 / Near forepaw\nswing\nNear front advances,\nopposite side supports.\n04 / Far hindpaw\nswing\nFar hind advances; tail\nbalances.\nMotion character\nShort quick quadruped steps and forward neck, steady head. Separate dig cycle uses alternating forepaw rakes with fixed hindfeet, not the walking clip. Stills are\ndesign references, not verified animation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Meerkat / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n07 Meerkat  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized gait / stance and swing\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nStance / locked paw\nSwing / reposition\nTouchdown order: LH > LF > RH > RF\nCycle duration\n0.75 s\n~22 frames at 30 fps\nRoot travel target\n0.22 m\nstride\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nLock stance paws in world space; clear claws in swing; retain shoulder and pelvis\nmotion without foot skating. Timing and travel are proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Meerkat / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n07 Meerkat  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual side view\npelvis\nspine\nchest\nneck\nhead\njaw\nhip\nknee\nhock\nrear paw\nscapula\nelbow\nwrist\nfore paw\ntail\nSupport / near-side limb IK; mirror opposite side. Schematic, not a skeleton.\nCore hierarchy\nRoot > pelvis > lumbar spine > chest > shoulders >\nneck/head; four IK chains, tail spline, finger/claw\ncontact controls and lookout balance preset.\nSpecies-specific controls\nStanding-to-lookout posture blend, hind-foot support\nand tail balance control; forepaw rake target and claw\nroll; sand displacement driven independently.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Meerkat / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n07 Meerkat  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Meerkat / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n07 Meerkat  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Meerkat / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nMeerkat / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n07 Meerkat  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1978\nUpright lookout pose\nStatic hindleg stance with forepaws drawn to the chest and tail balancing behind.\n03\n1979\nFour-foot walking cycle\nLooping short quadruped steps with head held forward.\n05\n1980\nDigging motion\nRepeated alternating forepaw scoops against a separate sandy ground surface.\n04\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nSmithsonian National Zoo: eye patches, dorsal stripes, digging claws and sentinel behavior.\nhttps://nationalzoo.si.edu/animals/meerkat\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}

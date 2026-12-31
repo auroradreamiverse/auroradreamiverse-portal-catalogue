@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-livestock-07-domestic-pig
+  title: Domestic pig
+  description: Domestic pig — original Mammals Livestock production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Domestic pig — original Mammals Livestock production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-07-domestic-pig
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-livestock
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  DOMESTIC PIG - STANDING ALERT POSE'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  DOMESTIC PIG - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  DOMESTIC PIG - FEEDING AND RESTING POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  DOMESTIC PIG - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  DOMESTIC PIG - CONTACT AND RIG PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  DOMESTIC PIG - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  DOMESTIC PIG - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  DOMESTIC PIG - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  DOMESTIC PIG - STANDING ALERT POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: 8216828b0de0c6ad7c3bc5e739a4cc9ba05719c19714c57463bd5d33353214b4
+    mediaSha256: 679e8fa2ea3f12c444d753d846c12066166fe72ad37f09ec9cba19f75a59cbf5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  DOMESTIC PIG - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: eab122cdfe634818c3e702b3d628770aa476d071bc9c0b352f1971a279185faa
+    mediaSha256: 92ddf174edc1ebdde00753864e99ce0cc84b5daf4801fffed6b17d6bf59e8c10
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  DOMESTIC PIG - FEEDING AND RESTING POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: 3e20570625cd2221c357ef202bfa8d6ef9069c906bee9dce8eb92f2471e17f46
+    mediaSha256: 6c155f30f925ad5bf654d7f1481669a81f4f6b1965341a9a7767a8ff200a1606
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  DOMESTIC PIG - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: 21e2e60793f38513420fe2cc3df52278d0dcd28c0a6aaeaeaf337b9720f9ad82
+    mediaSha256: e1855448b619a1f63770e00cba91d3a615fb9f7ff3f25ca48117da8f8cb8ff64
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  DOMESTIC PIG - CONTACT AND RIG PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: f94d0d6307987ae99a2e02632b19fcea7869a5c581430a406e70ce502284b90b
+    mediaSha256: aed12b18d59f764579b60f4268beab8a28de4839c76169b27dc865aa2adadae7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  DOMESTIC PIG - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: 6ee2e7557a25b1aa781fd0f2b060dbe278e6345ef179b18708baacf6b66307b5
+    mediaSha256: 14b20dc1c51726e7ffbd6bcae0e6de28f34e3f257a094579c70313199d11de98
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  DOMESTIC PIG - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: f8cf3487852616a41bb3c5e3a7dd2de3681cebe49a1330819aa1d05daff699e9
+    mediaSha256: cbcceda9446dbb739404a24c08cfe60b813694722bad919d304d4ca63b3a0e11
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  DOMESTIC PIG - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    renderedRgb8Sha256: 16617289187f20f00e76ffdf02a514b667c8a472e3cb1ad198f69153889ec271
+    mediaSha256: 9e8f7c6454602db82b5fb0fb752138c29497fe046b9171bee2170b7c63837bc7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 0b72c1f3c73a0cc274d53e6045291cc04a948d6236df996fe41c1e03289efd29
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Flivestock/mammals-livestock-07-domestic-pig/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 0b72c1f3c73a0cc274d53e6045291cc04a948d6236df996fe41c1e03289efd29
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Livestock_07_Domestic_pig_Storyboard.pdf
+    sha256: deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

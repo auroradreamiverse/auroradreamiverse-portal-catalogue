@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-livestock-04-water-buffalo
+  title: Water buffalo
+  description: Water buffalo — original Mammals Livestock production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Water buffalo — original Mammals Livestock production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-04-water-buffalo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-livestock
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  WATER BUFFALO - STANDING ALERT POSE'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  WATER BUFFALO - ANATOMY AND SURFACE DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  WATER BUFFALO - FEEDING AND RESTING POSES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  WATER BUFFALO - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  WATER BUFFALO - CONTACT AND RIG PLAN'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  WATER BUFFALO - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  WATER BUFFALO - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  WATER BUFFALO - EXACT CATALOGUE BRIEF'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  WATER BUFFALO - STANDING ALERT POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: 69cd4ddcf59e27a4ebd9111706966d106cad095ee9e2e43a26a700631bc248cf
+    mediaSha256: 375c389373df91c13621eea2c35eb44d92990de8137bc16c8b25c51473a7ffee
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  WATER BUFFALO - ANATOMY AND SURFACE DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: 254ba42bdf22ea93c654c332855cd0ab048f3c7d9ca9f9020152a561f1f2d753
+    mediaSha256: 667f535017a1f56b3a6b437fc49a941bf6fe85bfeda0a3b008f0e814f1b727b2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  WATER BUFFALO - FEEDING AND RESTING POSES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: 235fadd2c12334548d08a4c4c5135872f12d7cb67f658d8caeb76b71312a3a84
+    mediaSha256: 5920fcdbbe191f16f74b5fbb1e9c70fbd7cfe80e20dbfd92da5ad418423fadb1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  WATER BUFFALO - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: 433ba2acb51f8374e4ff412e870cec7274587d105e85e62044591ca4df115736
+    mediaSha256: 19df3a2d988f82dc31a9bc3f3100579d584e15d58523b852cb49a0c76fc0efff
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  WATER BUFFALO - CONTACT AND RIG PLAN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: 18b4938bf527c0e486be3d682837057da9d24690512de0f8e09082e76958e519
+    mediaSha256: 6e6d7bae196740181f3a918515b7d68ecd4285e63b26b80f62d5e5c1073d204d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  WATER BUFFALO - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: c174a8eabd9cea6eef0abcb041a4260061b52161dd728c78c6807bfa142fa432
+    mediaSha256: cd762c44d18282e524d27d72ac85414976a91eebda56502a99695fd98bc6cfc1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  WATER BUFFALO - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: b194985811d68836c229f14fa38ecf8a694091acffe2c840d5eb9f262af89ac0
+    mediaSha256: 30dabd2fc54e3e508f4a6210001eac2f90318a3cc45ea95d5303a7b71fb0897c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  WATER BUFFALO - EXACT CATALOGUE BRIEF'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    renderedRgb8Sha256: 5db243bcdc00493cd67cc591c2228045328b0c4681e3a5ce6f1e3c22036c8b95
+    mediaSha256: 0b09e203b58a4bfc3e8476633c502fa46c573863d470ec9b9fca0f7f792a4091
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 2b0a29e95377a5a51e27cd24c29678b21a07702158a15e7d55ca5068c3cac44f
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Flivestock/mammals-livestock-04-water-buffalo/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 2b0a29e95377a5a51e27cd24c29678b21a07702158a15e7d55ca5068c3cac44f
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Livestock_04_Water_buffalo_Storyboard.pdf
+    sha256: 0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

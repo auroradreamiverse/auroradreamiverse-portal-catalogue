@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-small-and-medium-wildlife-04-sloth
+  title: Sloth
+  description: Sloth — original Mammals Small and Medium Wildlife production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Sloth — original Mammals Small and Medium Wildlife production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-04-sloth
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-small-and-medium-wildlife
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Sloth / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Sloth / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Sloth / static pose library'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Sloth / contact and prop separation'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Sloth / motion key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Sloth / timing and motion controls'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Sloth / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Sloth / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Sloth / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Sloth / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Sloth / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 5108667f373450f8ead84e51490526c99f3d19bfd8fee325f6d9cfe196c29323
+    mediaSha256: 2f621e82b9ea2f9b5af9104707d1e0bbdec89e790406ec9052f6b0f744b9938f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Sloth / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 35441d92ba6fd97ef243bb36905dabfdcc5bcd9a032dd518aa7485396cd83991
+    mediaSha256: 8bd5bfa866ee10c38ed2df1bce67b7cf107a8798c25c0cf167eb18c6fe99420d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Sloth / static pose library'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: fcfda339d51d70496a01ee1bd505bc774d3118df9e11a3608bb6a7993ddf37b5
+    mediaSha256: f8f118facdd3c22352d76604c7c609480bc31f9de95cc1a82147ab2e26750e2a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Sloth / contact and prop separation'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 36f3190dfa9cb9fe835464ccce664c0f028fb497d9708ae25b5209a42aeacc81
+    mediaSha256: 6c458f06510bdf26e682881ed103634965bacef15eb13c4d999a2a13ded0ee6d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Sloth / motion key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 13f94c26d5cf01df1f238ec6764d6b2a8ea3978591b83db25b73865d04d51e14
+    mediaSha256: 67cf9a9acbe0e58816ee67ae6720818e0400258658baa742eda91911f6db4703
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Sloth / timing and motion controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 23b69a08ed229dfe7bdcf517402460e86c046ac00de8ff0a25409174acd7411f
+    mediaSha256: 187915dee7e9332bc1bc1c2ecf67bfe9b4637a6a8d2f7775ab9f52311d8ee970
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Sloth / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: cf5a2b946a52b036d1c2d5d8ddc2d58d11b27cea8af2a950d5e813198058a4ee
+    mediaSha256: 2028770383b84829b422c2d29dc7d3ef5d395a32488648e85a4600773ae5fad6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Sloth / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 9b358468af42b008f872ae737eb8bcd879daab6f636dc67dce00672719db0a1e
+    mediaSha256: 498acd670f28b0de62cb0870070878b6ffd5105fcf7aa3175a4fbe5a3412ec34
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Sloth / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: b8b1f41be58f743de16e163d9b6f22d3fdb360a3ee6ae2b88a17ef75d9828a19
+    mediaSha256: 9051ade197b1b9a2d5f05f0361e108a5ed967137e3d263f2de7d0e3105bfad45
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Sloth / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    renderedRgb8Sha256: 181edfacb0612ebd640f0f1daa068c7068cb72012e533313f3fc6673abd6e265
+    mediaSha256: fcef8c3ad5a108eafb104f86925b0f6ee5d5fbd26e46b3fd024e64c772074a7e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: c057cd8692dacc18f9dd72b3b9f1b8cecd6b4326bd408ce26ab7d208f8e2a4c0
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fsmall-and-medium-wildlife/mammals-small-and-medium-wildlife-04-sloth/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: c057cd8692dacc18f9dd72b3b9f1b8cecd6b4326bd408ce26ab7d208f8e2a4c0
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Small_and_Medium_Wildlife_04_Sloth_Storyboard.pdf
+    sha256: 82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

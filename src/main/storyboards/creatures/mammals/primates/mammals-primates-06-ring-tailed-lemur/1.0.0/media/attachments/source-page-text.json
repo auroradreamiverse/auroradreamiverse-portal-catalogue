@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Primates_06_Ring-tailed_lemur_Storyboard.pdf",
+  "sourcePdfSha256": "e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Ring-tailed lemur / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nRing-tailed lemur / turnaround\nAdult ring-tailed lemur  |  Lemur catta\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n01 / 10\nFront three-quarter\nOverall silhouette • forelimbs • seated balance\nLeft profile\nTorso depth • limb proportions • support\nRear three-quarter\nRump • back • limb alignment\nSpecies identity\nGrey back, white face and belly, black eye patches, pointed dark muzzle, orange\neyes, exceptionally long alternating black-white tail rings.\nSeated sunning pose\nStatic lemur sitting upright with arms spread, palms open and ringed tail laid behind.\nProposed scene dimensions\nHead-body length\n0.43 m\nShoulder height\n0.27 m\nTail length\n0.58 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nIdentity and anatomy details\nRing-tailed lemur  |  head • hands • feet • fur\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n02 / 10\nFace / front\nSpecies-specific eyes, facial structure and bare skin\nHand construction\nIndependent digit chains and nail/skin zones\nHindfoot construction\nPreserve toe articulation and contact surface\nHead / profile\nFur direction, ear placement, muzzle and material transition\nMaterial construction\nShort grey fur with white belly, dark face patches, black/white ringed groom along tail; skin and nails at fingers.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Branch-gripping pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nBranch-gripping pose\nRing-tailed lemur  |  static catalogue configuration\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n03 / 10\nPrimary pose reference\nFull silhouette and intended support configuration\nSeparate support prop\nContact and clearance\nSeparate narrow branch, grip anchors for all\nfour limbs. Support remains a separate object;\nuse local-space grip or surface targets.\nProposed scale: Branch: 0.85 m long; 0.06 m\ngrip diameter.\nExact catalogue requirement\nStatic lemur gripping a separate branch with hands and feet while the non-gripping tail curves behind.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Fruit-feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nFruit-feeding pose\nRing-tailed lemur  |  static feeding or food-handling configuration\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n04 / 10\nPrimary pose reference\nIndependent food object; show the intended hand-to-food relationship\nIndependent food prop\nAttachment and handling\nIndependent fruit or seed mesh; place\nprimary pivot at object center and grip socket\nin hand. Preserve finger contact, mouth\nclearance and grounded seated balance.\nProposed scale: 0.04 m fruit diameter.\nExact catalogue requirement\nStatic seated lemur holding a separate fruit with both hands.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Four-limb walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nFour-limb walking cycle\nRing-tailed lemur  |  illustrative locomotion key poses • travel direction to the right\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n05 / 10\nA / initial support\nB / transfer or advance\nC / opposite support\nD / passing or recovery\nCycle intent • 0.90 s / 27 frames at 30 fps\nLight contact, alternating limbs, long tail held raised with curved tip and subtle counterbalance. The stills illustrate the motion; precise contacts and loop\ntiming must be checked in a rig.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Contact logic and loop plan",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nContact logic and loop plan\nRing-tailed lemur  |  proposed animation controls • schematic rather than measured gait\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n06 / 10\nContact study\nPose and contact acceptance\nSeparate narrow branch, grip anchors for all four limbs; long tail\nremains free, collision clearance behind. Both hands attach to fruit\nvia paired sockets. Check visible contact, no mesh penetration,\nlimb reach and stable balance at each transition. Contact targets\nare technical proposals.\nController contact schedule\nProposed normalized 0–100% cycle • solid = anchored / holding; pale = moving\nor released.\n0%\n25%\n50%\n75%\n100%\nLeft hand\nRight hand\nLeft foot\nRight foot\n0% / start\n100% / loop closure\nControl rules\nLight contact, alternating limbs, long tail held raised with curved tip and\nsubtle counterbalance. Resolve actual left/right footfall timing in the rig;\nmatch first pose at next stride displacement.\nClip planning target\n0.90 s / 27 frames at 30 fps • IK lock during support; blend release and\nreacquisition.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nModular build and rig specification\nRing-tailed lemur  |  proposed Sarga / DCC production handoff\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n07 / 10\nBase mesh and editable assembly\nOne species base mesh with separate eyeballs, lids, jaw/mouth\ncavity, nails, differentiated groom groups and independent props.\nPreserve species silhouette across all LODs.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nNeck + head / face\nShoulder L/R\nArm → wrist → digits\nHip L/R\nLeg → ankle → toes\nTail chain\nNon-gripping balance\nGroom / skin\nSeparate material zones\nProp root\nIndependent grip / contact sockets\nRig and deformation\nLight quadruped rig, adaptable forehands/hindfeet, opposable hallux;\nlong segmented tail deformation chain with fixed alternating bands; no\ngrasp target.\nMaterial palette / production targets\n#777978\n#E4E0D7\n#292B2B\n#CD842D\nShort grey fur with white belly, dark face patches, black/white ringed groom\nalong tail; skin and nails at fingers. Swatches are proposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at joints, eyelids and digit creases.\n• No intersecting fingers, toes, tail, props or groom.\n• UV/material IDs and groom groups persist across LODs.\n• Test static presets, IK contact, clip loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nVisual styles 01–05\nRing-tailed lemur  |  exact catalogue style set • same species and core silhouette\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin, fur and microdetail.\n02  Semi-realistic\nReadable anatomy; softened microdetail.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nVisual styles 06–10\nRing-tailed lemur  |  exact catalogue style set • same species and core silhouette\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nExact catalogue briefs and coverage\nRing-tailed lemur  |  source traceability • all four subvariants\n06 Ring-tailed lemur • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nSeated sunning pose\nStatic lemur sitting upright with arms spread, palms open and ringed tail laid behind.\n01 / 02\nLine 1923\nFour-limb walking cycle\nLooping quadruped ground steps with the ringed tail raised for balance.\n05 / 06\nLine 1924\nBranch-gripping pose\nStatic lemur gripping a separate branch with hands and feet while the non-gripping tail curves behind.\n03 / 06\nLine 1925\nFruit-feeding pose\nStatic seated lemur holding a separate fruit with both hands.\n04 / 06\nLine 1926\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.11\nMammals > Primates • table rows 1923–1926 • subtype style list, line 516.\nTen styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect identity, grip, joint limits and loop in 3D production. Awaiting user\napproval.\n"
+    }
+  ]
+}

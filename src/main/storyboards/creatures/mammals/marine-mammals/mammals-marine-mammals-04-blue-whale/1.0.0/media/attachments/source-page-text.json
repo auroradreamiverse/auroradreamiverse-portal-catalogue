@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Marine_Mammals_04_Blue_whale_Storyboard.pdf",
+  "sourcePdfSha256": "9f94d3bd77b3d70bbfa60340b3f9304acd0dd6b230bb83f62e4ef1cd1fd47bb7",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Blue whale / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nBlue whale / turnaround\nAdult blue whale  |  Balaenoptera musculus\n04 Blue whale • Original concept storyboard / proposed production targets\n01 / 10\nLeft profile\nDorsal / top view\nVentral / underside\nRear three-quarter\nLevel swimming pose\nStatic horizontal underwater body, with fins or flippers arranged for steady travel.\nLong slender streamlined mottled blue-grey body; broad U-shaped rostrum, tiny posterior dorsal fin,\nshort pointed flippers, paired blowholes, broad horizontal flukes.\nProposed scene dimensions\nTotal length\n24.00 m\nPectoral length\n2.75 m\nFluke span\n6.10 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nIdentity and anatomy details\nBlue whale  |  model geometry • material zones • appendage articulation\n04 Blue whale • Original concept storyboard / proposed production targets\n02 / 10\nHead / rostrum\nDorsal blowhole anatomy\nPectoral flipper\nTail stock / paired flukes\nMaterial construction\nBlue-grey mottled smooth wet skin with subdued light underside; distinct ventral throat grooves, slight diatom tint optional; no humpback knobs.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning swimming pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nTurning swimming pose\nBlue whale  |  static catalogue configuration\n04 Blue whale • Original concept storyboard / proposed production targets\n03 / 10\nElevated view / shallow body curvature\nFull silhouette and intended contact / balancing relationship\nAlternate oblique turn\nPose and clearance\nUse horizontal spine yaw for the shallow bend,\nwith separate pectoral pitch/roll to steer and\nbalance. Keep the paired horizontal flukes at the\ntail stock, avoid sharp kinks and\nself-intersection.\nExact catalogue requirement\nStatic curved body showing a gentle underwater turn, with fins or flippers balancing the turn.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Surface breathing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nSurface breathing pose\nBlue whale  |  separate waterline and breathing control\n04 Blue whale • Original concept storyboard / proposed production targets\n04 / 10\nFull body at separate waterline\nSeparate support or water object; retain editable creature and environment geometry\nCrown / air-water interface\nContact / object ownership\nKeep dorsal paired blowholes above independent\nwaterline; submerged flippers and rear body\nvisible. Root-depth control decoupled from axial\nstroke and gentle yaw turn.\nExact catalogue requirement\nStatic body near a separate waterline with the blowhole or nostrils exposed; appendages retain swimming configuration.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nForward swimming loop\nBlue whale  |  intended propulsion key poses • travel direction to the left\n04 Blue whale • Original concept storyboard / proposed production targets\n05 / 10\nA / neutral mid-stroke\nB / elevated flukes\nC / return through midpoint\nD / lowered flukes\nCycle intent • 4.00 s / 120 frames at 30 fps\nLow-frequency vertical propulsion centered in tail stock; smooth axial follow-through and fluke pitch. Avoid excessive mid-body bending or exaggerated\npectoral strokes. These stills are intended key poses; validate exact phase and loop in 3D.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Propulsion, phase and contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nPropulsion, phase and contact logic\nBlue whale  |  proposed controller curves • not measured animal kinematics\n04 Blue whale • Original concept storyboard / proposed production targets\n06 / 10\nPropulsion appendage / anatomical detail\nClearance and separate scene objects\nKeep dorsal paired blowholes above independent waterline;\nsubmerged flippers and rear body visible. Root-depth control\ndecoupled from axial stroke and gentle yaw turn. Check body-root\ndepth, appendage sweep, collision envelope, and phase-seam\ncontinuity. Do not bind the environment mesh to the animal.\nNormalized cyclic controller proposal\nVertical tail stock and delayed fluke pitch.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nTail stock\nFluke pitch\nLoop and root control\nLow-frequency vertical propulsion centered in tail stock; smooth axial\nfollow-through and fluke pitch. Avoid excessive mid-body bending or\nexaggerated pectoral strokes. Match phase and derivative at cycle closure.\nIndependent root translation and depth; no actual animation clip supplied.\n4.00 s / 120 frames at 30 fps\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nModular build and rig specification\nBlue whale  |  proposed Sarga / DCC production handoff\n04 Blue whale • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body mesh with attached flippers and flukes;\nindividual eyes, jaw/mouth cavity, separate blowhole blendshapes\nand material zones. Keep surface plane external.\nCreature root / scale\nBody mesh + armature\nSpine / body\nHead + jaw / breathing\nPectoral L/R\nPitch • roll • steer\nTail stock\nFluke flex / pitch\nSkin / markings\nUVs + PBR masks\nScene surface\nSeparate root / plane\nRig and deformation\nLong continuous spine/peduncle chain with low-frequency deformation;\nmodest fluke bend; small pectoral joints; dorsal fin follows spine;\nindependent paired blowhole and throat-pleat correctives.\nMaterial palette / production targets\n#526F80\n#74909C\n#A9B6B9\n#374E60\nBlue-grey mottled smooth wet skin with subdued light underside; distinct\nventral throat grooves, slight diatom tint optional; no humpback knobs.\nSwatches are proposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at flipper roots, tail, neck and jaw.\n• No intersecting appendages, waterline or tusks.\n• UV/material IDs and groom groups persist across LODs.\n• Validate static presets, phase loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 01–05\nBlue whale  |  exact catalogue style set • same core species identity\n04 Blue whale • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin/fur and fine material detail.\n02  Semi-realistic\nBelievable forms; softened surface.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 06–10\nBlue whale  |  exact catalogue style set • same core species identity\n04 Blue whale • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nExact catalogue briefs and coverage\nBlue whale  |  source traceability • 4 subvariants\n04 Blue whale • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic horizontal underwater body, with fins or flippers arranged for steady travel.\n01 / 02\nLine 2008\nForward swimming loop\nLooping body and propulsion motion, with species-appropriate tail or flipper action.\n05 / 06\nLine 2009\nTurning swimming pose\nStatic curved body showing a gentle underwater turn, with fins or flippers balancing the turn.\n03 / 06\nLine 2010\nSurface breathing pose\nStatic body near a separate waterline with the blowhole or nostrils exposed; appendages retain swimming configuration.\n04 / 06\nLine 2011\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.14\nMammals > Marine mammals • table rows 2008–2011 • subtype style list,\nline 519. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect anatomy, waterline, phase and deformation in 3D production.\nAwaiting user approval.\n"
+    }
+  ]
+}

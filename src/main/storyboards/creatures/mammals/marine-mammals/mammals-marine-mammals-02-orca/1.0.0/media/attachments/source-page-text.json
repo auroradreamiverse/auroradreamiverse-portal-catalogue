@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Marine_Mammals_02_Orca_Storyboard.pdf",
+  "sourcePdfSha256": "b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Orca / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nOrca / turnaround\nAdult male killer whale / orca  |  Orcinus orca\n02 Orca • Original concept storyboard / proposed production targets\n01 / 10\nLeft profile\nDorsal / top view\nVentral / underside\nRear three-quarter\nLevel swimming pose\nStatic horizontal underwater body, with fins or flippers arranged for steady travel.\nRobust black body, tall erect dorsal fin, white eye patches and belly flank sweep, grey saddle; broad\nrounded flippers and horizontal flukes.\nProposed scene dimensions\nTotal length\n7.20 m\nFluke span\n2.00 m\nDorsal-fin height\n1.55 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nIdentity and anatomy details\nOrca  |  model geometry • material zones • appendage articulation\n02 Orca • Original concept storyboard / proposed production targets\n02 / 10\nHead / rostrum\nDorsal blowhole anatomy\nPectoral flipper\nTail stock / paired flukes\nMaterial construction\nGlossy wet black skin; controlled sharply bounded white pattern, cool-grey saddle with soft boundaries; small eyes and one dorsal blowhole.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning swimming pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nTurning swimming pose\nOrca  |  static catalogue configuration\n02 Orca • Original concept storyboard / proposed production targets\n03 / 10\nElevated view / shallow body curvature\nFull silhouette and intended contact / balancing relationship\nAlternate oblique turn\nPose and clearance\nUse horizontal spine yaw for the shallow bend,\nwith separate pectoral pitch/roll to steer and\nbalance. Keep the paired horizontal flukes at the\ntail stock, avoid sharp kinks and\nself-intersection.\nExact catalogue requirement\nStatic curved body showing a gentle underwater turn, with fins or flippers balancing the turn.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Surface breathing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nSurface breathing pose\nOrca  |  separate waterline and breathing control\n02 Orca • Original concept storyboard / proposed production targets\n04 / 10\nFull body at separate waterline\nSeparate support or water object; retain editable creature and environment geometry\nCrown / air-water interface\nContact / object ownership\nMaintain single blowhole above independent\nwater surface; dorsal fin may emerge; pectorals\nand tail stay independently controllable. Turn with\nlocal axial yaw and pectoral banking.\nExact catalogue requirement\nStatic body near a separate waterline with the blowhole or nostrils exposed; appendages retain swimming configuration.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nForward swimming loop\nOrca  |  intended propulsion key poses • travel direction to the left\n02 Orca • Original concept storyboard / proposed production targets\n05 / 10\nA / neutral mid-stroke\nB / elevated flukes\nC / return through midpoint\nD / lowered flukes\nCycle intent • 1.60 s / 48 frames at 30 fps\nPowerful vertical peduncle strokes, reduced trunk bob; fluke pitch delayed; preserve tall dorsal fin and broad pectoral shapes. These stills are intended key\nposes; validate exact phase and loop in 3D.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Propulsion, phase and contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nPropulsion, phase and contact logic\nOrca  |  proposed controller curves • not measured animal kinematics\n02 Orca • Original concept storyboard / proposed production targets\n06 / 10\nPropulsion appendage / anatomical detail\nClearance and separate scene objects\nMaintain single blowhole above independent water surface; dorsal\nfin may emerge; pectorals and tail stay independently controllable.\nTurn with local axial yaw and pectoral banking. Check body-root\ndepth, appendage sweep, collision envelope, and phase-seam\ncontinuity. Do not bind the environment mesh to the animal.\nNormalized cyclic controller proposal\nVertical tail stock and delayed fluke pitch.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nTail stock\nFluke pitch\nLoop and root control\nPowerful vertical peduncle strokes, reduced trunk bob; fluke pitch delayed;\npreserve tall dorsal fin and broad pectoral shapes. Match phase and derivative\nat cycle closure. Independent root translation and depth; no actual animation\nclip supplied.\n1.60 s / 48 frames at 30 fps\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nModular build and rig specification\nOrca  |  proposed Sarga / DCC production handoff\n02 Orca • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body mesh with attached flippers and flukes;\nindividual eyes, jaw/mouth cavity, separate blowhole blendshapes\nand material zones. Keep surface plane external.\nCreature root / scale\nBody mesh + armature\nSpine / body\nHead + jaw / breathing\nPectoral L/R\nPitch • roll • steer\nTail stock\nFluke flex / pitch\nSkin / markings\nUVs + PBR masks\nScene surface\nSeparate root / plane\nRig and deformation\nRoot at thorax; continuous axial and tail-stock chain; broad pectoral\njoints; tall dorsal fin deformation minimal; individual pigmentation UV\nmask, jaw and blowhole control.\nMaterial palette / production targets\n#172025\n#383E43\n#D6D8D5\n#8D969A\nGlossy wet black skin; controlled sharply bounded white pattern, cool-grey\nsaddle with soft boundaries; small eyes and one dorsal blowhole. Swatches are\nproposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at flipper roots, tail, neck and jaw.\n• No intersecting appendages, waterline or tusks.\n• UV/material IDs and groom groups persist across LODs.\n• Validate static presets, phase loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 01–05\nOrca  |  exact catalogue style set • same core species identity\n02 Orca • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin/fur and fine material detail.\n02  Semi-realistic\nBelievable forms; softened surface.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 06–10\nOrca  |  exact catalogue style set • same core species identity\n02 Orca • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nExact catalogue briefs and coverage\nOrca  |  source traceability • 4 subvariants\n02 Orca • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic horizontal underwater body, with fins or flippers arranged for steady travel.\n01 / 02\nLine 2000\nForward swimming loop\nLooping body and propulsion motion, with species-appropriate tail or flipper action.\n05 / 06\nLine 2001\nTurning swimming pose\nStatic curved body showing a gentle underwater turn, with fins or flippers balancing the turn.\n03 / 06\nLine 2002\nSurface breathing pose\nStatic body near a separate waterline with the blowhole or nostrils exposed; appendages retain swimming configuration.\n04 / 06\nLine 2003\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.14\nMammals > Marine mammals • table rows 2000–2003 • subtype style list,\nline 519. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect anatomy, waterline, phase and deformation in 3D production.\nAwaiting user approval.\n"
+    }
+  ]
+}

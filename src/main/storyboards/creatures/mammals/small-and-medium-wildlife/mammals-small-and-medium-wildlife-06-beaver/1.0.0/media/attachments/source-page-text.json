@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_06_Beaver_Storyboard.pdf",
+  "sourcePdfSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Beaver / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / turnaround\nCastor canadensis | North American beaver; plump chestnut body, rounded ears, orange incisors, flattened paddle tail and webbed hind feet.\n06 Beaver  |  Original concept storyboard / proposed production targets\n01 / 10\nFront\nSide profile\nRear\nIdentity and silhouette\nHeavy barrel torso, small forepaws, much larger hind feet, blunt muzzle and\ndistinctly broad, flat scaly tail.\nDense waterproof-looking brown coat, fine underfur, dark hairless patterned\ntail and short facial fur. Wetness masks change gloss, not body shape.\nProposed scene dimensions\nHead and body\n0.75 m\nPaddle tail length\n0.30 m\nTail maximum width\n0.13 m\nBank shoulder height\n0.31 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Beaver / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n06 Beaver  |  Original concept storyboard / proposed production targets\n02 / 10\nHead / incisors\nForepaw / stick grip\nWebbed hind foot\nFlattened scaly tail\nLimb and appendage anatomy\nSmall five-digit forepaws with grip; broad\nwebbed hind feet drive swimming. Separate\norange incisors and flexible tail scale material.\nMaterial / groom plan\nDense waterproof-looking brown coat, fine\nunderfur, dark hairless patterned tail and short\nfacial fur. Wetness masks change gloss, not\nbody shape.\nProposed material palette\nGuard\nhairs\nFur tips\nTail scales\nIncisors\nNose /\npads\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody, eyes, nose, jaws and orange incisors, paws with webbing, tail scale mesh/material, detached gnawed branch, bank and water.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Beaver / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n06 Beaver  |  Original concept storyboard / proposed production targets\n03 / 10\nBank standing pose\nWood-gnawing pose\nSeparate gnawed branch\nSurface swimming reference\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Beaver / contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / contact and prop separation\nLarger reference views with independent contact and balance requirements\n06 Beaver  |  Original concept storyboard / proposed production targets\n04 / 10\nBank standing pose\nWood-gnawing pose\nGnawed branch\nContact and clearance\nBank: four feet planted, broad tail supported. Gnawing: rump and hindfeet support body, forepaws\ngrip detached branch against incisors. No stick passes through mouth.\nSeparate asset / acceptance\n0.32 m long, 0.035 m diameter; independent branch and bank/water surfaces. Maintain distinct\ntransforms and contact targets. Check all connections, skin and groom clearance from several\nangles.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Beaver / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / motion key-pose studies\nSurface swimming loop | Illustrative snapshots; phase and contact targets are defined independently on page 6\n06 Beaver  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / Hindfeet prepare\nHindfeet draw forward,\nforepaws tuck; nose at\nwaterline.\n02 / Power stroke\nWebbed feet spread and\npush water rearward.\n03 / Glide / steer\nRear feet trail; broad tail\nsteers subtly.\n04 / Hindfeet recover\nHindfeet fold forward; tail\nreturns to center.\nMotion character\nMaintain surface buoyancy and head above waterline, with hindfoot propulsion and paddle steering. Do not turn tail into a fish fluke. Stills are design references, not\nverified animation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Beaver / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n06 Beaver  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized movement phases / suggested key targets\n0%\nHindfeet prepare\nVisual study\nHindfeet draw forward, forepaws tuck;\nnose at waterline.\n25%\nPower stroke\nVisual study\nWebbed feet spread and push water\nrearward.\n50%\nGlide / steer\nVisual study\nRear feet trail; broad tail steers subtly.\n75%\nHindfeet recover\nVisual study\nHindfeet fold forward; tail returns to\ncenter.\nCycle duration\n1.10 s\n~33 frames at 30 fps\nRoot travel target\n0.55 m\nswim cycle\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nMaintain surface buoyancy and head above waterline, with hindfoot propulsion\nand paddle steering. Do not turn tail into a fish fluke. Timing and travel are\nproposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Beaver / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n06 Beaver  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual side view\npelvis\nspine\nchest\nneck\nhead\njaw\nhip\nknee\nhock\nrear paw\nscapula\nelbow\nwrist\nfore paw\ntail\nPaddle / steering\nSupport / near-side limb IK; mirror opposite side. Schematic, not a skeleton.\nCore hierarchy\nRoot > pelvis > short spine > chest/neck/head;\nforepaws grip; hind legs with webbed-foot spread;\nflattened tail base, middle and tip; jaw and incisors.\nSpecies-specific controls\nWebbed digits use spreading correctives; flat tail has\nbroad bend and steering controls. Surface float root\nwith waterline guide, separate gnawing grip and jaw.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Beaver / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n06 Beaver  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Beaver / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n06 Beaver  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Beaver / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nBeaver / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n06 Beaver  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1975\nBank standing pose\nStatic quadruped with broad tail supported behind the body.\n03\n1976\nSurface swimming loop\nLooping swimming with tail steering and hindfoot propulsion.\n05\n1977\nWood-gnawing pose\nStatic seated beaver holding a separate branch against its incisors.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nSmithsonian National Zoo: webbed hind feet, flat tail, dexterous forepaws and incisors.\nhttps://nationalzoo.si.edu/animals/beaver\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}

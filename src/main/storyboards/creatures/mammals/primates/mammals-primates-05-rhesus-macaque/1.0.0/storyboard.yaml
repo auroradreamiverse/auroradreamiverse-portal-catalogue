@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-primates-05-rhesus-macaque
+  title: Rhesus macaque
+  description: Rhesus macaque — original Mammals Primates production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Rhesus macaque — original Mammals Primates production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-05-rhesus-macaque
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-primates
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Rhesus macaque / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Branch-gripping pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Fruit-feeding pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Four-limb walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Contact logic and loop plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Rhesus macaque / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: e3da91f9e04cd9f2567323e9ef162ce895b6fe844ff50dcec9847bb7045b5d5b
+    mediaSha256: 651b9ccde6525d4809872f61de58dac62c3121a47c7559b86f015f5a76ecf357
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: 1b0d1d469d25754728fe886c457e11587ebc99f078bfbcd32f531a0198f23d8c
+    mediaSha256: 435b35754555398ae0696fa8dd854d38dfeb2e1e7e8db695c5e4bf94e25ddc3e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Branch-gripping pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: a0c38812394bf8f3b6a0c191813764857f97fc8908ebdbee9750c1c18b423814
+    mediaSha256: c54cb2dcedc8eb3e5bd09d6e1cccad334eef96dfa851d29957f186b2de3d3dfe
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Fruit-feeding pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: f492abd00c97833bc08479b9988c41d3af1ecdcdf2b68514e2016ddb2082ba7e
+    mediaSha256: be2c4fd1a39d1449e07f31ebbf2e9cca554c70ef5159d25fed3b7829abfb68b3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Four-limb walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: b49c1591cead33ae4510b9e5852ffc0f7f45459e85c4b4f6a82c98194de40648
+    mediaSha256: a20912634f22f2317e50b88ac3205bd1e0508591c24bf65d36d6ef82fac4364a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Contact logic and loop plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: 20e65f976fdf09f398601ce3a36f5f81ed764442d79b37692c2ca86755db4d61
+    mediaSha256: 36154e6dbb1cee4775100c3ad5c91f825fb3f3a8c0cfca7f08ffda744c0e17f3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: 35f0340ca201af0c3ae8924c021203f43b1bdb67f4551d5ec9aa4dfb9a77d622
+    mediaSha256: 69756cabc340458d83f2829445f07b3eec373a64180608fab7ac08642e3ce6db
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: 2bdf4c9f71130de84c8d433a78c8b24d6aa3c4f72d202a675e3e83c0ba73d108
+    mediaSha256: 3d354e1851f97133de5e3c20293e3e0e0c4d16d2b03a610c163c296ab7f0ab55
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: 8f3fdeb6d1e30c8875fec2a7d1b622f52594e8a035d9ef727d17498d010566b3
+    mediaSha256: bf9370806419077accdb211bc3458c783ffdc23698f53b5249808006588a3127
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    renderedRgb8Sha256: 952958279a32fca167711d99025d842e4dc3e25ff000240978bb823c141b4cad
+    mediaSha256: 4dba778a19f24d88a5ba68fdd52f82784d7c47a64e9705d20a376b8706754a94
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 93e81143f3fbf0e2f8005d42c923a59d1fe23efd3afc5b65d6da8cf8181add57
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fprimates/mammals-primates-05-rhesus-macaque/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 93e81143f3fbf0e2f8005d42c923a59d1fe23efd3afc5b65d6da8cf8181add57
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Primates_05_Rhesus_macaque_Storyboard.pdf
+    sha256: 25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

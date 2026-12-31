@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Marine_Mammals_05_Harbor_seal_Storyboard.pdf",
+  "sourcePdfSha256": "5b9f1b4321758d8d099b96bd25386f01a9477acabf3b0c9d40ed21b88cf04342",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Harbor seal / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nHarbor seal / turnaround\nAdult harbor seal  |  Phoca vitulina\n05 Harbor seal • Original concept storyboard / proposed production targets\n01 / 10\nLeft profile\nDorsal / top view\nFront three-quarter\nRear three-quarter\nHauled-out rest pose\nStatic seal resting on its belly with front flippers spread.\nRounded short muzzle, whiskers, no ear flaps; silver-tan spotted coat, tapered rear, small foreflippers,\nbroad paired hindflippers and short tail.\nProposed scene dimensions\nTotal length\n1.65 m\nBody width\n0.48 m\nHindflipper span\n0.55 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nIdentity and anatomy details\nHarbor seal  |  model geometry • material zones • appendage articulation\n05 Harbor seal • Original concept storyboard / proposed production targets\n02 / 10\nHead / muzzle\nForeflipper\nPaired hindflippers\nSurface and fur detail\nMaterial construction\nFine dense short spotted fur, wet/dry shader blend; dark eyes, whisker curves, nostril slit morph and blunt claws; darker dorsal spots fixed in UV.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Surface breathing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nSurface breathing pose\nHarbor seal  |  static catalogue configuration\n05 Harbor seal • Original concept storyboard / proposed production targets\n03 / 10\nSide-view waterline\nFull silhouette and intended contact / balancing relationship\nAlternate breathing angle\nPose and clearance\nIndependent water-plane height intersects\nbelow the raised head. Keep nostrils air-exposed\nand all four flippers under water; do not model\nthe water into the seal mesh.\nExact catalogue requirement\nStatic head raised above a separate water surface with body submerged.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Hauled-out rest pose / contact",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nHauled-out rest pose / contact\nHarbor seal  |  separate support plane and clearance\n05 Harbor seal • Original concept storyboard / proposed production targets\n04 / 10\nGrounded rest / alternate view\nSeparate support or water object; retain editable creature and environment geometry\nGround contact / clearance\nContact / object ownership\nRest: broad belly contact and spread foreflippers;\nhindflippers trail and must not rotate under\npelvis. Surface breath: raise head above\nindependent waterline with body submerged.\nKeep nostrils above surface.\nExact catalogue requirement\nStatic seal resting on its belly with front flippers spread.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Underwater swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nUnderwater swimming loop\nHarbor seal  |  intended propulsion key poses • travel direction to the left\n05 Harbor seal • Original concept storyboard / proposed production targets\n05 / 10\nA / first lateral sweep\nB / central transfer\nC / opposite lateral sweep\nD / recovery\nCycle intent • 1.20 s / 36 frames at 30 fps\nLateral posterior torso and pelvic oscillation; spread and sweep separate hindflippers; small foreflipper corrections for steering. Do not animate vertical\ncetacean tail strokes. These stills are intended key poses; validate exact phase and loop in 3D.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Propulsion, phase and contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nPropulsion, phase and contact logic\nHarbor seal  |  proposed controller curves • not measured animal kinematics\n05 Harbor seal • Original concept storyboard / proposed production targets\n06 / 10\nPropulsion appendage / anatomical detail\nClearance and separate scene objects\nRest: broad belly contact and spread foreflippers; hindflippers trail\nand must not rotate under pelvis. Surface breath: raise head above\nindependent waterline with body submerged. Keep nostrils above\nsurface. Check body-root depth, appendage sweep, collision\nenvelope, and phase-seam continuity. Do not bind the environment\nmesh to the animal.\nNormalized cyclic controller proposal\nLateral body/pelvis motion and hindflipper response.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nPelvis / lateral sweep\nHindflipper response\nLoop and root control\nLateral posterior torso and pelvic oscillation; spread and sweep separate\nhindflippers; small foreflipper corrections for steering. Do not animate vertical\ncetacean tail strokes. Match phase and derivative at cycle closure. Independent\nroot translation and depth; no actual animation clip supplied.\n1.20 s / 36 frames at 30 fps\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nModular build and rig specification\nHarbor seal  |  proposed Sarga / DCC production handoff\n05 Harbor seal • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body mesh, separately editable eyes, nostril and jaw\nshapes, flipper control chains, whiskers/groom, nails or tusks\nwhere applicable. Independent ground/water plane.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nHead / neck / nostrils\nForeflippers L/R\nPitch • steer • support\nHindflippers L/R\nSweep • spread • cup\nGroom / skin\nWhiskers + material zones\nScene support\nSeparate ground / water\nRig and deformation\nRoot at belly; flexible lumbar chain and pelvis yaw; two hindflippers with\nseparate spread/cup/flex controls; paired foreflipper steering; head,\nmuzzle nostrils and whisker curves; no dorsal fin.\nMaterial palette / production targets\n#768087\n#B2ADA0\n#4A4E50\n#D0CBBE\nFine dense short spotted fur, wet/dry shader blend; dark eyes, whisker curves,\nnostril slit morph and blunt claws; darker dorsal spots fixed in UV. Swatches\nare proposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at flipper roots, tail, neck and jaw.\n• No intersecting appendages, waterline or tusks.\n• UV/material IDs and groom groups persist across LODs.\n• Validate static presets, phase loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 01–05\nHarbor seal  |  exact catalogue style set • same core species identity\n05 Harbor seal • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin/fur and fine material detail.\n02  Semi-realistic\nBelievable forms; softened surface.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 06–10\nHarbor seal  |  exact catalogue style set • same core species identity\n05 Harbor seal • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nExact catalogue briefs and coverage\nHarbor seal  |  source traceability • 3 subvariants\n05 Harbor seal • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nHauled-out rest pose\nStatic seal resting on its belly with front flippers spread.\n01 / 04\nLine 2012\nUnderwater swimming loop\nLooping propulsion through torso and hind-flipper movement.\n05 / 06\nLine 2013\nSurface breathing pose\nStatic head raised above a separate water surface with body submerged.\n03 / 06\nLine 2014\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.14\nMammals > Marine mammals • table rows 2012–2014 • subtype style list,\nline 519. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect anatomy, waterline, phase and deformation in 3D production.\nAwaiting user approval.\n"
+    }
+  ]
+}

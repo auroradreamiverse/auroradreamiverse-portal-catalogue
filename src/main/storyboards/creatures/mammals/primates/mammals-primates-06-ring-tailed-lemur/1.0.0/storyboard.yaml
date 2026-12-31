@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-primates-06-ring-tailed-lemur
+  title: Ring-tailed lemur
+  description: Ring-tailed lemur — original Mammals Primates production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Ring-tailed lemur — original Mammals Primates production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-06-ring-tailed-lemur
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-primates
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Ring-tailed lemur / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Branch-gripping pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Fruit-feeding pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Four-limb walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Contact logic and loop plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Ring-tailed lemur / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 5743651d812f5aa8ec2c7739ef01622cd55ad9a90ffb00997c00604726845615
+    mediaSha256: 578120a8b659021bd4d73b29e11463985d87fae89a36bdb882612730940571ab
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 7f11f55a03b10d2ca6297dd129d2ff5ef164b51a7857129e4d8ffe7c83993c61
+    mediaSha256: a5bb96691e7765e08f35e7cf1358f9a62c9f7bdaaad90529655e906fd7665038
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Branch-gripping pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: ecccaee4b3782e81510e2b7a51fea7ae9051faa51b0bf4ebbacf6aacdebf710a
+    mediaSha256: 12606a7bb8b28111374bee230b2b888747e68bf4f6ceb56cdbcaea73cd1fc218
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Fruit-feeding pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 852a5d6b2decba9ac25bc1027d0d58fc09ae448826fbb97d365df47556b9c8e3
+    mediaSha256: ac41ce1fe5e73da51d85c06e4d1fafe6ba8a7df171c8d2959372266240ef1d63
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Four-limb walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 6337f4c3b3e7a6b67d5b7227d8b70562ae81ff627be7a757c8ac3afdb5db5f34
+    mediaSha256: 8254fbd387f7d1cbe8b738adea6cc5fe16c04645745b404deaf176690f3af954
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Contact logic and loop plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 775c8d7270d085648ba5cf07bb178912c208dcc0000e084dd16062cc67a07276
+    mediaSha256: c2394257d960852914e79b9ee5365db9d63161e534ff524daceb085cf0643daa
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: ee36ab075cde56388b0bb64e09541b180c97642f0ba07a833b60cf89e4bea605
+    mediaSha256: 83dd455fe3072da583ee7931cb7add3e98711d3b200a8ccb5bf2d9cd9299a959
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 3d2b66021783e31f91a27a0a576c1afac71278e482a8c0b0866f3726bc5e5ee5
+    mediaSha256: 23ae20450154f3aa2dc00047ec6fab2ca6772816e94e249f5a5833c487938c8b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: f89cf75366f21e777148c37c65b0bd5a45baaa19111cac330fa9782cec35e663
+    mediaSha256: d08e815802798a6a5c050b3075a14986d3dbb051d70b2fb111414f3176bbe5be
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    renderedRgb8Sha256: 11b25d424af80f14bf41bcb3e650a9e9cb6affa6e828f61a9ff3963a2f7b0f95
+    mediaSha256: 19788be436628d25682d31a8a920d7a1cd4cfbf77e19a42c335eafca2b464f93
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4f911c9ffd3a20c6e1b74f4b7544cae30183f0f1e322cafd8841109691d1d602
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fprimates/mammals-primates-06-ring-tailed-lemur/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4f911c9ffd3a20c6e1b74f4b7544cae30183f0f1e322cafd8841109691d1d602
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Primates_06_Ring-tailed_lemur_Storyboard.pdf
+    sha256: e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

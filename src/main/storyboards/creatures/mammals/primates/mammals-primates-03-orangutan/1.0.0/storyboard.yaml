@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-primates-03-orangutan
+  title: Orangutan
+  description: Orangutan — original Mammals Primates production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Orangutan — original Mammals Primates production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-03-orangutan
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-primates
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Orangutan / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Two-hand hanging pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Fruit-feeding pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Hand-and-foot branch traversal'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Contact logic and loop plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Orangutan / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: c885c9e267b3bb84e140ce850caaf11e9821b080a4193b12b54af1e79b4196b7
+    mediaSha256: a3d2584167f52ac9b1b1479cc9dfc0dca0b12d11ecc19d5a81cad3becfaa4ea3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: a1ed40479840d73bdbaeaa38fbbea96a3b6ab7f72c51db436cc84880e0a8ddcb
+    mediaSha256: 953a490e746111fe6c5ca0a32790f5efefa414d2caed12de449d84340ea84e10
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Two-hand hanging pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: ae2b0ea7d8adc9e46bffb33e3622877e46a4e56b373726f3f76b779c3c07bc67
+    mediaSha256: 32a0af898317fd84adc62fa22d8655c8cd1b7725011f31dab616bde81d67f2c9
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Fruit-feeding pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: a13f1564272839b3736c83e65ed705884200d49843612136843a9ac6839c718e
+    mediaSha256: cd69cb90ed620a7fb44c04beff67dc65c433193b81561c7aa1060d1f2098a189
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Hand-and-foot branch traversal'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: 2789695df2e6b66e87bee5ebca0c00d1591ead4cf20647c483b1b5c0b5f72190
+    mediaSha256: d2a58524605509687845ac0f202da4d712818df7164aa9ab061b2b0a200d3307
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Contact logic and loop plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: f6ef65f0d02cf77d99621b00b24a74322cc374a3e59abb088f349075a1d8221b
+    mediaSha256: c560dedb130a7bc9f5ca2428f4cd7c31c5f71814145480228adf795ce673c286
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: 49aa98cff272705f6ac1dfa91e7033d6a634968185ab20acaf527b5259fece92
+    mediaSha256: 1746470c7f882fc69abdedf5ec3aca433b4a94371981d5e1c809791c3fbce36c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: 2c3eecee453c230d099d1f223b7dad2feb2dd45c798104e6c09497f23c44b960
+    mediaSha256: 639babe0f8a01ffc948bae30a2d1924e48139dbd3e0ecb47e099d72407670215
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: a38c59a50646e979ebf43f86831bd75e8e6ba1435a1b3c314be8f6c708e2f9fc
+    mediaSha256: 7d1c2ee36ed019313a8d5574101bfdd90df0135c9a987e4c5b5dde9b1c0bb217
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    renderedRgb8Sha256: 2e1bd04e3304a3f79690c66e5db487a624fe22c503fac4e31f19089ea90ecca4
+    mediaSha256: 670e543beb0896cb3120abf06a73b7153cd3adaad45692675364b89793e3cab6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e82dfd3429606be0c123c59136dc1f413579b0ad609c76df1edc353cbdc71743
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fprimates/mammals-primates-03-orangutan/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e82dfd3429606be0c123c59136dc1f413579b0ad609c76df1edc353cbdc71743
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Primates_03_Orangutan_Storyboard.pdf
+    sha256: bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

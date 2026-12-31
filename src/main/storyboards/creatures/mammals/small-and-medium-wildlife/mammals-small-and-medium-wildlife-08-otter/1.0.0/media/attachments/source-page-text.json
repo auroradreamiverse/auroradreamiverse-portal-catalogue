@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_08_Otter_Storyboard.pdf",
+  "sourcePdfSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Otter / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / turnaround\nLontra canadensis | North American river otter; elongated dark-brown body, pale throat, short legs, webbed feet and long muscular tail.\n08 Otter  |  Original concept storyboard / proposed production targets\n01 / 10\nFront\nSide profile\nRear\nIdentity and silhouette\nStreamlined long body, small round ears, broad whiskered muzzle, short limbs\nand long tapered muscular tail.\nDense insulating underfur with longer guard hair; pale throat and muzzle,\ndistinct whiskers. Wet/dry material blending without removing fur volume.\nProposed scene dimensions\nHead and body\n0.74 m\nTail length\n0.34 m\nStanding height\n0.25 m\nHindpaw span\n0.085 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Otter / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n08 Otter  |  Original concept storyboard / proposed production targets\n02 / 10\nHead / whiskers\nForepaw / claws and webbing\nWebbed hindfoot underside\nTail / coat transition\nLimb and appendage anatomy\nWebbed clawed digits on all four feet, hindfeet\ncan spread for propulsion. Keep forepaws\ntucked in streamlined swim and softly folded in\nfloating pose.\nMaterial / groom plan\nDense insulating underfur with longer guard\nhair; pale throat and muzzle, distinct whiskers.\nWet/dry material blending without removing fur\nvolume.\nProposed material palette\nBrown\nguard fur\nCoat\naccent\nThroat\nWet coat\nNose /\npads\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody, eyes, nose, whiskers, mouth, webbed paws, long tail, layered coat groom, separate bank and water planes.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Otter / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n08 Otter  |  Original concept storyboard / proposed production targets\n03 / 10\nBank standing pose\nBack-floating pose\nAlternate floating view\nSeparate bank / water\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Otter / contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / contact and prop separation\nLarger reference views with independent contact and balance requirements\n08 Otter  |  Original concept storyboard / proposed production targets\n04 / 10\nBank standing pose\nBack-floating pose\nIndependent bank and water\nContact and clearance\nStanding: all four paws grounded, tail extended. Floating: supine body at waterline, front paws over\nchest; head above water and rear legs and tail relaxed.\nSeparate asset / acceptance\nNeutral shallow-bank section and waterline guide; separate terrain/surface materials. Maintain\ndistinct transforms and contact targets. Check all connections, skin and groom clearance from\nseveral angles.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Otter / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / motion key-pose studies\nUnderwater swimming loop | Illustrative snapshots; phase and contact targets are defined independently on page 6\n08 Otter  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / Streamlined\npreparation\nForepaws tuck, hindfeet\nprepare, tail extends.\n02 / Hindfoot drive\nHindfeet spread and push\nback, spine flexes.\n03 / Glide / extension\nFeet trail; body and tail\nextend with momentum.\n04 / Recovery /\nundulation\nHindfeet recover; torso and\ntail return smoothly.\nMotion character\nLong axial undulation coordinated with webbed hindfoot strokes and muscular tail. Keep body below water in swim; back float is a distinct static preset. Stills are\ndesign references, not verified animation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Otter / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n08 Otter  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized movement phases / suggested key targets\n0%\nStreamlined preparation\nVisual study\nForepaws tuck, hindfeet prepare, tail\nextends.\n25%\nHindfoot drive\nVisual study\nHindfeet spread and push back, spine\nflexes.\n50%\nGlide / extension\nVisual study\nFeet trail; body and tail extend with\nmomentum.\n75%\nRecovery / undulation\nVisual study\nHindfeet recover; torso and tail return\nsmoothly.\nCycle duration\n0.90 s\n~27 frames at 30 fps\nRoot travel target\n0.66 m\nswim cycle\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nLong axial undulation coordinated with webbed hindfoot strokes and muscular\ntail. Keep body below water in swim; back float is a distinct static preset. Timing\nand travel are proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Otter / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n08 Otter  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual side view\npelvis\nspine\nchest\nneck\nhead\njaw\nhip\nknee\nhock\nrear paw\nscapula\nelbow\nwrist\nfore paw\ntail\nTail wave\nSupport / near-side limb IK; mirror opposite side. Schematic, not a skeleton.\nCore hierarchy\nRoot > pelvis > multi-segment spine > chest >\nneck/head; four paw chains with webbed spread; long\ntail spline; ground/water root switch.\nSpecies-specific controls\nSegmented flexible spine and tapered tail with wave\ncontrols; webbed paw spread correctives; water-space\nroot and buoyancy target; forepaw chest pose.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Otter / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n08 Otter  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Otter / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n08 Otter  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Otter / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nOtter / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n08 Otter  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1981\nBank standing pose\nStatic otter on all four paws with tail extended.\n03\n1982\nUnderwater swimming loop\nLooping streamlined swimming with torso, tail and hindfoot movement.\n05\n1983\nBack-floating pose\nStatic otter floating on its back with forepaws held over its chest.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nAnimal Diversity Web: webbed feet, dense fur, aquatic body and muscular tail.\nhttps://www.animaldiversity.org/accounts/Lontra_canadensis/\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}

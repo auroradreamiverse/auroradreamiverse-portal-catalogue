@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Marine_Mammals_06_Walrus_Storyboard.pdf",
+  "sourcePdfSha256": "64aec1bcce1cb7e4e60f34488ec8ab9836c3161f69651b5feccb8bb66ac4b768",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Walrus / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nWalrus / turnaround\nAdult male walrus  |  Odobenus rosmarus\n06 Walrus • Original concept storyboard / proposed production targets\n01 / 10\nLeft profile\nDorsal / top view\nFront three-quarter\nRear three-quarter\nShore resting pose\nStatic walrus with belly supported, foreflippers planted and tusks clear of the ground.\nHuge barrel-like torso, tough wrinkled tan-brown skin, broad whiskered muzzle, two downward ivory\ntusks, broad front and hind flippers; no dorsal fin.\nProposed scene dimensions\nTotal length\n3.30 m\nBody width\n1.15 m\nVisible tusk length\n0.55 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nIdentity and anatomy details\nWalrus  |  model geometry • material zones • appendage articulation\n06 Walrus • Original concept storyboard / proposed production targets\n02 / 10\nHead / muzzle\nForeflipper\nPaired hindflippers\nSkin, tusk and whisker detail\nMaterial construction\nThick wrinkled mottled skin; sparse bristles, dense stiff mystacial whiskers, ivory tusk dentine shader with growth detail, wet/dry skin blend.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Raised-head display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nRaised-head display pose\nWalrus  |  static catalogue configuration\n06 Walrus • Original concept storyboard / proposed production targets\n03 / 10\nRaised neck / full-body pose\nFull silhouette and intended contact / balancing relationship\nAlternate view\nPose and clearance\nExtend the neck and raise head while the belly\nstays grounded and foreflippers maintain\nsupport. Tusks remain rigid upper-jaw\nattachments, with both tips clear of the support\nplane.\nExact catalogue requirement\nStatic grounded body with neck extended and tusks prominent.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Shore resting pose / contact",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nShore resting pose / contact\nWalrus  |  separate support plane and clearance\n06 Walrus • Original concept storyboard / proposed production targets\n04 / 10\nGrounded rest / alternate view\nSeparate support or water object; retain editable creature and environment geometry\nGround contact / clearance\nContact / object ownership\nShore rest: broad belly contact, foreflippers\nplanted and tusk tips clear of ground.\nRaised-head display: grounded body, extended\nneck and prominent tusks; keep rigid tusks clear\nat full neck range.\nExact catalogue requirement\nStatic walrus with belly supported, foreflippers planted and tusks clear of the ground.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Underwater swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nUnderwater swimming loop\nWalrus  |  intended propulsion key poses • travel direction to the left\n06 Walrus • Original concept storyboard / proposed production targets\n05 / 10\nA / first hindflipper sweep\nB / transfer\nC / opposite hindflipper sweep\nD / recovery\nCycle intent • 1.50 s / 45 frames at 30 fps\nAlternate hindflipper strokes provide most propulsion; foreflippers adjust maneuvering, torso flex gentle. Preserve tusk and whisker clearance. These stills are\nintended key poses; validate exact phase and loop in 3D.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Propulsion, phase and contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nPropulsion, phase and contact logic\nWalrus  |  proposed controller curves • not measured animal kinematics\n06 Walrus • Original concept storyboard / proposed production targets\n06 / 10\nPropulsion appendage / anatomical detail\nClearance and separate scene objects\nShore rest: broad belly contact, foreflippers planted and tusk tips\nclear of ground. Raised-head display: grounded body, extended\nneck and prominent tusks; keep rigid tusks clear at full neck range.\nCheck body-root depth, appendage sweep, collision envelope, and\nphase-seam continuity. Do not bind the environment mesh to the\nanimal.\nNormalized cyclic controller proposal\nAlternating hindflipper sweeps with gentle torso flex.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nLeft hindflipper sweep\nRight hindflipper sweep\nLoop and root control\nAlternate hindflipper strokes provide most propulsion; foreflippers adjust\nmaneuvering, torso flex gentle. Preserve tusk and whisker clearance. Match\nphase and derivative at cycle closure. Independent root translation and depth;\nno actual animation clip supplied.\n1.50 s / 45 frames at 30 fps\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nModular build and rig specification\nWalrus  |  proposed Sarga / DCC production handoff\n06 Walrus • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body mesh, separately editable eyes, nostril and jaw\nshapes, flipper control chains, whiskers/groom, nails or tusks\nwhere applicable. Independent ground/water plane.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nHead / neck / nostrils\nForeflippers L/R\nPitch • steer • support\nHindflippers L/R\nSweep • spread • cup\nUpper jaw\nRigid tusks L/R\nGroom / skin\nWhiskers + material zones\nScene support\nSeparate ground / water\nRig and deformation\nRoot at torso; gentle spine flex, lumbar/pelvic yaw; independently\narticulated hindflippers and foreflipper steering; neck extension/head\npitch; rigid tusks parented to upper jaw; whisker curves.\nMaterial palette / production targets\n#9A6E53\n#705044\n#B68D70\n#E8DBC0\nThick wrinkled mottled skin; sparse bristles, dense stiff mystacial whiskers,\nivory tusk dentine shader with growth detail, wet/dry skin blend. Swatches are\nproposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at flipper roots, tail, neck and jaw.\n• No intersecting appendages, waterline or tusks.\n• UV/material IDs and groom groups persist across LODs.\n• Validate static presets, phase loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 01–05\nWalrus  |  exact catalogue style set • same core species identity\n06 Walrus • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin/fur and fine material detail.\n02  Semi-realistic\nBelievable forms; softened surface.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nVisual styles 06–10\nWalrus  |  exact catalogue style set • same core species identity\n06 Walrus • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.14  /  MAMMALS  /  MARINE MAMMALS\nExact catalogue briefs and coverage\nWalrus  |  source traceability • 3 subvariants\n06 Walrus • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nShore resting pose\nStatic walrus with belly supported, foreflippers planted and tusks clear of the ground.\n01 / 04\nLine 2015\nUnderwater swimming loop\nLooping flipper-assisted underwater motion with gentle torso flexion.\n05 / 06\nLine 2016\nRaised-head display pose\nStatic grounded body with neck extended and tusks prominent.\n03 / 06\nLine 2017\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.14\nMammals > Marine mammals • table rows 2015–2017 • subtype style list,\nline 519. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect anatomy, waterline, phase and deformation in 3D production.\nAwaiting user approval.\n"
+    }
+  ]
+}

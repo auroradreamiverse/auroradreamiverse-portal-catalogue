@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Primates_03_Orangutan_Storyboard.pdf",
+  "sourcePdfSha256": "bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Orangutan / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nOrangutan / turnaround\nAdult male Bornean orangutan  |  Pongo pygmaeus\n03 Orangutan • Original concept storyboard / proposed production targets\n01 / 10\nFront three-quarter\nOverall silhouette • forelimbs • seated balance\nLeft profile\nTorso depth • limb proportions • support\nRear three-quarter\nRump • back • limb alignment\nSpecies identity\nVery long arms, pendulous orange-red groom, pronounced cheek flanges and\nbeard, grasping feet; no tail.\nSeated long-arm rest pose\nStatic orangutan seated with long arms resting beside the body and feet folded inward.\nProposed scene dimensions\nUpright height\n1.30 m\nSeated height\n0.82 m\nArm span\n2.35 m\nAsset scale targets; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nIdentity and anatomy details\nOrangutan  |  head • hands • feet • fur\n03 Orangutan • Original concept storyboard / proposed production targets\n02 / 10\nFace / front\nSpecies-specific eyes, facial structure and bare skin\nHand construction\nIndependent digit chains and nail/skin zones\nHindfoot construction\nPreserve toe articulation and contact surface\nHead / profile\nFur direction, ear placement, muzzle and material transition\nMaterial construction\nLayered copper/rust groom, shaggy forearms and beard; bare dark face, flanges, hands and soles.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Two-hand hanging pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nTwo-hand hanging pose\nOrangutan  |  static catalogue configuration\n03 Orangutan • Original concept storyboard / proposed production targets\n03 / 10\nPrimary pose reference\nFull silhouette and intended support configuration\nSeparate support prop\nContact and clearance\nBranch is independent. Support remains a\nseparate object; use local-space grip or\nsurface targets. Proposed scale: Branch: 2.40\nm long; 0.12 m grip diameter.\nExact catalogue requirement\nStatic orangutan suspended from a separate branch by both hands with legs relaxed beneath.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Fruit-feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nFruit-feeding pose\nOrangutan  |  static feeding or food-handling configuration\n03 Orangutan • Original concept storyboard / proposed production targets\n04 / 10\nPrimary pose reference\nIndependent food object; show the intended hand-to-food relationship\nIndependent food prop\nAttachment and handling\nIndependent fruit or seed mesh; place\nprimary pivot at object center and grip socket\nin hand. Preserve finger contact, mouth\nclearance and grounded seated balance.\nProposed scale: 0.10 m fruit length.\nExact catalogue requirement\nStatic supported seated orangutan holding a separate fruit near the mouth.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Hand-and-foot branch traversal",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nHand-and-foot branch traversal\nOrangutan  |  illustrative locomotion key poses • travel direction to the right\n03 Orangutan • Original concept storyboard / proposed production targets\n05 / 10\nA / supported reach\nB / hand relocation\nC / foot relocation\nD / advance / recovery\nCycle intent • 2.80 s / 84 frames at 30 fps\nOne grip relocates at a time; branch-local IK and explicit release/regrip states; torso advances beneath branch. The stills illustrate the motion; precise\ncontacts and loop timing must be checked in a rig.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Contact logic and loop plan",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nContact logic and loop plan\nOrangutan  |  proposed animation controls • schematic rather than measured gait\n03 Orangutan • Original concept storyboard / proposed production targets\n06 / 10\nContact study\nPose and contact acceptance\nBranch is independent; two hands lock overhead during static\nhang; feet free. Traversal keeps stable hand/foot holds while one\nlimb relocates; fruit socket switches independent prop parent.\nCheck visible contact, no mesh penetration, limb reach and stable\nbalance at each transition. Contact targets are technical proposals.\nController contact schedule\nProposed normalized 0–100% cycle • solid = anchored / holding; pale = moving\nor released.\n0%\n25%\n50%\n75%\n100%\nLeft hand\nRight hand\nLeft foot\nRight foot\n0% / start\n100% / loop closure\nControl rules\nOne grip relocates at a time; branch-local IK and explicit release/regrip\nstates; torso advances beneath branch. Maintain at least two secure\nbranch grips before releasing another. Match the first pose translated\nalong branch.\nClip planning target\n2.80 s / 84 frames at 30 fps • IK lock during support; blend release and\nreacquisition.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nModular build and rig specification\nOrangutan  |  proposed Sarga / DCC production handoff\n03 Orangutan • Original concept storyboard / proposed production targets\n07 / 10\nBase mesh and editable assembly\nOne species base mesh with separate eyeballs, lids, jaw/mouth\ncavity, nails, differentiated groom groups and independent props.\nPreserve species silhouette across all LODs.\nCreature root / scale\nBody mesh + armature\nSpine / pelvis\nNeck + head / face\nShoulder L/R\nArm → wrist → digits\nHip L/R\nLeg → ankle → toes\nGroom / skin\nSeparate material zones\nProp root\nIndependent grip / contact sockets\nRig and deformation\nLong-arm IK with scapular glide, shoulder elevation, elbow/wrist twist,\nseparate full finger and opposable hallux controls; branch-local grip\ntargets.\nMaterial palette / production targets\n#A74720\n#C86A2D\n#633521\n#5D4840\nLayered copper/rust groom, shaggy forearms and beard; bare dark face,\nflanges, hands and soles. Swatches are proposed art-direction colors.\nGame asset acceptance checklist\n• Stable topology at joints, eyelids and digit creases.\n• No intersecting fingers, toes, tail, props or groom.\n• UV/material IDs and groom groups persist across LODs.\n• Test static presets, IK contact, clip loop and export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nVisual styles 01–05\nOrangutan  |  exact catalogue style set • same species and core silhouette\n03 Orangutan • Original concept storyboard / proposed production targets\n08 / 10\n01  Photorealistic\nPBR skin, fur and microdetail.\n02  Semi-realistic\nReadable anatomy; softened microdetail.\n03  Stylized\nDesigned shape and color grouping.\n04  Cartoon\nRounded, exaggerated forms.\n05  Anime\nGraphic cel tones and linework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nVisual styles 06–10\nOrangutan  |  exact catalogue style set • same species and core silhouette\n03 Orangutan • Original concept storyboard / proposed production targets\n09 / 10\n06  Low-poly art\nFaceted mesh; economical geometry.\n07  Voxel\nCubic grid-aligned construction.\n08  Clay / claymation\nTactile sculpted matte surface.\n09  Paper-craft / origami\nFolded or layered paper forms.\n10  Toy-like / miniature\nMolded collectible; part boundaries.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.11  /  MAMMALS  /  PRIMATES\nExact catalogue briefs and coverage\nOrangutan  |  source traceability • all four subvariants\n03 Orangutan • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nSeated long-arm rest pose\nStatic orangutan seated with long arms resting beside the body and feet folded inward.\n01 / 02\nLine 1911\nHand-and-foot branch traversal\nAnimated slow movement along a separate branch, shifting each hand and foot grip while the torso hangs below.\n05 / 06\nLine 1912\nTwo-hand hanging pose\nStatic orangutan suspended from a separate branch by both hands with legs relaxed beneath.\n03 / 06\nLine 1913\nFruit-feeding pose\nStatic supported seated orangutan holding a separate fruit near the mouth.\n04 / 06\nLine 1914\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.11\nMammals > Primates • table rows 1911–1914 • subtype style list, line 516.\nTen styles shown on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No\nmesh, actual rig, validated movement clip or texture set is supplied.\nInspect identity, grip, joint limits and loop in 3D production. Awaiting user\napproval.\n"
+    }
+  ]
+}

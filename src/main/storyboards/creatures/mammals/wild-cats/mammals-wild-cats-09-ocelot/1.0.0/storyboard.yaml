@@ -1,0 +1,236 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-wild-cats-09-ocelot
+  title: Ocelot
+  description: Ocelot — original Mammals Wild Cats production storyboard. All 10 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Ocelot — original Mammals Wild Cats production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-09-ocelot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-wild-cats
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Ocelot'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy, grooming and component ownership'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Static pose configurations'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Stalking walk cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Running cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Rig, locomotion and control plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Fit, contact and deformation study'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style editions  •  01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual style editions  •  06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Catalogue traceability and production checklist'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Ocelot'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: 7b9fdf922643998e46860e4acaf3a0d28eb0aca6aa0a3f1ae29aae2db66e7383
+    mediaSha256: 95a2aed035d91c2475498d2c7a463eb2902c0cb90b3e6d97bd0a5f7dcc5213ae
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy, grooming and component ownership'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: acddf039ed681c2117578d7d478433e431c5791df5a377daf572177e4223403a
+    mediaSha256: 35f3606da5c6c711a3dad89c8e1e914fc47cf1f27408a0272b161737f019c04f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Static pose configurations'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: d0d4945f881ea592f972db9b57011702ea036773d500473d3dd7226c6f5fbed4
+    mediaSha256: 3ba9ef0e9d266ebbdbac82d9c1d44985b4dbc3661a3b4df06d293177459c15bc
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Stalking walk cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: 02b05c036a8c56c059d70c34bf4b1de3c6910c7496b65ef416d42ca261b8bd14
+    mediaSha256: 4925c7afa55853ab5b97e386158b8fc461f22a7d6639187c377e25962da33bfe
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Running cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: 23393f5bc67b1932ffae3c456d91b46784b261273b36839fb7867532a1311799
+    mediaSha256: bdde991efcd217b6bd1f7105b3cdfcfc86d1d31889bc91bca2f33b4bf65f441d
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Rig, locomotion and control plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: d5ded531afe9b6d90500aaffa169cf4858f57015e8f4ed6bc37943a1b8e00738
+    mediaSha256: 3771f26677ee809458dcccdb30b41d7475bb76c56fb6b8754e1c27c2afd1d60a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Fit, contact and deformation study'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: d693f7a42c7236d0ceb5e25db3097e5ca4d49659c723b2fd48259b857c136789
+    mediaSha256: 523b2b880e96de2d5d9f899737240388948910fb6fe71367aa20dd99d195f681
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style editions  •  01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: 87b38e570a5c7c9a9e2602d8759cf50f7aab7b7b7ce548ac2f8a2d8dad5e0f6b
+    mediaSha256: e9f4681df89153a4a11be099fe41b54e8d2346007f7735683e27bcdf1530d323
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual style editions  •  06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: 764f1b61ae5124b14a46b6c52ccb37af01093f329ccca7c79d092267467485a6
+    mediaSha256: c5fd0e28eca7dee0182e2105ad0474531629ab2308abefb9093c918b95760a30
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Catalogue traceability and production checklist'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    renderedRgb8Sha256: 0f4041be598c314bd573aabefee4bca09242aee5762f7c9e60268b039560aada
+    mediaSha256: 2fbcaa9ceb735c810bcad3671844215795adc4a2168d8166fa60c9c67f7ea9f1
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f6add4306a9c62420ea484d98bcd8419e5acd05a3eada932f1faf92e4717c2d0
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fwild-cats/mammals-wild-cats-09-ocelot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f6add4306a9c62420ea484d98bcd8419e5acd05a3eada932f1faf92e4717c2d0
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Wild_Cats_09_Ocelot_Storyboard.pdf
+    sha256: edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

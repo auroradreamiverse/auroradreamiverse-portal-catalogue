@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-marine-mammals-01-bottlenose-dolphin
+  title: Bottlenose dolphin
+  description: Bottlenose dolphin — original Mammals Marine Mammals production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Bottlenose dolphin — original Mammals Marine Mammals production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-01-bottlenose-dolphin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-marine-mammals
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Bottlenose dolphin / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Turning swimming pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Surface breathing pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Forward swimming loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Propulsion, phase and contact logic'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Bottlenose dolphin / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: 26bbe26f6361de6ba916be2d2dc70945c6a24b6019c6428ce816131f1bc9e21f
+    mediaSha256: f68d75ae2554c7ac9f8957c2a0a50fac409f581d6f0258fd936df13deeb9a680
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: f1df02b1753caf47751d90873e7269c450c0dfee533191b78fc0e66bd757dd7c
+    mediaSha256: 1865f4ad5c7c2de89648c7a06ff294d458e2af369741294246bf4e6cb2e405f6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Turning swimming pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: 77c58337ee09c8ce4848553fa1fc15ad86cb60dc1d9e37e53660c2a4f3b59d3a
+    mediaSha256: 515cbdfb09e85f9c29323283feaf6b459e27d6c4c515e2bb32dcb1809a4234d4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Surface breathing pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: d95c9a890941f21d806c32b0e4a60596188cc4d38d887f0f1f13b5ec0f092796
+    mediaSha256: 4db13d0af572a3bc86e2d6a9de22e8255af241be9d781c3f76a45685288356e3
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Forward swimming loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: d449debf9f16dc7fceb96898e9fca409e9d988f3830a676afbb83ed066891dcf
+    mediaSha256: 2399c8b969e0a0f6369dfa7807200f6c59e4f03ec0167450992c9e8deb1893f2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Propulsion, phase and contact logic'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: e8615f45da19207c0d64b012873674e5b383c361411a71334735e180d92be9e2
+    mediaSha256: 12775938145bfa1c5c4abf08263c838dfed3f8c39f504e1f35b429f5cfbc140a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: dc644474596ff16d83f6a004b439c05554e7a14a58d303d5e4ce8b3c15205b17
+    mediaSha256: 72363eef37a7955c1b98d67eb5bb19ecf173d7a18d55906cab8fc03bb4c70aa6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: 02b8ae0aefa919c9dbad93186ac180a0eed7c17f39dfb10516dd0fa9cadc5163
+    mediaSha256: 11a3dbfc43329e91a1579c936716424f88936ee6e1d649ee54a0fd968e277cb6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: c8c1a3c44e9c14c50796a02de940d0c3d240f385de6266925e4de14fdbaa13d9
+    mediaSha256: 5fee0baa6e8d0ba48f81c30488d2499d8d9a0d3a589709f6a1910413ae0f4c1e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    renderedRgb8Sha256: 0f60654051d996cce399894f27ff9676ed881935a3625d7471deb8d8db328a9e
+    mediaSha256: 24bfb672f6cd81ef3efcf41bc08cbfd45acb524e555c87b72d4abefa4f21a262
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4d23a613233ea626145be10410cccf00688469cddd01a04d31866134d214cd81
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fmarine-mammals/mammals-marine-mammals-01-bottlenose-dolphin/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4d23a613233ea626145be10410cccf00688469cddd01a04d31866134d214cd81
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Marine_Mammals_01_Bottlenose_dolphin_Storyboard.pdf
+    sha256: 6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

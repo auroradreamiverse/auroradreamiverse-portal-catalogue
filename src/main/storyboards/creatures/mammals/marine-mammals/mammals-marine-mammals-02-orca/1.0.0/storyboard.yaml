@@ -1,0 +1,237 @@
+---
+schemaVersion: 3
+metadata:
+  id: mammals-marine-mammals-02-orca
+  title: Orca
+  description: Orca — original Mammals Marine Mammals production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Orca — original Mammals Marine Mammals production storyboard. All 10 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-02-orca
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - mammals-marine-mammals
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Orca / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Turning swimming pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Surface breathing pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Forward swimming loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Propulsion, phase and contact logic'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Orca / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: cbdeca26d1b921f127fee8ea89d5aded77e3ff11d0aa6d530332d18acce7f396
+    mediaSha256: 2725e91b2c7a7277bab51daf1948c9631147d678a85934d0771c27fcc82f8b98
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: 2e8cfe8fd5a133323cb0a441cf124eca91fd5f71f4a1df3a9265982d52ee1521
+    mediaSha256: 5408ba2fff2b372fde30f7efc6a39a7373a40cfb01ebc466976cb75d7534eea6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Turning swimming pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: ddd95b0190f77833a08e6cca41b9c3441380d08f1bac05e76c46132af2aa5710
+    mediaSha256: 9d217ef870081a8aa6f01dfab8c03753685352366b6906268315c34d4cf24704
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Surface breathing pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: 6972f770f8d8b0336c4e0adf46603cfaa358914d70625c3a1f12c151137c3fbd
+    mediaSha256: c5ba23de2dac36c39dd755ba97d28dae7241abe9beb468fdbe2443dd8ddd1f6b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Forward swimming loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: 6b20ef6b29976ece7f2c5d687a3fd0ceab2623a4ec68bc579436bc33af5b625f
+    mediaSha256: 1a65e161571a6b818e559f68c3fce185a6068233fa1d95239fe94eab356ca57a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Propulsion, phase and contact logic'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: d0c0a9b65919aa9a669c8b2d58687e1e4d0dadb429aa58b07960c28272a729af
+    mediaSha256: 21bace654d168d92616a430bd80572e88a200af2c6433a5661747160717b15c2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: 7d6ab9f96a3be6ccf5ef06c69b755f464564ccc2f23117e4f102cfe5daec2d31
+    mediaSha256: 55c95e8c4c712d854b0964f34719e120868cd1e5408703ce83fe1a898d51822a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: 52acd955f6e92de8c686cd7a3321f177f23443377039c5ccbb86d7f1c5c8f701
+    mediaSha256: 622ec5cb280d87721086d20110c7977ef794767cb73e366dcb9b9f51ba659a88
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: bfb09cba48f739c7e68c36d0ca4cfdcc098913283ee738109cf770e8a53cb5a5
+    mediaSha256: 879dc91c047ed6734ef4c6a1c725a725a2f8093d1a7e951b71762d5efecb329c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    renderedRgb8Sha256: a6d4a3ed7a8e1c845ab21d3c4ae7510d42f5ebef29e9fb94b942dd410f298a04
+    mediaSha256: 937ce48174db4b13582a492b0b9dab49e7997e5dcadfda8c8ad14117d15bc8a6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 523dd79f93ae0bffeb976249340a4bdb84c1cc911ba8c8548d59480b0cfade0f
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fmammals%2Fmarine-mammals/mammals-marine-mammals-02-orca/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 523dd79f93ae0bffeb976249340a4bdb84c1cc911ba8c8548d59480b0cfade0f
+    mimeType: application/json
+source:
+  pdf:
+    path: Mammals_Marine_Mammals_02_Orca_Storyboard.pdf
+    sha256: b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

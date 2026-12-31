@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_05_Raccoon_Storyboard.pdf",
+  "sourcePdfSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Raccoon / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / turnaround\nProcyon lotor | North American raccoon; gray grizzled fur, white-edged black eye mask and ringed tail.\n05 Raccoon  |  Original concept storyboard / proposed production targets\n01 / 10\nFront\nSide profile\nRear\nIdentity and silhouette\nStocky quadruped, pointed muzzle, rounded ears, highly dexterous long fore\ndigits and bushy ringed tail.\nCoarse gray guard hairs above warm underfur, distinct dark eye mask and\nringed tail; shorter nose and paw fur.\nProposed scene dimensions\nHead and body\n0.55 m\nTail length\n0.29 m\nShoulder height\n0.26 m\nForepaw width\n0.052 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Raccoon / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n05 Raccoon  |  Original concept storyboard / proposed production targets\n02 / 10\nHead / black mask\nForepaw / five digits\nHindpaw underside\nTail rings / groom\nLimb and appendage anatomy\nFive elongated dexterous digits per paw, fore\ndigits articulate independently. Hind heel and\npaw pads support body during stance.\nMaterial / groom plan\nCoarse gray guard hairs above warm underfur,\ndistinct dark eye mask and ringed tail; shorter\nnose and paw fur.\nProposed material palette\nGrizzled\ncoat\nSilver tips\nCream\nbrow\nEye mask\nTail band\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody, eyes, nose, articulated clawed digits, coat and tail grooms, separate apple props.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Raccoon / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n05 Raccoon  |  Original concept storyboard / proposed production targets\n03 / 10\nStanding alert pose\nFeeding pose\nResting pose\nSeparate apple pieces\nAlternate rest\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Raccoon / contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / contact and prop separation\nLarger reference views with independent contact and balance requirements\n05 Raccoon  |  Original concept storyboard / proposed production targets\n04 / 10\nFeeding pose\nResting pose\nDetached apple pieces\nContact and clearance\nAlert: four feet support raised head. Feeding: head lowers toward intact pieces, maintain muzzle\nclearance and four paw contacts. Rest: chest and folded limbs fully supported.\nSeparate asset / acceptance\n0.055 m apple pieces; independent food geometry. Maintain distinct transforms and contact targets.\nCheck all connections, skin and groom clearance from several angles.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Raccoon / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / motion key-pose studies\nWalking cycle | Illustrative snapshots; phase and contact targets are defined independently on page 6\n05 Raccoon  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / Far forepaw\nswing\nFront paw advances with\nsmall shoulder roll.\n02 / Near hindpaw\nswing\nNear hind advances beneath\npelvis.\n03 / Near forepaw\nswing\nOpposite fore paw reaches;\ntorso shifts.\n04 / Far hindpaw\nswing\nFar hind advances and tail\nreturns.\nMotion character\nGrounded lateral-sequence walk, active digits and wrist roll, subtle shoulder and pelvis counter-motion; tail reacts to balance. Stills are design references, not verified\nanimation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Raccoon / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n05 Raccoon  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized gait / stance and swing\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nStance / locked paw\nSwing / reposition\nTouchdown order: LH > LF > RH > RF\nCycle duration\n1.15 s\n~34 frames at 30 fps\nRoot travel target\n0.35 m\nstride\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nLock stance paws in world space; clear claws in swing; retain shoulder and pelvis\nmotion without foot skating. Timing and travel are proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Raccoon / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n05 Raccoon  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual side view\npelvis\nspine\nchest\nneck\nhead\njaw\nhip\nknee\nhock\nrear paw\nscapula\nelbow\nwrist\nfore paw\ntail\nSupport / near-side limb IK; mirror opposite side. Schematic, not a skeleton.\nCore hierarchy\nRoot > pelvis > spine > chest > neck/head/jaw;\nbilateral scapular/hip chains with IK; articulated fingers\nand toes; tail spline.\nSpecies-specific controls\nIndependent five-digit controls for each forepaw; wrist\nroll and toe spread correctives; tail spline and jaw/eye\ncontrols.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Raccoon / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n05 Raccoon  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Raccoon / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n05 Raccoon  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Raccoon / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRaccoon / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n05 Raccoon  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1971\nStanding alert pose\nStatic species-proportioned quadruped with four planted feet and a raised head.\n03\n1972\nWalking cycle\nLooping quadruped walk with four distinct limb-contact phases and coordinated torso\nmovement.\n05\n1973\nFeeding pose\nStatic animal with head lowered toward a separate food or vegetation prop.\n03\n1974\nResting pose\nStatic species-appropriate resting body with limbs folded or supported on the ground.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nAnimal Diversity Web: black mask, ringed tail, and highly dexterous five-digit paws.\nhttps://www.animaldiversity.org/accounts/Procyon_lotor/\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}

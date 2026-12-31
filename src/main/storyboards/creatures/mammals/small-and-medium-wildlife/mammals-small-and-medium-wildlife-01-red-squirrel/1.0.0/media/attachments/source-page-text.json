@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_01_Red_squirrel_Storyboard.pdf",
+  "sourcePdfSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Red squirrel / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / turnaround\nSciurus vulgaris | Eurasian red squirrel; red-brown coat, cream belly, dark eyes and conspicuous ear tufts.\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n01 / 10\nFront\nSide profile\nRear\nIdentity and silhouette\nCompact climbing body, powerful haunches, agile forepaws, tufted ears and\nvery long bushy tail. Tail arcs above the body in a seated pose.\nShort russet body fur, ivory ventral patch, longer ear tufts and layered fluffy\ntail; retain groom flow around the tail curve.\nProposed scene dimensions\nHead and body\n0.22 m\nTail length\n0.19 m\nSeated height\n0.19 m\nBranch diameter\n0.08 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Red squirrel / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n02 / 10\nHead / tufted ear\nForepaw / nut grip\nHindpaw / bark grip\nTail groom\nLimb and appendage anatomy\nForepaws grasp with small digits; longer hind\nfeet flex around bark. Separate claw geometry\nand independently articulated grip controls.\nMaterial / groom plan\nShort russet body fur, ivory ventral patch,\nlonger ear tufts and layered fluffy tail; retain\ngroom flow around the tail curve.\nProposed material palette\nRusset\ncoat\nTail tips\nCream\nbelly\nPaw / ear\nEye / nose\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody, eyes, nose, jaw/teeth, claw meshes, body and ear grooms, tail groom, independent hazelnut, branch and trunk.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Red squirrel / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n03 / 10\nSeated nut-holding pose\nSeparate hazelnut\nTree-climbing pose\nSeparate trunk and branch\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Red squirrel / contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / contact and prop separation\nLarger reference views with independent contact and balance requirements\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n04 / 10\nSeated nut-holding pose\nTree-climbing pose\nHazelnut / intact shell\nContact and clearance\nSeated: pelvis and hind feet support body; both forepaws close on the nut. Climbing: keep all four\nfeet in bark contact with chest clear of trunk; tail trails, not attached.\nSeparate asset / acceptance\n0.018 m nut; trunk 0.18 m diameter; branch 0.08 m diameter. Maintain distinct transforms and\ncontact targets. Check all connections, skin and groom clearance from several angles.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Red squirrel / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / motion key-pose studies\nBranch-running cycle | Illustrative snapshots; phase and contact targets are defined independently on page 6\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / Gather / crouch\nRear legs gather; front feet\nprepare to release.\n02 / Hindfoot push-off\nHindfeet extend against\nbark; forelegs reach.\n03 / Airborne / extend\nAll paws may clear bark; tail\ncounterbalances torso.\n04 / Forepaw landing\nForepaws catch branch, then\nhindfeet gather.\nMotion character\nBounding gait, spine extends and gathers; tail swings opposite trunk pitch. Use branch local contact targets and keep all airborne paws clear. Stills are design\nreferences, not verified animation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Red squirrel / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized movement phases / suggested key targets\n0%\nGather / crouch\nVisual study\nRear legs gather; front feet prepare to\nrelease.\n25%\nHindfoot push-off\nVisual study\nHindfeet extend against bark; forelegs\nreach.\n50%\nAirborne / extend\nVisual study\nAll paws may clear bark; tail\ncounterbalances torso.\n75%\nForepaw landing\nVisual study\nForepaws catch branch, then hindfeet\ngather.\nCycle duration\n0.48 s\n~14 frames at 30 fps\nRoot travel target\n.40 m\nbound\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nBounding gait, spine extends and gathers; tail swings opposite trunk pitch. Use\nbranch local contact targets and keep all airborne paws clear. Timing and travel\nare proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Red squirrel / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual side view\npelvis\nspine\nchest\nneck\nhead\njaw\nhip\nknee\nhock\nrear paw\nscapula\nelbow\nwrist\nfore paw\ntail\nTail spline\nSupport / near-side limb IK; mirror opposite side. Schematic, not a skeleton.\nCore hierarchy\nRoot > pelvis > lumbar/chest > neck/head/jaw;\nmirrored shoulder and hip chains, independent digit\ngrips, tail spline. Branch and nut are independent scene\nobjects.\nSpecies-specific controls\nSeparate flexible tail spline with 8–12 controls and\ngroom followers; independent bark-grip targets and\nnut-grip constraints; spine compression/extension\ncorrective.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Red squirrel / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Red squirrel / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Red squirrel / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nRed squirrel / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n01 Red squirrel  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1958\nSeated nut-holding pose\nStatic squirrel on its hindquarters holding a separate nut with forepaws.\n03\n1959\nBranch-running cycle\nLooping short bounds along a separate branch with tail counterbalance.\n05\n1960\nTree-climbing pose\nStatic upright body gripping a separate trunk with all paws.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nWoodland Trust: russet coat, ear tufts, bushy tail and food.\nhttps://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/mammals/red-squirrel\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}

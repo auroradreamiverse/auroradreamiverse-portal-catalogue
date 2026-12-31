@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Mammals_Small_and_Medium_Wildlife_02_Hedgehog_Storyboard.pdf",
+  "sourcePdfSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Hedgehog / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / turnaround\nErinaceus europaeus | European hedgehog; cream-banded spines, pointed dark snout and soft brown underside.\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n01 / 10\nFront\nSide profile\nRear\nIdentity and silhouette\nLow compact body, small ears and feet, long pointed snout and arched\nquill-covered back; curled silhouette is almost spherical.\nSeparate soft facial and belly groom from dense rigid tapered keratin quills.\nUse roots with orientation driven by skin, not independently floating.\nProposed scene dimensions\nHead and body\n0.24 m\nStanding height\n0.12 m\nCurled diameter\n0.15 m\nForepaw width\n0.022 m\nArt targets; 1 Blender unit = 1 m. Not measured.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Hedgehog / anatomy and materials",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / anatomy and materials\nSpecies-specific anatomy, surface zones, appendages and independent components\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n02 / 10\nHead / pointed snout\nForepaw / claws\nQuill surface detail\nSoft belly transition\nLimb and appendage anatomy\nSmall clawed feet; five digits on fore and hind\nfeet. Curl must tuck all feet, ears and snout\ncompletely without quill penetration.\nMaterial / groom plan\nSeparate soft facial and belly groom from dense\nrigid tapered keratin quills. Use roots with\norientation driven by skin, not independently\nfloating.\nProposed material palette\nQuill bands Ivory quill\ntips\nFace fur\nBelly fur\nNose / claw\nUse mask-driven material zones, separate eyes and\nclaws. Retain surface transitions in UVs and\ngrooming.\nMesh components\nBody mesh, soft facial/belly groom, separately instanced quill groups, eyes, nose, claws, curl corrective shapes.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Hedgehog / static pose library",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / static pose library\nOriginal pose and prop references; exact catalogue states are labeled\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n03 / 10\nCurled defence pose\nAlternate curled view\nSniffing standing pose\nAlternate sniffing view\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Hedgehog / contact and prop separation",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / contact and prop separation\nLarger reference views with independent contact and balance requirements\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n04 / 10\nCurled defence pose\nSniffing standing pose\nQuill orientation study\nContact and clearance\nCurled: tuck snout, ears and all four feet into the defensive envelope, orient quills outward. Sniff:\nplant four feet, lower muzzle just above ground with neck extended.\nSeparate asset / acceptance\nNeutral ground; no separate catalogue prop required. Maintain distinct transforms and contact\ntargets. Check all connections, skin and groom clearance from several angles.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Hedgehog / motion key-pose studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / motion key-pose studies\nWalking cycle | Illustrative snapshots; phase and contact targets are defined independently on page 6\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n05 / 10\n01 / Concept snapshot\n02 / Concept snapshot\n03 / Concept snapshot\n04 / Concept snapshot\nIntended phases\n01 / Far forepaw\nswing\nShort foot lift and shoulder\ntransfer.\n02 / Near hindpaw\nswing\nHindfoot advances beneath\nrounded body.\n03 / Near forepaw\nswing\nOpposite front moves while\nother paws support.\n04 / Far hindpaw\nswing\nOpposite hind advances;\nquills follow torso.\nMotion character\nShort lateral-sequence steps and low snout; subtle torso shift and quill root orientation response; avoid sliding underside or quills. Stills are design references, not\nverified animation frames.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Hedgehog / timing and motion controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / timing and motion controls\nProposed production targets; verify the final motion and constraints in Blender and Unreal\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n06 / 10\nNormalized gait / stance and swing\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nStance / locked paw\nSwing / reposition\nTouchdown order: LH > LF > RH > RF\nCycle duration\n1.00 s\n~30 frames at 30 fps\nRoot travel target\n0.15 m\nstride\nPlayback target\n30 fps\nLoop or in-place clip\nLoop closure\nMatch first and last local joint transforms and tangents; omit duplicate\nend frame during repeat. Advance root by one cycle distance or keep\nin-place.\nContact checks\nLock stance paws in world space; clear claws in swing; retain shoulder and pelvis\nmotion without foot skating. Timing and travel are proposed.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Hedgehog / rig and production controls",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / rig and production controls\nSuggested hierarchy and constraints for a game-ready creature; not a built rig\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n07 / 10\nControl layout / conceptual side view\npelvis\nspine\nchest\nneck\nhead\njaw\nhip\nknee\nhock\nrear paw\nscapula\nelbow\nwrist\nfore paw\ntail\nQuill zones / curl corrective\nSupport / near-side limb IK; mirror opposite side. Schematic, not a skeleton.\nCore hierarchy\nRoot > pelvis > rounded spine > chest > neck/head;\nfour short limb chains with paw IK and toe curl; curl\nmaster drives corrective shapes and radial quill zones.\nSpecies-specific controls\nCurl blend shape plus articulated spine/neck/limbs; quill\ngroups driven by skin compression and curl value. Keep\nquill roots under skin and tips collision-aware.\nPreserve independent props, root space and\ncorrectives; test joint range and surface clearance.\nModel / material delivery\nMetric scale, deformation loops at articulated joints, separately editable\ncomponents. Use PBR maps, material masks and groom or quill LODs. For\nlightweight builds bake appropriate surface detail to cards or textures.\nValidation before export\nApply object scale; retain named bones and controls. Test static presets,\nloop closure, contact and skin/groom collisions. Export FBX or glTF per\ntarget; validate skeleton mapping, root motion, material IDs, LODs and\nindependent props in engine.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Hedgehog / visual styles 01-05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / visual styles 01-05\nFive production approaches preserving species identity, proportions and markings\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n08 / 10\n01 / Photorealistic\nPBR skin, fur grooms and layered strands; retain natural\nproportions.\n02 / Semi-realistic\nSimplified groom clumps, soft material transitions and\nlegible planes.\n03 / Stylized\nDesigned silhouette, sculpted tufts, controlled color\nvalues.\n04 / Cartoon\nRounded masses, expressive face and clean readable\nshapes.\n05 / Anime\nCel lighting, graphic linework and controlled flat color\nregions.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Hedgehog / visual styles 06-10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / visual styles 06-10\nFive production approaches preserving species identity, proportions and markings\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n09 / 10\n06 / Low-poly art\nFaceted forms with simplified topology and compact\nmaterials.\n07 / Voxel\nBlock grid, stepped silhouette and limited material\npalette.\n08 / Clay / claymation\nMatte tactile clay, subtle tool marks and sculpted joints.\n09 / Paper-craft / origami\nFolded planes, paper grain and physical creases.\n10 / Toy-like / miniature\nMolded miniature surfaces, part boundaries and\ncollectible finish.\nContinuity reference\nCompare recognizable silhouette and markings.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Hedgehog / catalogue coverage and acceptance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.13 / MAMMALS / SMALL AND MEDIUM WILDLIFE\nHedgehog / catalogue coverage and acceptance\nAuthoritative catalogue revision 0.7 | Library version 6 | 2026-12-12\n02 Hedgehog  |  Original concept storyboard / proposed production targets\n10 / 10\nExact catalogue requirements\nSource line\nSubvariant\nVerbatim explanation\nPrimary page\n1961\nWalking cycle\nLooping short steps with extended snout and quills following torso deformation.\n05\n1962\nCurled defence pose\nStatic compact rolled body with outward-facing quills and tucked limbs.\n03\n1963\nSniffing standing pose\nStatic four-foot stance with muzzle near the ground.\n03\nCatalogue style coverage\nPhotorealistic; Semi-realistic; Stylized; Cartoon; Anime; Low-poly art;\nVoxel; Clay / claymation; Paper-craft / origami; Toy-like / miniature. All\nten individually illustrated on pages 8-9.\nDesign status\nGenerated original concept references. Species choices, scale, palette,\ntiming and rig are proposed, not measurements or tested assets. Motion\nstills do not validate skeletal animation.\nTraceability / anatomy reference\nAurora_Dreamiverse_Portal_Catalogue.adoc | lines 1958-1986; style line 518.\nBritish Hedgehog Preservation Society: spines, rolling defence and small feet.\nhttps://www.britishhedgehogs.org.uk/the-basic-facts-2/\nReview: verify precise contact, anatomical landmark consistency and mesh deformation during production.\n"
+    }
+  ]
+}
