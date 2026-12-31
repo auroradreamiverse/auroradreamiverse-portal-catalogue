@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Wetland_and_Coastal_Birds_05_Heron_Storyboard.pdf",
+  "sourcePdfSha256": "8252fdf2481193862f2b1e566f33d748f1b68e8b7b67a939342a17b29fa873ff",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nSpecies identity & turnaround\nArdea cinerea • Adult grey heron • spear bill, black crest and blue-grey wing mantle\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n01 / 10\nFront\npale throat and paired long legs\nProfile\nS-neck, spear bill and wing mantle\nRear\nblue-grey feathers, tapering tail\nThree-quarter\nblack crest and long unwebbed toes\nPROPOSED MODEL SCALE\n0.99 m standing head height  |  0.90 m beak-to-tail  |  1.79 m wingspan target\nSlender S-neck with streaked white throat, pointed yellow bill, dark eye stripe and crest, blue-grey mantle, dark\nprimaries; long separate toes and grey-brown legs.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n02 / 10\nHead / black eye stripe, pointed crest and yellow bill\nWing / slate coverts and dark primaries\nFoot / long unwebbed toes and rear hallux\nNeck / white-dark streaks and cervical fold\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nRequired static poses\nCheck species-specific support, wing state and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n03 / 10\nWading standing pose\nTwo feet support weight on submerged mud; separate transparent shallow surface\nintersects lower legs.\nOne-leg resting pose\nOne long foot planted in mud, opposite hock tucked with toes lifted; keep narrow torso\nbalanced.\nPOSE ACCEPTANCE\nTwo-foot wading has a submerged support plane; one-leg rest has one toe contact and the lifted leg folded, never fused or intersecting. Align COM over\nsupporting foot.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nSecondary poses & component contact\nCheck additional pose, flight arrangement where required, and independent prop or habitat components.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n04 / 10\nWings-open flight pose\nNeck retracted in a distinct S near shoulders, spear bill projecting, long legs trailing\nback, wings spread.\nShallow-water + mud • independent modules\nProposed 1.7 × 1.2 m mud/water tile; 0.04 m water depth, editable substrate height.\nSEPARATION / CONTACT\nAirborne pose is a separate rig configuration, not wading. Neck retracted in a distinct S near shoulders, spear bill projecting, long legs trailing back, wings\nspread. Water and mud have separate origins; foot targets sit on substrate, not water surface. Transparent tray edges in the study are cutaway\nvisualization only, not required glass geometry.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wading walk cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nWading walk cycle\nFour illustrative high-step studies • board 06 fixes left/right support and substrate contact; illustrated limb sides are not tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n05 / 10\n01 First foot contact\nFront foot plants on submerged substrate; rear foot completes push-off.\n02 First high-step passing\nOne foot rises above surface; other planted foot supports body.\n03 Opposite foot contact\nOpposite foot reaches and plants; other leg finishes push-off.\n04 Opposite high-step passing\nOpposite high step; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nMotion timing & contact plan\nWading walk cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.66 s / ~40 frames at 24 fps\nROOT MOTION\n0.55 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R high step\n03  R contact\n04  L high step\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody / COM\nTransfer\nAdvance\nTransfer\nAdvance\nWater contact\nL ripple\nR clears\nR ripple\nL clears\n0%\n100% → repeat\nSIDE CONTACT MAP • head faces left; gold = swing, teal = planted; water above mud\nL\nR\nwater\n01  L contact\nL\nR\nwater\n02  R high step\nL\nR\nwater\n03  R contact\nL\nR\nwater\n04  L high step\nMOTION LOGIC / LOOP CLOSURE\nLift long toes above water, flex hock, reach ahead before planting; preserve quiet upper-body mass. Use small neck counter-movement and avoid\nunderwater foot skating. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/COM and grounded stance vs airborne root\nLong S-neck pose chain with retract/extend and gaze targets\nTwo long-leg IK chains, independent toes and hallux\nWing fold/extend FK with layered blue-grey primaries\nTail stabilizer and crest secondary movement\nMud contact targets and separate water crossing FX\nASSET MODULES\nWeighted torso, neck/crest and wing feather groups\nLong sharp bill, articulated unwebbed toes and scaled\nlegs\nIndependent substrate, water plane and subtle ripple\neffects\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nFold neck in flight, unlike crane and stork.\nThree front toes and rear hallux independent, no duck webbing.\nHigh steps clear water before submerged substrate planting.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  05  HERON\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nWading standing pose\nLine 2204\nStatic long-legged bird with feet in a separate shallow-water surface.\n03\nOne-leg resting pose\nLine 2205\nStatic balanced stance on one leg with the other folded.\n03\nWading walk cycle\nLine 2206\nLooping deliberate high steps through shallow water.\n05 / 06\nWings-open flight pose\nLine 2207\nStatic airborne configuration with neck and legs arranged for the chosen bird.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2182; visual styles line 524. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nRSPB • Grey Heron species profile and dimensions\nhttps://www.rspb.org.uk/birds-and-wildlife/grey-heron\nNaturalis Birds of Europe • field marks and retracted-neck flight\nhttps://birds-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=130384\n"
+    }
+  ]
+}

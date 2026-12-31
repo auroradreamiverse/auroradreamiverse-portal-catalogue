@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-wetland-and-coastal-birds-04-flamingo
+  title: Flamingo
+  description: Flamingo — original Birds Wetland and Coastal Birds production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Flamingo — original Birds Wetland and Coastal Birds production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-04-flamingo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-wetland-and-coastal-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static poses'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Secondary poses & component contact'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Wading walk cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion timing & contact plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig, modules & export specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style exploration I'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual style exploration II'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Catalogue coverage & production notes'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 6c0f2621a367191910073926337961c9452ed409886a84012c34d4549a3578a4
+    mediaSha256: bc4f310123568e9e2b578d9b7b21b84fe19f7e153ef4cca438ed8717a02aea38
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 88e820eaf1d6fe797bc5af6a3a3d6f1978f8f603bc4c615a43df91e6f653faee
+    mediaSha256: e1ecc0bf2ecfecc1b180c41d329e303814a5c0b07aaa246bde5808f50c4e9cb2
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static poses'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 40f0fe06a5512ebbb9d0d88d49c61c99e9664409abea60113345776db392b572
+    mediaSha256: c91f3c27320afa1c8767d2d07e00cb1956f438f7f3d92817929d5eb42ccb7a4f
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Secondary poses & component contact'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 82d1efc9ec62a7abef9983e7183b9fba98ab4c1fb156637d2c2d8ee1717c02b4
+    mediaSha256: ebce882e48b57cdc9d078f0d9881f777f408e8dfe3ad12af281727332187b3bb
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Wading walk cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: d3287aaa8c9057abb3e1dcb74db48fad8f8e181771d3845aaf459a707d574468
+    mediaSha256: 516730bc403aa6d4a38296cfba0791cee14c707c9ab55476a3a442b10b219bf3
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion timing & contact plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: c536ac7589f62b466da4ebca9b835cd2747cfd898f59ccaebaf52fbd187c2cf1
+    mediaSha256: 59a0539f574545b299c737ec371798ede0ce0cf83e439a1e7c64fb6a66aa4bd6
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig, modules & export specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 35a9760573f5baae735964921cf1c0c00f9a7680eb4fce314c1f22551effa605
+    mediaSha256: 0aa5df1c3f527946a32739e936af1915ce8cffe9145801f8856f836ed27f9f94
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style exploration I'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: c3b41f99c64b3d0fd4f21f5ea6a06963d34b60eb6a222ca5d82d3dd8da5eada3
+    mediaSha256: 5ff85e01b4da8659db314ed4a48d19a0425c69f2393885c9d426bb6dad8a3d82
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual style exploration II'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 7b50039e73962575ca0f42c6bc2d8aff806e40c0e3f6c5b75e46a3661873c3b9
+    mediaSha256: 4871be3cc868349bae1f9dffc41178d76554110111bb79b70161be777ca82ad5
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Catalogue coverage & production notes'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    renderedRgb8Sha256: 7adce239cf53364a2e2969054f1700d87417be325c9f343adf2aa3c8a49970a8
+    mediaSha256: 65178f7b129024b6a975d65251084f60db65b1a12c4b1ce7daa9aec391842e09
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 7e8d89cb809756ab5cd955d59934ff56a6c6121856b39bb19ffda40f52b71ff4
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Fwetland-and-coastal-birds/birds-wetland-and-coastal-birds-04-flamingo/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 7e8d89cb809756ab5cd955d59934ff56a6c6121856b39bb19ffda40f52b71ff4
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Wetland_and_Coastal_Birds_04_Flamingo_Storyboard.pdf
+    sha256: 729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-ocean-and-polar-birds-04-emperor-penguin
+  title: Emperor penguin
+  description: Emperor penguin — original Birds Ocean and Polar Birds production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Emperor penguin — original Birds Ocean and Polar Birds production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-04-emperor-penguin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-ocean-and-polar-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Emperor penguin / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Emperor penguin / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Emperor penguin / belly-sliding pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Emperor penguin / waddling cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Emperor penguin / motion key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Emperor penguin / timing and motion controls'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Emperor penguin / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Emperor penguin / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Emperor penguin / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Emperor penguin / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Emperor penguin / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: ffe957d471d2367cf4676017c66b706e96109b1580bc39576b88608f524e5cde
+    mediaSha256: 8972ea6c869673fc97467166f5825f1ea53f938b37c0bb35852c7e833aaa556c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Emperor penguin / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: d8da552258709cce2c5c755f64dfcb9a394334c8afeab32b48438dd54557ef91
+    mediaSha256: 12a3fe09c074a69f3e799e8c87ab1c3a5d49f2a9a5b761ee659c109051640759
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Emperor penguin / belly-sliding pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: fc88476e444b80bb8c9c228230c8cae7bd41387721a665179256a4e9f4cb7068
+    mediaSha256: 874fef3d8b9230b04d603dbe9e2855d78182bd9d0df2ac1909dab27b5404e58b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Emperor penguin / waddling cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: 58133db1c0e18c471f8e680013e05a969f0df06da877ccf9ffb69cbf45ef179d
+    mediaSha256: 841eef20d78caf31d307336adbc5f85fb59c812d5b2065c592e20441428a8d4e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Emperor penguin / motion key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: b971f941ca6d1a333c4ca3afd3c3de6a20fb8cf7b3bd2395c0ddee8fead875b7
+    mediaSha256: 26e49afe9ea914982d5753e28a5c57618f88d806b0f3660119300a76925c887a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Emperor penguin / timing and motion controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: 959ef773ec1398b4bb3f4b59b4f395f982a19a258896b5dd26e15b24575471b9
+    mediaSha256: fc90d15ddd9443ede5433f59958877dba3cbd44a58240dcff00300087e352248
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Emperor penguin / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: 3fdde10d2dff081608ffdec508f3601de396b56d6e099a1b2c124edb3198ef8d
+    mediaSha256: 38161de0c1236427cdaa6343c40525dea32f6562b9c887c67c5283ace7d8b07a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Emperor penguin / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: 2ea0cdbc3ef5c1a02116e48245237058e1db16878078c1f3315353eaa7c4a65d
+    mediaSha256: 5b99ec2c6397f555eb982e5b455f483aba05f7d7d01fbe93ab582e37d702cd84
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Emperor penguin / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: 4a251fd5d0611194e23a2e060f86da77413bf334cbd3ff8ed419a4aa2394ec73
+    mediaSha256: f0d39ea14efc91ccbfcd0ef72c0e279f5940b41a40c7bcf604fc468c1b3765a1
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Emperor penguin / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    renderedRgb8Sha256: fab8304e9cb99b4a92874b92e5b63224492590fb3f4cecf962096c99f3cc17a2
+    mediaSha256: 97dd769fa70b9b15e9c8d2426ac2bf51c1dd08926c1ff9ac2cb64ea70030c70d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 8cc0471988ee5e89fca7ad422188fe5adc206b97a0cd1d8fcf6962275fd92bee
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Focean-and-polar-birds/birds-ocean-and-polar-birds-04-emperor-penguin/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 8cc0471988ee5e89fca7ad422188fe5adc206b97a0cd1d8fcf6962275fd92bee
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Ocean_and_Polar_Birds_04_Emperor_penguin_Storyboard.pdf
+    sha256: 24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

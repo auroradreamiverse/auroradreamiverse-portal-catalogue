@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-garden-and-woodland-birds-06-swallow
+  title: Swallow
+  description: Swallow — original Birds Garden and Woodland Birds production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Swallow — original Birds Garden and Woodland Birds production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-06-swallow
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-garden-and-woodland-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Swallow / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Swallow / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Swallow / wings-open flight pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Swallow / preening pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Swallow / motion key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Swallow / timing and motion controls'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Swallow / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Swallow / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Swallow / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Swallow / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Swallow / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: 56d1848d8fc0b967fe83eaa41ef2c415ab0d54d6c5c4767d7c8ef73c45134d58
+    mediaSha256: be2988f01c3b9142ea3c197af9c8c22a78b9f8daeec7db14c61f6eb30fc05f60
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Swallow / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: d094083eeea421b2d95f3d3a5a85b2bae7dae36dc515d96bdbcb1ba4b4d50741
+    mediaSha256: 35f671aaba104ec656c122e520d946e3f1aa2e596257e53c3fb624c379f2bc29
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Swallow / wings-open flight pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: de2ff03a120ccead9373cf643c5668132bb19d2a3c9f98fb6ce08ee9fcd4d4f5
+    mediaSha256: 5c5e760da58b685f9854ac483930fc54958bd38463922b0722aec53b645a4507
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Swallow / preening pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: 0fe077db4e5d9b8e91e66713e4291bd3780261bc2b0a3eb1cef90a837d918865
+    mediaSha256: ef4f78a4f9299848efc8e915f46f45b9d2117a793af092ab19bead4f03a4d4e2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Swallow / motion key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: 41bfe4d7e0decd305a111700b7eccf08f3c6bd87877194642d6373394fd8ea9d
+    mediaSha256: e3c1e0262b66d8acd580162ceb909cb5a6b184298e6f22bb200df69afc2c3dcd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Swallow / timing and motion controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: 771560debdeeccd84e50654c02a4e72331c04f0d3c24b5902a2ea70a2f3bc66d
+    mediaSha256: dd701e035e49a7a10dbd656064efd5904fc0abc6680cdca1cf81001f95cd452a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Swallow / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: a0f215141a08e590ec72e1e5b2bd298d03ef0325f93d74f93cf6f5d74f4ef32e
+    mediaSha256: ae222a367e9d0d8f03f9197d83c81aa4bcddce7fc3956c8d1eebbf9e690b688e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Swallow / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: bd0384f2983d4e246fee63b03bc433f142037ec904d208257e78657eaa06f822
+    mediaSha256: 680b8fd8b633451178781ea59b3197c05b44fcf775d3ac69ebf40bc46c1e248e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Swallow / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: 627029b06789ce470ab53876ef86a4dfa1501890e9e983f578ed74073251b7ff
+    mediaSha256: ea5ac3893e6acfb14d13fb8fb3007f6ad60d06efc8a31585c195fe71be69a2ea
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Swallow / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    renderedRgb8Sha256: 7866b17bb09077a92629b6445a00bdae7e32087168331c41813406f0efae8900
+    mediaSha256: 43b5d46ed3881319f83d7c3935005d7ec9c924ca43534ae531330fe2b8a00341
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 77232cebabba063b0a773600300880f2939dba56178bb39a370834bc3c339934
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Fgarden-and-woodland-birds/birds-garden-and-woodland-birds-06-swallow/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 77232cebabba063b0a773600300880f2939dba56178bb39a370834bc3c339934
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Garden_and_Woodland_Birds_06_Swallow_Storyboard.pdf
+    sha256: 51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

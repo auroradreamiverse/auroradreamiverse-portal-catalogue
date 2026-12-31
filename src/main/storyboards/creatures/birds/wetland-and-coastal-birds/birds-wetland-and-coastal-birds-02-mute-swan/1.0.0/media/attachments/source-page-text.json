@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Wetland_and_Coastal_Birds_02_Mute_swan_Storyboard.pdf",
+  "sourcePdfSha256": "00a710713f5bf1c46d56392c489b90f3d0f500649e5ea1aa1552cbd374d6fdb9",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nSpecies identity & turnaround\nCygnus olor • Adult white swan • curved long neck, orange-and-black bill and black feet\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n01 / 10\nFront\nlong neck, white breast and black feet\nProfile\nS-curve neck and broad white wing\nRear\nwhite layered tail and body\nThree-quarter\norange bill with black mask\nPROPOSED MODEL SCALE\n1.18 m standing head height  |  1.42 m body length  |  2.26 m wingspan target\nLarge white body, elegant long neck with natural S curve, orange bill and black basal knob/face skin, broad white wings,\nblack webbed feet; no goose-like orange feet.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n02 / 10\nHead / orange bill, black basal knob and eye mask\nFolded wing / layered white primaries and coverts\nFoot / black three-front-toe webbing and hallux\nNeck / feather transition and shoulder curve\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nRequired static poses\nCheck species-specific support, wing state and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n03 / 10\nShore standing pose\nBoth webbed feet planted on dry bank, wings folded and head raised.\nWings-open pose\nTwo large white wings open from shoulders; broad wing arc supported by both black\nwebbed feet on land.\nPOSE ACCEPTANCE\nCheck two planted webbed feet in both land poses, exactly two attached wings with complete outer tips, correct species silhouette and no hovering. Two\nlarge white wings open from shoulders; broad wing arc supported by both black webbed feet on land.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nSecondary poses & component contact\nCheck additional pose, flight arrangement where required, and independent prop or habitat components.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n04 / 10\nPreening pose\nLong neck sweeps in a graceful backward S; bill contacts shoulder plumage, feet\nremain fixed.\nShore + water • independent modules\nProposed 2.4 × 1.5 m shore module, separate water plane and buoyancy calibration\nsurface.\nSEPARATION / CONTACT\nIndependent bank collision and water surface at Z = 0. Long neck sweeps in a graceful backward S; bill contacts shoulder plumage, feet remain fixed.\nKeep the waterline editable and foot contacts separate from buoyancy root.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Surface paddling loop",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nSurface paddling loop\nFour illustrative cutaway studies • use board 06 for exact left/right stroke order; visible foot sides are not anatomically tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n05 / 10\n01 First foot reaches\nOne foot extends forward beneath body; other leg returns.\n02 First power stroke\nWebbing spreads while the propulsive foot sweeps aft.\n03 Opposite foot reaches\nOpposite foot reaches forward; first foot recovers.\n04 Opposite power stroke\nOpposite power stroke; maintain buoyant body and waterline.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nMotion timing & contact plan\nSurface paddling loop • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.25 s / 30 frames at 24 fps\nROOT MOTION\n0.72 m forward per loop\nPHASE / LIMB STATE\n01  L reach\n02  L power\n03  R reach\n04  R power\nLeft foot\nReach\nPower\nFold / recover\nRecover\nRight foot\nFold / recover\nRecover\nReach\nPower\nWing pair\nFolded\nFolded\nFolded\nFolded\nBody / water\nFloat\nFloat\nFloat\nFloat\n0%\n100% → repeat\nCUTAWAY STROKE MAP • gold = active foot, teal = recovering; horizontal waterline\nwater\n01  L reach\nwater\n02  L power\nwater\n03  R reach\nwater\n04  R power\nMOTION LOGIC / LOOP CLOSURE\nUse alternate webbed-foot paddles beneath the waterline; preserve the smooth curved neck and folded white wing contour. Keep body pitch restrained.\nEnd pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot pelvis + high-volume buoyancy / on-land mode\nLong segmented neck chain with arc control and preen IK\nBeak hinge and black knob/mask material zones\nLeg FK/IK, black webbing open/close shape controls\nBroad wing FK, primary-secondary feather group fan\nTail angle, feather compression and wet surface blend\nASSET MODULES\nWhite weighted body and articulating neck/head shell\nSeparate wing groups, black feet, orange/black bill\nregions\nBank mesh, water surface and wake emitter as scene\nmodules\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nBlack webbed feet and black basal bill knob retained in all styles.\nNeck must not collapse or penetrate torso during preening.\nKeep full white flight feathers and shore support in open-wing pose.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  02  MUTE SWAN\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nShore standing pose\nLine 2192\nStatic bird with wings folded and webbed feet grounded.\n03\nSurface paddling loop\nLine 2193\nLooping leg paddles beneath a separate waterline with folded wings.\n05 / 06\nWings-open pose\nLine 2194\nStatic wings extended while the bird remains grounded.\n03\nPreening pose\nLine 2195\nStatic bird bending its neck to groom shoulder feathers.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2182; visual styles line 524. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nCornell Lab of Ornithology • Mute Swan identification\nhttps://www.allaboutbirds.org/guide/mute_swan/id/\nUniversity of Michigan BioKIDS • waterfowl locomotion\nhttps://www.biokids.umich.edu/critters/Anseriformes/\n"
+    }
+  ]
+}

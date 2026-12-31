@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: dragons-and-dragon-like-creatures-03-sea-dragon
+  title: Sea dragon
+  description: Sea dragon — original Dragons and dragon like creatures production storyboard. All 10 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Sea dragon — original Dragons and dragon like creatures production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-03-sea-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - dragons-and-dragon-like-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Sea dragon / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Sea dragon / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Sea dragon / surface-emerging pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Sea dragon / tail-propelled swim loop'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Sea dragon / coiled seabed pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Sea dragon / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Sea dragon / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Sea dragon / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Sea dragon / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Sea dragon / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Sea dragon / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 52fe9533359eb29f1288310757e322a13a43054a7f04ed9dd53ab29bea2a25cb
+    mediaSha256: 492a81b22c25873d3944812e8abd47af9778a9f0568721e55d577008280c627a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Sea dragon / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 5ea0645673bf05e0e875e2d47868fd6f6e7feafd14d681b02d0df4b8096fbc93
+    mediaSha256: 0db63bce6b7903ff9ef1abb34681888872fa6fc7aab0177473335c46dc8fe7a5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Sea dragon / surface-emerging pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: a82e6ead603d04371b7b3adb4e042fe92f0f447f927c0e998de78bb12845b487
+    mediaSha256: 8c9f6bee4befd4907672162bb551726aeda6b221f892c79e9df025129cead3fe
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Sea dragon / tail-propelled swim loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 11a08a05caf9e49bade1cfc075b3a574b1340674ddff4337379f07dae8f04c55
+    mediaSha256: 8ef2eaac131f14d2218eeb69e814804c3a2a3eae38bfcbb18a1ecff9423eea57
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Sea dragon / coiled seabed pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 22ea899043da5dcc15182783bd3d4ce2cc73deab11d751519f4960171e8aee29
+    mediaSha256: 9435c98815846c73c90010b2e0b63b970f97fbffc94739e7849911fb84f559c9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Sea dragon / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 94c4fbb6052e505c62889c521e67a9af94e420fbb2ae59a164602b4bbf670735
+    mediaSha256: 0e27aa9d463d90449ae3652712570692aa539d102560239f4919c0f460b15c4a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Sea dragon / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: f57908789786543e88e437a1efc8182ca8c418da2d94a0d9389bc161858e6b2a
+    mediaSha256: bc475006570128abd6f2031d2c1835310e642623d6107ef794002dd6861e128f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Sea dragon / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 2ddedf00c1193cbafe69e1ccec8a41154ae3f79c270b55aab2982546c69fa03f
+    mediaSha256: 1b8a1322690a025a7e485def691af17892cc0ca6e3d01d8ebcee7fbf212c10bd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Sea dragon / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 3f949a457a9bb19149398727a38bf15a770c1189705a1ef0fa08af5b9791f3e1
+    mediaSha256: e48c4151610a2b720cf8eae01255f4b3eabbf557ef28474ea54fe2831ea38064
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Sea dragon / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    renderedRgb8Sha256: 282f5d579551e9afd46cf8eac51d917618813e2e2aaba71e3381be8f143452bc
+    mediaSha256: 4ed506dbcc35703bb3d3c0af0a809feccc3ff30f6b17cad461f1e5613afd7039
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e74deadb5afa660f3d4012fcc5b753ce726771347447cc1c83031de2ca067ca8
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fdragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-03-sea-dragon/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e74deadb5afa660f3d4012fcc5b753ce726771347447cc1c83031de2ca067ca8
+    mimeType: application/json
+source:
+  pdf:
+    path: Dragons_and_dragon_like_creatures_03_Sea_dragon_Storyboard.pdf
+    sha256: 764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

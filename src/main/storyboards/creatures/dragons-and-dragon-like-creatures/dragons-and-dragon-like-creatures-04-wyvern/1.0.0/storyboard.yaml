@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: dragons-and-dragon-like-creatures-04-wyvern
+  title: Wyvern
+  description: Wyvern — original Dragons and dragon like creatures production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Wyvern — original Dragons and dragon like creatures production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-04-wyvern
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - dragons-and-dragon-like-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Wyvern / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Wyvern / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Wyvern / wing-supported crouch'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Wyvern / wingbeat flight cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Wyvern / landing motion'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Wyvern / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Wyvern / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Wyvern / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Wyvern / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Wyvern / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Wyvern / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 67541b4ae76d3e23d5d258cb723857085bbd1515044f04c16be132414651a7cc
+    mediaSha256: c53988b4e296a64718fc3bff8ccb4fa2f60f8dd8b87dcddf78934d22782a384c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Wyvern / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 819b647a0f99d3fd3405a84fe3ff987d87efbad97c862e755de4c9c19fa2a1f7
+    mediaSha256: 7a08f75c9f1b5b70dd48cce08bea7d091ce7ad3115d0866ed5abba51ff417cf3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Wyvern / wing-supported crouch'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 7908f2eab09d3c00e3e4cdba628cbb7d8bfd1d24c66f7e7e0f43badda9a4a877
+    mediaSha256: 5ba9ed632524ad685335307a3933482bd9d775e7adc18fcc08e94dc8ac8e2100
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Wyvern / wingbeat flight cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 163cc802c50d181f469859b04633580664c717260d25d9397e8c0a1853fad4d2
+    mediaSha256: 5e084abfdb037f8f60848466f4661ad430251274035c85599b878ccbca8c7cd7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Wyvern / landing motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: dc145663061fca49baae1c475b5aa46694724075ed8c476bddcd646a18caf0e8
+    mediaSha256: 5955decb17b465942bbf0f4f60ea93807fb3ab52014777498659d475403626d3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Wyvern / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: cdeaa37ce96771cc9db533b49d5b82b0cd158270470251915c922a2746701163
+    mediaSha256: 76accd0f1bff99285311fafab45687a8f9ad1c1d575d46de300f0ca4cf68c40b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Wyvern / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 18587f096e05a71d83c8179f8c924bef0bf3642d7306185f25e124cf1f24bda3
+    mediaSha256: dc844f252dd05533e04f870cda9db338f0aab73a4702b7fb3749503877243c6d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Wyvern / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 77e4fd351fa717a5513d3cedecbafbd215eb09f5676c41f1dcd27ac625884601
+    mediaSha256: 368cdcb4fbfcf7e4e963197a50d2d8841849e409bac08069fb292df53d6263a3
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Wyvern / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 52fa727b9092416cbe8b472360bde38b82b7ce41c42662fe31886b602f1a7b18
+    mediaSha256: 1eac6fd2a0b129312aa717f5fdbc406116f9e41a06a08528869430d75538c7e6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Wyvern / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    renderedRgb8Sha256: 57b9655178e47b2f60bc0f1dea748bf09433f9f77b72344285e1989415fbac96
+    mediaSha256: 60cc6b738d8dada38492de9624839300881a45fe1064c3a852bfe84ffbd9c2e9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f7ce8d1c858dce71180fe8b29793662261c5ee57c6f27ffeae928ce34e9b5173
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fdragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-04-wyvern/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f7ce8d1c858dce71180fe8b29793662261c5ee57c6f27ffeae928ce34e9b5173
+    mimeType: application/json
+source:
+  pdf:
+    path: Dragons_and_dragon_like_creatures_04_Wyvern_Storyboard.pdf
+    sha256: 697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Wetland_and_Coastal_Birds_04_Flamingo_Storyboard.pdf",
+  "sourcePdfSha256": "729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nSpecies identity & turnaround\nPhoenicopterus roseus • Adult greater flamingo • pale rose plumage, long neck and pink legs\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n01 / 10\nFront\npink long legs, narrow body and bent bill\nProfile\nS-curved neck and elongated tarsus\nRear\nshort tail and thin paired support legs\nThree-quarter\nrose mantle and dark bill tip\nPROPOSED MODEL SCALE\n1.38 m standing head height  |  1.36 m beak-to-tail  |  1.55 m wingspan target\nGraceful elongated neck, kinked pink bill with black tip, pale rose body, pink long tarsi and webbed foretoes; black flight\nfeathers and rich pink coverts.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n02 / 10\nHead / downturned pink-and-black bill and yellow eye\nWing / pink coverts and black flight feathers\nFoot / pink webbed foretoes and small hallux\nNeck / feather transitions to shoulder\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nRequired static poses\nCheck species-specific support, wing state and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n03 / 10\nWading standing pose\nTwo feet support weight on submerged mud; separate transparent shallow surface\nintersects lower legs.\nOne-leg resting pose\nOne leg vertical under COM; opposite hock folded with lifted foot near torso, no second\nground contact.\nPOSE ACCEPTANCE\nTwo-foot wading has a submerged support plane; one-leg rest has one toe contact and the lifted leg folded, never fused or intersecting. Align COM over\nsupporting foot.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nSecondary poses & component contact\nCheck additional pose, flight arrangement where required, and independent prop or habitat components.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n04 / 10\nWings-open flight pose\nNeck fully extended forward; both long legs stretched back beyond the tail, black flight\nfeathers visible.\nShallow-water + mud • independent modules\nProposed 1.8 × 1.2 m shallow basin; 0.05 m water over a separate mud support\nsurface.\nSEPARATION / CONTACT\nAirborne pose is a separate rig configuration, not wading. Neck fully extended forward; both long legs stretched back beyond the tail, black flight feathers\nvisible. Water and mud have separate origins; foot targets sit on substrate, not water surface. Transparent tray edges in the study are cutaway\nvisualization only, not required glass geometry.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wading walk cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nWading walk cycle\nFour illustrative high-step studies • board 06 fixes left/right support and substrate contact; illustrated limb sides are not tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n05 / 10\n01 First foot contact\nFront foot plants on submerged substrate; rear foot completes push-off.\n02 First high-step passing\nOne foot rises above surface; other planted foot supports body.\n03 Opposite foot contact\nOpposite foot reaches and plants; other leg finishes push-off.\n04 Opposite high-step passing\nOpposite high step; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nMotion timing & contact plan\nWading walk cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.44 s / ~35 frames at 24 fps\nROOT MOTION\n0.64 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R high step\n03  R contact\n04  L high step\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody / COM\nTransfer\nAdvance\nTransfer\nAdvance\nWater contact\nL ripple\nR clears\nR ripple\nL clears\n0%\n100% → repeat\nSIDE CONTACT MAP • head faces left; gold = swing, teal = planted; water above mud\nL\nR\nwater\n01  L contact\nL\nR\nwater\n02  R high step\nL\nR\nwater\n03  R contact\nL\nR\nwater\n04  L high step\nMOTION LOGIC / LOOP CLOSURE\nDeliberate high steps: flex hock, lift toes above surface, extend and plant on mud, ripple at water crossing. Stabilize elongated neck and body; alternate\nsupport without foot sliding. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + COM above the planted foot; rest pose blend\nLong flexible cervical chain and head/eye direction control\nPaired long-leg IK/FK, hock bending, toe curl and webbing\nWing fold/extend with pink coverts and black flight feathers\nTail pitch, body balance and flight-mode root transform\nSubstrate contacts with water crossing and ripple emitter\nASSET MODULES\nWeighted narrow body, curved neck and feather wing\ngroups\nPink bill with dark tip, long skinned legs and webbing\nIndependent shallow water plane, mud collision and\nripple FX\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nNeck and legs extend in flight; no tucked heron neck.\nExactly one support leg in one-leg rest; preserve hock flexion.\nFoot plants on substrate, never floats on water surface.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  04  FLAMINGO\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nWading standing pose\nLine 2200\nStatic long-legged bird with feet in a separate shallow-water surface.\n03\nOne-leg resting pose\nLine 2201\nStatic balanced stance on one leg with the other folded.\n03\nWading walk cycle\nLine 2202\nLooping deliberate high steps through shallow water.\n05 / 06\nWings-open flight pose\nLine 2203\nStatic airborne configuration with neck and legs arranged for the chosen bird.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2182; visual styles line 524. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nLondon Zoo • greater flamingo identity and one-leg rest\nhttps://www.londonzoo.org/whats-here/animals/greater-flamingo\nEindhoven Zoo • greater flamingo flight feather colors\nhttps://www.eindhovenzoo.nl/en/animals/greater-flamingo\n"
+    }
+  ]
+}

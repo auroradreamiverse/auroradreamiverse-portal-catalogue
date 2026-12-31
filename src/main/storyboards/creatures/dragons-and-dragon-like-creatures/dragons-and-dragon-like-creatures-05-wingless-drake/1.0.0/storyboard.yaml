@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: dragons-and-dragon-like-creatures-05-wingless-drake
+  title: Wingless drake
+  description: Wingless drake — original Dragons and dragon like creatures production storyboard. All 10 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Wingless drake — original Dragons and dragon like creatures production storyboard. All 10 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-05-wingless-drake
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - dragons-and-dragon-like-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Wingless drake / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Wingless drake / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Wingless drake / low stalking pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Wingless drake / heavy walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Wingless drake / open-jaw display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Wingless drake / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Wingless drake / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Wingless drake / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Wingless drake / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Wingless drake / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Wingless drake / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: acac4f6a03bc59a8b50fdb5fd1cfe65780adea87bb1c38a896c25458a9fe5c62
+    mediaSha256: d6aaeb7a4121f5015a097068d32b1c970c9e1b7816add7b1177557c091e9b41a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Wingless drake / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 5ed8ea44a3417e850ea926c67b1b5ff5c2b132782b7ee32902fb3c625e253f01
+    mediaSha256: 200d1502105dafb275fdc5dcdf54ecd3670bab2327100ef37b3cf7ca2921bdda
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Wingless drake / low stalking pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 99e8df93a8958d1f0f323c80b0668a4acf524d5a3e5ff478d027d682806deab1
+    mediaSha256: 3d1a1af590e086a74afbb78a594dfe4a86df6e6b8bc7d29a18caaa45ea61ed57
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Wingless drake / heavy walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 1cc3a1e05fe809bf6d697c868d803ec8522781e83f3468fe494a255cc44234b2
+    mediaSha256: 039cf78e4c4b2e2df392be1d81445cc4ce2228ddfbda800d4be2c048aa0b51e8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Wingless drake / open-jaw display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 2ff14d1f0d08e9d0d315ecbf50ed10f8043197d99fd077c4130feec9783dc2bc
+    mediaSha256: ff61ea41a6315628fba7a4bf59faa7f57a79fb80f9478fa2da16b298640f4541
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Wingless drake / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 7229e1af67423321e9c2c32a64c402823f57a0c1ad50171d02113327c18fabf4
+    mediaSha256: 8f9e731f6e9dfbf4065d3eb9fba773b4f64891ecbe265af54ab15f6ee4b1b6fa
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Wingless drake / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 2c1675f5f0be7a955f53b17ae5132ac14cfdc897eec1b9d91b85cca7e87d560a
+    mediaSha256: 2f5a2c39f5f9d1195609c6fc4f84e0892a6c484fd19ef4ac8579eaa67609975d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Wingless drake / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: 5e64c4e6c7a1b627e96d3b385f2d720866036b6373f57a651c8dc67cbb82caaa
+    mediaSha256: a5d1856fca34770b0156d1248281e164f082752d25f543a00c4a715ee0cb4981
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Wingless drake / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: ec06590e43afefa07b292acf3b29571102861bc77c2cf56a7a8a88d4f6ea6641
+    mediaSha256: c4c1782c57799ccf4e0d49c5445d2d4c845a696ed4fa17aeb5d8520474c83504
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Wingless drake / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    renderedRgb8Sha256: c7eae96351df969075ae74e87f0cb905ad1ea1867438fd222d50a77a0a12cfef
+    mediaSha256: 7e79f6f3f9b4b1ac0c4e2bd4fd98af7729c59718b465e1b802e7d2ecbb33412a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4ec876a237ae915b365875a6c8c4605e019ed069f00864337c29c8f9c07ea3ac
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fdragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-05-wingless-drake/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4ec876a237ae915b365875a6c8c4605e019ed069f00864337c29c8f9c07ea3ac
+    mimeType: application/json
+source:
+  pdf:
+    path: Dragons_and_dragon_like_creatures_05_Wingless_drake_Storyboard.pdf
+    sha256: f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

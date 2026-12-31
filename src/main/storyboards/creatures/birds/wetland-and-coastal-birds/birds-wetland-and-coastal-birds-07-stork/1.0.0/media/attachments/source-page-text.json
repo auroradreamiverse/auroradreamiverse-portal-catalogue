@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Wetland_and_Coastal_Birds_07_Stork_Storyboard.pdf",
+  "sourcePdfSha256": "b802f5bd5881dca86c9da77740f7e1766b292c96c9c786cd0efdd8463bb6e292",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nSpecies identity & turnaround\nCiconia ciconia • Adult white stork • red spear bill and legs, stark black flight feathers\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n01 / 10\nFront\nwhite breast, red bill and paired red legs\nProfile\nelongated neck, red bill, black wing edges\nRear\nclean white torso and black wing layers\nThree-quarter\nblack-white silhouette and red feet\nPROPOSED MODEL SCALE\n1.06 m standing head height  |  1.07 m beak-to-tail  |  2.03 m wingspan target\nClean white elongated neck and torso, straight red-orange spear bill, extensive black primaries/secondaries, red long\nlegs and mostly unwebbed toes; no head crest.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n02 / 10\nHead / long red bill and dark eye\nWing / clean white coverts and black flight feathers\nFoot / red leg, long foretoes and small hallux\nOpen wing / white shoulder and black remiges\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nRequired static poses\nCheck species-specific support, wing state and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n03 / 10\nWading standing pose\nTwo feet support weight on submerged mud; separate transparent shallow surface\nintersects lower legs.\nOne-leg resting pose\nOne red leg planted; opposite red hock is folded up with toes clear, body centered over\nthe planted foot.\nPOSE ACCEPTANCE\nTwo-foot wading has a submerged support plane; one-leg rest has one toe contact and the lifted leg folded, never fused or intersecting. Align COM over\nsupporting foot.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nSecondary poses & component contact\nCheck additional pose, flight arrangement where required, and independent prop or habitat components.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n04 / 10\nWings-open flight pose\nLong neck and red bill extend straight ahead, with both red legs trailing behind and\nblack flight feather panels spread.\nShallow-water + mud • independent modules\nProposed 2.0 × 1.4 m water and mud module, 0.05 m shallow water above substrate.\nSEPARATION / CONTACT\nAirborne pose is a separate rig configuration, not wading. Long neck and red bill extend straight ahead, with both red legs trailing behind and black flight\nfeather panels spread. Water and mud have separate origins; foot targets sit on substrate, not water surface. Transparent tray edges in the study are\ncutaway visualization only, not required glass geometry.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wading walk cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nWading walk cycle\nFour illustrative high-step studies • board 06 fixes left/right support and substrate contact; illustrated limb sides are not tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n05 / 10\n01 First foot contact\nFront foot plants on submerged substrate; rear foot completes push-off.\n02 First high-step passing\nOne foot rises above surface; other planted foot supports body.\n03 Opposite foot contact\nOpposite foot reaches and plants; other leg finishes push-off.\n04 Opposite high-step passing\nOpposite high step; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nMotion timing & contact plan\nWading walk cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.56 s / ~37 frames at 24 fps\nROOT MOTION\n0.65 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R high step\n03  R contact\n04  L high step\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody / COM\nTransfer\nAdvance\nTransfer\nAdvance\nWater contact\nL ripple\nR clears\nR ripple\nL clears\n0%\n100% → repeat\nSIDE CONTACT MAP • head faces left; gold = swing, teal = planted; water above mud\nL\nR\nwater\n01  L contact\nL\nR\nwater\n02  R high step\nL\nR\nwater\n03  R contact\nL\nR\nwater\n04  L high step\nMOTION LOGIC / LOOP CLOSURE\nAlternate deliberate high steps, hock flex and forward toe reach. Plant on submerged solid substrate, with separate surface ripples and controlled neck\nbalance. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/COM, wading balance and one-leg-rest mode\nLong neck chain and straight-flight extension target\nRed leg IK/FK, tarsus/hock and toe roll constraints\nWing fold/extend with white-coverts/black-remiges UV\nTail trim, flight root and red bill hinge\nMud collision, water crossing and contact ripple events\nASSET MODULES\nWeighted torso, long neck, bill and wing feather layers\nDistinct red leg and toe material zones; black primaries\nIndependent mud platform, water plane and contact FX\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nRetain red bill and legs; avoid crane head markings.\nLong straight neck in airborne wing-open pose.\nOne foot lifted high for deliberate steps, toes clear surface.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  07  STORK\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nWading standing pose\nLine 2212\nStatic long-legged bird with feet in a separate shallow-water surface.\n03\nOne-leg resting pose\nLine 2213\nStatic balanced stance on one leg with the other folded.\n03\nWading walk cycle\nLine 2214\nLooping deliberate high steps through shallow water.\n05 / 06\nWings-open flight pose\nLine 2215\nStatic airborne configuration with neck and legs arranged for the chosen bird.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2182; visual styles line 524. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nNaturalis BRIS • White Stork morphology, walking and flight\nhttps://bris.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=112196\nBiodiversity and Development Institute • White Stork\nhttps://thebdi.org/2024/03/14/white-stork-ciconia-ciconia/\n"
+    }
+  ]
+}

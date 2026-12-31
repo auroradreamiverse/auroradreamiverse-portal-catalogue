@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-parrots-and-pet-birds-07-lovebird
+  title: Lovebird
+  description: Lovebird — original Birds Parrots and Pet Birds production storyboard. All 10 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Lovebird — original Birds Parrots and Pet Birds production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-07-lovebird
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-parrots-and-pet-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Lovebird / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Wings-open flight pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Preening pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Wingbeat flight cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Flight phase and perch contact logic'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Lovebird / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: 8c0a2dfd59b9b8f4fd4fcffec791cebb0d131f4368ffb541312c6eb4e46f6fba
+    mediaSha256: d4c35149847b39213d2ab329a7d9a2f660067b268553eeca6e6e991216c86c57
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: e90ab20a5b4cade38d1c7618f60ab99bec341b9eec30e5c12233cc8089f69149
+    mediaSha256: ec3ba1d0e1be54d0e442fad8a1d1617540f421b9780f16a69dcd0dc6950a69b2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Wings-open flight pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: ab6fd7223c9e26b2e349e12ad07332a8f13acc096910bd83241c0b0a36a960d4
+    mediaSha256: d3e939915b3057e066ae99ff717a41d17f654b6d1a2840a678a7cbccef302850
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Preening pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: d17ac875551fe9ab894f3c0cbc06ceb870263cf1f71e713e3e24cd269b9c3e2d
+    mediaSha256: fe82f00f6b878149114bb7516c6574d25ebcfdb547c6696cabd47606efd88769
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Wingbeat flight cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: 96e7342938279ba5e8f96259450268b2fb33c4b6c77ce1bf4eb911b414b74ea9
+    mediaSha256: 74a10bfc59642496f6f01c9e523ec66cbb89d0a3b54f68592ca1261a8ac14cc2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Flight phase and perch contact logic'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: f2749a4ae17211d8d2f8a375b581e977a82fe90485776b6fb01a231e5abec5e5
+    mediaSha256: 59b98042665c380aa28eaf4bd8707c5540a41f1d69b09822c845036d3a4c8ffa
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: 730708b1522eb62b0e4f1e8184d62e7ff1fcbc96491da097100cc73796007aca
+    mediaSha256: 09fa45c36ca7cd8a01d0964a0287faad2693601713a4cf71e7979084859f7315
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: eac2a85424ec17d99f86aa5cdc7d944ca76d4a60541fc77f20a3430a3d4c0d42
+    mediaSha256: 678468b1db59207e42f933f613fc9647a12caf859040b7de2be25590adab8828
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: 82fcfbc5c65d50454ddbde748a9ce409036824cfdc90145260b30835996752bc
+    mediaSha256: 5277924f357a6e72b5613dd80601012d095c1f43905284bc7fb9ec1144310072
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    renderedRgb8Sha256: 77a56c8132e42782c8c25948b4b2e77245180dd00ec2bc18828f0a92a994a3b0
+    mediaSha256: 998d09f6c1047d2a3f9fcfee2eac4622f7e715370a22274aea4bf452baf3a976
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 5709006b30e83400da2ff34713edc4d518a4fef158550dc8f84c4020dd969698
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Fparrots-and-pet-birds/birds-parrots-and-pet-birds-07-lovebird/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 5709006b30e83400da2ff34713edc4d518a4fef158550dc8f84c4020dd969698
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Parrots_and_Pet_Birds_07_Lovebird_Storyboard.pdf
+    sha256: 754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

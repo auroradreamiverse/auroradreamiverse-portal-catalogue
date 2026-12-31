@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-ocean-and-polar-birds-03-common-tern
+  title: Common tern
+  description: Common tern — original Birds Ocean and Polar Birds production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Common tern — original Birds Ocean and Polar Birds production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-03-common-tern
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-ocean-and-polar-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Common tern / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Common tern / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Common tern / wings-open flight pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Common tern / preening pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Common tern / motion key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Common tern / timing and motion controls'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Common tern / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Common tern / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Common tern / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Common tern / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Common tern / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 0c63927137240c22bc7eef79ab1478e1cd356388facb0e17f321a91c699aa44e
+    mediaSha256: 27d1a5eed7c9a32bb1696bf8501f5793bf9cc1b21d0fcfcb05f151fd5c5384c7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Common tern / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 74dc9783ab797c96bbbd468fea03eadae01ce4bba0edd8a0393d6286a76a683c
+    mediaSha256: 70b18db9115beea8f68dc9f15d6c7c97a23d9d96103ec3b96b3870ce82dbc0f6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Common tern / wings-open flight pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 41a6b97e5765fae9123ba5d06f334613967692a45f54011d380a98ce234208b1
+    mediaSha256: 6b17d9a23cde4f2cb32a2b33d80850817aebe9085ae701657a77a1fa4319db6b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Common tern / preening pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: f06653958a81a2496527441831f1d66f371a957918bdf46042018f89b042e240
+    mediaSha256: 517ae434972a23c534eb8b13f00a76ea7eb336a79ecc67899c61f0634445bf5d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Common tern / motion key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 33748a100c52f2d255f3d0ad8bee8e998dfa9544497a9150350a554ce73a313c
+    mediaSha256: e6062c65f3bfa90c8f077c8e65cf1adb8f495390d405409889d44d87ac8fa26d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Common tern / timing and motion controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 8d0178bb9efadac70799a610c013b4a997501cd3f589997b3ee08f8733bff89d
+    mediaSha256: 63d63d28dc4709288269b930d21156c90f556bd2f451d0b68f57e322d99d1d88
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Common tern / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 488e28e3b58b6e0c3a180955047e6e2f85394a90db09adb31c09cade385469a7
+    mediaSha256: dd500e2ba9c238db70568eab11386bfa211d539d9603deaabf028292abadeed2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Common tern / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: ff5064624ff8136e33a661f1de1872f603d04a492b4586fe779608927f8e1f6d
+    mediaSha256: 80d1fb9b3566ae4f84f6809c6fad2a2e5ab9cc602a72d413112c7278244d8611
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Common tern / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 304ae26b232b9fb7d4528c0772d233f8d05327513d9175f448753a26b3c808d2
+    mediaSha256: 26039d7ff966608791f15f34ed7f724979e03e5db320906b022fe8e4c49fe3bd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Common tern / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    renderedRgb8Sha256: 9ddcce53cee31de23c4392b82c98e2be3737f2ede0f8123c218602ad312bf2ac
+    mediaSha256: 4252b555ad5b4464af0447688140a2984bfe2ca92bceebb0cab551a29b267cd2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 4f5e214da58367b8e839dd0603795a760de71493b0608da3aea7a9bf044b20af
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Focean-and-polar-birds/birds-ocean-and-polar-birds-03-common-tern/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 4f5e214da58367b8e839dd0603795a760de71493b0608da3aea7a9bf044b20af
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Ocean_and_Polar_Birds_03_Common_tern_Storyboard.pdf
+    sha256: 394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

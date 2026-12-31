@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Wetland_and_Coastal_Birds_08_Herring_gull_Storyboard.pdf",
+  "sourcePdfSha256": "8c07b9d2348e9dbf7d12b64c72129af129f2837719aadb9a3a18510b2d63d749",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nSpecies identity & turnaround\nLarus argentatus • Adult European herring gull • white body, grey mantle and pink feet\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n01 / 10\nFront\nwhite chest and pink feet\nProfile\npale grey mantle and yellow/red bill\nRear\nwhite tail and black primary tips\nThree-quarter\nmirror markings, webbed feet\nPROPOSED MODEL SCALE\n0.42 m standing height  |  0.61 m beak-to-tail  |  1.44 m wingspan target\nWhite head/torso, light grey mantle, black outer primaries with white mirrors, yellow bill with red lower spot, pale iris and\npink webbed foretoes.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n02 / 10\nHead / pale eye, yellow bill and red gonys spot\nFolded wing / grey coverts and black-white tips\nFoot / pink three-front-toe webbing and small hallux\nOpen wing / black outer primaries and white mirrors\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nRequired static poses\nCheck species-specific support, wing state and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n03 / 10\nPerched wings-folded pose\nBoth pink webbed feet flex over independent rail, wings folded and head upright.\nWings-open flight pose\nAirborne body horizontal, wings spread and tail fanned; legs gathered under body.\nPOSE ACCEPTANCE\nPerch is independent; keep both webbed feet in contact and weight over rail. For airborne pose detach foot constraints; two spread wings and tail, all tips\nvisible.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nSecondary poses & component contact\nCheck additional pose, flight arrangement where required, and independent prop or habitat components.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n04 / 10\nPreening pose\nBill reaches shoulder, body balanced with both feet gripping the rail and wings folded.\nWeathered perch rail • separate asset\nProposed 0.95 m rail length and 0.12 m top width; rail origin at center, posts extend to\nscene-specific base.\nSEPARATION / CONTACT\nPreen shoulder target belongs to body. Perch rail origin at its center, support posts are optional scene modules; shallow foot curl over top edge, not raptor\ngrasp. Release perch constraints before flight.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nWingbeat flight cycle\nFour key visual beats • illustrative frames; board 06 defines precise limb/contact order and loop timing for rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n05 / 10\n01 Raised wing / upstroke\nWings lifted symmetrically; wrists flex, tips visible.\n02 Extended transition\nSpread wings outward while tail trims pitch.\n03 Downstroke / power\nBoth wings sweep down together; primaries fan; lift and thrust.\n04 Recovery / rising wing\nElbows and wrists flex upward toward start; body rises slightly.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nMotion timing & contact plan\nWingbeat flight cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n0.76 s / ~18 frames at 24 fps\nROOT MOTION\n2.1 m forward per loop\nPHASE / LIMB STATE\n01  Upstroke\n02  Extension\n03  Downstroke\n04  Recovery\nWing pair\nRaise\nExtend\nSweep down\nRaise\nElbow / wrist\nFlex\nExtend\nExtend\nFlex\nPrimaries\nClose slightly\nSpread\nSpread\nClose slightly\nBody / root\nLevel\nAdvance\nRise\nSettle\n0%\n100% → repeat\nFRONT ELEVATION • paired wing angles; gold arrows indicate wingbeat, base line is root height reference\nroot reference\n01  Upstroke\nroot reference\n02  Extension\nroot reference\n03  Downstroke\nroot reference\n04  Recovery\nMOTION LOGIC / LOOP CLOSURE\nAlternate raised, extended, downstroke, recovery. Use symmetrical shoulder angles, delayed feather tip flex, tail pitch and mild rise. Verify acceleration\nand loop seam in actual rig. End pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis and glide/wingbeat blend; tail stabilizer\nShort neck/head targets with shoulder-preen pose\nBeak hinge, gaze, yellow bill and red spot UV\nPaired foot IK/FK, toe-webbing deform and perch anchors\nWing FK shoulder/elbow/wrist; primary feather fan and flex\nTail spread/pitch control and climb/settle root curve\nASSET MODULES\nWeighted white body and grey/black-white wing groups\nYellow bill with red gonys spot, pink webbed feet\nSeparate timber rail, supports and collision/foot anchors\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nWebbed feet grip perch; no claw-like deep branch grasp.\nWingbeat uses both wings, tail trim and controlled body rise.\nPreen beak contacts shoulder; no detached wing or toes.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  08  HERRING GULL\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nPerched wings-folded pose\nLine 2216\nStatic bird gripping a separate perch with wings folded and head upright.\n03\nWings-open flight pose\nLine 2217\nStatic airborne bird with both wings extended and tail feathers spread.\n03\nWingbeat flight cycle\nLine 2218\nLooping powered flight with coordinated wing folding, feather spread and body rise.\n05 / 06\nPreening pose\nLine 2219\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2182; visual styles line 524. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nRSPB • Herring Gull identification and wing mirrors\nhttps://www.rspb.org.uk/birds-and-wildlife/herring-gull\nRSPB Members • adult gull distinguishing marks\nhttps://members.rspb.org.uk/how-to-identify-adult-gulls/\n"
+    }
+  ]
+}

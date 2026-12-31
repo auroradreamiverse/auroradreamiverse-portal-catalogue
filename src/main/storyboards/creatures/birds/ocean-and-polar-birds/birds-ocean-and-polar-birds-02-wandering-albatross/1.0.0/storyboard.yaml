@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: birds-ocean-and-polar-birds-02-wandering-albatross
+  title: Wandering albatross
+  description: Wandering albatross — original Birds Ocean and Polar Birds production storyboard. All 10 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Wandering albatross — original Birds Ocean and Polar Birds production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-02-wandering-albatross
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - birds-ocean-and-polar-birds
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Wandering albatross / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Wandering albatross / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Wandering albatross / wings-open flight pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Wandering albatross / preening pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Wandering albatross / motion key-pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Wandering albatross / timing and motion controls'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Wandering albatross / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Wandering albatross / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Wandering albatross / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Wandering albatross / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Wandering albatross / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 03ee5789a08197d021119236aa289fc78beeefe241452fbde708d16f1620ef9b
+    mediaSha256: cc60a28090d158a5ee1e4b017c622ac6d8bbf4848f407fb5f31ace98d9438b00
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Wandering albatross / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 05656efe04d9eaa33b0d997bfa0e9b6ba3f9e173917b3e0ac236ba8c06b1ff55
+    mediaSha256: 87f09d6252e8219c1308f12fc3bc302739ca37727cd14a4b534ae80e570ef4b9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Wandering albatross / wings-open flight pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 65cda7b17a1c8112ab8f505894926ec115fc27904ed64b1f77d495740a95b070
+    mediaSha256: bc913b3476fa884f4fe8a8db043e699e7384dce10487458fe7b63f0adac5ce56
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Wandering albatross / preening pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 19a2a2204a1356c4642c6f435e81c7e397a6506cecf7cd2f5fd1408856027b36
+    mediaSha256: cd1a9a9d0e68c6f6f92bdd7c21da634998c8ab537406a774437b24ce1e659c3a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Wandering albatross / motion key-pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: e4f3316000ab67edc1c3d101b793d504224fd8658e71cccf5d1c309e64611551
+    mediaSha256: 7be61c0daf7508dce245bf634259f2191a697f3da6828c7183229b2fd23553cd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Wandering albatross / timing and motion controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 6da59b4a7bd13f7ba2f9198db5041cc14abbc62183dd17e796e30c39bd5dd268
+    mediaSha256: f3dfb862ffbe8c4afb7e938ced80171301e8615bc6927a8bb28ac1b335235148
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Wandering albatross / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: a750f2de57317c5debee823056dc40c014a019a2c6de005d948b5252ee0f0ee4
+    mediaSha256: 758d6f5388a0983bed8f1f31efaabf6ae655eaf2787af10abf04ace2765c4939
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Wandering albatross / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 1437a2971ca95dd901e545d2234b2f779845adf8bd6d3a8eff1440dae1deb9bb
+    mediaSha256: b0cc273bdf1360259cd6079d4a0d9030dce5f868bdf9a2f462e8c2bd0f9fdc90
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Wandering albatross / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: b319b7ceac75d0b5a035af5dcb6c704417f6ef123f60ffcd5578787f8afe6c7d
+    mediaSha256: 8956b4292d33476c55371ff9516e7f99923f7817863775c2e3b0649404ef0a22
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Wandering albatross / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    renderedRgb8Sha256: 894a5ae07cd089072bf51081c1bca5ed236ccc82581cd06c622a0b28f4737075
+    mediaSha256: deab41f521a641ee7ce60e7bfb3449f8a72926e8369ca7e6401d8c0f0c8fe725
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 59b68dfcdbd985927dffcdf1b44b00c1f31b03727c7dac8cbaeb767428877664
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fbirds%2Focean-and-polar-birds/birds-ocean-and-polar-birds-02-wandering-albatross/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 59b68dfcdbd985927dffcdf1b44b00c1f31b03727c7dac8cbaeb767428877664
+    mimeType: application/json
+source:
+  pdf:
+    path: Birds_Ocean_and_Polar_Birds_02_Wandering_albatross_Storyboard.pdf
+    sha256: ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

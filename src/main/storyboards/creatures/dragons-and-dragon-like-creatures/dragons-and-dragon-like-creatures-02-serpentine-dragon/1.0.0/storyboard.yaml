@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: dragons-and-dragon-like-creatures-02-serpentine-dragon
+  title: Serpentine dragon
+  description: Serpentine dragon — original Dragons and dragon like creatures production storyboard. All 10 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Serpentine dragon — original Dragons and dragon like creatures production storyboard. All 10 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-02-serpentine-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - dragons-and-dragon-like-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Serpentine dragon / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Serpentine dragon / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Serpentine dragon / head-raised coil pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Serpentine dragon / undulating flight cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Serpentine dragon / spiral flying pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Serpentine dragon / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Serpentine dragon / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Serpentine dragon / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Serpentine dragon / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Serpentine dragon / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Serpentine dragon / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: a7aa8c2f1e25da4e10d94c656ec0e81c8308af486d5d88ed06a3c12fe0188d90
+    mediaSha256: 02be29c66e19748cf3b48edbd6095f769411ed502d0093e11cdebb04be48e5ca
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Serpentine dragon / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 9b11444bbdf4e7299dc70f7fd5430ed529046f7533751c8e2e403ddfb07c6cab
+    mediaSha256: 975844f9c4f20a7efdd9edb7a66f5adf00abf8ec01fa9add97d9d2c47de30067
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Serpentine dragon / head-raised coil pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 99cc69bf4efb3a70a88551c3903e3d03554ce5719cd309fa4f4561ec7353003f
+    mediaSha256: 99dad999b434d1eb6ddb701ba55ce4d5d637a1d582f47753f0197a30131504a4
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Serpentine dragon / undulating flight cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: a76fba168a07798aa72ffd3cb95334f59ec87065378667d672d5a5f722da102f
+    mediaSha256: 36b16b0daec5ab1b1551edcd74ad2ae53dfca883c9a4291bfb33f14da5c88a84
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Serpentine dragon / spiral flying pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 990422eaaa67c348db512654a402f2dd87215991849414dad0a30f693ffef222
+    mediaSha256: bbcf894913f02bfdc24c3692c7794a11c2c8146fbeb2fbb859c6e604aa0fe169
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Serpentine dragon / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 9c1ef2a307e063f5397569b3e45382f6db307d3de8f890283c64e8f4c46e8221
+    mediaSha256: d066d59bcf917c16d799bf954f3ebe96265741ea7fcf970cbd8019562c3bb889
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Serpentine dragon / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 6b11e2847418bbfa6d7545fa7a87a47b3a2616e82c51488ce6722daaaa4c6ec0
+    mediaSha256: 216475b39fd43f1b7acc07c8d9b3c3e4c92a45a0fa75efed4a13ac7bee2d6459
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Serpentine dragon / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 516ee381c24d7fbe8fb3deedc6a1d906ab4f2fe47f0f8821e8af3d0d2b871336
+    mediaSha256: 92c0627b8e99731f104e73b8c7d5112bd33332571a5ca48a3eeaa2d33b71b489
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Serpentine dragon / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 30b5f2dd19217db14bf90484c1572cdd8978383d4b5bbc29a860cbd8e40bd1d5
+    mediaSha256: 2f849f6c0b5ceb257c7774f3a1f61ba17ffcba084d4f9bb1174bebcd3b070deb
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Serpentine dragon / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    renderedRgb8Sha256: 78bf882f5a8db92019132745e9e514a3466ab33f66878efed3008daf6a04ca64
+    mediaSha256: 5e99a3dd6a6e752d859242c1dde0aaf56aabc891b1e014a6eadeb0c5b1dc0cae
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: c5e81d526002ff7d2f0658c59321145aedea89e432306c9f555de8a0af4e528a
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fdragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-02-serpentine-dragon/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: c5e81d526002ff7d2f0658c59321145aedea89e432306c9f555de8a0af4e528a
+    mimeType: application/json
+source:
+  pdf:
+    path: Dragons_and_dragon_like_creatures_02_Serpentine_dragon_Storyboard.pdf
+    sha256: 579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: deer-and-grazing-wildlife-07-african-buffalo
+  title: African buffalo
+  description: African buffalo — original Deer and Grazing Wildlife production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: African buffalo — original Deer and Grazing Wildlife production storyboard. All 10 source PDF pages in
+    original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-07-african-buffalo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - deer-and-grazing-wildlife
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: African buffalo / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and material construction'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Standing alert pose & resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Feeding pose / separate food prop'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Walking cycle / four phase targets'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Animation timing and support mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig controls, contact and deformation'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style exploration / 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual style exploration / 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Catalogue coverage and validation'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: African buffalo / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: f223a2375ba458363ecaf4a77618e844eaf7a9fbdd991ffb3373aeb5f11d11f6
+    mediaSha256: 25d38b6b70d637daecad450fd77f94f083538d065f10a67cf9158c9c44f779e9
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and material construction'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: ea749dad99a08cb8869c5475a362f9e7de972a738b2d9e304724291e597dbd64
+    mediaSha256: e30a7b987e14deb987bcc6f6b091137d81bb3c2b7659048a6dda4820c1c4179a
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Standing alert pose & resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: b347d4899493fdadbe883ab80d4666bb02c92b46516973181214276825760b44
+    mediaSha256: 5b81348d550e1f5f5119ac9205fec8fb20d5e277e775613e94cd5fd09de4da8a
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Feeding pose / separate food prop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: db957e1b4b27f54057923770a82fc5777c2a1d4f96ddbe55f2604af9ce478882
+    mediaSha256: 4d6314459e9063fc1e4e7ae88a4bb73792a5a346ac3c16e02a3066342a3527e3
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Walking cycle / four phase targets'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: 4c691cac6bda3d9557462e979adc877fa9004bbf9cd3b92bfe4c4cdd6781c7b5
+    mediaSha256: 1542ffc43b898b83241cde8f753aca213d827e5aef5483bf7b3adf397ca67957
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Animation timing and support mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: 58d49464bc4c42a33b0c5ed4293166d2fff3fad780dda9a1070a348655b4a21c
+    mediaSha256: 8e0a84dfebf3165d922488130016a9167ffe6b98647df27d10c13addc3854275
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig controls, contact and deformation'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: 09bd1208bf555a4d284e76fc8956ab3697216c2957afe6bd9d17073cd822b655
+    mediaSha256: a22ccf99c0f5c25b352032553ef5c7428a9026bd00df79e6d42783f1a6122b6d
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style exploration / 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: 226272e2625b13fc85e8ed1ad78f823dbc29cfdf920a5b3d56763063f22eeb30
+    mediaSha256: 92cbdbb7baaddfe585eb7f57e3eeca85b69a78585b71269536f43061cdb8144b
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual style exploration / 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: bb48f0ad0b7587c5ba58976253728d1fb5ad3468ab875cdd979584bff76dae6a
+    mediaSha256: 715dbf3b7b46f25fdac16957143ca09a7967dec87576612832762c0fa879b4dd
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Catalogue coverage and validation'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    renderedRgb8Sha256: 2ddcc73a4aa4b26278a28a09ae99d54fb161589fead6c81b944b2bede4afeaca
+    mediaSha256: 2f37545a2ce76b1436a62dda82f7893ecbc01569074dc2e9f5924ca25be0a051
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 69980e5b3347d79d4217aa011c1f1d5b51b3599d5c567f0a0e232d7f445a9692
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fdeer-and-grazing-wildlife/deer-and-grazing-wildlife-07-african-buffalo/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 69980e5b3347d79d4217aa011c1f1d5b51b3599d5c567f0a0e232d7f445a9692
+    mimeType: application/json
+source:
+  pdf:
+    path: Deer_and_Grazing_Wildlife_07_African_buffalo_Storyboard.pdf
+    sha256: 97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

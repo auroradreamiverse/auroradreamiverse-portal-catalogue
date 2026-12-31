@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: demons-and-infernal-creatures-01-horned-infernal-brute
+  title: Horned infernal brute
+  description: Horned infernal brute — original Demons and infernal creatures production storyboard. All 10 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Horned infernal brute — original Demons and infernal creatures production storyboard. All 10 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: demons-and-infernal-creatures-01-horned-infernal-brute
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - demons-and-infernal-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Horned infernal brute / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Horned infernal brute / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Horned infernal brute / standing challenge pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Horned infernal brute / heavy locomotion loop'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Horned infernal brute / roar performance'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Horned infernal brute / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Horned infernal brute / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Horned infernal brute / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Horned infernal brute / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Horned infernal brute / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Horned infernal brute / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: ff682721830e642f490cae954d33b23ceecb18dc6259143c9353f67983710462
+    mediaSha256: 2ce267e90773b3a0d7509a6f789f13a08dc79db9032aee90db3cbc90e539e629
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Horned infernal brute / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: a056c752baf75baaa30c01f58a8f81a293b3bf92417912aa22a8abe60f9a7766
+    mediaSha256: c432284381ffb508960003059f4866e88a9c4dfdcec1415a61566800d7ad03b5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Horned infernal brute / standing challenge pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 1c39c204c6a472616a7e4a84a06e22fd5d0f1dc780f8c44f78a3b8c13dbd2bb3
+    mediaSha256: 5b85c54846655f4dc232c7e640ea716236a97984de8a1497d1628a485baf20da
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Horned infernal brute / heavy locomotion loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 31869d52d2d67392c98b6d1ac49020f569cb1cfeb6023d006527e5d1b8868550
+    mediaSha256: b4c8879759d378d73ca3cd53e7edeadb079123870d5080aa9bbebf43894bb420
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Horned infernal brute / roar performance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 2e57f624a25fc7cea60dccc1532b78754341d21197e6af5a2ccf5a028160e879
+    mediaSha256: fd8c3c9a86c3c8f20f40d1bfd75ca4c955f5ec59e75ad5d30033bb8b29fbc983
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Horned infernal brute / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 45f9e9dd185b7d6d53abb297a7806fa517560891f78265807a927e6fad1667a5
+    mediaSha256: d882e87d179840f48cb306e8417e8f9ceb814128629973c9424fecc1f750ecbd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Horned infernal brute / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 816d0c8ef5e925a330e3c71d24925081fab04fa68bee1532657d37ca503760a8
+    mediaSha256: 112b43258a9eda80755f13543b78c8d26663d8ee0d93bf8ce4bdd05e82e1edbd
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Horned infernal brute / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 4c39ee4ba3868d75aac4cbd3c28056f5e9519f05851563dcc4e32afb0446716f
+    mediaSha256: da48311a63429aa430fbd5f70178b4881e17c05386eaa96fe946ef4ab474e2d2
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Horned infernal brute / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: c2ea425f0a395fed54018d81de1911dbcaa094623123937a25e39681db51b70f
+    mediaSha256: 81cb0b9cff91b721186bc525887c33412b7deb976a3d923eeafb8f0b8f53021e
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Horned infernal brute / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    renderedRgb8Sha256: 5a4c8c9407a5a539ef14b1d982f060d8facd41bda436d348b49c6a450b35928d
+    mediaSha256: 248d20536061836f657dba0404a5df5c7fc4b0e307764f1fdb793860a77836db
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 99f976bc923e0fa558d388ee02e17faccca4e200d61d48b6257bde6c1cc63b06
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fdemons-and-infernal-creatures/demons-and-infernal-creatures-01-horned-infernal-brute/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 99f976bc923e0fa558d388ee02e17faccca4e200d61d48b6257bde6c1cc63b06
+    mimeType: application/json
+source:
+  pdf:
+    path: Demons_and_infernal_creatures_01_Horned_infernal_brute_Storyboard.pdf
+    sha256: 4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

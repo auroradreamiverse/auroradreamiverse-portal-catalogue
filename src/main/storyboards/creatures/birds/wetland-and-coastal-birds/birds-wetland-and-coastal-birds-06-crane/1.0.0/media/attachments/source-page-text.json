@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Wetland_and_Coastal_Birds_06_Crane_Storyboard.pdf",
+  "sourcePdfSha256": "9494708655536a6c3ab12366a0d1ecbba9d8c664841d2c9963475b33dd7e81f1",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nSpecies identity & turnaround\nGrus grus • Adult common crane • red crown, black-white head stripes and grey bustle\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n01 / 10\nFront\ncrown, black throat and paired dark legs\nProfile\nlong neck and grey tail-like tertial bustle\nRear\ngrey-black tertials and narrow body\nThree-quarter\nwhite cheek stripe and red crown\nPROPOSED MODEL SCALE\n1.17 m standing head height  |  1.10 m beak-to-tail  |  2.16 m wingspan target\nTall grey wader with red crown, dark forehead/throat, white side neck stripe and drooping grey-black tertials; dark\nnarrow legs, unwebbed toes and straight olive bill.\nPLUMAGE / SURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nAnatomy & material detail\nModel the species-specific shape before adding surface detail. Treat closeups as design references, not measured anatomical scans.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n02 / 10\nHead / red crown, white cheek stripe, olive bill\nWing / grey coverts and drooping tertials\nFoot / three unwebbed toes and reduced hind toe\nOpen wing / grey coverts and dark flight feathers\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static poses",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nRequired static poses\nCheck species-specific support, wing state and center of balance before finalizing rig controls.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n03 / 10\nWading standing pose\nTwo feet support weight on submerged mud; separate transparent shallow surface\nintersects lower legs.\nOne-leg resting pose\nBalance on one long vertical support leg; other folded and lifted close to belly, no\nsecond contact.\nPOSE ACCEPTANCE\nTwo-foot wading has a submerged support plane; one-leg rest has one toe contact and the lifted leg folded, never fused or intersecting. Align COM over\nsupporting foot.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Secondary poses & component contact",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nSecondary poses & component contact\nCheck additional pose, flight arrangement where required, and independent prop or habitat components.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n04 / 10\nWings-open flight pose\nStraight neck extended forward and both legs trailing behind; broad open wings, dark\nflight feathers fully visible.\nShallow-water + mud • independent modules\nProposed 2.1 × 1.4 m wading tile; water plane 0.07 m above separate mud substrate.\nSEPARATION / CONTACT\nAirborne pose is a separate rig configuration, not wading. Straight neck extended forward and both legs trailing behind; broad open wings, dark flight\nfeathers fully visible. Water and mud have separate origins; foot targets sit on substrate, not water surface. Transparent tray edges in the study are\ncutaway visualization only, not required glass geometry.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wading walk cycle",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nWading walk cycle\nFour illustrative high-step studies • board 06 fixes left/right support and substrate contact; illustrated limb sides are not tracked.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n05 / 10\n01 First foot contact\nFront foot plants on submerged substrate; rear foot completes push-off.\n02 First high-step passing\nOne foot rises above surface; other planted foot supports body.\n03 Opposite foot contact\nOpposite foot reaches and plants; other leg finishes push-off.\n04 Opposite high-step passing\nOpposite high step; return to starting local foot arrangement.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion timing & contact plan",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nMotion timing & contact plan\nWading walk cycle • Proposed production targets; confirm the actual motion against footage and rig blocking.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n06 / 10\nCYCLE LENGTH\n1.52 s / ~36 frames at 24 fps\nROOT MOTION\n0.70 m forward per loop\nPHASE / LIMB STATE\n01  L contact\n02  R high step\n03  R contact\n04  L high step\nLeft foot\nPlant\nSupport\nToe-off\nSwing\nRight foot\nToe-off\nSwing\nPlant\nSupport\nBody / COM\nTransfer\nAdvance\nTransfer\nAdvance\nWater contact\nL ripple\nR clears\nR ripple\nL clears\n0%\n100% → repeat\nSIDE CONTACT MAP • head faces left; gold = swing, teal = planted; water above mud\nL\nR\nwater\n01  L contact\nL\nR\nwater\n02  R high step\nL\nR\nwater\n03  R contact\nL\nR\nwater\n04  L high step\nMOTION LOGIC / LOOP CLOSURE\nUse long deliberate steps, hock flex, clear-water high step and controlled body transfer. Keep upright neck orientation and tertial feather follow restrained.\nEnd pose equals start pose in local space. Verify the loop seam and any continuing root displacement.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, modules & export specification",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nRig, modules & export specification\nConcept-level production breakdown • recommended control intent, independent asset modules and validation before export.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n07 / 10\nMODEL / REFERENCE\nCONTROL GROUPS\nRoot/pelvis + balance control and one-leg rest blend\nMulti-joint straight-neck chain, crown/gaze orientation\nPaired long-leg IK/FK, independent toe contacts\nWing fold/extension FK, dark remiges and tertial controls\nTail trim and flight-mode root with extended neck target\nShallow-water and substrate contact/foam event hooks\nASSET MODULES\nWeighted body/neck, wing layers and tertial feather\nbustle\nBill, red crown material zone and separate dark toe joints\nMud tile, independent water plane and collision proxies\nEXPORT / QA TARGETS\nMetres • upright Z • +Y forward (proposed project convention). Apply transforms; separate\nnamed prop origins; preserve shared skeleton across style variants when topology permits. Bake\nactions at 24 fps and export FBX / glTF with material assignments.\nFlight with neck outstretched; not a retracted heron silhouette.\nPreserve head pattern and drooping tertials in every style.\nOne-leg rest has one true submerged contact, COM centered.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style exploration I",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nVisual style exploration I\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nPBR feather texture and coherent anatomy.\nSemi-realistic\nSimplify feather detail; preserve believable form.\nStylized\nDesigned shape language and grouped values.\nCartoon\nExaggerated silhouette with readable mass.\nAnime\nCel shading, controlled linework and shapes.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual style exploration II",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nVisual style exploration II\nKeep species recognition and required action/contact relationships across each distinct style.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFacet forms; preserve key silhouette and joints.\nVoxel\nGrid-aligned blocks; compact palette and joints.\nClay / claymation\nMatte tactile clay; subtle sculpted markings.\nPaper-craft / origami\nFolded surfaces and angular crease construction.\nToy-like / miniature\nMolded volumes; clear seams and collectible finish.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Catalogue coverage & production notes",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.19  /  WETLAND & COASTAL BIRDS  /  06  CRANE\nCatalogue coverage & production notes\nExact catalogue names and explanations • source mappings, original-design scope and reference records.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.19  |  Original concept / proposed production targets\n10 / 10\nEXACT SUBVARIANT\nVERBATIM CATALOGUE EXPLANATION\nBOARD\nWading standing pose\nLine 2208\nStatic long-legged bird with feet in a separate shallow-water surface.\n03\nOne-leg resting pose\nLine 2209\nStatic balanced stance on one leg with the other folded.\n03\nWading walk cycle\nLine 2210\nLooping deliberate high steps through shallow water.\n05 / 06\nWings-open flight pose\nLine 2211\nStatic airborne configuration with neck and legs arranged for the chosen bird.\n04\nSOURCE / DESIGN SCOPE\nAurora_Dreamiverse_Portal_Catalogue.adoc • rev 0.7 • 2026-12-12 • detailed section heading line 2182; visual styles line 524. Full ten-style set is shown on the two\npreceding boards.\nArtificially generated visual reference art; consistency is a concept target, not a matched orthographic scan. Dimensions, timings, control groups and contact plans\nare proposed. No finished 3D meshes, rig or animation clips have been built or tested.\nANATOMY / BEHAVIOUR REFERENCES\nMuseum für Naturkunde Berlin • common crane identity\nhttps://naturblick.museumfuernaturkunde.berlin/species/portrait/43?lang=en\nRSPB • crane plumage and proportions\nhttps://web-cdn.rspb.org.uk/birds-and-wildlife/crane\n"
+    }
+  ]
+}

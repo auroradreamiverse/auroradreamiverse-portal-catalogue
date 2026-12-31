@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Birds_Parrots_and_Pet_Birds_02_Blue-and-yellow_macaw_Storyboard.pdf",
+  "sourcePdfSha256": "4a35d5b86add630df7103e24b9da4e1192adbc96eed727e031c1660dee33c0fe",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Blue-and-yellow macaw / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nBlue-and-yellow macaw / turnaround\nAdult blue-and-gold macaw  |  Ara ararauna\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n01 / 10\nFront\nLeft profile\nRear\nFront three-quarter\nPerched wings-folded pose\nStatic bird gripping a separate perch with wings folded and head upright.\nLarge elongated parrot; saturated cobalt-blue upperparts and remiges, rich golden yellow breast, belly\nand underwing coverts, green forehead, black throat patch, bare white cheek with fine black feather rows,\nblack hooked bill, very long pointed blue-over-yellow tail, charcoal feet.\nProposed scene dimensions\nLength, head to tail\n0.86 m\nExtended wingspan\n1.10 m\nPerch diameter\n0.040 m\nHead-to-tail length; 1 BU = 1 m.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nIdentity and anatomy details\nBlue-and-yellow macaw  |  head • flight feathers • tail • gripping feet\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n02 / 10\nHead / bill and plumage\nExtended wing / feather layering\nTail fan / rectrices\nPerch grip / feet and claws\nMaterial construction\nOverlapping contour feathers, separate layered coverts, secondary and primary flight feathers, graduated rectrices; matte keratin bill and claws, subtly\nscaled foot skin. UV masks lock dorsal/ventral plumage and pigment boundaries. Bare facial/periocular skin separate from feathers.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Wings-open flight pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nWings-open flight pose\nBlue-and-yellow macaw  |  static catalogue configuration\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n03 / 10\nAirborne / frontal view\nAirborne / dorsal-rear view\nExact catalogue requirement\nStatic airborne bird with both wings extended and tail feathers spread.\nModel and rig intent\nSymmetric shoulder/elbow/wrist extension; primary feathers fully deployed; tail moderately fanned, feet tucked. No perch.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Preening pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nPreening pose\nBlue-and-yellow macaw  |  static catalogue configuration\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n04 / 10\nShoulder grooming / full pose\nAlternate grooming angle\nEnlarged shoulder contact\nExact catalogue requirement\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\nModel and rig intent\nStable perch contact; neck bends/rotates, bill touches shoulder coverts, folded wings remain attached. Use feather-contact corrective.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nWingbeat flight cycle\nBlue-and-yellow macaw  |  intended flight keys • continuous loop\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n05 / 10\nA / high recovery (0%)\nB / extended power stroke (25%)\nC / low stroke (50%)\nD / folded return (75%)\nCycle intent • 0.65 s nominal loop / 78 frames at 120 fps (proposed)\nLarge broad shoulder-to-wrist arc, long tapered primaries, long graduated tail stabilizes pitch; reserve tail clearance. Start at high recovery, sweep down through\noutstretched power stroke, reach low stroke, then fold wrist/elbow for recovery. Close phase to first pose with continuous root/body rise; preserve feather order\nand bilateral symmetry.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Flight phase and perch contact logic",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nFlight phase and perch contact logic\nBlue-and-yellow macaw  |  proposed controller curves • schematic, not measured kinematics\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n06 / 10\nFoot / contact reference\nDigit orientation / top schematic\nZygodactyl grip: digits II/III forward and I/IV rearward, exactly four toes per\nfoot.\nII\nIII\nI\nIV\nFRONT\nREAR\nOne foot shown: toe direction, not measured shape.\nWingbeat controller proposal\nShoulder elevation drives the major stroke; feather spread and flex are\nphase-linked. Normalize time to the cycle.\n0%\n25%\n50%\n75%\n100%\n+\n0\n−\nShoulder elevation\nWing extension / spread\nContact and loop closure\nPerch remains independent. Feet grip in static and preening poses; retract in\nflight. Control head/torso stabilization and slight upward body movement;\navoid primary intersections. Match positions and velocities at the loop seam.\nValidate in 3D.\n0.65 s nominal loop / 78 frames at 120 fps (proposed)\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nModular build and rig specification\nBlue-and-yellow macaw  |  proposed Sarga / DCC production handoff\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nBody base mesh; separate eyes, bill/jaw, feather groups, limbs and\nclaws. Keep perch on its own object root. Use articulated feather\narrays or cards suited to the target LOD.\nCreature root / scale\nBody mesh + armature\nNeck / head\nHead rotation + bill\nWing L/R\nShoulder / elbow / wrist\nRemiges / coverts\nFeather spread + overlap\nTail\nRectrix pitch + fan\nFeet L/R\nTarsus + four digit curls\nSeparate perch\nContact targets only\nRig and deformation\nCreature root at body mass center; neck/head + jaw, bilateral\nscapula/shoulder-elbow-wrist chains, feather fan/overlap controls per wing,\nindependent tail pitch/fan, bilateral hip/hock/tarsus + four digit curl chains;\nperch acquired via contact targets, never parent scenery to bird.\nMaterial palette / production targets\n#2675AA\n#E7AB2F\n#4D863B\n#29292B\nOverlapping contour feathers, separate layered coverts, secondary and primary\nflight feathers, graduated rectrices; matte keratin bill and claws, subtly scaled\nfoot skin. UV masks lock dorsal/ventral plumage and pigment boundaries. Bare\nfacial/periocular skin separate from feathers. Swatches are proposed design\ntargets.\nGame asset acceptance checklist\n• Feather order and rig articulation stay consistent.\n• Independent usable perch, toe curl and neck contact.\n• Preserve pattern and silhouette in style-specific LODs.\n• Validate poses, wingbeat loop and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nVisual styles 01–05\nBlue-and-yellow macaw  |  exact catalogue style set • identity and perch retained\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR feathers; keratin and eye\ndetail.\n02 Semi-realistic\nSoftened realistic surface.\n03 Stylized\nDesigned feather masses and\ncolor.\n04 Cartoon\nRounded, exaggerated forms.\n05 Anime\nGraphic cel tones and\nlinework.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nVisual styles 06–10\nBlue-and-yellow macaw  |  exact catalogue style set • identity and perch retained\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted mesh; economical\ngeometry.\n07 Voxel\nCubic grid-aligned\nconstruction.\n08 Clay / claymation\nTactile sculpted matte\nsurface.\n09 Paper-craft /\norigami\nFolded or layered paper\nforms.\n10 Toy-like / miniature\nMolded collectible; part\nseams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.16  /  BIRDS  /  PARROTS AND PET BIRDS\nExact catalogue briefs and coverage\nBlue-and-yellow macaw  |  source traceability • 4 subvariants\n02 Blue-and-yellow macaw • Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nPerched wings-folded pose\nStatic bird gripping a separate perch with wings folded and head upright.\n01 / 02 / 06\nLine 2063\nWings-open flight pose\nStatic airborne bird with both wings extended and tail feathers spread.\n03 / 06\nLine 2064\nWingbeat flight cycle\nLooping powered flight with coordinated wing folding, feather spread and body rise.\n05 / 06\nLine 2065\nPreening pose\nStatic bird turning its beak toward the shoulder feathers while balancing on its feet.\n04 / 06\nLine 2066\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.16\nBirds > Parrots and pet birds • table rows 2063–2066 • subtype style list,\nline 521. Ten styles shown on pages 08–09.\nReview status and limits\nOriginal generated conceptual artwork and proposed engineering targets.\nNo actual mesh, rig, groom or validated animation clip. Verify the anatomy,\nfeather deformation, digit contact and phase closure in 3D. Awaiting user\napproval.\n"
+    }
+  ]
+}
