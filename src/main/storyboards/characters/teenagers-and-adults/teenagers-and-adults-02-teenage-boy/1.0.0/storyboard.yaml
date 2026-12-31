@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: teenagers-and-adults-02-teenage-boy
+  title: Teenage boy
+  description: Teenage boy — original Teenagers and Adults production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Teenage boy — original Teenagers and Adults production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-02-teenage-boy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - teenagers-and-adults
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  TEENAGE BOY - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  TEENAGE BOY - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  TEENAGE BOY - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  TEENAGE BOY - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  TEENAGE BOY - HAND-WAVE MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  TEENAGE BOY - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  TEENAGE BOY - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  TEENAGE BOY - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  TEENAGE BOY - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: 2ffb510030ef7ab68a0b8abe59ded64c191cbc85540ca2c52960183fdfe2338e
+    mediaSha256: 43235c714965afd362773d445fa8381219a9efe6732a0659f3c666f3cbb53458
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  TEENAGE BOY - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: 5c5702f1bbd191ad6a0b35079c968c79a928c2fd60f6ec7c2f591a5ae65d9f66
+    mediaSha256: c4275566254d2936f5a5fe085b0e1c2905402304149268ef8ae3593da227b439
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  TEENAGE BOY - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: 40d98939ae57e9ec1f82c50e37237536e4cc34bbe823e10390f77ce852d6129b
+    mediaSha256: 11ceef5a84be56d1c614058b81b3c3850b0074508d7a094d2cc9d4b81d7855e7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  TEENAGE BOY - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: 2c25fe49a8ddb873e7a7d09fc7e4c0cf8e3f9efd4863185da9bf72a596ba35aa
+    mediaSha256: eaf1b4dd9f489107c12737778bcc7a46377a84b447b7f251a86821478b13e722
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  TEENAGE BOY - HAND-WAVE MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: 837ca4c4d27b2ea5fb0f490fb69d39e5cee3ada0bc874984472efbfe28df2152
+    mediaSha256: 90a9a002b0dc075d457649747fccd34955dce320ced5ba151c9a06aa627f0c07
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  TEENAGE BOY - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: f2867720926193297ccaf6730fa00149ec93df33dae5ad3329e740559326eb2a
+    mediaSha256: 8cac6fdaf7223a8b91992696d9395e1b35f7451f50fefb15b8648eeb37daac0a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  TEENAGE BOY - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: cd88bccf3a54bb51a9a42e89550ff79af5bcecd8317bf7b67654530cbfe8b704
+    mediaSha256: 42f17eb5c9f16b9c62f8ef066eb6a168fbdf49bc650727fb7fcd84cf99901a9a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  TEENAGE BOY - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    renderedRgb8Sha256: 4d558f41524fa09cc791fe552b9d07f0812f81df7e8de4e7ae93c473b6d43552
+    mediaSha256: 079d08fba1b22a27ecf6543a101deb078d17cd179266bd400be15c7517dd3121
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 18c192dda69552c9369d90169c545e7f41331d77278f53d1fdfb7dc03c3fdc65
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fteenagers-and-adults/teenagers-and-adults-02-teenage-boy/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 18c192dda69552c9369d90169c545e7f41331d77278f53d1fdfb7dc03c3fdc65
+    mimeType: application/json
+source:
+  pdf:
+    path: Teenagers_and_Adults_02_Teenage_boy_Storyboard.pdf
+    sha256: 8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

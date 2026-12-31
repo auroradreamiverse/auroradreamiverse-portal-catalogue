@@ -1,0 +1,51 @@
+{
+  "sourcePdf": "Modular_Character_Components_06_Adult_broad_modular_body_Storyboard.pdf",
+  "sourcePdfSha256": "74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Base component mesh",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nBase component mesh\nAdult broad modular body  •  Orthographic / component design overview\nAdult broad modular body\nSTORYBOARD  /  01 OF 09\nFront  /  profile  /  rear\nModule profile\nIDENTITY AND SILHOUETTE\nOriginal headless broad-build adult technical\nmannequin: wide shoulders, deep trunk,\nbroad torso/pelvis and thicker limbs; distinct\nadult proportions. Fully opaque charcoal-blue\nreference garment; no face.\nMATERIAL DIRECTION\nCharcoal-blue fitted reference garment;\namber seam bands, neutral hand/foot\ncovers. Distinct broader silhouette\nindependent of style.\nPROPOSED SCALE\nProposed overall top-neck-to-floor 1570 mm;\nbiacromial width ~492 mm; hip width ~410\nmm. HEAD-C01 neck receiver target.\nCATALOGUE PURPOSE\nOriginal adult broad-build body with separate\ntorso, paired arms and paired legs, using a\ndistinct documented garment-fit profile.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Component anatomy and materials",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nComponent anatomy and materials\nMesh ownership, surface boundaries and separate editable parts\nAdult broad modular body\nSTORYBOARD  /  02 OF 09\nShoulder and neck boundary\nHip boundary and garment fit\nFront body profile\nRear body profile\nEDITABLE MESH OWNERSHIP\ntorso.root with pelvis and neck receiver\narm.L / arm.R, independent hand covers\nleg.L / leg.R, independent foot covers\nShoulder seams SH-BROAD-L/R\nHip seams HIP-BROAD-L/R\nNeck seam HEAD-C01 target\nMATERIAL PLAN\nBroad body: opaque matte reference surface,\nsubstantial adult shape; editable body\ngeometry planned separately.\nAmber seam bands: illustration only; underlying\nring profiles and vertex targets distinct.\nTorso, arms and legs: consistent local scale;\npreserve broad silhouette across styles.\nGarment fit: broad profile requires its own\nmeasurements, weighting and fit checks.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Assembled neutral configuration",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nAssembled neutral configuration\nContinuous broad-build A-pose with seam positions declared; preserve proportions regardless of style.\nAdult broad modular body\nSTORYBOARD  /  03 OF 09\nFront neutral\nRear / seam reference\nNeutral specification\nEXACT CATALOGUE DEFINITION\nModules form a continuous A-pose body with\ndeclared seam interfaces; proportions are\nretained independently of material or\nvisual-style editions.\nNEUTRAL SETUP\nContinuous broad-build A-pose with seam\npositions declared; preserve proportions\nregardless of style.\nPRODUCTION REQUIREMENT\nThe broad profile has wider shoulders and\nhips, deeper trunk and thicker limbs.\nVALIDATION TARGET\nDo not swap lean arms/legs into broad\nreceivers based on approximate shape;\nverify exact interface and fit.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Separated component presentation",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nSeparated component presentation\nTorso, arms and legs separated for interchange inspection; compatibility with other body profiles is stated explicitly rather than assumed.\nAdult broad modular body\nSTORYBOARD  /  04 OF 09\nExploded module view\nTorso/pelvis, paired arms and paired legs shown separately at same orientation.\nAssembled neutral configuration\nFull broad-build body in A-pose; independent seam positions visible.\nShoulder / neck detail\nInspect larger shoulder receiver and common nominal neck interface.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Fit, contact and attachment study",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nFit, contact and attachment study\nComponent-specific assembly checks and reference-only contact geometry\nAdult broad modular body\nSTORYBOARD  /  05 OF 09\nShoulder / neck interface\nHip interface\nFit and ownership\nPreserve broad proportions and neutral\ntransform conventions; exploded\npositions are presentation-only.\nProposed SH-BROAD and HIP-BROAD\nprofile rings differ from lean; actual\nvertex counts and mating coordinates\nrequire authoring.\nBroad garment-fit profile is distinct;\ncheck chest, waist, shoulder and hip\nmeasurements before retargeting.\nHEAD-C01 may target the shared head\nfamily but interchangeability must be\ntested, not assumed.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Technical assembly and control plan",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nTechnical assembly and control plan\nProposed conventions for Sarga / Blender asset authoring — specification, not validated mesh data\nAdult broad modular body\nSTORYBOARD  /  06 OF 09\nCONTROL HIERARCHY AND DEFORMATION\nAssembly root\nworld > torso.root\nOrigin floor center, +Z up, +Y forward; neutral transforms.\nShoulder joints\ntorso > shoulder.L/R > arm.L/R\nSH-BROAD rings; profile-specific radius/shape, matching index/winding.\nHip joints\npelvis > hip.L/R > leg.L/R\nHIP-BROAD rings; seam normal and weight continuity.\nNeck receiver\ntorso > HEAD-C01\nNominal 114 x 98 mm ellipse, 48 vertices; compare actual head seam geometry.\nINTERFACE RECORD  /  NOMINAL TARGETS\nSH-BROAD-L/R\nWider shoulder seam / proposed ring\n32 ordered vertices; larger broad-build profile; NOT interchangeable by default.\nHIP-BROAD-L/R\nBroader hip seam / proposed ring\n40 ordered vertices; distinct broad profile; verify exact mating coordinates.\nHEAD-C01\nNeck receiver nominal shared family\n48-vertex ellipse 114 x 98 mm; common target, not a validated asset.\nINTERFACE CONCEPT  /  ORDERED MATCHING RINGS\nProvider\nReceiver\nSchematic; not to scale\n0\n0\nMatch winding, coordinates and normals\nACCEPTANCE CHECKS  /  BEFORE PRODUCTION\nClear broad silhouette; A-pose and independent five-part presentation.\nExactly torso, two arms and two legs; no face or inaccurate extra parts.\nBroad-versus-lean seam compatibility and garment fit stated explicitly.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Visual style editions  •  01–05",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nVisual style editions  •  01–05\nPreserve module silhouette, naming, ownership and intended interface across editions\nAdult broad modular body\nSTORYBOARD  /  07 OF 09\n01\nPhotorealistic\nRealistic proportions and\nfine surface detail.\nPBR roughness/normal, material\nboundaries and authentic\nsurface finish.\n02\nSemi-realistic\nBelievable forms with\nsoftened detail.\nSimplified fine texture and\nmaterials; retain component\nsilhouette.\n03\nStylized\nIntentional silhouette and\ndesigned shape language.\nSculpted accents and clear\nvalue grouping; preserve\ninterfaces.\n04\nCartoon\nExaggerated rounded\nproportions and readable\nsilhouette.\nSmooth simplified meshes and\nsoft stylized shading.\n05\nAnime\nGraphic forms and\ncel-shaded surfaces.\nRamp lighting, clean linework,\nsimplified material regions.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style editions  •  06–10",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nVisual style editions  •  06–10\nPreserve module silhouette, naming, ownership and intended interface across editions\nAdult broad modular body\nSTORYBOARD  /  08 OF 09\n06\nLow-poly art\nReadable faceted surfaces\nand simplified geometry.\nFlat normals, compact materials\nand geometric silhouettes.\n07\nVoxel\nCubic grid-aligned\nconstruction.\nBlock geometry and palette\nmapping; declare grid-aligned\nconnectors.\n08\nClay / claymation\nTactile sculpted surface\nand sculpting marks.\nMatte clay shader and\nintentional seams.\n09\nPaper-craft / origami\nLayered folded surfaces\nand angular crease lines.\nPaper thickness, folded planes\nand flat color regions.\n10\nToy-like / miniature\nMolded collectible-like\nbody and joints.\nPlastic roughness, distinct\nremovable parts and simplified\njoint breaks.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Catalogue traceability and production checklist",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 06\nCatalogue traceability and production checklist\nExact source scope, storyboard mapping and quality gates\nAdult broad modular body\nSTORYBOARD  /  09 OF 09\nSOURCE RECORD  /  AURORA_DREAMIVERSE_PORTAL_CATALOGUE.ADOC  /  REVISION 0.7\nLINE\nEXACT SUBVARIANT\nSOURCE EXPLANATION\nBOARD\n1446\nBase component mesh\nOriginal adult broad-build body with separate torso, paired arms and paired legs, using a\ndistinct documented garment-fit profile.\nPage 01\n1447\nAssembled neutral configuration\nModules form a continuous A-pose body with declared seam interfaces; proportions are\nretained independently of material or visual-style editions.\nPage 03\n1448\nSeparated component presentation\nTorso, arms and legs separated for interchange inspection; compatibility with other body\nprofiles is stated explicitly rather than assumed.\nPage 04\nAll 10 catalogue styles included on pages 07–08.\nPRODUCTION QUALITY GATES\nClear broad silhouette; A-pose and independent five-part presentation.\nExactly torso, two arms and two legs; no face or inaccurate extra parts.\nBroad-versus-lean seam compatibility and garment fit stated explicitly.\nDELIVERY AND EVIDENCE BOUNDARY\nThis reference is a visual and technical design specification. Generated art depicts\nintended geometry, poses and material direction. Ring counts, dimensions, origins\nand compatibility are proposed authoring targets, not verified 3D meshes, weights\nor test results. Static configurations only; no motion clips or rig files are delivered.\n"
+    }
+  ]
+}

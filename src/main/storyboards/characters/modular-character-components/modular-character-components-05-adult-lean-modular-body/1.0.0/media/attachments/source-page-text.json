@@ -1,0 +1,51 @@
+{
+  "sourcePdf": "Modular_Character_Components_05_Adult_lean_modular_body_Storyboard.pdf",
+  "sourcePdfSha256": "48c262891a207415bc0de0c929ccd366b5e7c81d12694ada98c0800523960bfb",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Base component mesh",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nBase component mesh\nAdult lean modular body  •  Orthographic / component design overview\nAdult lean modular body\nSTORYBOARD  /  01 OF 09\nFront  /  profile  /  rear\nModule profile\nIDENTITY AND SILHOUETTE\nOriginal headless lean adult technical\nmannequin: narrow shoulders, slim trunk,\nslender limbs and longer silhouette; opaque\nneutral slate fitted garment for modest\nvisual reference. No face.\nMATERIAL DIRECTION\nSlate-gray stretch reference garment; teal\nbands denote proposed shoulder/hip/neck\nseams, neutral foot and hand covers. Not a\nfinished garment asset.\nPROPOSED SCALE\nProposed overall top-neck-to-floor 1510 mm;\nbiacromial width ~385 mm; hip width ~330\nmm. HEAD-C01 neck receiver target.\nCATALOGUE PURPOSE\nOriginal adult lean-build body with separate\ntorso, paired arms and paired legs; shoulder,\nhip and neck seam interfaces are supplied.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Component anatomy and materials",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nComponent anatomy and materials\nMesh ownership, surface boundaries and separate editable parts\nAdult lean modular body\nSTORYBOARD  /  02 OF 09\nShoulder and neck boundary\nHip boundary and garment fit\nFront body profile\nRear body profile\nEDITABLE MESH OWNERSHIP\ntorso.root with pelvis and neck receiver\narm.L / arm.R with integrated hand covers\nleg.L / leg.R with foot covers\nShoulder seams SH-LEAN-L/R\nHip seams HIP-LEAN-L/R\nNeck seam HEAD-C01 target\nMATERIAL PLAN\nBody reference: opaque matte stretch surface;\nunderlying editable body geometry remains a\nplanned asset.\nSeam bands: teal graphic reference only;\ninterface loops are topology targets not\ndecorative bands in final mesh.\nTorso / arms / legs: consistent normals, scale\nand vertex boundary descriptors; proposed\ngarment weights.\nClothing fit: validate garment per lean profile;\nkeep garment independently editable.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Assembled neutral configuration",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nAssembled neutral configuration\nLean modules join in A-pose; shoulder, hip and neck ring targets must align in a continuous surface.\nAdult lean modular body\nSTORYBOARD  /  03 OF 09\nFront neutral\nRear / seam reference\nNeutral specification\nEXACT CATALOGUE DEFINITION\nBody modules join in A-pose with matching\nnormals, scale and vertex boundaries at the\ndeclared seams; clothing fit is checked per\ngarment.\nNEUTRAL SETUP\nLean modules join in A-pose; shoulder, hip\nand neck ring targets must align in a\ncontinuous surface.\nPRODUCTION REQUIREMENT\nProposed lean profile uses narrower shoulder\nand hip interfaces than broad profile.\nVALIDATION TARGET\nUse a common origin and neutral local\ntransforms; preserve shape at joins and\ncheck a garment-specific fit.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Separated component presentation",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nSeparated component presentation\nTorso, arms and legs displayed separately at the same origin convention.\nAdult lean modular body\nSTORYBOARD  /  04 OF 09\nExploded module view\nTorso/pelvis, paired arms and paired legs displayed as independent components, same orientation.\nAssembled neutral configuration\nFull-body lean A-pose with visible connection boundaries.\nShoulder / neck detail\nInspect seam ring profile, plane orientation and root convention; avoid\nvisible discontinuity.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Fit, contact and attachment study",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nFit, contact and attachment study\nComponent-specific assembly checks and reference-only contact geometry\nAdult lean modular body\nSTORYBOARD  /  05 OF 09\nShoulder / neck interface\nHip interface\nFit and ownership\nTorso and limbs share a common world\norigin in assembled A-pose; exploded\ntranslations are presentation-only.\nProposed shoulder and hip rings must be\naligned with matching vertex index,\nwinding, normals, tangents and weights.\nLean garment-fit profile is separate from\nbroad; retarget only after measurements\nand deformation fit checks.\nHEAD-C01 receiver nominal target\ncommon; actual fit must be verified by\ncomparing provider and receiver\ncoordinates.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Technical assembly and control plan",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nTechnical assembly and control plan\nProposed conventions for Sarga / Blender asset authoring — specification, not validated mesh data\nAdult lean modular body\nSTORYBOARD  /  06 OF 09\nCONTROL HIERARCHY AND DEFORMATION\nAssembly root\nworld > torso.root\nOrigin floor center, +Z up, +Y forward; neutral local transforms.\nShoulder joints\ntorso > shoulder.L/R > arm.L/R\nSH-LEAN rings: match identical index order and tangent basis.\nHip joints\npelvis > hip.L/R > leg.L/R\nHIP-LEAN rings; hip deformation controls and normal blend.\nNeck receiver\ntorso > HEAD-C01\nNominal 114 x 98 mm ellipse, 48 vertices; check actual head-to-body interface.\nINTERFACE RECORD  /  NOMINAL TARGETS\nSH-LEAN-L/R\nShoulder connection / proposed ring\n32 ordered vertices; seam normal perpendicular to arm axis; profile-specific.\nHIP-LEAN-L/R\nHip connection / proposed ring\n40 ordered vertices; leg axis and pelvic opening mutually aligned; profile-specific.\nHEAD-C01\nNeck receiver nominal shared family\n48-vertex ellipse 114 x 98 mm; compare coordinates and normals; no tested\ncompatibility.\nINTERFACE CONCEPT  /  ORDERED MATCHING RINGS\nProvider\nReceiver\nSchematic; not to scale\n0\n0\nMatch winding, coordinates and normals\nACCEPTANCE CHECKS  /  BEFORE PRODUCTION\nA-pose and exploded 5-part view complete and readable.\nIndependent torso, exactly two arms and two legs; no accidental face.\nLean-specific shoulder/hip and garment fit explicitly documented.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Visual style editions  •  01–05",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nVisual style editions  •  01–05\nPreserve module silhouette, naming, ownership and intended interface across editions\nAdult lean modular body\nSTORYBOARD  /  07 OF 09\n01\nPhotorealistic\nRealistic proportions and\nfine surface detail.\nPBR roughness/normal, material\nboundaries and authentic\nsurface finish.\n02\nSemi-realistic\nBelievable forms with\nsoftened detail.\nSimplified fine texture and\nmaterials; retain component\nsilhouette.\n03\nStylized\nIntentional silhouette and\ndesigned shape language.\nSculpted accents and clear\nvalue grouping; preserve\ninterfaces.\n04\nCartoon\nExaggerated rounded\nproportions and readable\nsilhouette.\nSmooth simplified meshes and\nsoft stylized shading.\n05\nAnime\nGraphic forms and\ncel-shaded surfaces.\nRamp lighting, clean linework,\nsimplified material regions.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style editions  •  06–10",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nVisual style editions  •  06–10\nPreserve module silhouette, naming, ownership and intended interface across editions\nAdult lean modular body\nSTORYBOARD  /  08 OF 09\n06\nLow-poly art\nReadable faceted surfaces\nand simplified geometry.\nFlat normals, compact materials\nand geometric silhouettes.\n07\nVoxel\nCubic grid-aligned\nconstruction.\nBlock geometry and palette\nmapping; declare grid-aligned\nconnectors.\n08\nClay / claymation\nTactile sculpted surface\nand sculpting marks.\nMatte clay shader and\nintentional seams.\n09\nPaper-craft / origami\nLayered folded surfaces\nand angular crease lines.\nPaper thickness, folded planes\nand flat color regions.\n10\nToy-like / miniature\nMolded collectible-like\nbody and joints.\nPlastic roughness, distinct\nremovable parts and simplified\njoint breaks.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Catalogue traceability and production checklist",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 05\nCatalogue traceability and production checklist\nExact source scope, storyboard mapping and quality gates\nAdult lean modular body\nSTORYBOARD  /  09 OF 09\nSOURCE RECORD  /  AURORA_DREAMIVERSE_PORTAL_CATALOGUE.ADOC  /  REVISION 0.7\nLINE\nEXACT SUBVARIANT\nSOURCE EXPLANATION\nBOARD\n1443\nBase component mesh\nOriginal adult lean-build body with separate torso, paired arms and paired legs; shoulder,\nhip and neck seam interfaces are supplied.\nPage 01\n1444\nAssembled neutral configuration\nBody modules join in A-pose with matching normals, scale and vertex boundaries at the\ndeclared seams; clothing fit is checked per garment.\nPage 03\n1445\nSeparated component presentation\nTorso, arms and legs displayed separately at the same origin convention.\nPage 04\nAll 10 catalogue styles included on pages 07–08.\nPRODUCTION QUALITY GATES\nA-pose and exploded 5-part view complete and readable.\nIndependent torso, exactly two arms and two legs; no accidental face.\nLean-specific shoulder/hip and garment fit explicitly documented.\nDELIVERY AND EVIDENCE BOUNDARY\nThis reference is a visual and technical design specification. Generated art depicts\nintended geometry, poses and material direction. Ring counts, dimensions, origins\nand compatibility are proposed authoring targets, not verified 3D meshes, weights\nor test results. Static configurations only; no motion clips or rig files are delivered.\n"
+    }
+  ]
+}

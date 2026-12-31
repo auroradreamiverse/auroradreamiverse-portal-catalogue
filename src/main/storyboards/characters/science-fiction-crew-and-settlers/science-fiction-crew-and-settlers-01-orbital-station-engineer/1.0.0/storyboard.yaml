@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: science-fiction-crew-and-settlers-01-orbital-station-engineer
+  title: Orbital station engineer
+  description: Orbital station engineer — original Science Fiction Crew and Settlers production storyboard. All
+    9 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Orbital station engineer — original Science Fiction Crew and Settlers production storyboard. All 9 source
+    PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: science-fiction-crew-and-settlers-01-orbital-station-engineer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - science-fiction-crew-and-settlers
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  ORBITAL STATION ENGINEER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  ORBITAL STATION ENGINEER - COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  ORBITAL STATION ENGINEER - STATIC CONFIGURATIONS'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  ORBITAL STATION ENGINEER - TABLET OPERATION LOOP'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  ORBITAL STATION ENGINEER - PROPS & FIT'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  ORBITAL STATION ENGINEER - RIG & MOTION TARGETS'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  ORBITAL STATION ENGINEER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  ORBITAL STATION ENGINEER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  ORBITAL STATION ENGINEER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  ORBITAL STATION ENGINEER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 4302204effa61199cf7117f811cad0f8f7896eee6cd5028b1e1f2e5ab35e75fd
+    mediaSha256: 4e0433d1c4b4d01fad20b5acf512d4f80fcc9731392945bbdd91a13efaf78c9c
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  ORBITAL STATION ENGINEER - COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 164face30576eb8eeea7ede6faeb4b9744b93cb10deaf13bf32b9fee2f35be98
+    mediaSha256: f11e9cbe5ebf66e504802b705384d15dbdbf9d7c86414c3abb6f6ada70aa086f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  ORBITAL STATION ENGINEER - STATIC CONFIGURATIONS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 9e6acf1fbf438d863508d27be34d2adfc3de3d004cc702e072bb22a0852a9ddf
+    mediaSha256: 40f47c9b8a72f6a82c817e537b7b4b17831d1c95fdd4d7e834b87c31ac7ad255
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  ORBITAL STATION ENGINEER - TABLET OPERATION LOOP'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 01e942b474fd42fdfc45df4d86cdf691c228de0dafa9a405392dbf895d31a3b7
+    mediaSha256: 04a19d9176fc5cfc6e7d15dd5b082916f86122cbaf71a79c0e281cad5959501e
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  ORBITAL STATION ENGINEER - PROPS & FIT'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: b50dad623f2e594e8123dde061553b792af9c4b00c71de8b8edb4d892dccc7ac
+    mediaSha256: 535039abbfc77bded49b009c975be198493659e0fd3fb7c6aca832686cc8aac9
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  ORBITAL STATION ENGINEER - RIG & MOTION TARGETS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 4f7e5d8a05c15fcd4fafa82e292591b30a5af7f7cd537c2d265b1b86495946b7
+    mediaSha256: c19b1ba92ae5922a105560403a4b509c8ffc81c335b244654adc8c454284d5a9
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  ORBITAL STATION ENGINEER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 2dcf5e5a37d3c0a08d4bf2c6a926ba7d5e0214ab90765a896c017bc233a10ba2
+    mediaSha256: 5188e2344391fbea3b361d7db82fcc1f37ce235bc1c024499b77abb0ec826412
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  ORBITAL STATION ENGINEER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: d6bd3302e9007bb841408ecc1f36df8f0df2aed2b07d6f6b09715800a8ee21c4
+    mediaSha256: 4e90b5acb27ba29d07b6154bb5e052c6b21cbf1638fa80979cc1af229d34be64
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  ORBITAL STATION ENGINEER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    renderedRgb8Sha256: 867e526401e73a24ee970ef05a0a214f167580864e0341e93e04399e0017749b
+    mediaSha256: e68b0f0d31807e4026995a8a60c8fdb53d5a4cfa821e3b7b46af81d7bf5145cf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: fc85bb7318a942569ca5c3110793b014b8bb0c822cfb022c168141ea1a79643d
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fscience-fiction-crew-and-settlers/science-fiction-crew-and-settlers-01-orbital-station-engineer/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: fc85bb7318a942569ca5c3110793b014b8bb0c822cfb022c168141ea1a79643d
+    mimeType: application/json
+source:
+  pdf:
+    path: Science_Fiction_Crew_and_Settlers_01_Orbital_station_engineer_Storyboard.pdf
+    sha256: 25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

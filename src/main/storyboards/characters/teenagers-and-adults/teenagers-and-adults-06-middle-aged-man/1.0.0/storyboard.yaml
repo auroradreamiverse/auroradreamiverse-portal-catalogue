@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: teenagers-and-adults-06-middle-aged-man
+  title: Middle-aged man
+  description: Middle-aged man — original Teenagers and Adults production storyboard. All 8 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Middle-aged man — original Teenagers and Adults production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-06-middle-aged-man
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - teenagers-and-adults
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  MIDDLE-AGED MAN - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  MIDDLE-AGED MAN - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  MIDDLE-AGED MAN - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  MIDDLE-AGED MAN - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  MIDDLE-AGED MAN - GREETING HAND-WAVE'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  MIDDLE-AGED MAN - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  MIDDLE-AGED MAN - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  MIDDLE-AGED MAN - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  MIDDLE-AGED MAN - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: 4326f8c600038c4224dfdf22c5b324b9bfb83ce752a7a1e27f8ba90f58a3b20b
+    mediaSha256: 8b75010e07b068f64c19ee37c89e84d86433946642ae7b07da8f6a0a683a7d4b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  MIDDLE-AGED MAN - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: 3477f5c5d5bfe00dd013e10a785f91100e5d9c2ffb900605f31148baae2240cc
+    mediaSha256: 2e46a688f6726a100cacab8a427c6882bbb6d66a226d7b2eaa89e0fbffb2fece
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  MIDDLE-AGED MAN - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: cf05eaf184c0eb679f46f705fb0328d9ce4afa0a67c61a65d07769ec4da3ad3f
+    mediaSha256: dfdf255ce0fdfd1beb92b8116ea39fe4c4a4b63012feffaecc50d0c59dbce60c
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  MIDDLE-AGED MAN - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: 0e43265ece32a75cb72ddfc91f18afa19aba51c71277171896e50519aae0b1f6
+    mediaSha256: ac9f6102d9ec2161f14d48a309480e1dd64d26dd2202cca3850b6381d6704e40
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  MIDDLE-AGED MAN - GREETING HAND-WAVE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: 417607d29c7e4266ff61214d8b22ff76197e20aa86c1b39986cf924b45166521
+    mediaSha256: 632d7df11980096d12d3e41b1092063dcb0d1a20b157e5b5b11341265f8ce032
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  MIDDLE-AGED MAN - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: 629404d5af91d755cbe79ba7e24f971a108c94aa3fb0532756c78636dd37aa10
+    mediaSha256: 0428cf1f81d031700b2ee8c51f6a96c94f78de540d838a2134718ab9cecab6e7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  MIDDLE-AGED MAN - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: bd82f7a6afae1ab26ecd763e5e16d6885dd0476447d783d34cf54b580dfa4815
+    mediaSha256: b83a9c53ca79c190c79c07746d18f4a92213fc3654df6f936ccd40566a7e47c6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  MIDDLE-AGED MAN - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    renderedRgb8Sha256: 1770bb1f09f2e56f985e6c9851f3b131ede736eefb36d7cd18586a9fc9a34eb3
+    mediaSha256: 036570592863f0c6dffe3b29e0f3b4f0aa8e2cdfff3d04f3ed006f7c8c9a6f21
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 1e4cfed65718b0e9d79a54125a77e15cf92d5aec3f452238a3d445a543ce19c5
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fteenagers-and-adults/teenagers-and-adults-06-middle-aged-man/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 1e4cfed65718b0e9d79a54125a77e15cf92d5aec3f452238a3d445a543ce19c5
+    mimeType: application/json
+source:
+  pdf:
+    path: Teenagers_and_Adults_06_Middle-aged_man_Storyboard.pdf
+    sha256: 56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: teenagers-and-adults-03-young-adult-woman
+  title: Young adult woman
+  description: Young adult woman — original Teenagers and Adults production storyboard. All 8 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Young adult woman — original Teenagers and Adults production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-03-young-adult-woman
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - teenagers-and-adults
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  YOUNG ADULT WOMAN - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  YOUNG ADULT WOMAN - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  YOUNG ADULT WOMAN - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  YOUNG ADULT WOMAN - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  YOUNG ADULT WOMAN - GREETING HAND-WAVE'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  YOUNG ADULT WOMAN - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  YOUNG ADULT WOMAN - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  YOUNG ADULT WOMAN - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  YOUNG ADULT WOMAN - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: cb9f588ef3db6f59e91b6d0809dec4f37a37f8cc514890b2c65b1c334e568bc5
+    mediaSha256: 5cf73810633117a9eb6a1170be94adc874269e10c6b506d220c1c23b8536f5a0
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  YOUNG ADULT WOMAN - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: 46c1fdb1e32f487771cd2b6b5c8cafecd3238bf6e23360477908421ac7ab7c18
+    mediaSha256: 109117d2eb68f32e7140e00bae1b15849516b718f5803a311bbc51da2d80c420
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  YOUNG ADULT WOMAN - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: e729267417459fd943efb05ad2afb4a5e66e4026a585351d3585b2a71f3b744b
+    mediaSha256: 921594f2116755cd60800d5d44724dd55238a82e4d9b5c511815266ccb4e5aa8
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  YOUNG ADULT WOMAN - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: 07a37a4214e419409740128b86270f59b4f714d5d5f08d2109c8728a01bc8f9a
+    mediaSha256: 81ead2a5b0b1db29d73de2bff8f9074be0961251e13f3f41062a777bd0bdbe25
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  YOUNG ADULT WOMAN - GREETING HAND-WAVE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: c13bc31d9e16c3b50b64cd44ba5e298b79d372df54928443224d544ca1e36ded
+    mediaSha256: 6e77d376a52f87087bc93123279340c8b396d6f1de05bf9558b5938df381757c
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  YOUNG ADULT WOMAN - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: 5fc8c46f3aeeb90fd11f766de70315a680c6a4c6d32cd66caac52cac56154733
+    mediaSha256: 5e9725660d55741b0ffefd107a08fb9db936f4588f82f76ba68efcdbba7e8912
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  YOUNG ADULT WOMAN - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: 4fbf4714b4f1eff02c4c74b27f48b2afed2313524351a9b77d63c7e41db4dea8
+    mediaSha256: 99588a1160a4cacf8b7e23f40f6ddf726abca34c95d950991ab86ec3089fbe08
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  YOUNG ADULT WOMAN - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    renderedRgb8Sha256: 05d002dfd3ca49e1a31eb1e18050c8c2b52c0f7f274352f10b9c5c5d6622d9c7
+    mediaSha256: e22a0cdffa6a1d927bc64a3f4d9d32e7cf91653ee1582b0a371be9604a3946aa
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f4686603ede772e03b88a3f687c6fd290ddbd4491e7d2a339727bf4fbadf9a43
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fteenagers-and-adults/teenagers-and-adults-03-young-adult-woman/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f4686603ede772e03b88a3f687c6fd290ddbd4491e7d2a339727bf4fbadf9a43
+    mimeType: application/json
+source:
+  pdf:
+    path: Teenagers_and_Adults_03_Young_adult_woman_Storyboard.pdf
+    sha256: a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

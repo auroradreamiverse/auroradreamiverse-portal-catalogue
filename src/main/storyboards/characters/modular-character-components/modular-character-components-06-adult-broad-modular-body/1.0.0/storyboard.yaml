@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: modular-character-components-06-adult-broad-modular-body
+  title: Adult broad modular body
+  description: Adult broad modular body — original Modular Character Components production storyboard. All 9 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Adult broad modular body — original Modular Character Components production storyboard. All 9 source
+    PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-06-adult-broad-modular-body
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - modular-character-components
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Base component mesh'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Component anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Assembled neutral configuration'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Separated component presentation'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Fit, contact and attachment study'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Technical assembly and control plan'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Visual style editions  •  01–05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual style editions  •  06–10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Catalogue traceability and production checklist'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Base component mesh'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: 5ecc73b071319eec79423e5e0fe570fd03c5e2e0716e53e859c2cc9b9eaa0e43
+    mediaSha256: 8f2195a35313f1e58b13a372692114a15717ec4f7d8df2632d7859cfb00c1bfd
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Component anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: 7e98f393d0576f2cfb30db3a565a457d55833e2be8eba4f0e651de0159a872a3
+    mediaSha256: b62ea27537d4df36b880347e87c1ace263778e2f1dab9b57a76f401f987b1e0b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Assembled neutral configuration'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: b303e5bec023c3a301815f43096e8078f057fac3c2af08573e3b7649e3599112
+    mediaSha256: 296eb0ec1c5394d8c926eee8cdaa8a7e3805e52e27207df1e190a60abfef5db8
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Separated component presentation'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: d73fdbd71ae79e8f39b7e04b9037e27e52da892e96f8f2bed4353dea34a8637f
+    mediaSha256: 4e1eac13fc73ffac444b9d1186af3ae6fcd3435347ce58023bdf28f558275309
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Fit, contact and attachment study'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: 530207fe0ab1c89f3440208500d955043e188387ab4159afdeef7bb76e85e8e5
+    mediaSha256: ffe0dec0716617e6e3f0f22ae1e3f8574a757c7d97aa143e0aa0917b278e0d56
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Technical assembly and control plan'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: b06fcaa35e837073ebaed737ff405b4eeb8662dd98e477158c6d1ffa46f41c75
+    mediaSha256: 89e6ba896a250e844b6b8ccbeb765a17e5cf1a5ca0c26c7887bcbea4dd02552d
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Visual style editions  •  01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: bb578ce6f20ae102cc7d64decef6e1b61f720dcf8e803bb23fc7ab38552e2c7a
+    mediaSha256: d36abf5403445d0153fcb6c4e3810caad2a7743bcb3b79bed44c7b3b4f4207f2
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual style editions  •  06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: d125ebb6abbb65d827ca21763065a313ab20d3b412b73e63961a27bfef5f88fb
+    mediaSha256: a2c36494b39cd85262e178e44398df354e44b2f983317843af6f59c6d91c0b7e
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Catalogue traceability and production checklist'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    renderedRgb8Sha256: 9ac139f1099ce5bfe19caecef7eafe5c71b6c7259394f85eaf283bfa7152d8c5
+    mediaSha256: fbb04a7a07f960b5beb6a51d8c6b3ab7ee937582e021f6c6d65a78f68c6c7858
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e2ad0f8042763511a4934595b370f234bd86fce40844d617cef511ca11996750
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fmodular-character-components/modular-character-components-06-adult-broad-modular-body/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e2ad0f8042763511a4934595b370f234bd86fce40844d617cef511ca11996750
+    mimeType: application/json
+source:
+  pdf:
+    path: Modular_Character_Components_06_Adult_broad_modular_body_Storyboard.pdf
+    sha256: 74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: survival-and-expedition-roles-04-winter-expedition-leader
+  title: Winter expedition leader
+  description: Winter expedition leader — original Survival and Expedition Roles production storyboard. All 9 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Winter expedition leader — original Survival and Expedition Roles production storyboard. All 9 source
+    PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-04-winter-expedition-leader
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - survival-and-expedition-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  WINTER EXPEDITION LEADER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  WINTER EXPEDITION LEADER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  WINTER EXPEDITION LEADER - HOOD-UP TRAVEL CONFIGURATION'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  WINTER EXPEDITION LEADER - HOOD-DOWN CAMP CONFIGURATION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  WINTER EXPEDITION LEADER - POLE-ASSISTED WALKING LOOP'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  WINTER EXPEDITION LEADER - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  WINTER EXPEDITION LEADER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  WINTER EXPEDITION LEADER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  WINTER EXPEDITION LEADER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  WINTER EXPEDITION LEADER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: 3694e29461662a07f153e1d53d8c003da44952aa15601c981eec853aba37075f
+    mediaSha256: 5a09cb0ad7dc1479c0f41d54062d1b359899ff0d304beb6f05b8af8ed662c0c0
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  WINTER EXPEDITION LEADER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: 04b401ec32378950ca74591e76266c1e2081ff7c4f280db9038e975a48bc4ba1
+    mediaSha256: 5521f2351216009f5b9cb52cebfb42871f588afe3b74da9a8fc0ff9373f03356
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  WINTER EXPEDITION LEADER - HOOD-UP TRAVEL CONFIGURATION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: 4ae3e566f89a69e1fa279fa8d13fb41f2a63d6c648fd67b3fc3aea0b7f3e20b6
+    mediaSha256: 6c0315b4781e732def79d05a7bab922d52bf1cce7174ba8fd1b67c2ebfb99751
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  WINTER EXPEDITION LEADER - HOOD-DOWN CAMP CONFIGURATION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: 8dbe8c1fca2db6384b8dcea50359b5a7fa147b1e51ff374413ee380a5e6fa8ed
+    mediaSha256: d443fe4c408006c720c005b2bd45780463a0a38fb01a0c45a16a3d8181d05d8c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  WINTER EXPEDITION LEADER - POLE-ASSISTED WALKING LOOP'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: db7f26c89aea4a8dc8d107ccacd6c0737fed1684c284a876368c8d53193df45f
+    mediaSha256: aca99120b706e6eacfab0f67c6f56a104666511dba21d8098eef09cf05142c63
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  WINTER EXPEDITION LEADER - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: 69a779e584e785ec52be805e3171753827bedb3c41b60971e1da9b1194d316e4
+    mediaSha256: 51a69f5e57a9f0dc1bab6da4ec61e6feafe140839114bde8c280ee7a51acdb32
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  WINTER EXPEDITION LEADER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: a16242599a999e3a0a92af293399aacf1a911deb22309caa6a00e12433010534
+    mediaSha256: f1e31370244ce1f8d96091fc63577c589ca2ae52ad007c33f6d25260c2523b80
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  WINTER EXPEDITION LEADER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: db3d3ad62dd918bcb6771c0171b13b4ee9ae668b071d020602326249c1c1092d
+    mediaSha256: b9e4fba36610fffe6688fc05189187f63461deab20927daab986760edd85463a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  WINTER EXPEDITION LEADER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    renderedRgb8Sha256: 1353ae9b0a19bc4aec4c189e2775a2a91caf8a4f3a5d2ea50a711197a4261131
+    mediaSha256: 045bb79fe875e2ad9338b0f7157f52d14f00c0c023ab2ba585c30be314a11b4c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: e9586a27cea78697d84b39ad0948d85713fddc600971a0b663ff195a0c84a6d2
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fsurvival-and-expedition-roles/survival-and-expedition-roles-04-winter-expedition-leader/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: e9586a27cea78697d84b39ad0948d85713fddc600971a0b663ff195a0c84a6d2
+    mimeType: application/json
+source:
+  pdf:
+    path: Survival_and_Expedition_Roles_04_Winter_expedition_leader_Storyboard.pdf
+    sha256: e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

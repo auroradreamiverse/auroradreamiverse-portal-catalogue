@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: trades-and-production-08-delivery-worker
+  title: Delivery worker
+  description: Delivery worker — original Trades and Production production storyboard. All 8 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Delivery worker — original Trades and Production production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-08-delivery-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - trades-and-production
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  DELIVERY WORKER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  DELIVERY WORKER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  DELIVERY WORKER - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  DELIVERY WORKER - DOORSTEP HANDOVER MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  DELIVERY WORKER - LOADED WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  DELIVERY WORKER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  DELIVERY WORKER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  DELIVERY WORKER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  DELIVERY WORKER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: a1279096c72c8874b54cd084b00eff9a45b7bafec516541f1bc773e3ea164ec1
+    mediaSha256: 19a30412c55a1340d663962c240cd886be21318152f29f7dddbee291e3039b02
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  DELIVERY WORKER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: 225e27161df9d9bf75a6466442a07b4b23de2f9e0a593fdc357301f27bd9bcc4
+    mediaSha256: 5223bbea7a2c0a1a0135d8bcf8f8957344bfc2b7b484e234c633d862d238fabf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  DELIVERY WORKER - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: 67fc33d7f93c5089b86e3fca1b1a946b6a0fb4a37426910db2fc01c4f6cd9bca
+    mediaSha256: 3f2e6975344179da5900b3e01c30b1cd25cf998d9a9b16c8c595b82c1cca04c0
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  DELIVERY WORKER - DOORSTEP HANDOVER MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: f85af4b5b3c29fccb90924b53b3edc8c01a22797204515cca728cd24ebf377f3
+    mediaSha256: 97174f59097ee759cb4b2996e4d503bb5be36d5479336ffec20d5f890e54d6f7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  DELIVERY WORKER - LOADED WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: 7ba20c8edb37a9fdd5585b55d54dd4708ee6673ff614148d09d10cc01f88b2bc
+    mediaSha256: cd27f8bd1759c97d3254b7a595c14c25ef818a1559e3bafda861d4cb5a273741
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  DELIVERY WORKER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: 5dff4ed7c29c45ea1b206dd9f95ba12ace386dfed7ec304935de5f454a919a61
+    mediaSha256: 2dac47e27b320878f95b9c0536276b8f9df6a0d962302989ed8e62012efe280d
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  DELIVERY WORKER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: 69923d76f488eb39a28ce95ad8042810b3e0acea266c2cadebd854bdba571866
+    mediaSha256: 05175b8b324aa4d6bcf8a606d7710bf12650df9e552ae1c4abfbe1df55dbd3a4
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  DELIVERY WORKER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    renderedRgb8Sha256: 0d01546237f564bc071121e82595d671f6e2111447f15e011bcadfad7cf0e548
+    mediaSha256: bbc3b2b6973eca47a6c45f5c02e0c1ccd9f6949c5777c44ed69b39ae8c1a0bb5
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 9cb605f85dfd50724a33c525ec55622c7c6acde6246881300cffb990480a0731
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ftrades-and-production/trades-and-production-08-delivery-worker/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 9cb605f85dfd50724a33c525ec55622c7c6acde6246881300cffb990480a0731
+    mimeType: application/json
+source:
+  pdf:
+    path: Trades_and_Production_08_Delivery_worker_Storyboard.pdf
+    sha256: 9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

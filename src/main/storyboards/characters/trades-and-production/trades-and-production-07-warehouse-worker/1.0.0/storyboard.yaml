@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: trades-and-production-07-warehouse-worker
+  title: Warehouse worker
+  description: Warehouse worker — original Trades and Production production storyboard. All 8 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Warehouse worker — original Trades and Production production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-07-warehouse-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - trades-and-production
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  WAREHOUSE WORKER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  WAREHOUSE WORKER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  WAREHOUSE WORKER - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  WAREHOUSE WORKER - PALLET TRUCK PULLING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  WAREHOUSE WORKER - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  WAREHOUSE WORKER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  WAREHOUSE WORKER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  WAREHOUSE WORKER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  WAREHOUSE WORKER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: f8c65b7e274d9c25f6a240bf52ca2475684a04860eac22e80b3b99ef9e51911c
+    mediaSha256: c3748a22bc1c7958f3cc87e7821a01cd7ebeb8f6c48bc9673669537c4226cddf
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  WAREHOUSE WORKER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: 25682003f56c720da0e7325c340ade486f61c32e9c2205f7273454a6babfd9ec
+    mediaSha256: 1b5816ae2223d816b865a0d09b6c7b3c7ec538d259e649c156313559bdbc8866
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  WAREHOUSE WORKER - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: cc84e02a91752f85d9c19f74f11bf62203a933302b71a88120a1de70fccb14e3
+    mediaSha256: 42365d1ac18aa3ef8f51e5295d05421d5441f502c4d2a5f375e9285d385bfb37
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  WAREHOUSE WORKER - PALLET TRUCK PULLING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: 74790ab863ba051f72dbaa32225d7a7c406a348746cde7edd7bab4852f7521b4
+    mediaSha256: 9e7a4ddfad1df9ad31c4c0804e20c0edbc5d94a4e029d9b943b53337b5fe0ae7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  WAREHOUSE WORKER - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: 2148d8b231dd76405a39baa66e836644e3ec09d1f9b4cbc91224bb09c4e2c0cb
+    mediaSha256: 9c985a2e65fa4a1b778f6a9fe28d271f3a1018475554b33066fe88a08f398ab6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  WAREHOUSE WORKER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: 91db9de25415f24afd8db2fb0225c340a840c05a591024c4aaea9f78fe1dd471
+    mediaSha256: f7202395e2def0ca0525cfcbe3e0de0b8a3efd920ff72ff963ee8d007f8c13f6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  WAREHOUSE WORKER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: f7b191ce1c4507a256a4e6c2c6c8a07c7e9fd506de041a1b90b24e82e3f7af58
+    mediaSha256: b614d76b6585e2df7a8806b7bb24e1932bf32e03f522162983bcbb804c3536b7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  WAREHOUSE WORKER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    renderedRgb8Sha256: dbaad59407f39c5f8edbbee86fcbdbcb8a828150e83955464129d1eb26518f5c
+    mediaSha256: b54224fd516f8c8416357389ae045d725a14a86791cdf170960c9b12589fabff
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 1b7dfe8edc6091345212366fe3f823b9154c3a90f1de9e86b3f8d1bdc725859c
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ftrades-and-production/trades-and-production-07-warehouse-worker/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 1b7dfe8edc6091345212366fe3f823b9154c3a90f1de9e86b3f8d1bdc725859c
+    mimeType: application/json
+source:
+  pdf:
+    path: Trades_and_Production_07_Warehouse_worker_Storyboard.pdf
+    sha256: 7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

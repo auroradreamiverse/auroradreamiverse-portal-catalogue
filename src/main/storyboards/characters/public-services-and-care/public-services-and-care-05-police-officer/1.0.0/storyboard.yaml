@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: public-services-and-care-05-police-officer
+  title: Police officer
+  description: Police officer — original Public Services and Care production storyboard. All 8 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Police officer — original Public Services and Care production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-05-police-officer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - public-services-and-care
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  POLICE OFFICER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  POLICE OFFICER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  POLICE OFFICER - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  POLICE OFFICER - TRAFFIC DIRECTION MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  POLICE OFFICER - FIT, PROPS & CONTROLS'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  POLICE OFFICER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  POLICE OFFICER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  POLICE OFFICER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  POLICE OFFICER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: 26c9d835c46ce7ec985b1e0fa8a1a7f3e02967ce502d02afeec3c0c658f47f23
+    mediaSha256: 7c1eb9152e7474807d8d94a4b12843d1c6b6a2e05618640669e20bd030ace983
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  POLICE OFFICER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: b70d9a16c4c18dc297e1d7edbe02f652652ec18a5202acf88d42de44b4ef030b
+    mediaSha256: c12caaf10b54f1159242cc7813c81d44ff4f1d99634b4afae62d77047c606564
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  POLICE OFFICER - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: d749b15b0097c74c7f63ee3672ab2b0d7b2b0a8a69c4629948c8c09d53f0d036
+    mediaSha256: c5fe0be37f8269563b7d92169c95e4f9b6426eca87a45e0c866a3ea0b1c11bdc
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  POLICE OFFICER - TRAFFIC DIRECTION MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: f24cfdfadd3add1067b3ae5a4dc0f1d5f168f6098fb1e9b3177003d9d3c5be21
+    mediaSha256: 80ab0646fd6c041576cab4638d9711437569e9e0f72c89e52240c2ca1ea9348e
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  POLICE OFFICER - FIT, PROPS & CONTROLS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: ff3d186e3b5cba75d3eaa33d49889dd3a19ee662d1219a2fea4abec39bd0ea69
+    mediaSha256: 0943688e720332beb5fd6f7ea3eb1ccc2e433144e570bc071d8deb7b867d2f80
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  POLICE OFFICER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: 6a5442397b260b7a70f203598c3de4b89523a7d3fe4e60e37bc81117c1513a73
+    mediaSha256: c83f551512688a0fc364c9f253b9d3042e0944712663f819e9581b7fce3fb502
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  POLICE OFFICER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: 29aef927212fe3a0b86465fd3c4d8ca04d42696ce05be2201ad6f5cc6e4cecff
+    mediaSha256: 1b85a2f283226d08c1b6688035a861758a9124a1859fc17230726270aa9cb7e2
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  POLICE OFFICER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    renderedRgb8Sha256: 8632b0aefce2b083d6cada334ea7b18baca847dab0d4abd903ddca528505a10b
+    mediaSha256: 66d454dd6d617421a1df05b9f4db03d3b78ffc0af757873d34d3d72f31d8b7af
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 76789cd30af050c6f1766de3e4aba0ded5c27e526a8fb7d8f9b392306af4d6a7
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fpublic-services-and-care/public-services-and-care-05-police-officer/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 76789cd30af050c6f1766de3e4aba0ded5c27e526a8fb7d8f9b392306af4d6a7
+    mimeType: application/json
+source:
+  pdf:
+    path: Public_Services_and_Care_05_Police_officer_Storyboard.pdf
+    sha256: 08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

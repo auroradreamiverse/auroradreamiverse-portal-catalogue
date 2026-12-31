@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: superhero-03-original-armoured-rescuer
+  title: Original armoured rescuer
+  description: Original armoured rescuer — original SuperHero production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Original armoured rescuer — original SuperHero production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: superhero-03-original-armoured-rescuer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - superhero
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  Original armoured rescuer - fitted assembly'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  Character, costume and contact details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  Poses and readable configurations'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  Heavy landing performance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  Helmet pivots and rescue harness'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  Visual styles - comparison 1 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  Visual styles - comparison 2 of 2'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  Exact catalogue specification'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  Original armoured rescuer - fitted assembly'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: e21a24da4c0c87216fc6f7c60b88f81f4b7d48085b06d3a13d442bb5aef27478
+    mediaSha256: 52836d08c714cae71c773fe304eb637416d3652b54b3b9d8803ef9635118eb22
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  Character, costume and contact details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: 8c38850ed96aa712e02b6614d8ad77342fd4ee562fc26da0991ad286f188163d
+    mediaSha256: b2ffd97212c5e381d0485dbd7f4d987dd5b93d25b867086e5dca089abb0abbde
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  Poses and readable configurations'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: cd9e8069eb90dcf16735882533f152a23b99bbd52b83865c3667be1b3c044241
+    mediaSha256: c2ed3bcf3e3207eeeb3a3df3f988d71f7dc89ab01054db1fa035b8c264e086c9
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  Heavy landing performance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: 7dffef6ceeae86029de0379179731f18f3e6f589328fffd3d7e3b6255a92b095
+    mediaSha256: c2991f2d978c2fc7cd9ee21ad0cd89923d65ec943ac200acfc83bfd360c2de64
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  Helmet pivots and rescue harness'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: 619bc4a36af10db793d8907a1d03154420454e043e3cceab65b1f4b5ff612b06
+    mediaSha256: eba619b7c6fd0bdec46ff4cb5a13d7fe8bc5c41fdcc307d699c45a2dbe2a2a8a
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  Visual styles - comparison 1 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: f2733892accc71461415a7efd330ddff43c6338f572343f019011412f5707669
+    mediaSha256: e2cb44eea318fd05ae1c6d63eba9a75bb644ff6da9894a784afdb0ac8f61565e
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  Visual styles - comparison 2 of 2'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: d9e517cab54dc2a9bea9b054581fabe8e6e28096a2a5bf5bda3a3cb6b79e3adf
+    mediaSha256: 3b205bba05bdf70e01822fb3cabd57ec2a413141a82d1a9bb57f5cf5a75ae2ac
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  Exact catalogue specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    renderedRgb8Sha256: 68da181b97908b683a0e3f6513be9f320de23a35cbb85e09c4f1e615d71aa082
+    mediaSha256: 1fc71e8b9bc1aa338120034981dc86c1ede159c7e4fa80aa8fe2798eb4a1a9a6
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: bdd38f529d713d681493859c4ef435d0c5ed49db00d06e95613c593def296b3b
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fsuperhero/superhero-03-original-armoured-rescuer/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: bdd38f529d713d681493859c4ef435d0c5ed49db00d06e95613c593def296b3b
+    mimeType: application/json
+source:
+  pdf:
+    path: SuperHero_03_Original_armoured_rescuer_Storyboard.pdf
+    sha256: b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

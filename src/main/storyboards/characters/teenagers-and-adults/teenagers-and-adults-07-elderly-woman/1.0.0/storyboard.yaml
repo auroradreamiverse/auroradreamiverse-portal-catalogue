@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: teenagers-and-adults-07-elderly-woman
+  title: Elderly woman
+  description: Elderly woman — original Teenagers and Adults production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Elderly woman — original Teenagers and Adults production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-07-elderly-woman
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - teenagers-and-adults
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  ELDERLY WOMAN - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  ELDERLY WOMAN - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  ELDERLY WOMAN - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  ELDERLY WOMAN - WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  ELDERLY WOMAN - GREETING HAND-WAVE'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  ELDERLY WOMAN - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  ELDERLY WOMAN - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  ELDERLY WOMAN - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  ELDERLY WOMAN - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: 80dd6997497d5083f17d591788f9beeaa381d88b3eb055ff543db723fcda9f96
+    mediaSha256: d5e9d2a65f281fed2a55951f5ad9e6d2a106d332b59d6ab1712be73f87cefd11
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  ELDERLY WOMAN - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: 660586eda2f523b7d126a164f628e391d62351b80138a7807688fff2b4112118
+    mediaSha256: e23a58abcaa274f9416fcffac54fc6b6a8d55fe7d6e54a9f716787d078b806f0
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  ELDERLY WOMAN - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: b0a639b0d4a5d09ef596579044a2e930a8c56ba92b93b9d6a8b16137b2f05fdf
+    mediaSha256: 8075fa0ad6f6baac39f35de4e634bf13c89a0fc7c0ea75b03cc47b093a02554f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  ELDERLY WOMAN - WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: 96d4e4eabef0dbd34bb2af7d6ad045a50815c710021a7cd79caa4ee36a517b3e
+    mediaSha256: e53f12f95bd1ffe9a078d0347bfb3e967e046586c50456aa931d1f40f25bb591
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  ELDERLY WOMAN - GREETING HAND-WAVE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: 01e6478760a8e98037b5eeffb1477184cf85c14090707fd081e7e7e7c086087c
+    mediaSha256: fc9e215b83db7daf124f679027147d6fba52ce5ec9d08cb89cf296df33cce033
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  ELDERLY WOMAN - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: afba8968eb908278c66a002b93705fb09998c875a5839128dc3dc9673ede8fb7
+    mediaSha256: ebd348985640d7cddfe2aff885f789fe25880c3bc2f112c83deba1927b9407c4
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  ELDERLY WOMAN - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: 8cbace53828553f312d08852fd635a3eaf8bbfd14fadaf5cf818349fc9cfa75a
+    mediaSha256: c3561c4985ad59639c95b2a0ff18c6d2b6f90ca89fa74532e87ca7cf131f6fe6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  ELDERLY WOMAN - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    renderedRgb8Sha256: f296ebc037e488e29c2f39ca90312fbbc937eda039ad8de1a7146cc872a2d6f1
+    mediaSha256: 4ae35ac3bf72344f1dafa10bc4983379508815665d39316df30da1fa1ef8f78a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f586e7e27e587e980fc1a6fdccd9cd23416ec05b23c1505cfc302aa41068f51c
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fteenagers-and-adults/teenagers-and-adults-07-elderly-woman/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f586e7e27e587e980fc1a6fdccd9cd23416ec05b23c1505cfc302aa41068f51c
+    mimeType: application/json
+source:
+  pdf:
+    path: Teenagers_and_Adults_07_Elderly_woman_Storyboard.pdf
+    sha256: 2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

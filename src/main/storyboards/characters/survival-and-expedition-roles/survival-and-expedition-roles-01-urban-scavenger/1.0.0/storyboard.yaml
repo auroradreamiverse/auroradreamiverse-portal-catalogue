@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: survival-and-expedition-roles-01-urban-scavenger
+  title: Urban scavenger
+  description: Urban scavenger — original Survival and Expedition Roles production storyboard. All 9 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Urban scavenger — original Survival and Expedition Roles production storyboard. All 9 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-01-urban-scavenger
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - survival-and-expedition-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  URBAN SCAVENGER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  URBAN SCAVENGER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  URBAN SCAVENGER - SEARCH-LIGHT POSE'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  URBAN SCAVENGER - UNLADEN INSPECTION CONFIGURATION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  URBAN SCAVENGER - SEARCH WALK LOOP'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  URBAN SCAVENGER - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  URBAN SCAVENGER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  URBAN SCAVENGER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  URBAN SCAVENGER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  URBAN SCAVENGER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: 62d9644098a8d18b2ac46817cdb57beab3f09f9263eb4f516a8107e47ec80454
+    mediaSha256: 1e211d8344fd548f819fbe1496dbbcf5ef84e496634be00ceef43cedec15d606
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  URBAN SCAVENGER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: f69e760a9942e8010d60bea93d474f18251c206517380578905aee4c77a80706
+    mediaSha256: 85b60225a6d4d303b7cd2d715b3283c97a72f1bf8d93e93dc9f7fc78c36def49
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  URBAN SCAVENGER - SEARCH-LIGHT POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: 4b615ae09b7a5285a4185465f882d38491b6ba8a6a2b337a6982474b4d559205
+    mediaSha256: 0ed5afafde573e8ad820af2702a0869ec9750502f6be4406b28b7ce979550f67
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  URBAN SCAVENGER - UNLADEN INSPECTION CONFIGURATION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: ea91aecb7161c480029dcb5d2132d81c6501cb427788a0920277052209f24787
+    mediaSha256: 294798934f6a7d0285a2fa69b1c49640371cfe91af8e9815852230bafbef8c9b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  URBAN SCAVENGER - SEARCH WALK LOOP'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: beb7e65fb92f63be53e0eb01958e32d9afdb59ce7dd9edbca092009e08266b30
+    mediaSha256: 1a3d17fbf21d6560fb29c1996fbab660e5e5ce558b3d3e5f73cb1d4084e7e64a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  URBAN SCAVENGER - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: 9ac012f92816d1311b80735b64640c796f2e623bd75685f2508a0cbee2e830b3
+    mediaSha256: 58ca627798286a037964b3f2b664d26516644a39032c4f9bc4a3d34576de6bad
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  URBAN SCAVENGER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: f46cada0d8583c1d3b9d8830c02a0c5fe9f2e33fb327c2c414743de6ed84041f
+    mediaSha256: dcc37eea0f2ee383cfb553e9322dfbf7c2e10e32cb38dd1a2f5471c8512dc52c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  URBAN SCAVENGER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: 8f14f160cb2453614ced5543294461076e2e1b42a30c122895d3e01a39c1c661
+    mediaSha256: df37c88ec35dbdd71d022fc16f664896917f0e6565f78f8eb5fdfd8181d19b9b
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  URBAN SCAVENGER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    renderedRgb8Sha256: bad932d72816522aaac5b3e4a996bde5baa7cdb6fab481dfcdf1b9ea46738d2d
+    mediaSha256: 8ceeadafee9453ca3d82ddbd3a52d8d551ce15669d5c3f0d054edcd4f1908472
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 83ba20c21c5d5e4c44a49f38d8ba372e9b79427970b95c69eb57667d81c581e3
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fsurvival-and-expedition-roles/survival-and-expedition-roles-01-urban-scavenger/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 83ba20c21c5d5e4c44a49f38d8ba372e9b79427970b95c69eb57667d81c581e3
+    mimeType: application/json
+source:
+  pdf:
+    path: Survival_and_Expedition_Roles_01_Urban_scavenger_Storyboard.pdf
+    sha256: 5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

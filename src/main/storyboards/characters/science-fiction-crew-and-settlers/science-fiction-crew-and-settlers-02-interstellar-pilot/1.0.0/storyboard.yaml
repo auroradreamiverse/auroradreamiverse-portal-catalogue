@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: science-fiction-crew-and-settlers-02-interstellar-pilot
+  title: Interstellar pilot
+  description: Interstellar pilot — original Science Fiction Crew and Settlers production storyboard. All 9 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Interstellar pilot — original Science Fiction Crew and Settlers production storyboard. All 9 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: science-fiction-crew-and-settlers-02-interstellar-pilot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - science-fiction-crew-and-settlers
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  INTERSTELLAR PILOT - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  INTERSTELLAR PILOT - COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  INTERSTELLAR PILOT - STATIC CONFIGURATIONS'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  INTERSTELLAR PILOT - COCKPIT CONTROL INTERACTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  INTERSTELLAR PILOT - PROPS & FIT'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  INTERSTELLAR PILOT - RIG & MOTION TARGETS'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  INTERSTELLAR PILOT - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  INTERSTELLAR PILOT - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  INTERSTELLAR PILOT - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  INTERSTELLAR PILOT - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: c1b63380af8045ac3860797a642bcb27afec5e6f0abf18b1dec5f8c786da102c
+    mediaSha256: deb2dc4b0f846f336a121da0956d391423e3298c63790c524f7a9560122f7e9f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  INTERSTELLAR PILOT - COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: 86621017e38958dae9abda9d5c4ced870e1d84b6c6557f7e9a6be30b2aa01601
+    mediaSha256: a44ebd229b10ada560d78b43a070a43286e202171f8de3074a6ac2334ea32d05
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  INTERSTELLAR PILOT - STATIC CONFIGURATIONS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: e4929b460b704366c0cdfaf8cd8a4fb1c9275b9ab86a8ffe4e806446cb2ca3f0
+    mediaSha256: 700b6d215c756ba90433ea697e237a0d063c571d9dd43b10aba5e87c5cf7ce0e
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  INTERSTELLAR PILOT - COCKPIT CONTROL INTERACTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: f469d194fa2e6297345748f1423eb1eaada551cfaf3d4b4c5dc9f0d6b6527c00
+    mediaSha256: 023500f47ec6344b62aa643cb2873f69d4b0b2bf0bf5604865e8f81b1cddbe3a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  INTERSTELLAR PILOT - PROPS & FIT'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: 6571564bf939271f97c9aaebe0363a7cadc4502414895a4c2f5fe7589f998a3b
+    mediaSha256: dffcf339689e073237a9f2a59cd1ff7486126d25deea327c8fff5317d2de3dd7
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  INTERSTELLAR PILOT - RIG & MOTION TARGETS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: b0398bf3aefbaf9819443d5f7c8391f5392669c8d334425e47d0d437ecf3a062
+    mediaSha256: 1d840926d9c2081d665d2d1faa56d65a3a74cdd9989c2935a6a5a803f2ca7773
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  INTERSTELLAR PILOT - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: 68a01c186b7f655bfd22f8fdbb7e5bc1ff536b4ebc1f686f020093f507a452fe
+    mediaSha256: 0c0c624dd774950db03c883ba8d857ff86ae0be25445b7c5a74e8af6e38672ae
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  INTERSTELLAR PILOT - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: 49abcd4c19e363acadef6e3f59bf50460db11c6381f87a86663151c966a4108e
+    mediaSha256: a09e7c4418fffe82fabf7ae187b17fac1897b87a40fbb6b04c496d43c88fd786
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  INTERSTELLAR PILOT - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    renderedRgb8Sha256: e4d38189e3deddd46db01f8cea5ef108cf7618413b0f493519122d8e7ccfcfe6
+    mediaSha256: b637d7d1a55637e127efc5e0add3df7e47cb5c26e4e49e095bad2d22942f0cfd
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: ebb819c7d0bdc0ae70fe5c889e8ec909bf307412de912d2f99eb63123c73ec9e
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fscience-fiction-crew-and-settlers/science-fiction-crew-and-settlers-02-interstellar-pilot/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: ebb819c7d0bdc0ae70fe5c889e8ec909bf307412de912d2f99eb63123c73ec9e
+    mimeType: application/json
+source:
+  pdf:
+    path: Science_Fiction_Crew_and_Settlers_02_Interstellar_pilot_Storyboard.pdf
+    sha256: f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

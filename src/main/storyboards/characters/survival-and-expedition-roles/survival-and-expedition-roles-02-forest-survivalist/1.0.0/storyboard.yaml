@@ -1,0 +1,220 @@
+---
+schemaVersion: 3
+metadata:
+  id: survival-and-expedition-roles-02-forest-survivalist
+  title: Forest survivalist
+  description: Forest survivalist — original Survival and Expedition Roles production storyboard. All 9 source PDF
+    pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Forest survivalist — original Survival and Expedition Roles production storyboard. All 9 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-02-forest-survivalist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - survival-and-expedition-roles
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  FOREST SURVIVALIST - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  FOREST SURVIVALIST - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  FOREST SURVIVALIST - PACK-LOADED TRAIL CONFIGURATION'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  FOREST SURVIVALIST - CAMPFIRE PREPARATION POSE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  FOREST SURVIVALIST - KNEEL AND STAND TRANSITION'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  FOREST SURVIVALIST - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  FOREST SURVIVALIST - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  FOREST SURVIVALIST - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09  FOREST SURVIVALIST - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  FOREST SURVIVALIST - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 63499a63fb3ddef133eaf86d651e0ccd02dfa8fcafeab04db4a6d486c41f9323
+    mediaSha256: c5f3ee4d318f0ed9ac0b293603cb3ca31b0507b9a4e3c7d642f2718b8196ee15
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  FOREST SURVIVALIST - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 4982d6bd736c4ec8b9ebbc599189bb13b540cc8969f87fdbe6dfd48d15029dff
+    mediaSha256: 868de5a3c2fa4deedd041e862484be5705027d300244707111aa1cb63b16e941
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  FOREST SURVIVALIST - PACK-LOADED TRAIL CONFIGURATION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 695c7d8af449fe31325fa2d734c2f540cbd0c46cc7ea136edb463db378ac3441
+    mediaSha256: 5de8f39332030bfa217f87ba12e36838307025ecc6ee0c5ed0bef17faf959ca8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  FOREST SURVIVALIST - CAMPFIRE PREPARATION POSE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 1d6ff751b4b4c960c6035b5a665886c3cabff9b4dd2db56ac0c2ffacdebd1582
+    mediaSha256: 0df7b034b3bb90e3fbff327004c237d8b10a9536f0fd73e595b808104b5a7757
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  FOREST SURVIVALIST - KNEEL AND STAND TRANSITION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 8799ff3e000d1eb77e63d445c6d4a983419696e056c0cb1db8053a1d6772c3af
+    mediaSha256: df5ac028b4f2020bdf77c0d7312c9521a6b982e2558c4e692ca68387c4e659e9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  FOREST SURVIVALIST - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 7b512a9ff9d6911487e3dbdc6e098cdbef9297fbc4544115ca5dea580652aace
+    mediaSha256: 1d15b624ab2729d461384be9c059e8a71a705cd56b59626681daef5e7a133474
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  FOREST SURVIVALIST - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 53cf3bfa13e976964f8c9bea54eea4db35a88480c0435557b0503e19c7221275
+    mediaSha256: 6abaaddbd05789edaef109bcc2d1d6aaf996009c651e0d473cdbf8e8098935c8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  FOREST SURVIVALIST - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 8744e0ad83d45ad0453765ad47e05b49f1323725bd7b9799e581186d6cb375f9
+    mediaSha256: 41665bdf81bb319fa34a55d6e3750947d04d2803b1a2045886b03a56eb2bd05f
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09  FOREST SURVIVALIST - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    renderedRgb8Sha256: 09e0ea4a736f58d4373ec4a0b78b783e0ebafc0992cc3de62c4ee2faef09a047
+    mediaSha256: 8a1d6d9b198e93aea4d3b677c3b341ee670172a96893bb3b054d916b80537bc7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 357eeaeeddcf16a2a2e0eb081e068662d48a6a1d8447d387936c80c530031985
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fsurvival-and-expedition-roles/survival-and-expedition-roles-02-forest-survivalist/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 357eeaeeddcf16a2a2e0eb081e068662d48a6a1d8447d387936c80c530031985
+    mimeType: application/json
+source:
+  pdf:
+    path: Survival_and_Expedition_Roles_02_Forest_survivalist_Storyboard.pdf
+    sha256: dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

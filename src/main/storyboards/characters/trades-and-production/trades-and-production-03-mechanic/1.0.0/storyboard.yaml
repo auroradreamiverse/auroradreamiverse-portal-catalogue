@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: trades-and-production-03-mechanic
+  title: Mechanic
+  description: Mechanic — original Trades and Production production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Mechanic — original Trades and Production production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-03-mechanic
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - trades-and-production
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  MECHANIC - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  MECHANIC - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  MECHANIC - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  MECHANIC - SPANNER TURNING MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  MECHANIC - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  MECHANIC - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  MECHANIC - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  MECHANIC - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  MECHANIC - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: 00a82990bd62e3d6855ef3b80559008232abae8086c0a07a6741d148d41f7586
+    mediaSha256: 1336bb8b0ca555bc84749661c175e7f10b2cc8476995fedb1dcae3f307e1d37b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  MECHANIC - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: bd75b9b59c47e6821ee29f78dd4efe8a0fc468f7b093646eecad6ccb0ebe45b2
+    mediaSha256: 0412b174df0ab79eb169d6b229c9f37a71b4cbf0912d262fdeae5648e027dbf3
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  MECHANIC - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: 99835d19ead77f116606d87f25cc59b66d220ae2b329b8b06cc9b74a74e1fca0
+    mediaSha256: 76e9fee876d1f536ff12d97748edd538a90e8cfc3cbd79d6e03bb9cd7671b15f
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  MECHANIC - SPANNER TURNING MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: 5cb7ab815e66e85b1e2b251c26de3bcfd670fd00b658e42b554d603cbed166e9
+    mediaSha256: dbe61ae5612b36f3ee3c6422ad27d173d2b09ea0b41b7836d5b626e1b73d620c
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  MECHANIC - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: ce11f17fdd7d1ee0fd9b195a9f690a021ab9429b38ad45636e61fc652890a1b1
+    mediaSha256: 2ebffd186891d40b9956cacf5c3c52fe270824e6cf2297315bfff969a7cbdb95
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  MECHANIC - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: 6c38c4b53df929b3dc6956a56511c52cb9342853dea7f1826821f25b2b65c5f1
+    mediaSha256: 6239ceb1fcc113de81e443de30941d36a3f34792e80e20dda890f630eca96702
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  MECHANIC - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: 0e753f415eaf772a9f8b484a082e587603bc6b96465b8834b0c3db2cd5794730
+    mediaSha256: 8c702446f57005b93bb31c6c4915334b2156098944a5e96806ac9da4002a1fe4
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  MECHANIC - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    renderedRgb8Sha256: 582a73ba96dd4627506062cd8601de1c6466665440f7bacffb2d9380c858da15
+    mediaSha256: 36b9fa91c01cd05c9ccec44fe261b9d2851b19c3e856fba79b079fd18af77cf8
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 36077c02faf06fd7da6b24b403279c60765502a1a463c5e7be56584c14856544
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ftrades-and-production/trades-and-production-03-mechanic/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 36077c02faf06fd7da6b24b403279c60765502a1a463c5e7be56584c14856544
+    mimeType: application/json
+source:
+  pdf:
+    path: Trades_and_Production_03_Mechanic_Storyboard.pdf
+    sha256: 3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

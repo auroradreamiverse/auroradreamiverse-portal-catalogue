@@ -1,0 +1,200 @@
+---
+schemaVersion: 3
+metadata:
+  id: performers-01-ballet-dancer
+  title: Ballet dancer
+  description: Ballet dancer — original Performers production storyboard. All 8 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Ballet dancer — original Performers production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: performers-01-ballet-dancer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - performers
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01 BALLET DANCER - FITTED CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02 BALLET - BASE POSE AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03 BALLET - STATIC POSES AND SUPPORT'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04 BALLET - PIROUETTE MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05 BALLET - CONTACTS AND CLEARANCES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06 BALLET - VISUAL STYLE STUDIES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07 BALLET - VISUAL STYLE STUDIES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08 BALLET - EXACT CATALOGUE BRIEFS AND COVERAGE'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01 BALLET DANCER - FITTED CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: e3b2f3dde643f7b922a10087fe4bedc0c56bbbda00f12bd71ec5101a555aa81a
+    mediaSha256: c3a23da5327ebaa9f07d5cd7a966ef5a7c854ed47fecadd58f4042905fff8fb0
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02 BALLET - BASE POSE AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: d4cdb2929e074319cc0f974275303f205b32eb8d91b1c223cf60890be066fba3
+    mediaSha256: 9a1b00488ec410388febbbaaa28b96d4bb73a28da832c0c87bb58124e075f5cb
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03 BALLET - STATIC POSES AND SUPPORT'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: ca48a01c443f431fec34bcf18bfea662adde4189abd6cb28910a5d714a968b04
+    mediaSha256: 6e5675168ac603007e8a652fc47ffa653ee497f2274659c552945d743404f4a3
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04 BALLET - PIROUETTE MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: 8b5de54e8301c051eebb7dfec769634c6a1e04d07d2ecfe2c3cd49be51a3f473
+    mediaSha256: 9104534c8a0bf90456ced2487a5ce2b291e48f14b8bad2717aaf48993f917510
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05 BALLET - CONTACTS AND CLEARANCES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: f1c89b2bb9850d8a6bc3ff562f4d9a4471bee779a2a0e75b446db2a7ead111f8
+    mediaSha256: 3b2ed3fbc1c0b7d5d53f29cc314c6f73416a2ba3846477293c9d3634036618e4
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06 BALLET - VISUAL STYLE STUDIES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: 55688f92d988c46076884433acd5553480e6681d23cc3877bc3c7a62ec1e2113
+    mediaSha256: e9e14eac4c22c668fc11878c35b7f8f2cb7a817dfaa163a6ef281d95eefacc37
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07 BALLET - VISUAL STYLE STUDIES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: c47f626e723cbc3a9b0d6d8feb7b886d3894c59c400f5461807dc79cfb3a7112
+    mediaSha256: 77730fa9cf05265827bb16d99e2f2942b1c0b6d2d6b769680f539a0213e30c32
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08 BALLET - EXACT CATALOGUE BRIEFS AND COVERAGE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    renderedRgb8Sha256: 04e1f5f557d9c6ce6b7b3509a49890291538cba6a6e061c3a530e31f56f2e5e6
+    mediaSha256: 5d5c3de6935f2d889c2aa1cbe2be4622ab6ecea652fe9e17af86d79b19aeaef7
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 31c1ccbaed2078df15c145eb287b1d1a28b1375a1d4ba31260f53eccd195b62c
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fperformers/performers-01-ballet-dancer/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 31c1ccbaed2078df15c145eb287b1d1a28b1375a1d4ba31260f53eccd195b62c
+    mimeType: application/json
+source:
+  pdf:
+    path: Performers_01_Ballet_dancer_Storyboard.pdf
+    sha256: a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,201 @@
+---
+schemaVersion: 3
+metadata:
+  id: trades-and-production-01-farmer
+  title: Farmer
+  description: Farmer — original Trades and Production production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Farmer — original Trades and Production production storyboard. All 8 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-01-farmer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - trades-and-production
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  FARMER - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  FARMER - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  FARMER - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  FARMER - SEED SOWING MOTION'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  FARMER - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  FARMER - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  FARMER - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  FARMER - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  FARMER - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: bab5c62ca4856c5a4eb219d6800b4617ce4d6b815c433f7d9018feb0bd3afeb4
+    mediaSha256: 94ed89bebfa9ad6b9ea74a7bc66199aa3f6a641ccabc8c8b538bc45ea5e6fe43
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  FARMER - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: 53b1989f004cf013ca694169c73714e34ce61e64bd7a949be221514fa812364d
+    mediaSha256: 31c059494244eca0a48d4f4048bf8aac3c4888d26e831331f36971cefdf04a86
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  FARMER - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: fac37eff4b1ccdbd8fc325b35b47b303d3fe65fa0bb69511a2a2d27843b7ce59
+    mediaSha256: 585cd0c0cd88f4ab82d88de282c386603569c10a105ceca137368c8eeea2c9f6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  FARMER - SEED SOWING MOTION'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: 4e5661795b93d88b8b0558b6b8e125bdea189ebf52c770550482681cf68f377d
+    mediaSha256: abe4054a1e03949dba70fdca0f64cb48ef5bf4b7a5100fce29862bb433215a0b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  FARMER - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: 64b05dad096cc7c3fdce66509197e5ea61f7f61233b1882526fabc7f244804c3
+    mediaSha256: 3971734b13c52d75ac95eb2ba197eafb9a7462a599f1106459be146fd89991b3
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  FARMER - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: 9fd1751acadf0936d84943b1b7901ba445073e59f4d699459bf287e6f75c3d7e
+    mediaSha256: 644be0f162de1e59a5dedb9098728cea5bb58eb39b88442226107a892f578e98
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  FARMER - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: 6f0ea4b2d5cd7ea3d832ed87d699b001b0b30a0950b38904560af2450e4776e6
+    mediaSha256: 4ad57db5d590e6bdcecad157ce0a7ebb13b39f0110c6aa70e5e918d83aa29f74
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  FARMER - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    renderedRgb8Sha256: e0755566817de95f8f1cd44f223f2ec3bf8d5f008932d52affcf4f1ae17963ed
+    mediaSha256: 04e37b39ddafbfe3108f93dadd5050820e38f14f9f2c26b8f3437a36789928a6
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 04ba6650242d35990db31d757c7ed35d71c1cdac9de56737f87f35143754d317
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ftrades-and-production/trades-and-production-01-farmer/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 04ba6650242d35990db31d757c7ed35d71c1cdac9de56737f87f35143754d317
+    mimeType: application/json
+source:
+  pdf:
+    path: Trades_and_Production_01_Farmer_Storyboard.pdf
+    sha256: b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

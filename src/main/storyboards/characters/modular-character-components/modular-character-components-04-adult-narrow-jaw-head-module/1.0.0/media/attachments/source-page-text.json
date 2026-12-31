@@ -1,0 +1,51 @@
+{
+  "sourcePdf": "Modular_Character_Components_04_Adult_narrow-jaw_head_module_Storyboard.pdf",
+  "sourcePdfSha256": "d701cbb27443ddff1f813afa0415a338abf872cf75c54aa53b5e00543e987b06",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Base component mesh",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nBase component mesh\nAdult narrow-jaw head module  •  Orthographic / component design overview\nAdult narrow-jaw head module\nSTORYBOARD  /  01 OF 09\nFront  /  profile  /  rear\nModule profile\nIDENTITY AND SILHOUETTE\nOriginal distinct South Indian man,\napproximately 30; medium golden-brown\nskin, elongated oval face, tapered narrow\njaw and pointed chin, slim cheekbones and\nstraight nose, shaved scalp, clean shaven.\nDifferent from broad-jaw woman.\nMATERIAL DIRECTION\nGolden-brown skin, dark almond-shaped\neyes, natural lips; complete scalp beneath\noptional hair. No shared identity with the\nbroad-jaw module.\nPROPOSED SCALE\nProposed head height 229 mm chin to\ncrown; shared nominal neck family\nHEAD-C01 114 x 98 mm ellipse, 48 boundary\nvertices.\nCATALOGUE PURPOSE\nOriginal adult head and neck module with\nnarrow jaw silhouette, separate eyes, teeth\nand tongue, and the same declared seam\ninterface family.\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Component anatomy and materials",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nComponent anatomy and materials\nMesh ownership, surface boundaries and separate editable parts\nAdult narrow-jaw head module\nSTORYBOARD  /  02 OF 09\nNeutral head shell\nComplete scalp / seam\nIndependent eye assemblies\nIndependent mouth components\nEDITABLE MESH OWNERSHIP\nHead / complete scalp / neck shell\nEye.L and eye.R / cornea\nUpper and lower teeth arches\nTongue / inner mouth surface\nNeck seam ring HEAD-C01\nFacial controls: smile, frown, blink.L/R,\njaw.open\nMATERIAL PLAN\nSkin: medium warm tone, realistic pore\nroughness/normal; preserve tapered jaw.\nEyes: independent sclera, iris, cornea and lid\ncontact; dark brown iris.\nMouth: teeth arches and tongue separate;\nneutral lips rest together, no fused geometry.\nScalp: complete beneath optional hair; topology\nand materials maintained.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Neutral face configuration",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nNeutral face configuration\nRelaxed brows, open eyes, closed lips; narrow jaw and complete unobstructed scalp exposed.\nAdult narrow-jaw head module\nSTORYBOARD  /  03 OF 09\nFront neutral\nRear / seam reference\nNeutral specification\nEXACT CATALOGUE DEFINITION\nRelaxed brows, open eyes and closed resting\nlips; the scalp remains a complete mesh\nbeneath optional hair.\nNEUTRAL SETUP\nRelaxed brows, open eyes, closed lips;\nnarrow jaw and complete unobstructed scalp\nexposed.\nPRODUCTION REQUIREMENT\nOptional hair must not remove scalp\nvertices; keep all head geometry available\nfor other hairstyles.\nVALIDATION TARGET\nMatch the declared HEAD-C01 target rather\nthan assuming visual similarity is\ninterchangeability.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Dialogue deformation pose set",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nDialogue deformation pose set\nExplicit static facial presets for smile, frown, blink and open jaw; presets use the same named control channels declared for this module.\nAdult narrow-jaw head module\nSTORYBOARD  /  04 OF 09\nSmile\nMouth corners lift, cheeks\nsubtly rise; preserve tapered\njaw.\nFrown\nCorners down, brow drawn;\npreserve narrow chin.\nBlink\nClosed lids arc over eyeballs\nwithout intersection.\nOpen jaw\nClear vertical jaw opening, lip\nseparation, lower teeth and\ntongue controlled\nindependently.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Fit, contact and attachment study",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nFit, contact and attachment study\nComponent-specific assembly checks and reference-only contact geometry\nAdult narrow-jaw head module\nSTORYBOARD  /  05 OF 09\nEye components\nOral components\nFit and ownership\nSame HEAD-C01 nominal ring and axes\nproposal as broad-jaw head; actual fit\nrequires boundary-coordinate and order\ncomparison.\nFull scalp remains a mesh underneath\noptional hair. Use same head root and\nfacial channel names.\nMouth and eyes independently editable;\nupper arch fixed, lower follows jaw.\nSmile/frown/blink/open-jaw targets must\nretain this identity; avoid broadening jaw\nvia deformation.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Technical assembly and control plan",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nTechnical assembly and control plan\nProposed conventions for Sarga / Blender asset authoring — specification, not validated mesh data\nAdult narrow-jaw head module\nSTORYBOARD  /  06 OF 09\nCONTROL HIERARCHY AND DEFORMATION\nHead root\nneck seam > head.ctrl\nSeam origin, +Z superior, +Y forward; share declared HEAD-C01 family.\nEyes and lids\neye.L/R > blink.L/R\nSeparate eye pivots, lid closure surface tests.\nExpression channels\nsmile / frown\nSame named control channels, different authored deformation target geometry.\nMouth assembly\njaw.open > teeth.lower / tongue\nKeep upper teeth fixed; lower teeth follow jaw; tongue separately controllable.\nINTERFACE RECORD  /  NOMINAL TARGETS\nHEAD-C01\nNeck seam at base; nominal 114 x 98 mm\nProposed 48-vertex ordered elliptical ring; shared family, not verified\ninterchangeability.\nFACE-C01\nNamed expression channels\nneutral, smile, frown, blink.L/R, jaw.open; individual shape targets.\nMouth / eyes\nOwn pivots / origins\nEye-center, jaw hinge, oral component roots; check fit before integration.\nINTERFACE CONCEPT  /  ORDERED MATCHING RINGS\nProvider\nReceiver\nSchematic; not to scale\n0\n0\nMatch winding, coordinates and normals\nACCEPTANCE CHECKS  /  BEFORE PRODUCTION\nTapered narrow jaw and complete scalp distinct from broad-jaw head.\nFour static expression presets with consistent identity and visible lip/eye changes.\nSame declared seam family and named controls, not falsely certified compatible.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Visual style editions  •  01–05",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nVisual style editions  •  01–05\nPreserve module silhouette, naming, ownership and intended interface across editions\nAdult narrow-jaw head module\nSTORYBOARD  /  07 OF 09\n01\nPhotorealistic\nRealistic proportions and\nfine surface detail.\nPBR roughness/normal, material\nboundaries and authentic\nsurface finish.\n02\nSemi-realistic\nBelievable forms with\nsoftened detail.\nSimplified fine texture and\nmaterials; retain component\nsilhouette.\n03\nStylized\nIntentional silhouette and\ndesigned shape language.\nSculpted accents and clear\nvalue grouping; preserve\ninterfaces.\n04\nCartoon\nExaggerated rounded\nproportions and readable\nsilhouette.\nSmooth simplified meshes and\nsoft stylized shading.\n05\nAnime\nGraphic forms and\ncel-shaded surfaces.\nRamp lighting, clean linework,\nsimplified material regions.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual style editions  •  06–10",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nVisual style editions  •  06–10\nPreserve module silhouette, naming, ownership and intended interface across editions\nAdult narrow-jaw head module\nSTORYBOARD  /  08 OF 09\n06\nLow-poly art\nReadable faceted surfaces\nand simplified geometry.\nFlat normals, compact materials\nand geometric silhouettes.\n07\nVoxel\nCubic grid-aligned\nconstruction.\nBlock geometry and palette\nmapping; declare grid-aligned\nconnectors.\n08\nClay / claymation\nTactile sculpted surface\nand sculpting marks.\nMatte clay shader and\nintentional seams.\n09\nPaper-craft / origami\nLayered folded surfaces\nand angular crease lines.\nPaper thickness, folded planes\nand flat color regions.\n10\nToy-like / miniature\nMolded collectible-like\nbody and joints.\nPlastic roughness, distinct\nremovable parts and simplified\njoint breaks.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Catalogue traceability and production checklist",
+      "text": "AURORA DREAMIVERSE  /  CHARACTER ASSET CATALOGUE\nSECTION 4.15  /  MODULE 04\nCatalogue traceability and production checklist\nExact source scope, storyboard mapping and quality gates\nAdult narrow-jaw head module\nSTORYBOARD  /  09 OF 09\nSOURCE RECORD  /  AURORA_DREAMIVERSE_PORTAL_CATALOGUE.ADOC  /  REVISION 0.7\nLINE\nEXACT SUBVARIANT\nSOURCE EXPLANATION\nBOARD\n1440\nBase component mesh\nOriginal adult head and neck module with narrow jaw silhouette, separate eyes, teeth and\ntongue, and the same declared seam interface family.\nPage 01\n1441\nNeutral face configuration\nRelaxed brows, open eyes and closed resting lips; the scalp remains a complete mesh\nbeneath optional hair.\nPage 03\n1442\nDialogue deformation pose set\nExplicit static facial presets for smile, frown, blink and open jaw; presets use the same\nnamed control channels declared for this module.\nPage 04\nAll 10 catalogue styles included on pages 07–08.\nPRODUCTION QUALITY GATES\nTapered narrow jaw and complete scalp distinct from broad-jaw head.\nFour static expression presets with consistent identity and visible lip/eye changes.\nSame declared seam family and named controls, not falsely certified compatible.\nDELIVERY AND EVIDENCE BOUNDARY\nThis reference is a visual and technical design specification. Generated art depicts\nintended geometry, poses and material direction. Ring counts, dimensions, origins\nand compatibility are proposed authoring targets, not verified 3D meshes, weights\nor test results. Static configurations only; no motion clips or rig files are delivered.\n"
+    }
+  ]
+}

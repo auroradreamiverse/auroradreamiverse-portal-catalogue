@@ -1,0 +1,274 @@
+---
+schemaVersion: 3
+metadata:
+  id: performers-02-classical-indian-dancer
+  title: Classical Indian dancer
+  description: Classical Indian dancer — original Performers production storyboard. All 12 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Classical Indian dancer — original Performers production storyboard. All 12 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: performers-02-classical-indian-dancer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - performers
+  phase: visual_development
+  format:
+    resolution:
+      width: 5100
+      height: 3400
+    aspect_ratio: 5100:3400
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01 CLASSICAL INDIAN DANCER - BHARATANATYAM ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02 CLASSICAL INDIAN DANCER - KATHAK ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03 BHARATANATYAM - BASE POSE AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04 KATHAK - BASE POSE AND FIT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05 BHARATANATYAM - ARAMANDI AND NATARAJA'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06 KATHAK - STANDING GESTURE AND CONTACTS'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07 KATHAK TURN MOTION - ONE UPRIGHT TURN'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08 BHARATANATYAM - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: 09 BHARATANATYAM - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: 10 KATHAK - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: 11 KATHAK - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-012
+  title: 'Page 12: 12 CLASSICAL INDIAN DANCER - EXACT BRIEFS AND COVERAGE'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01 CLASSICAL INDIAN DANCER - BHARATANATYAM ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: 19b52a866fd2d748252b5b4dacd2dbbb516699c61a282b659be676430b9b10ae
+    mediaSha256: e659394bfbf9368bd3bf69d2c6f57a208868fb396eff45212587bfe80d8b1346
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02 CLASSICAL INDIAN DANCER - KATHAK ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: 734d6ecc37a84dd615b658a7ba8251e6bb56b212c129cda896c2959e4487b8c8
+    mediaSha256: 828626acfd12842274c3338bcf6e54cfd44db959ee3fa5c823437abb7e0dbc37
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03 BHARATANATYAM - BASE POSE AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: 5f0a1341954f3685adb88c15a6ce96dc98a4fc1afdc4f883550f3c56bce4dbe2
+    mediaSha256: 50e22dacfed31accd269620a028099b6a9930ff6af926792a8884607b29ec731
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04 KATHAK - BASE POSE AND FIT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: 16ecfd10d157047b787030d26e7c55e0b7dec45482084bd2463a478ee7e151aa
+    mediaSha256: 88c765d7db29392315dfc29404695d6e8a0bf756c182f4990124c8364c6de70e
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05 BHARATANATYAM - ARAMANDI AND NATARAJA'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: fa819b3de2d46c2994dff553895eb8cc940f46e353e554a2f6deb77ef35c8d64
+    mediaSha256: 3b7453352a74191a85fd160c62aa4aafb8d9379764c7b38b8075fc3abfce089a
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06 KATHAK - STANDING GESTURE AND CONTACTS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: daac8732f96205daa53e79c7daa5f0e404c5bce1705ac38bcdce7ba324910a97
+    mediaSha256: 9130c292d0c159cd8865c515a40f9cdf753bc6447d840bacf15213fe6c100316
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07 KATHAK TURN MOTION - ONE UPRIGHT TURN'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: f00742a42c4f321455ca759859f63f5ca198bbf46b39c1e8d9881287b2377d8b
+    mediaSha256: d563cccc69a56951b59305662db7a50c91e21146b7a1776f190c0fb36c63877a
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08 BHARATANATYAM - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: 81b4fa2a26f6a96f5e0f3a7b4fc602a8d1867a5c1fbfe2e5410937d8529a6495
+    mediaSha256: f6575dbc2afe0f1a85388321970afcbe3b72bc2dd4e484acfe72e2e66f62a68e
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: 09 BHARATANATYAM - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: a267dd91c2a2118e86e7fce058ba7ce1c0e81e0c2d48cf7ad19e6ee5c8af26c6
+    mediaSha256: cae0309347328d00f68195d76896f333e247051f18dfa228256a246540514d45
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: 10 KATHAK - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: 40f9d8afa1d908b74366c489bac454bcae2c42c457ce3c43d162e4ba1edb6371
+    mediaSha256: ea6c9cb0199ff7e041b528dda048a920edeadc66a83d06cad68eaaa1d5df9c9a
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: 11 KATHAK - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: f367f3876c58034507527bb1e10b663c069bad87585deceba77175aa3c52c0b5
+    mediaSha256: 7f13f21d1caf3f7481c84f38bee528a1968296626d5b96de44d3723168c231ca
+    width: 5100
+    height: 3400
+    renderDpi: 300
+- id: entry-0012-page-012-image
+  group: group-root-page-012
+  image: media/page-012.avif
+  caption: 'Page 12: 12 CLASSICAL INDIAN DANCER - EXACT BRIEFS AND COVERAGE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 12
+    originalSha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    renderedRgb8Sha256: ba45c3d579cb4b38e2eea3158763a5f76ef46f53f7869c222168a97f135e523d
+    mediaSha256: abd8cd29252dc9f20776062e7eed789fee7492e34370c4aac029019cfb42ef2f
+    width: 5100
+    height: 3400
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 34238a3ae8ab785d4a186cf3c166728015e8f502b91532d472fa3a7a8136ceab
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Fperformers/performers-02-classical-indian-dancer/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 34238a3ae8ab785d4a186cf3c166728015e8f502b91532d472fa3a7a8136ceab
+    mimeType: application/json
+source:
+  pdf:
+    path: Performers_02_Classical_Indian_dancer_Storyboard.pdf
+    sha256: bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c
+    pageCount: 12
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

@@ -1,0 +1,202 @@
+---
+schemaVersion: 3
+metadata:
+  id: trades-and-production-06-electrician
+  title: Electrician
+  description: Electrician — original Trades and Production production storyboard. All 8 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Electrician — original Trades and Production production storyboard. All 8 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-06-electrician
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - trades-and-production
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3334
+    aspect_ratio: 5000:3334
+groups:
+- id: group-root-page-001
+  title: 'Page 01: 01  ELECTRICIAN - CHARACTER ASSEMBLY'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: 02  ELECTRICIAN - BASE & COMPONENT DETAILS'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: 03  ELECTRICIAN - STATIC POSE STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: 04  ELECTRICIAN - TOOL-BAG WALKING CYCLE'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: 05  ELECTRICIAN - PROP & CONTACT STUDIES'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: 06  ELECTRICIAN - VISUAL STYLES 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: 07  ELECTRICIAN - VISUAL STYLES 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: 08  ELECTRICIAN - EXACT CATALOGUE BRIEFS'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: 01  ELECTRICIAN - CHARACTER ASSEMBLY'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: bc5be848c524628db6c5cac2bbf7a0516816a4b51e1f88d7dbb18cffd8f2f03c
+    mediaSha256: b33123d632f12c641101685bddd4b7e631a09ad4a8b7921d8a92415ebe72bd5a
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: 02  ELECTRICIAN - BASE & COMPONENT DETAILS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: 4da08f5d969257787bbc3c3ae8087f3d40961639678b697a0bd11c6b942a75a6
+    mediaSha256: 19b3501a25cc6f2cb5b8c025620b6b81c7791d58d143186472144d198665348c
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: 03  ELECTRICIAN - STATIC POSE STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: 212e49ba68fe76034c3ef081e56b49b376676662881d49b1bf7f7f9c12914756
+    mediaSha256: 15adb6376b8d2b7932cb9c5b6b8d2ccd72d40e28c2cd4ed89db535050e145955
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: 04  ELECTRICIAN - TOOL-BAG WALKING CYCLE'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: e75f2a3f05b2de7ff1e17ec57544530b59c20aa1a8aa3971602c3fc8b19f8568
+    mediaSha256: 07c1ae16da429c69af6e55150a34aae19b83e07928b69dedc18494e2ead3a4b1
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: 05  ELECTRICIAN - PROP & CONTACT STUDIES'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: ddae6d8b35915020048825f84cfc2a8c25f64b087c7812758d406fbc44f1a05d
+    mediaSha256: c3b0937110ed40d81429153f64d1d5ba96ff907609b77def7f6f4e129d0e5046
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: 06  ELECTRICIAN - VISUAL STYLES 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: f34164a3878fa04840b926f30de9d4462ea0191cac7661393446e5c159c98f0a
+    mediaSha256: 537c7f84914fe25f4601f4af3ba409793cf98ba7ccdd82031851a99cee7f76fd
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: 07  ELECTRICIAN - VISUAL STYLES 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: 38185937aab6d9af434df64c9d5f1e1f43c7d591ae587444325ccd8801534d11
+    mediaSha256: 113a5cdeeab819246bc9c59cdce2d6179ff786cb701d6aacdedea657a2e32c9b
+    width: 5000
+    height: 3334
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: 08  ELECTRICIAN - EXACT CATALOGUE BRIEFS'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    renderedRgb8Sha256: ac4d2aab7c6699dabff43fc6737f80335d6df5490696b4dbc7e8c69b3ec803be
+    mediaSha256: 8caffc5a9bb4dcdd843dba8c9f3338befd971d74a9243c825731ecfd6c9c7c81
+    width: 5000
+    height: 3334
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 53f3afd69b8f31eb65b98d847c5902de68d437c60cbb072dd99f973a916fcaad
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/characters%2Ftrades-and-production/trades-and-production-06-electrician/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 53f3afd69b8f31eb65b98d847c5902de68d437c60cbb072dd99f973a916fcaad
+    mimeType: application/json
+source:
+  pdf:
+    path: Trades_and_Production_06_Electrician_Storyboard.pdf
+    sha256: 1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd
+    pageCount: 8
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue
