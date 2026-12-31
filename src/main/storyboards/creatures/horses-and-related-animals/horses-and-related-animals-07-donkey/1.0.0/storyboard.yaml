@@ -1,0 +1,224 @@
+---
+schemaVersion: 3
+metadata:
+  id: horses-and-related-animals-07-donkey
+  title: Donkey
+  description: Donkey — original Horses and Related Animals production storyboard. All 9 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Donkey — original Horses and Related Animals production storyboard. All 9 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-07-donkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - horses-and-related-animals
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Neutral, breed-specific model references; front, profile and rear.'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Preserve head shape, hair, hooves and breed-specific geometry in every pose.'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Lower the head naturally while keeping the equine and vegetation separately editable.'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Four visual stride concepts plus an explicit proposed hoof-contact timing schedule.'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Four visual stride concepts plus an explicit proposed hoof-contact timing schedule.'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Suggested rig and geometry groups; verify all components across both cycles and static poses.'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Exact catalogue wording, visual page mapping and asset-modeling handoff.'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Neutral, breed-specific model references; front, profile and rear.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: 1539b0ad321f3c941f7c60f7ad495e7080a5065d1181f68af09efea18aa74259
+    mediaSha256: bee8b205055df796b356b061a72ba9cb436fc579ecb9c7f3e867835bd97cfd30
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Preserve head shape, hair, hooves and breed-specific geometry in every pose.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: bb38150a19513de96f1139c17d26510e1e27870e77c93be26b229b226f26c3bf
+    mediaSha256: 9ae68e4fc5a3cab7133c55f18490d7c0fd53cb2aa02e7aca1acd56e9527234a6
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Lower the head naturally while keeping the equine and vegetation separately editable.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: 6ebb8b63b15ec64e669d35df241053c6b485cce21d236ecc17b0c61b6d24ea6a
+    mediaSha256: 36ef6f234263c7cfd26a2f83a5c01f97a178b84cd5d85814ef6af1aaff77e110
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Four visual stride concepts plus an explicit proposed hoof-contact timing schedule.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: 0f42b566141cea5157c4885de76f8f5e9860ce73f2d49d468d837165bff8bb73
+    mediaSha256: 27278f87576b2a9eafa797f3e180581e49786b4bf221ba4027b4ae4553804b47
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Four visual stride concepts plus an explicit proposed hoof-contact timing schedule.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: 3e6f1904e7f8654e0de15c117fca4910f3547b609c04ceb21ecaca2e547d75be
+    mediaSha256: 0e0cbe05364b8b5cdbb921cc0374da4e3f590c7852ae049d23fdfab99f9d995d
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Suggested rig and geometry groups; verify all components across both cycles and static poses.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: da571a2422660b0a6bc67df3320dbd4d865b58870b09e7b96ddd5463df16ac7d
+    mediaSha256: 99d497dac0849d9ea944be6621a7fa198de70e68af46ef37babe90ccb487bcbf
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: b3a79f8fbaf4016a15e3d7e4ffb8951045d3523a48944913ecddb669a04c3d30
+    mediaSha256: 383cc03df3df1778c0d8d784a398d189ff371432ccb418a23fe08d22d74fdfae
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Five production directions on this page; retain recognizable breed anatomy and selected coat
+    identity.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: d669efd606644f303b44e700ad05427510bdff6ffd61260c28b638c4a25685f4
+    mediaSha256: 5eed81f0f60ce209a2bb2eb9864a1b992ce126de052b692154004e38d8336995
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Exact catalogue wording, visual page mapping and asset-modeling handoff.'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    renderedRgb8Sha256: abaafde48d8e4cb25d8a1cc1733b37e765b4bcddab5f4f62768b37554989b253
+    mediaSha256: 0de4a8b9aa3fe0e681156616b678ac4ed0dca563bdba9604df34ef26924912df
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 98ddbfbd72f056ecc860a4f6918c9a479d9917d39c9bf478a724decf40279c94
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fhorses-and-related-animals/horses-and-related-animals-07-donkey/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 98ddbfbd72f056ecc860a4f6918c9a479d9917d39c9bf478a724decf40279c94
+    mimeType: application/json
+source:
+  pdf:
+    path: Horses_and_Related_Animals_07_Donkey_Storyboard.pdf
+    sha256: e930154b17af9700c93bebb4884bc36d6dfac0153f03033f766b76dbbfa33561
+    pageCount: 9
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

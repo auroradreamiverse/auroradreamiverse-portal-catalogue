@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: fish-freshwater-and-aquarium-fish-05-angelfish
+  title: Angelfish
+  description: Angelfish — original Fish Freshwater and Aquarium Fish production storyboard. All 10 source PDF pages
+    in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Angelfish — original Fish Freshwater and Aquarium Fish production storyboard. All 10 source PDF pages
+    in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-05-angelfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fish-freshwater-and-aquarium-fish
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3417
+    aspect_ratio: 5000:3417
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Species identity & turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static pose studies'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Turning geometry & fin clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Forward swimming loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Tail propulsion / phase and loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Rig, constraints & component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Species identity & turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: 2a457c955cca479c83800f0b2e698b6932921be0036c7231f1f719470c93c6c6
+    mediaSha256: 2a410958d1fadcb564892f00a752945dda407e36071bf395591c32186e7c2c3e
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: d2961967c1c43701079f6d82192fc6640e1ebb601ca972f47a10fe2631837228
+    mediaSha256: 712c62e9670e6c278b347fedb04a582505d135e3e2c1a765e65f88ba049f3b3a
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static pose studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: 27896e98e0b50c73527d5486598978330bf4cb2515f69427bdd86670806f291f
+    mediaSha256: c3414697ff9694e763b9a2fba8d49efa5cda8369caff3af47fcbd6cad985d145
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Turning geometry & fin clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: b18e1dde9ce8a52d82d64ea9ea41bb3392cd322e81ff293d52ca89b0d4139f26
+    mediaSha256: 6b8f6e769efd65ce82802c4c6706eac6a62dc8cb997f6d91d34b98d7dfea1d94
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Forward swimming loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: c3733e60b58afc621b20e01206857f2c3b48a01f959d68502557a1843be6ead8
+    mediaSha256: c5c89d25963a132306a6bcb5542fa183381259456ecd833b32eb152da1760a19
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Tail propulsion / phase and loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: 54b9013bc455fb51f51ef0184db7be96aab7fb8535ecf34533778a246ac0a82d
+    mediaSha256: 349c305b1bf78b49673660d5756e0acf70c825cdb234ec50708f3e872a5728be
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Rig, constraints & component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: cac599538f00ad8c0dd53ab5838b73bff597a9e395198b36997a341f87b78c24
+    mediaSha256: 07728d219bf825acf2f476cddbea1a8eafcfd37e095812827ef05f6f2506d5c4
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: a340cb5cbd1c61e765e0c08b4a9d3194357fa2466d4ad2d6d4ab6976e3b8367b
+    mediaSha256: c817fa2729c851f0a92807a0136f9ed511e6e74c0b2ac0c2e314eccaa3b096d0
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: 81720d357897931b069b653e4eb8505d9b710ae04122fc8d293341fbcfac095b
+    mediaSha256: 075f074b2e65bd2765f58ea6aad82d23c720dcc757937d3a40109774b3daf4ff
+    width: 5000
+    height: 3417
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    renderedRgb8Sha256: ea6ef07d43930eb2348f0178fa920193277a01b68e3984711580f05f4d7786e1
+    mediaSha256: 34aeea757c294090b05b1f42abf517ee93cb0195d8785694b614da0ab1b0aed5
+    width: 5000
+    height: 3417
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 80208e1431c7b340b92d4424d72b95491d1c0a0d13c1e693783ff2ac6616c31b
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Ffish%2Ffreshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-05-angelfish/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 80208e1431c7b340b92d4424d72b95491d1c0a0d13c1e693783ff2ac6616c31b
+    mimeType: application/json
+source:
+  pdf:
+    path: Fish_Freshwater_and_Aquarium_Fish_05_Angelfish_Storyboard.pdf
+    sha256: 1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

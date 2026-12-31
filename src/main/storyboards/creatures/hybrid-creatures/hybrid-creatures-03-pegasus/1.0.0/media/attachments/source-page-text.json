@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_03_Pegasus_Storyboard.pdf",
+  "sourcePdfSha256": "c44b5f1b341dee65379d814af1333dce48703aa804652d1d4146665b1fdc607a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Pegasus / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nPegasus / turnaround\nIvory highland windhorse  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nStanding wings-folded pose\nStatic character configuration: pegasus in the standing wings-folded pose configuration. The mesh, pose\nand visible appendages preserve the parent creature anatomy; any support surface is a separate prop.\nElegant dappled ivory-grey horse with four true hooves, silver mane and tail, a pair of white feathered\nshoulder wings with grey tips, no horn or tack.\nProposed scene dimensions\nWithers height\n1.65 m\nNose to rump\n2.5 m\nWingspan\n6.4 m\nTail length\n1.0 m\n03 Pegasus  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nPegasus  |  Enlarged modeling and material studies\nEquine face, eyes and mane roots\nTwo wing root connections around scapula\nLayered feathers / grey primary tips\nHoof and fetlock / separate mane-tail groom\nMaterial and anatomy construction\nFine grey dapple coat, silver mane, soft white wing plumage with slate tips, grey hooves. Feather surfaces and mane groom independently.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Galloping cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nGalloping cycle\nPegasus  |  Four illustrated intended key poses, not measured animation\nA / Trailing hind hoof push-off / wings tightly folded\nB / Gathered suspension, limbs folded under barrel\nC / Leading fore hoof reaches and contacts\nD / Extended suspension / fore and hind limbs extend\nExact catalogue requirement  |  0.90 s / 108 frames at 120 fps\nAnimated sequence: pegasus in the galloping cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages\nfollow the movement.\nDesign and production intent\nProposed right-lead transverse gallop: LH→RH→LF→RF, followed by suspension; articulate equine spine, absorb hoof contacts, mane and tail follow through. Wings\nremain folded, closed tips clear of hindlegs.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Wings-spread flight pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWings-spread flight pose\nPegasus  |  Exact static configuration / supporting angles\nWings spread flight pose / lateral, all hooves airborne\nWings spread flight pose / anterior oblique, full span\nWings spread flight pose / lateral, all hooves airborne / alternate\nview\nWings spread flight pose / anterior oblique, full span / alternate view\nExact catalogue requirement\nStatic character configuration: pegasus in the wings-spread flight pose configuration. Articulated wings, body balance and trailing appendages follow the\nflying state.\nDesign and production intent\nWings spread flight pose / lateral, all hooves airborne. Standing/gallop have four hoof chains and independent floor. Airborne pose has no support; folded wings\nmust clear leg swing during gallop and open arc must clear body in flight.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWingbeat flight cycle\nPegasus  |  Four illustrated intended key poses, not measured animation\nA / High upstroke / hooves tucked\nB / Near-horizontal power stroke\nC / Low downstroke / wings below shoulder\nD / Recovery upstroke / wrists partially folded\nExact catalogue requirement  |  1.45 s / 174 frames at 120 fps\nAnimated sequence: pegasus in the wingbeat flight cycle configuration. Articulated wings, body balance and trailing appendages follow the flying state.\nDesign and production intent\nAirborne loop: high, level, low and rising wing phases with secondary feather articulation; body heaves subtly and horse legs tuck under. Tail stabilizes; no ground\ncontacts.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nPegasus  |  Proposed key timing / contact and loop constraints\nGalloping cycle\n0.90 s / 108 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLH\nRH\nLF\nRF\nPlanted / IK lock\nSwing / free\nRight-lead proposal; 79–100% suspension.\nKey pose / intended motion\nLoop / transition intent\nProposed right-lead transverse gallop: LH→RH→LF→RF, followed by suspension;\narticulate equine spine, absorb hoof contacts, mane and tail follow through. Wings\nremain folded, closed tips clear of hindlegs.\nWingbeat flight cycle\n1.45 s / 174 frames at 120 fps (proposal)\nWing elevation / relative\nHigh\nNeutral\nLow\n0%\n25%\n50%\n75%\n100%\n100% repeats 0%; root movement handled separately.\nKey pose / intended motion\nLoop / transition intent\nAirborne loop: high, level, low and rising wing phases with secondary feather\narticulation; body heaves subtly and horse legs tuck under. Tail stabilizes; no\nground contacts.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nPegasus  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nNo floor contact during this configuration\nHead / neck\nWing L\nWing R\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nStanding/gallop have four hoof chains and independent floor. Airborne pose has no support; folded wings must clear leg swing during gallop and\nopen arc must clear body in flight.\nAcceptance checks\nExactly four equine legs and two wings, no forehead horn. Show folded on ground, airborne spread, gallop reach/suspension and wingbeat sequence.\nWing-leg clearance and wing roots need 3D review.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nPegasus  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nHorse body\nDeformable equine mesh\nNeck / mane\nHead FK and secondary groom\nForelegs L/R\nHoof IK and roll\nHindlegs L/R\nHock and hoof IK\nWing L/R\nIndependent stroke and fold\nTail\nSpline and mane groom\nGround / flight\nSeparate support and root state\nRig and deformation\nEquine root and spine, neck/head, four leg IK chains and hoof roll,\nbilateral feathered wings with shoulder/elbow/wrist/fan, mane/tail splines;\nstate-driven wing fold and separate flight root.\nMaterial palette / production targets\n#DBD9D0\n#AAB3B6\n#65727D\n#F5F1E8\nFine grey dapple coat, silver mane, soft white wing plumage with slate tips,\ngrey hooves. Feather surfaces and mane groom independently.\nAsset acceptance checklist\nExactly four equine legs and two wings, no forehead horn. Show folded on\nground, airborne spread, gallop reach/suspension and wingbeat\nsequence. Wing-leg clearance and wing roots need 3D review. Validate\nclean UVs, LODs, material interchange and DCC export.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nPegasus  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nPegasus  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nPegasus  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding wings-folded pose\nStatic character configuration: pegasus in the standing wings-folded pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2756\nGalloping cycle\nAnimated sequence: pegasus in the galloping cycle configuration. The specified limb-contact sequence and body-weight shift\ndrive the rig; appendages follow the movement.\n03 / 06\nLine 2757\nWings-spread flight pose\nStatic character configuration: pegasus in the wings-spread flight pose configuration. Articulated wings, body balance and\ntrailing appendages follow the flying state.\n04 / 07\nLine 2758\nWingbeat flight cycle\nAnimated sequence: pegasus in the wingbeat flight cycle configuration. Articulated wings, body balance and trailing\nappendages follow the flying state.\n05 / 06\nLine 2759\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2756–2759 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n03 Pegasus  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

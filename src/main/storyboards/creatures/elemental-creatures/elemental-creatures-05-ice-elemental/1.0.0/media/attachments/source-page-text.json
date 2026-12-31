@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Elemental_creatures_05_Ice_elemental_Storyboard.pdf",
+  "sourcePdfSha256": "6ec20d97ad3cb42229fa4b7916902c1aa69548f3517a820580ffddfeeefeaae9",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Ice elemental / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nIce elemental / turnaround\nPrimary modelling reference | four consistent views of the proposed original identity\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n01 / 10\nFront / silhouette\nLeft profile / depth\nRear / continuity\nThree-quarter / volume\nOriginal identity\nTall angular biped of pale frosty ice with translucent deep blue facets; long narrow torso, exactly two articulated arms\nand two articulated legs with wedge-shaped feet; each hand three wide angular ice fingers. Helmet-like faceted head\nwith narrow twin cold-white eye slits, no horns. Two short angular shards above each shoulder, a single tapered\ndorsal shard down upper back, visible articulated dark bluish gaps. No rocks, no armor plates separate from natural\nfaceted ice, no clothing.\nProposed scene dimensions\n2.7 m standing height; 1.55 m shoulder span; 0.55 m feet;\n3.15 m raised-arm height\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nAnatomy & material detail\nEnlarged component evidence | preserve clear limb topology, material separation and distinctive anatomy\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n02 / 10\nFace facets and parallel white eye slits\nTwo shoulder shards and dorsal shard anchors\nThree angular fingers and elbow gap\nKnee hinge and wedge boot-like ice foot\nMaterial zones & palette\nFaceted transparent blue ice and frosted fracture planes, subsurface-like transmission, thin snow/frost\nmasks; dark ice joint cavities and subtle cold-white internal eye emission; optional nonphysical opaque\nLOD.\n#234A6B\n#4E9DBC\n#80C5DC\n#D6F1F7\n#FAFFFE\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static state studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nRequired static state studies\nDistinct catalogue configurations | source wording retained in each primary visual label\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n03 / 10\nFaceted standing form\nupright biped, both wedge feet flat, angular limbs relaxed\nRaised-arm shard form\nboth arms raised overhead, short shoulder shards distinct,\nno extra shards or arms, both feet planted\nKneeling ice-rest form\none knee grounded and opposite foot planted, torso upright,\nhands relaxed, no shard penetration\nAcceptance / state fidelity\nTwo arms/two legs, three digits and specified shoulder/back shards. One knee and opposite foot contact in kneel; separate floor. Avoid crossing shard planes and test stable\ntransparency.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Contact, clearance & component relationships",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nContact, clearance & component relationships\nIndependent support objects and effects remain separate coordinated components\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n04 / 10\nKneeling side view\none knee on independent level floor, opposite foot planted, shoulder and knee gap visible\nRaised-arm shard form\nboth arms raised overhead, short shoulder shards distinct, no extra shards or arms, both feet\nplanted\nSupport hierarchy / load transfer\nRoot / centre of mass\nHip or knee contact\nProp or ground collider\nFoot / toe locks\nIndependent support mesh. The pelvis or grounded knee bears weight; foot locks preserve contact without linking support geometry to character topology.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Slow jointed walk cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nSlow jointed walk cycle\nContact/pass pose geometry; precise left/right assignments and proposed timing are established in the native phase diagram.\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n05 / 10\n01 / Left contact\n02 / Left support and pass\n03 / Right contact\n04 / Right support and pass\nProposed motion character\nSlow jointed bipedal walk. Short controlled stride, rigid crystal facets keep proportions, hips shift over one wedge\nfoot; knee/ankle hinges bend inside dark seam gaps. Arms counterbalance; shoulder shards avoid raised arm paths.\nTiming\n1.90 s at 30 fps (57 frames)\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion control & loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nMotion control & loop closure\nNative schematic establishes intended contacts and phase channels; generated stills are visual concepts, not sampled motion data.\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n06 / 10\nFour normalized phases / schematic\n0%\nL contact / R release\n25%\nL support / R swing\n50%\nR contact / L release\n75%\nR support / L swing\nReturn to 0% at 100%; match first / last root and control states.\nProposed normalized channel schedule\n0%\n25%\n50%\n75%\nLeft foot\nCONTACT\nSUPPORT\nRELEASE\nSWING\nRight foot\nRELEASE\nSWING\nCONTACT\nSUPPORT\nPelvis / COG\nSHIFT L\nOVER L\nSHIFT R\nOVER R\nArms / secondary\nCOUNTER\nPASS\nCOUNTER\nPASS\nPlant the contact foot in world space; transfer body weight over it. Alternate support and swing. IK / FK matching, toe roll, COM guide and root displacement must be validated in\n3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig & modular component architecture",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nRig & modular component architecture\nProposed Blender / Unreal asset organization | no armature, weights, cache or animation clips have been created\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n07 / 10\nControl topology / native schematic\nROOT\nIK foot / ground\nTeal = core / controls\nGold = sockets / contacts / FX\nComponent hierarchy / editable parts\nTorso / pelvis\nRoot and rigid ice plates\nHead / eye slits\nNeck hinge, separate light inserts\nShoulder L/R / dorsal shard\nShort rigid shard nodes\nArm L/R / fingers\nJointed hinges, 3 ice digits\nLeg L/R / wedge feet\nFoot IK and knee hinge\nFrost / ice dust\nMasks plus optional particles\nRig, deformation and export checks\nPelvis root, rigid faceted plates on limb bones, recessed flexible dark ice seam proxy. Biped foot IK and wedge roll, 3 articulated digits, shoulder shard constraints to\nmaintain clearance, optional frost particles separate. Knee pivots prevent crystal overlap during kneel. Proposed export: consistent metric scale and root axis, separate\ngeometry and FX assets, stable UVs/material IDs, baked animation or procedural effect controls as appropriate. Two arms/two legs, three digits and specified shoulder/back\nshards. One knee and opposite foot contact in kneel; separate floor. Avoid crossing shard planes and test stable transparency.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nVisual styles 01–05\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n08 / 10\nPhotorealistic\nPBR microtexture and physically credible materials.\nSemi-realistic\nCredible form with simplified surface detail.\nStylized\nArt-directed shapes and clear value grouping.\nCartoon\nBold rounded or graphic simplified forms.\nAnime\nCel shading, strong contours and flat-value regions.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nVisual styles 06–10\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n09 / 10\nLow-poly art\nVisible polygon facets; economical silhouette.\nVoxel\nCubic grid construction and stepped silhouette.\nClay / claymation\nSculpted matte clay and tactile seams.\nPaper-craft / origami\nFolded or layered paper planes and creases.\nToy-like / miniature\nMolded collectible, discrete parts and finishes.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue brief & coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nExact catalogue brief & coverage\nVerbatim source explanations | production design, references and timing are proposals pending approval\n05  Ice elemental   •   Original concept storyboard / proposed production targets\n10 / 10\nCatalogue variant / Ice elemental\nSUBVARIANT / SOURCE LINE\nEXACT EXPLANATION\nPAGE(S)\nFaceted standing form\nLine 2846\nStatic character configuration: ice elemental in the faceted standing form configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01, 03\nSlow jointed walk cycle\nLine 2847\nAnimated sequence: ice elemental in the slow jointed walk cycle configuration. The specified limb-contact sequence\nand body-weight shift drive the rig; appendages follow the movement.\n05–06\nRaised-arm shard form\nLine 2848\nStatic character configuration: ice elemental in the raised-arm shard form configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03\nKneeling ice-rest form\nLine 2849\nStatic character configuration: ice elemental in the kneeling ice-rest form configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03–04\nProposed model / motion targets\n2.7 m standing height; 1.55 m shoulder span; 0.55 m feet; 3.15 m raised-arm height\n1.90 s at 30 fps (57 frames)\nSlow jointed bipedal walk. Short controlled stride, rigid crystal facets keep proportions,\nhips shift over one wedge foot; knee/ankle hinges bend inside dark seam gaps. Arms\ncounterbalance; shoulder shards avoid raised arm paths.\nSource, design status & validation\nAurora_Dreamiverse_Portal_Catalogue.adoc / revision 0.7 (2026-12-12) / Library\nversion 6. Heading line 2824; style list line 545. All 10 styles on pages 08–09. Original\nfictional design. Generated artwork is conceptual (not calibrated orthographic\ndrawings or animated frames). Scale, form, material, contact and technical targets\nneed 3D production validation. Awaiting approval.\n"
+    }
+  ]
+}

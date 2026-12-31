@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_01_Clownfish_Storyboard.pdf",
+  "sourcePdfSha256": "18a7c8a7eafca1edafa70d74df2fb3fbbb9d413beb4df08ed09205dba9806f8c",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Clownfish / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nClownfish / turnaround\nAdult orange / three white bands  |  Amphiprion ocellaris\n01 Clownfish  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Small natural adult anemonefish, oval laterally\ncompressed orange body, black eyes of natural size, three clean white transverse bands with thin black\nedges (head, midbody, caudal peduncle), rounded orange fins edged black, continuous dorsal fin with\ndistinct spiny and soft regions, single rounded vertical caudal fin, paired pectoral and pelvic fins. Original\nnon-character design.\nProposed scene dimensions\nTotal length\n0.09 m\nMaximum trunk width\n0.018 m\nPectoral span\n0.045 m\nVertical depth incl. fins\n0.043 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nClownfish  |  Species-specific modeling and material close-ups\n01 Clownfish  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / natural eye and first band\nMiddle body / band and scales\nDorsal and pectoral attachment\nCaudal peduncle band / rounded fin\nMaterial and anatomy construction\nFine orange scales, pearl-white bands, thin dark edges and translucent orange fin membranes with fine rays. Keep three band positions coherent across UVs.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nTurning pose\nClownfish  |  Exact catalogue configuration study\n01 Clownfish  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nFin and tail angle / close view\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nCurved rear trunk, body yaw, caudal bend and asymmetrical paired-fin pitch; white bands flow with surface.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nClownfish  |  Independent elements and pose constraints\n01 Clownfish  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nIndependent water/scene; neutral suspension, no anemone prop; retain fin\nclearance.\nScene assembly\nIndependent water/scene; neutral suspension, no anemone prop; retain fin clearance. Curved rear trunk, body yaw, caudal bend and asymmetrical paired-fin pitch;\nwhite bands flow with surface.\nAcceptance checks\nCheck three white bands, normal small eyes, no anthropomorphic face, one rounded tail, correct dorsal/pectoral roots. Confirm all clearances and continuous\nfin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nForward swimming loop\nClownfish  |  Four illustrated movement states / intended loop keys\n01 Clownfish  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  0.80 s / 96 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Small lateral tail strokes with relatively stable head, alternating pectoral pitch/sweep, slight body yaw. Native phase\nintent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nClownfish  |  Kinematic controls and phase constraints\n01 Clownfish  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nSmall lateral tail strokes with relatively stable head, alternating pectoral\npitch/sweep, slight body yaw. Preserve body volume and fin attachment; use\nlocal deformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nClownfish  |  Proposed Sarga / DCC production handoff\n01 Clownfish  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 10 axial joints, jaw/eyes, continuous dorsal membrane, caudal fan,\npectoral/pelvic L/R, anal fin; sweep and pitch channels, preserve band\ndeformation.\nMaterial palette / production targets\n#E86A22\n#F5ECD8\n#2C2628\n#F99D41\nFine orange scales, pearl-white bands, thin dark edges and translucent orange fin\nmembranes with fine rays. Keep three band positions coherent across UVs.\nAsset acceptance checklist\n• Check three white bands, normal small eyes, no anthropomorphic face, one\nrounded tail, correct dorsal/pectoral roots.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nClownfish  |  Exact catalogue style set / identity retained\n01 Clownfish  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nClownfish  |  Exact catalogue style set / identity retained\n01 Clownfish  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nClownfish  |  Source traceability / three exact subvariants\n01 Clownfish  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2453\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2454\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2455\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2453–2455 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

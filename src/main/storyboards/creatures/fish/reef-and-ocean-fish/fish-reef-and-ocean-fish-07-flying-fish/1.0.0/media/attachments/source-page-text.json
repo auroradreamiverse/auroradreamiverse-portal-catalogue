@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_07_Flying_fish_Storyboard.pdf",
+  "sourcePdfSha256": "043ee4e063b6021ba2dd6c6852f017da9b0fc3511accce5c6801d763a3ebeecc",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Flying fish / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nFlying fish / turnaround\nTwo-wing adult / metallic blue-silver  |  Exocoetus volitans\n07 Flying fish  •  Original concept storyboard / proposed production targets\n01 / 10\nGlide / lateral three-quarter\nGlide / dorsal pectoral span\nGlide / ventral\nGlide / anterior three-quarter\nAirborne glide pose\nStatic airborne fish with enlarged paired fins extended; no flapping bird-wing motion. Elongated slim\nblue-silver flying fish, iridescent blue back and silver belly, large eyes, streamlined head, huge paired\npectoral fins with fine translucent gray rays extended like airfoils, ordinary small pelvic fins, small dorsal\nand anal fins near tail, asymmetrical deep-forked vertical caudal fin with longer lower lobe. No feathers or\nextra wings.\nProposed scene dimensions\nTotal length\n0.24 m\nMaximum trunk width\n0.038 m\nDeployed pectoral span\n0.43 m\nVertical depth incl. tail\n0.075 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nFlying fish  |  Species-specific modeling and material close-ups\n07 Flying fish  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / eye and scale sheen\nPectoral root and translucent rays\nSmall pelvic / dorsal / anal fins\nAsymmetric forked caudal fin\nMaterial and anatomy construction\nMetallic iridescent scales, silver belly, thin gray/translucent pectoral membranes with ray ridges; correct seam at each fin root, no feathers.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Surface-leap pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nSurface-leap pose\nFlying fish  |  Exact catalogue configuration study\n07 Flying fish  •  Original concept storyboard / proposed production targets\n03 / 10\nSurface leap / lateral\nSurface leap / three-quarter\nSurface exit / tail clears water\nWaterline / emergence detail\nExact catalogue requirement\nStatic body breaking a separate waterline with head lifted.\nConfiguration intent\nSurface leap: head and forebody rise above independent waterline, tail below surface and paired fins starting to deploy; visible water boundary and clearance.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nFlying fish  |  Independent elements and pose constraints\n07 Flying fish  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nSeparate waterline\nSwim\nBreach\nGlide\nIndependent water plane and air volume, separate splash FX optional; swim root\nunderwater, breach arc then level glide; deploy pectorals via ray controls.\nScene assembly\nIndependent water plane and air volume, separate splash FX optional; swim root underwater, breach arc then level glide; deploy pectorals via ray controls. Surface\nleap: head and forebody rise above independent waterline, tail below surface and paired fins starting to deploy; visible water boundary and clearance.\nAcceptance checks\nVerify blue-silver slender body, two enlarged pectorals only, lower caudal lobe longer, fins folded underwater and wide in airborne glide, distinct waterline.\nConfirm all clearances and continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Underwater swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nUnderwater swimming loop\nFlying fish  |  Four illustrated movement states / intended loop keys\n07 Flying fish  •  Original concept storyboard / proposed production targets\n05 / 10\nA / folded pectorals, neutral\nB / lateral tail deflection\nC / returning to center\nD / opposite lateral deflection\nCycle intent  |  0.50 s / 60 frames at 120 fps (proposed)\nLooping tail-driven swimming with enlarged pectoral fins folded nearer the body. Underwater tail-driven left-right lateral oscillation with enlarged pectorals folded close\nto body; no airborne flapping motion. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nFlying fish  |  Kinematic controls and phase constraints\n07 Flying fish  •  Original concept storyboard / proposed production targets\n06 / 10\nFolded-fin swimming / tail keys\nUnderwater swimming with enlarged paired fins held folded close. Caudal fin drives\nlateral oscillation. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nUnderwater tail-driven left-right lateral oscillation with enlarged pectorals\nfolded close to body; no airborne flapping motion. Preserve body volume and fin\nattachment; use local deformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nFlying fish  |  Proposed Sarga / DCC production handoff\n07 Flying fish  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPectoral deploy and glide\nIndependent scene\nWaterline / air volume\nRig and deformation\nRoot + 12 axial joints, caudal peduncle and asymmetric fork, wide pectoral L/R\ndeploy/sweep/camber ray chains, small pelvic/dorsal/anal fin controls;\ntrajectory root, water contact trigger.\nMaterial palette / production targets\n#42778D\n#C8D6D8\n#829BA5\n#243F57\nMetallic iridescent scales, silver belly, thin gray/translucent pectoral membranes\nwith ray ridges; correct seam at each fin root, no feathers.\nAsset acceptance checklist\n• Verify blue-silver slender body, two enlarged pectorals only, lower caudal lobe\nlonger, fins folded underwater and wide in airborne glide, distinct waterline.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nFlying fish  |  Exact catalogue style set / identity retained\n07 Flying fish  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nFlying fish  |  Exact catalogue style set / identity retained\n07 Flying fish  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nFlying fish  |  Source traceability / three exact subvariants\n07 Flying fish  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nUnderwater swimming loop\nLooping tail-driven swimming with enlarged pectoral fins folded nearer the body.\n05 / 06\nLine 2471\nSurface-leap pose\nStatic body breaking a separate waterline with head lifted.\n03 / 04\nLine 2472\nAirborne glide pose\nStatic airborne fish with enlarged paired fins extended; no flapping bird-wing motion.\n01 / 02\nLine 2473\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2471–2473 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

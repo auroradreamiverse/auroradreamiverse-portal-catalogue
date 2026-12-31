@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_04_Unicorn_Storyboard.pdf",
+  "sourcePdfSha256": "4f73b9da825f4be45efc5bcfe9c0e82d5832adaec3c49cc02c7454b31ac97ea4",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Unicorn / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nUnicorn / turnaround\nBlack moonstone unicorn  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nStanding horn-profile pose\nStatic character configuration: unicorn in the standing horn-profile pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop. Midnight\nblack-blue adult horse, pale silver mane and tail, one gently spiral ivory forehead horn with natural root,\nblue-grey eyes, no wings, tack or rider.\nProposed scene dimensions\nWithers height\n1.6 m\nNose to rump\n2.3 m\nHorn length\n0.48 m\nTail length\n0.95 m\n04 Unicorn  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nUnicorn  |  Enlarged modeling and material studies\nForehead horn root and spiral surface\nEye, muzzle and silver mane\nForeleg and hoof / fetlock transition\nTail base and coat grooming\nMaterial and anatomy construction\nShort midnight-blue-black coat, luminous but matte silver mane, layered keratin ivory horn with spiral ridge, charcoal hooves and soft muzzle.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Trotting cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nTrotting cycle\nUnicorn  |  Four illustrated intended key poses, not measured animation\nA / Diagonal LH + RF support\nB / Suspension / all hooves clear\nC / Diagonal RH + LF support\nD / Opposite suspension / recover to first contact\nExact catalogue requirement  |  1.10 s / 132 frames at 120 fps\nAnimated sequence: unicorn in the trotting cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages follow\nthe movement.\nDesign and production intent\nDiagonal paired trot: left hind + right fore contact, suspension, right hind + left fore contact, suspension. Keep torso mostly level, hind push and fore catch;\nhead/mane/tail counterbalance.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Rearing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nRearing pose\nUnicorn  |  Exact static configuration / supporting angles\nRearing on hind hooves / clear lateral silhouette\nRearing / anterior three-quarter, forelegs lifted\nExact catalogue requirement\nStatic character configuration: unicorn in the rearing pose configuration. The mesh, pose and visible appendages preserve the parent creature anatomy; any\nsupport surface is a separate prop.\nDesign and production intent\nRearing on hind hooves / clear lateral silhouette. Hind hoof planted in rear, shoulder center of mass shifted over hind base; front hoof contacts in neutral/graze.\nLower neck and muzzle toward separate grass while horn stays clear of floor.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Grazing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nGrazing pose\nUnicorn  |  Exact static configuration / supporting angles\nGrazing / lowered muzzle close to separate grass patch\nGrazing / anterior oblique, horn clears floor\nExact catalogue requirement\nStatic character configuration: unicorn in the grazing pose configuration. The mesh, pose and visible appendages preserve the parent creature anatomy; any\nsupport surface is a separate prop.\nDesign and production intent\nGrazing / lowered muzzle close to separate grass patch. Hind hoof planted in rear, shoulder center of mass shifted over hind base; front hoof contacts in\nneutral/graze. Lower neck and muzzle toward separate grass while horn stays clear of floor.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nUnicorn  |  Proposed key timing / contact and loop constraints\nTrotting cycle\n1.10 s / 132 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLH + RF\nRH + LF\nPlanted / IK lock\nSwing / free\nAlternate diagonals; unfilled gaps are suspension.\nMotion and deformation\nDiagonal paired trot: left hind + right fore contact, suspension, right\nhind + left fore contact, suspension. Keep torso mostly level, hind push\nand fore catch; head/mane/tail counterbalance.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nUnicorn  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / upper torso\nTail / spline\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nHind hoof planted in rear, shoulder center of mass shifted over hind base; front hoof contacts in neutral/graze. Lower neck and muzzle toward\nseparate grass while horn stays clear of floor.\nAcceptance checks\nOne horn, four equine legs, no wings. Rear supported on two hind hooves; graze visibly lowers muzzle, horn clears ground. Trot diagonal keys are proposal;\nvalidate exact contacts in rig.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nUnicorn  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nEquine trunk\nCoat and spine chain\nSkull / horn\nRigid horn root on skull\nNeck / mane\nCervical spline and groom\nForelegs L/R\nHoof IK / roll\nHindlegs L/R\nHock and hoof lock\nTail\nFK spline and groom\nGrass / floor\nIndependent props\nRig and deformation\nEquine quadruped root, 4 hoof IK chains, cervical spline, skull and eyes,\nrigid horn parented to skull, mane and tail spline/groom; rear COG\nconstraint and grazing target.\nMaterial palette / production targets\n#202D3A\n#CBD3D6\n#E1D2AE\n#556775\nShort midnight-blue-black coat, luminous but matte silver mane, layered\nkeratin ivory horn with spiral ridge, charcoal hooves and soft muzzle.\nAsset acceptance checklist\nOne horn, four equine legs, no wings. Rear supported on two hind hooves;\ngraze visibly lowers muzzle, horn clears ground. Trot diagonal keys are\nproposal; validate exact contacts in rig. Validate clean UVs, LODs,\nmaterial interchange and DCC export.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nUnicorn  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nUnicorn  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nUnicorn  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding horn-profile pose\nStatic character configuration: unicorn in the standing horn-profile pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2760\nTrotting cycle\nAnimated sequence: unicorn in the trotting cycle configuration. The specified limb-contact sequence and body-weight shift\ndrive the rig; appendages follow the movement.\n03 / 06\nLine 2761\nRearing pose\nStatic character configuration: unicorn in the rearing pose configuration. The mesh, pose and visible appendages preserve\nthe parent creature anatomy; any support surface is a separate prop.\n04 / 07\nLine 2762\nGrazing pose\nStatic character configuration: unicorn in the grazing pose configuration. The mesh, pose and visible appendages preserve\nthe parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2763\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2760–2763 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n04 Unicorn  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Elemental_creatures_01_Stone_golem_Storyboard.pdf",
+  "sourcePdfSha256": "2cdff46895b000c3cdc63e8ec491d5a08062919bee9f8761dff5c3ab28e7a408",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Stone golem / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nStone golem / turnaround\nPrimary modelling reference | four consistent views of the proposed original identity\n01  Stone golem   •   Original concept storyboard / proposed production targets\n01 / 10\nFront / silhouette\nLeft profile / depth\nRear / continuity\nThree-quarter / volume\nOriginal identity\nBroad squat biped built of weathered dark grey basalt boulders; two heavy arms and two short thick legs, each hand\nhas three chunky stone digits, each foot is one broad rock slab. Head is low flat wedge with two amber eye slits and\nno mouth. One copper-ochre circular mineral band around a central chest stone; muted seams, small moss patches\nonly at shoulders. No glowing cracks, no accessories or weapons.\nProposed scene dimensions\n3.0 m standing height; 1.8 m shoulder width; 0.75 m\nforearm length; 0.55 m foot length\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nAnatomy & material detail\nEnlarged component evidence | preserve clear limb topology, material separation and distinctive anatomy\n01  Stone golem   •   Original concept storyboard / proposed production targets\n02 / 10\nFront head wedge and recessed amber eyes\nShoulder basalt and moss, shoulder gap/pivot\nThree rock fingers and wrist joint, clearly separated\nRock slab foot and hinged knee, clearance at gap\nMaterial zones & palette\nDry rough basalt, chipped edges, subtle ochre mineral deposits and sparse moss; amber recessed eyes.\nRigid rock plates and dark recessed elastomer-like seam proxy; moss islands separate.\n#52534E\n#77766E\n#A67F49\n#424739\n#D9A64C\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static state studies",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nRequired static state studies\nDistinct catalogue configurations | source wording retained in each primary visual label\n01  Stone golem   •   Original concept storyboard / proposed production targets\n03 / 10\nStanding character pose\nfull-body neutral wide planted stance, fists loosely relaxed at\nsides, both feet flat\nSeated resting pose\nsitting naturally on a separate low flat rectangular basalt\nbench, both feet grounded, hips on bench, knees bent,\nhands on thighs\nArms-raised display pose\nboth arms lifted well above shoulder level, both feet kept\nflat, stable wide stance\nAcceptance / state fidelity\nThree digits per hand; two heavy arms and two legs; slab feet, chest mineral band, wedge head preserved. Seated support separate; no stone plate interpenetration. Test\nfoot locks and center of mass.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Contact, clearance & component relationships",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nContact, clearance & component relationships\nIndependent support objects and effects remain separate coordinated components\n01  Stone golem   •   Original concept storyboard / proposed production targets\n04 / 10\nSeated alternate side view\nthe same body sitting on the same plain rectangular bench, showing hips and feet contacting\nsupport\nSeated resting pose\nsitting naturally on a separate low flat rectangular basalt bench, both feet grounded, hips on\nbench, knees bent, hands on thighs\nSupport hierarchy / load transfer\nRoot / centre of mass\nHip or knee contact\nProp or ground collider\nFoot / toe locks\nIndependent support mesh. The pelvis or grounded knee bears weight; foot locks preserve contact without linking support geometry to character topology.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nWalking cycle\nContact/pass pose geometry; precise left/right assignments and proposed timing are established in the native phase diagram.\n01  Stone golem   •   Original concept storyboard / proposed production targets\n05 / 10\n01 / Left contact\n02 / Left support and pass\n03 / Right contact\n04 / Right support and pass\nProposed motion character\nHeavy deliberately paced bipedal walk; broad pelvis shifts over planted leg, modest knee bending, short stride,\nopposite arm swings. Rigid plates retain shape, moss lags only subtly.\nTiming\n1.60 s at 30 fps (48 frames)\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Motion control & loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nMotion control & loop closure\nNative schematic establishes intended contacts and phase channels; generated stills are visual concepts, not sampled motion data.\n01  Stone golem   •   Original concept storyboard / proposed production targets\n06 / 10\nFour normalized phases / schematic\n0%\nL contact / R release\n25%\nL support / R swing\n50%\nR contact / L release\n75%\nR support / L swing\nReturn to 0% at 100%; match first / last root and control states.\nProposed normalized channel schedule\n0%\n25%\n50%\n75%\nLeft foot\nCONTACT\nSUPPORT\nRELEASE\nSWING\nRight foot\nRELEASE\nSWING\nCONTACT\nSUPPORT\nPelvis / COG\nSHIFT L\nOVER L\nSHIFT R\nOVER R\nArms / secondary\nCOUNTER\nPASS\nCOUNTER\nPASS\nPlant the contact foot in world space; transfer body weight over it. Alternate support and swing. IK / FK matching, toe roll, COM guide and root displacement must be validated in\n3D.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig & modular component architecture",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nRig & modular component architecture\nProposed Blender / Unreal asset organization | no armature, weights, cache or animation clips have been created\n01  Stone golem   •   Original concept storyboard / proposed production targets\n07 / 10\nControl topology / native schematic\nROOT\nIK foot / ground\nTeal = core / controls\nGold = sockets / contacts / FX\nComponent hierarchy / editable parts\nPelvis / central torso\nRoot and main weight-bearing boulders\nHead wedge / eye inserts\nNeck hinge; amber lenses separate\nShoulder / upper arm / forearm L/R\nRigid plate pivots; dark gap masks\nHip / thigh / shin / slab foot L/R\nFoot IK and ankle roll\n3 fingers per hand\nSimple hinge limits; stone blocks\nMoss / mineral deposits\nUV masks and independent surface cards\nRig, deformation and export checks\nRigid plate hierarchy with concealed rotational pivots inside shoulder, hip, elbow and knee gaps; pelvis COG, foot IK and toe rock roll, 3 independent finger hinges per hand;\nstone clasts rigid, seam proxy deforms. Keep embedded eyes as separate meshes. Proposed export: consistent metric scale and root axis, separate geometry and FX assets,\nstable UVs/material IDs, baked animation or procedural effect controls as appropriate. Three digits per hand; two heavy arms and two legs; slab feet, chest mineral band,\nwedge head preserved. Seated support separate; no stone plate interpenetration. Test foot locks and center of mass.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nVisual styles 01–05\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n01  Stone golem   •   Original concept storyboard / proposed production targets\n08 / 10\nPhotorealistic\nPBR microtexture and physically credible materials.\nSemi-realistic\nCredible form with simplified surface detail.\nStylized\nArt-directed shapes and clear value grouping.\nCartoon\nBold rounded or graphic simplified forms.\nAnime\nCel shading, strong contours and flat-value regions.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nVisual styles 06–10\nFive distinct original design treatments | preserve recognizable anatomy, material identity and functional configuration\n01  Stone golem   •   Original concept storyboard / proposed production targets\n09 / 10\nLow-poly art\nVisible polygon facets; economical silhouette.\nVoxel\nCubic grid construction and stepped silhouette.\nClay / claymation\nSculpted matte clay and tactile seams.\nPaper-craft / origami\nFolded or layered paper planes and creases.\nToy-like / miniature\nMolded collectible, discrete parts and finishes.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue brief & coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.5 / ELEMENTAL CREATURES\nExact catalogue brief & coverage\nVerbatim source explanations | production design, references and timing are proposals pending approval\n01  Stone golem   •   Original concept storyboard / proposed production targets\n10 / 10\nCatalogue variant / Stone golem\nSUBVARIANT / SOURCE LINE\nEXACT EXPLANATION\nPAGE(S)\nStanding character pose\nLine 2830\nStatic character configuration: stone golem in the standing character pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01, 03\nWalking cycle\nLine 2831\nAnimated sequence: stone golem in the walking cycle configuration. The specified limb-contact sequence and\nbody-weight shift drive the rig; appendages follow the movement.\n05–06\nSeated resting pose\nLine 2832\nStatic character configuration: stone golem in the seated resting pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03–04\nArms-raised display pose\nLine 2833\nStatic character configuration: stone golem in the arms-raised display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03\nProposed model / motion targets\n3.0 m standing height; 1.8 m shoulder width; 0.75 m forearm length; 0.55 m foot length\n1.60 s at 30 fps (48 frames)\nHeavy deliberately paced bipedal walk; broad pelvis shifts over planted leg, modest\nknee bending, short stride, opposite arm swings. Rigid plates retain shape, moss lags\nonly subtly.\nSource, design status & validation\nAurora_Dreamiverse_Portal_Catalogue.adoc / revision 0.7 (2026-12-12) / Library\nversion 6. Heading line 2824; style list line 545. All 10 styles on pages 08–09. Original\nfictional design. Generated artwork is conceptual (not calibrated orthographic\ndrawings or animated frames). Scale, form, material, contact and technical targets\nneed 3D production validation. Awaiting approval.\n"
+    }
+  ]
+}

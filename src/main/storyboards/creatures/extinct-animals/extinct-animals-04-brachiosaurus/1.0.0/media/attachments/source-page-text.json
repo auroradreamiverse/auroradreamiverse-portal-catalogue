@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Extinct_animals_04_Brachiosaurus_Storyboard.pdf",
+  "sourcePdfSha256": "fea3e25ff61365f94a6d5cf9ddf9e5f19f242dced2b233b9bb2547ad718a79ac",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Brachiosaurus / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nBrachiosaurus / turnaround\nAdult brachiosaur, deep slate-tan sauropod reconstruction  |  Brachiosaurus altithorax\nLateral / tall forequarters and neck\nAnterior three-quarter / long forelimbs\nPosterior three-quarter / descending back\nDorsal-oblique / trunk and tapered tail\nStanding alert pose\nStatic species-proportioned quadruped with four planted feet and a raised head. Massive long-necked\nbrachiosaur quadruped with tall shoulders and longer forelimbs than hindlimbs, back descending toward\nhips, deep trunk, very long elevated gently curving neck and small blunt high-snouted head, long tapering\ntail behind (not diplodocid whip), four columnar limbs. Earthy grey-brown hide with mottled dark dorsal\nareas and pale underside, no sails, horns, spines or excessive loose folds.\nProposed scene dimensions\nTotal length\n22 m\nHead height (alert)\n12 m\nShoulder height\n5.5 m\nTrunk max width\n3.0 m\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nIdentity and anatomy details\nBrachiosaurus  |  Species-specific modeling and material close-ups\nSmall blunt head and eye\nLong neck / skin texture\nHigh shoulder and forelimb root\nColumnar foot and toe pads\nMaterial and anatomy construction\nFine scaly grey-tan hide, thicker wrinkled skin at columnar leg roots and neck base, softly darker dorsal mottling, pale lower surface, muted amber\neye; subdued roughness and texture variation. Proposed reconstruction rather than verified coloration. Compact semilunate forefoot manus with one\nmedial claw (anatomical target); distinguish the hindfoot from manus.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nFeeding pose\nBrachiosaurus  |  Exact catalogue configuration study\nFeeding / lowered neck arc lateral\nFeeding / anterior three-quarter\nSmall head with separate leafy branches\nFeeding / planted long forelimbs\nExact catalogue requirement\nStatic animal with head lowered toward a separate food or vegetation prop.\nConfiguration intent\nHead lowered distinctly from alert elevation toward a separate medium-height leafy branch or small tree, not feet-level grazing. Long neck curves smoothly\ndownward-forward, four columnar legs remain grounded, tall shoulders and tail preserve morphology. Branch is independent scene prop; no tree growing from\nbody.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Resting pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nResting pose\nBrachiosaurus  |  Exact grounded body and contact configuration\nResting / lateral supported low torso\nResting / three-quarter folded limbs\nResting / rear three-quarter\nResting / folded-limb and chest support\nExact catalogue requirement\nStatic species-appropriate resting body with limbs folded or supported on the ground.\nConfiguration intent\nSpeculative supported sternal rest: massive torso lowered close to floor with four limbs flexed and tucked beneath/beside body, forelimbs still proportionately\nlonger; neck held on a gentle upward or forward arc with small head elevated, tail reaches behind. No splayed fantasy anatomy and no ground penetration.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nControl, contact and clearance\nBrachiosaurus  |  Independent elements and pose constraints\nConfiguration / supporting reference\nContact and control schematic\nProposed control model, not calibrated biomechanics.\nSeparate floor plane\nIndependent vegetation\nGrounded feet / IK\nHead/neck reach\nScene assembly\nSeparate medium-height leafy vegetation prop. Neck lowers through broad arc from shoulder base; do not sharply bend cervical joints, keep head\ntarget within reach and feet grounded. Rest proposal needs chest/folded limb floor contacts and no collapsed neck or tail collision.\nAcceptance checks\nTall forequarters, sloping back, four columnar limbs, long neck and small head. Neck lowering toward separate foliage must be distinctly visible; supported\nspeculative rest. Gait contacts staggered, no neck collapse or foot slide, no fantasy anatomy. Paleobiomechanics require expert validation.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nWalking cycle\nBrachiosaurus  |  Four illustrated movement states / intended loop keys\nA / LH contact\nB / LF contact\nC / RH contact\nD / RF contact\nCycle intent  |  3.20 s / 384 frames at 120 fps (proposed)\nLooping quadruped walk with four distinct limb-contact phases and coordinated torso movement. Very slow lateral-sequence quadruped walk proposal:\nLH, LF, RH, RF touchdowns with long overlapping stance and distinct toe placements. Long forelimbs track vertical weight-bearing columns; avoid\nsimultaneous lifted pairs and excessive neck sway. Tail and neck counterbalance subtly.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nLocomotion mechanics and loop closure\nBrachiosaurus  |  Proposed gait phase / contact constraints\nFoot contact timing / native schematic\nPhases are engineering targets, not motion capture. L/R = animal left/right. F/H\n= fore/hind limb.\nCycle phase\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nPlanted / IK lock\nSwing / free\nIllustrative timing. Frame 100% repeats 0% after root stride.\nMotion and deformation intent\nVery slow lateral-sequence quadruped walk proposal: LH, LF, RH, RF\ntouchdowns with long overlapping stance and distinct toe placements.\nLong forelimbs track vertical weight-bearing columns; avoid\nsimultaneous lifted pairs and excessive neck sway. Tail and neck\ncounterbalance subtly.\nPrimary movement reference\nLoop closure and contact validation\nAt 100%, match the cycle start after the intended forward root offset.\nKeep planted feet locked to the ground during stance; smoothly lift\nand place swinging feet. Preserve appendage clearance, balanced\nweight, torso movement and shape. Reference art shows illustrative\nkeys; exact foot timing must be checked in 3D.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nModular build and rig specification\nBrachiosaurus  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulations, surfaces and scene\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nRoot / scale\nDeep trunk, shoulders, hips\nLong neck\nCervical spline and target\nSkull / mouth\nSmall head/jaw controls\nForelimbs L/R\nLong columnar leg chains\nHindlimbs L/R\nShorter columnar chains\nTail\nTapered axial spline\nGround / tree\nIndependent props and origins\nRig and deformation\nRoot/torso and shoulder/hip controls, long neck spline with 14 proposed\nsegment controls, skull/jaw, 4 sturdy separate columnar limb IK chains\nand foot rolls; 18 proposed tail bends; rest COG/support controls, neck\ntarget and constrained neck radius.\nMaterial palette / production targets\n#786E5C\n#54594E\n#AC9A7C\n#5E503F\nFine scaly grey-tan hide, thicker wrinkled skin at columnar leg roots and neck\nbase, softly darker dorsal mottling, pale lower surface, muted amber eye;\nsubdued roughness and texture variation. Proposed reconstruction rather than\nverified coloration. Compact semilunate forefoot manus with one medial claw\n(anatomical target); distinguish the hindfoot from manus.\nAsset acceptance checklist\nTall forequarters, sloping back, four columnar limbs, long neck and small\nhead. Neck lowering toward separate foliage must be distinctly visible;\nsupported speculative rest. Gait contacts staggered, no neck collapse or\nfoot slide, no fantasy anatomy. Paleobiomechanics require expert\nvalidation. Validate clean UVs, LODs, material interchange and DCC\nexport.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nVisual styles 01–05\nBrachiosaurus  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nVisual styles 06–10\nBrachiosaurus  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nExact catalogue briefs and coverage\nBrachiosaurus  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding alert pose\nStatic species-proportioned quadruped with four planted feet and a raised head.\n01 / 02\nLine 2637\nWalking cycle\nLooping quadruped walk with four distinct limb-contact phases and coordinated torso movement.\n06 / 07\nLine 2638\nFeeding pose\nStatic animal with head lowered toward a separate food or vegetation prop.\n03 / 05\nLine 2639\nResting pose\nStatic species-appropriate resting body with limbs folded or supported on the ground.\n04 / 05\nLine 2640\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.35\nExtinct animals • rows 2637–2640 • subtype style list, line 540. Ten illustrated\nstyles on pages 09–10.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No actual\nmesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity and surface detail in 3D.\nAwaiting user approval. Extinct colors and soft tissues are artistic reconstruction.\n04 Brachiosaurus  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

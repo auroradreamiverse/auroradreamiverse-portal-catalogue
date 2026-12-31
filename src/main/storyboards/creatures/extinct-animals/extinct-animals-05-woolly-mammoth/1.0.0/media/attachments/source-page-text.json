@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Extinct_animals_05_Woolly_mammoth_Storyboard.pdf",
+  "sourcePdfSha256": "234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Woolly mammoth / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nWoolly mammoth / turnaround\nAdult woolly mammoth, chocolate-brown winter coat  |  Mammuthus primigenius\nLateral / high shoulders and sloping back\nAnterior three-quarter / curling tusks\nPosterior three-quarter / short tail\nDorsal-oblique / four feet and shoulder mass\nStanding alert pose\nStatic species-proportioned quadruped with four planted feet and a raised head. Stocky woolly mammoth\nwith very high shoulder hump and sloping back, domed head, small fur-covered ears, two massive ivory\ntusks curving outward then upward and inward in spirals, long supple trunk, four columnar feet and short\nfurry tail. Dense layered shaggy chocolate-brown guard hair and underwool, some warmer russet highlights.\nNot a modern elephant, mastodon or fantasy creature.\nProposed scene dimensions\nShoulder height\n3.2 m\nBody length, head to tail base\n5.2 m\nTusks curved length\n2.7 m\nTrunk extended length\n2.0 m\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nIdentity and anatomy details\nWoolly mammoth  |  Species-specific modeling and material close-ups\nDomed head / small ear and eye\nTusks / ivory curvature and roots\nTrunk tip / wrinkled skin\nDense guard hairs / columnar foot\nMaterial and anatomy construction\nDense dark chocolate underwool and longer rough guard-hair clumps with warmer ends, separate root grooming at joints and ears, aged cream ivory\ntusks with subtle growth texture, leathery trunk wrinkles/digits, muted dark eyes.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Feeding pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nFeeding pose\nWoolly mammoth  |  Exact catalogue configuration study\nFeeding / lowered head and trunk lateral\nFeeding / anterior three-quarter\nTrunk tip at separate grass prop\nFeeding / tusk-ground clearance\nExact catalogue requirement\nStatic animal with head lowered toward a separate food or vegetation prop.\nConfiguration intent\nAdult four planted feet, head slightly lowered and flexible trunk extends down to a separate tuft of tundra grass or leafy ground plants, visibly curls tip around or\nnear vegetation. Two sweeping tusks clear ground and plant; no extra tusks, no tusk penetration. Branch/grass is independent prop.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Resting pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nResting pose\nWoolly mammoth  |  Exact grounded body and contact configuration\nResting / lateral supported body\nResting / anterior three-quarter\nResting / rear oblique\nResting / folded legs and trunk support\nExact catalogue requirement\nStatic species-appropriate resting body with limbs folded or supported on the ground.\nConfiguration intent\nSupported sternal or gently side-leaning resting mammoth in natural elephant-like kneeling/rest pose, trunk relaxed forward touching floor, legs folded underneath\nor beside torso, ivory tusks remain clear of ground and body. Same heavy winter coat, small ears and shoulder hump. No vegetation.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nControl, contact and clearance\nWoolly mammoth  |  Independent elements and pose constraints\nConfiguration / supporting reference\nContact and control schematic\nProposed control model, not calibrated biomechanics.\nSeparate floor plane\nIndependent vegetation\nGrounded feet / IK\nTrunk reach\nScene assembly\nVegetation is a separate prop; trunk tip reaches/grasps and can constrain to prop without merging, tusks remain fixed to skull and maintain floor\nclearance. Rest body and folded limbs supported on floor, keep hair and trunk collision envelopes independent.\nAcceptance checks\nSmall ears, high shoulders/sloping back, two spirally curved tusks, long trunk and dense shaggy coat. Feeding prop independent, trunk contact, no\ntusk-ground intersections. Rest body supported and legs folded, walking four distinct contacts. Validate coat collisions and tusk roots.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nWalking cycle\nWoolly mammoth  |  Four illustrated movement states / intended loop keys\nA / LH contact\nB / LF contact\nC / RH contact\nD / RF contact\nCycle intent  |  2.60 s / 312 frames at 120 fps (proposed)\nLooping quadruped walk with four distinct limb-contact phases and coordinated torso movement. Slow lateral-sequence quadruped walk proposal: LH,\nLF, RH, RF contacts, overlapping stance, no aerial phase. Columnar leg weight transfer with shoulder rise, slightly swaying trunk and tusks attached to\nhead, layered fur follows body and joint motion.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nLocomotion mechanics and loop closure\nWoolly mammoth  |  Proposed gait phase / contact constraints\nFoot contact timing / native schematic\nPhases are engineering targets, not motion capture. L/R = animal left/right. F/H\n= fore/hind limb.\nCycle phase\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nPlanted / IK lock\nSwing / free\nIllustrative timing. Frame 100% repeats 0% after root stride.\nMotion and deformation intent\nSlow lateral-sequence quadruped walk proposal: LH, LF, RH, RF\ncontacts, overlapping stance, no aerial phase. Columnar leg weight\ntransfer with shoulder rise, slightly swaying trunk and tusks attached\nto head, layered fur follows body and joint motion.\nPrimary movement reference\nLoop closure and contact validation\nAt 100%, match the cycle start after the intended forward root offset.\nKeep planted feet locked to the ground during stance; smoothly lift\nand place swinging feet. Preserve appendage clearance, balanced\nweight, torso movement and shape. Reference art shows illustrative\nkeys; exact foot timing must be checked in 3D.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nModular build and rig specification\nWoolly mammoth  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulations, surfaces and scene\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nRoot / scale\nHeavy body and pelvis\nNeck / skull\nDomed head, ears, eyes\nTrunk\nSegment chain + tip target\nTusks L/R\nRigid spiral ivory roots\nLegs L/R fore/hind\nFour foot IK chains\nCoat / short tail\nMulti-layer groom + tail pivot\nGround / grass\nIndependent prop origins\nRig and deformation\nRoot at chest/pelvis; four columnar leg joints and foot IK with broad pad\ncontrols, head/neck spline, two rigid tusks parented to skull, 22 proposed\ntrunk segments with tip target and grasp control, small ear/short tail\npivots, dense groom layers and collision proxy.\nMaterial palette / production targets\n#4F362A\n#805640\n#B19C7D\n#E1D2B0\nDense dark chocolate underwool and longer rough guard-hair clumps with\nwarmer ends, separate root grooming at joints and ears, aged cream ivory\ntusks with subtle growth texture, leathery trunk wrinkles/digits, muted dark\neyes.\nAsset acceptance checklist\nSmall ears, high shoulders/sloping back, two spirally curved tusks, long\ntrunk and dense shaggy coat. Feeding prop independent, trunk contact,\nno tusk-ground intersections. Rest body supported and legs folded,\nwalking four distinct contacts. Validate coat collisions and tusk roots.\nValidate clean UVs, LODs, material interchange and DCC export.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nVisual styles 01–05\nWoolly mammoth  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nVisual styles 06–10\nWoolly mammoth  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nExact catalogue briefs and coverage\nWoolly mammoth  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding alert pose\nStatic species-proportioned quadruped with four planted feet and a raised head.\n01 / 02\nLine 2641\nWalking cycle\nLooping quadruped walk with four distinct limb-contact phases and coordinated torso movement.\n06 / 07\nLine 2642\nFeeding pose\nStatic animal with head lowered toward a separate food or vegetation prop.\n03 / 05\nLine 2643\nResting pose\nStatic species-appropriate resting body with limbs folded or supported on the ground.\n04 / 05\nLine 2644\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.35\nExtinct animals • rows 2641–2644 • subtype style list, line 540. Ten illustrated\nstyles on pages 09–10.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No actual\nmesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity and surface detail in 3D.\nAwaiting user approval. Extinct colors and soft tissues are artistic reconstruction.\n05 Woolly mammoth  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

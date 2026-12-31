@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_02_Hippogriff_Storyboard.pdf",
+  "sourcePdfSha256": "37a9ffc67d126f6609f280f7968d10e55b2c46a57d819ed5fa3b2c549494765a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Hippogriff / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nHippogriff / turnaround\nAsh-grey sky courser  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nFour-foot standing pose\nStatic character configuration: hippogriff in the four-foot standing pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\nSilver-grey eagle head/crest and black foretalons, equine barrel, two horse hindlegs and hooves, two silver\nslate shoulder wings, long black horse tail. No tack.\nProposed scene dimensions\nShoulder height\n1.6 m\nLength nose to rump\n2.45 m\nWingspan\n6.2 m\nTail length\n0.95 m\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nHippogriff  |  Enlarged modeling and material studies\nEagle crest, beak and eye\nLayered silver wing shoulder and primaries\nForetalon vs equine hind hoof\nEquine flank and black tail root\nMaterial and anatomy construction\nSilver and slate flight feathers, dappled grey equine coat, charcoal horn and hooves, dark horse tail strands; feather-to-coat edge is a graded groom\nboundary.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Wings-spread display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWings-spread display pose\nHippogriff  |  Exact static configuration / supporting angles\nWings at full extension / front three-quarter, four feet planted\nWing spread / flank view showing feather and horse-body connection\nWings at full extension / front three-quarter, four feet planted /\nalternate view\nWing spread / flank view showing feather and horse-body connection\n/ alternate view\nExact catalogue requirement\nStatic character configuration: hippogriff in the wings-spread display pose configuration. The mesh, pose and visible appendages preserve the parent\ncreature anatomy; any support surface is a separate prop.\nDesign and production intent\nWings at full extension / front three-quarter, four feet planted. Flight has no leg contacts. Landing uses talon and hoof IK independently; wings flare to brake, body\nheight falls only until contacts engage. Ground and collision are independent.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWingbeat flight cycle\nHippogriff  |  Four illustrated intended key poses, not measured animation\nA / Raised wings / airborne legs tucked\nB / Horizontal descending wing stroke\nC / Low downstroke / tucked foretalons and horse hooves\nD / Recovery / upward sweep\nExact catalogue requirement  |  1.50 s / 180 frames at 120 fps\nAnimated sequence: hippogriff in the wingbeat flight cycle configuration. Articulated wings, body balance and trailing appendages follow the flying state.\nDesign and production intent\nRepeatable high–mid–low–recovery wing sweep. Foretalons and horse hind hooves tuck into flight silhouette, body pitched gently forward. Tail counters pitch;\nflight feathers articulate independently.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Landing motion",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nLanding motion\nHippogriff  |  Four illustrated intended key poses, not measured animation\nA / Descending, wings swept wide, legs extending\nB / Foretalons reach / approaching independent ground\nC / Foretalons contact, hocks flex, wings brake\nD / Hind hooves land; weight accepted, wings start folding\nExact catalogue requirement  |  2.00 s / 240 frames at 120 fps\nAnimated sequence: hippogriff in the landing motion configuration. The mesh, pose and visible appendages preserve the parent creature anatomy; any\nsupport surface is a separate prop.\nDesign and production intent\nNon-loop landing: reduce root height and horizontal velocity, extend foretalons, lock fore contacts, flex hocks as hind hooves touch, settle torso and fold wings.\nSeparate ground plane; no clipping or foot sliding.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nHippogriff  |  Proposed key timing / contact and loop constraints\nWingbeat flight cycle\n1.50 s / 180 frames at 120 fps (proposal)\nWing elevation / relative\nHigh\nNeutral\nLow\n0%\n25%\n50%\n75%\n100%\n100% repeats 0%; root movement handled separately.\nKey pose / intended motion\nLoop / transition intent\nRepeatable high–mid–low–recovery wing sweep. Foretalons and horse hind hooves\ntuck into flight silhouette, body pitched gently forward. Tail counters pitch; flight\nfeathers articulate independently.\nLanding motion\n2.00 s / 240 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nFore pair\nHind pair\nPlanted / IK lock\nSwing / free\nNon-loop: land and hold, do not reset.\nKey pose / intended motion\nLoop / transition intent\nNon-loop landing: reduce root height and horizontal velocity, extend foretalons,\nlock fore contacts, flex hocks as hind hooves touch, settle torso and fold wings.\nSeparate ground plane; no clipping or foot sliding.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nHippogriff  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / neck\nWing L\nWing R\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nFlight has no leg contacts. Landing uses talon and hoof IK independently; wings flare to brake, body height falls only until contacts engage. Ground\nand collision are independent.\nAcceptance checks\nEagle foretalons, horse hind hooves and horse tail, not lion paws; four total legs and two wings. Clearly distinguished airborne flight and touchdown phases;\nexact impacts remain proposed.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nHippogriff  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nEquine trunk\nUnified transition at withers\nEagle head\nBeak and feather crest\nForetalons\n2 digit IK / floor locks\nHorse hindlegs\n2 hoof IK chains\nTwo wings\nRoot, elbow, wrist, fan\nTail\nSpline + groom\nGround\nSeparate collision plane\nRig and deformation\nQuadruped root and equine spine, eagle beak and foretalon digits, two\nequine hindleg IK chains with hoof roll; bilateral wing roots, bone\nsegments/feather controls; tail spline and staged landing contact\nconstraints.\nMaterial palette / production targets\n#A5A9A7\n#434B53\n#DBDEDA\n#332D2B\nSilver and slate flight feathers, dappled grey equine coat, charcoal horn and\nhooves, dark horse tail strands; feather-to-coat edge is a graded groom\nboundary.\nAsset acceptance checklist\nEagle foretalons, horse hind hooves and horse tail, not lion paws; four\ntotal legs and two wings. Clearly distinguished airborne flight and\ntouchdown phases; exact impacts remain proposed. Validate clean UVs,\nLODs, material interchange and DCC export.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nHippogriff  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nHippogriff  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nHippogriff  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nFour-foot standing pose\nStatic character configuration: hippogriff in the four-foot standing pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2752\nWings-spread display pose\nStatic character configuration: hippogriff in the wings-spread display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03 / 07\nLine 2753\nWingbeat flight cycle\nAnimated sequence: hippogriff in the wingbeat flight cycle configuration. Articulated wings, body balance and trailing\nappendages follow the flying state.\n04 / 06\nLine 2754\nLanding motion\nAnimated sequence: hippogriff in the landing motion configuration. The mesh, pose and visible appendages preserve the\nparent creature anatomy; any support surface is a separate prop.\n05 / 06\nLine 2755\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2752–2755 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n02 Hippogriff  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

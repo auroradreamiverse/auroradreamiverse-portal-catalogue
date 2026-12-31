@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_06_Pufferfish_Storyboard.pdf",
+  "sourcePdfSha256": "52ffea96e7922f7b95f801f2e8629c7cdd25f5277fbcd9ad089507eff5aa7910",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Pufferfish / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nPufferfish / turnaround\nAdult white-spotted / olive brown  |  Arothron hispidus\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n01 / 10\nDeflated / lateral\nDeflated / dorsal\nDeflated / ventral\nDeflated / anterior three-quarter\nDeflated swimming pose\nStatic streamlined resting body with fins spread. Natural white-spotted puffer, olive green-brown rounded\nelongated body in deflated state, numerous small pale spots on head/back/flanks and tail, white belly bars,\nblunt snout and small beak-like mouth, natural round eyes, small pectorals, posterior dorsal and anal fins,\nrounded caudal fin, no pelvic fins. Short low skin spinules, not long porcupine spines.\nProposed scene dimensions\nDeflated length\n0.34 m\nDeflated max width\n0.105 m\nFin span\n0.18 m\nInflated max diameter\n0.27 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nPufferfish  |  Species-specific modeling and material close-ups\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / eye and beak-like mouth\nWhite spot and belly stripe pattern\nPectoral root / rear fin layout\nTail and short skin spinules\nMaterial and anatomy construction\nFine white spots over olive skin, pale belly stripes, small embedded prickles; elastic UV surface and deformation correctives for expansion; fine translucent fin\nrays.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Inflated display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nInflated display pose\nPufferfish  |  Exact catalogue configuration study\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n03 / 10\nInflated / lateral\nInflated / dorsal three-quarter\nInflated / front\nSkin spinules and fixed fin roots\nExact catalogue requirement\nStatic rounded inflated body with surface spines visible where present in the design.\nConfiguration intent\nInflated spherical display, same head and eyes, continuous body and attached fins, visible short surface spinules; compare deflated form.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nPufferfish  |  Independent elements and pose constraints\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nDeflated\nInflated\nVolume shape key\nNo props; inflation as body volume shape key with smooth anchored fins, mouth\nand eyes; test self-collision and maintain mouth position.\nScene assembly\nNo props; inflation as body volume shape key with smooth anchored fins, mouth and eyes; test self-collision and maintain mouth position. Inflated spherical\ndisplay, same head and eyes, continuous body and attached fins, visible short surface spinules; compare deflated form.\nAcceptance checks\nDeflated vs inflated clearly different volumes, same markings/head/attachments, only short skin spinules, no pelvic fins or porcupine spines. Confirm all\nclearances and continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Fin-powered swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nFin-powered swimming loop\nPufferfish  |  Four illustrated movement states / intended loop keys\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n05 / 10\nA / fins neutral\nB / paired fins sweep\nC / fins pass neutral\nD / fins reverse sweep\nCycle intent  |  0.70 s / 84 frames at 120 fps (proposed)\nLooping small paired-fin and tail movements with little torso bend. Small rapid pectoral and posterior dorsal/anal movements, minor caudal sweep, body stays nearly\nrigid and deflated. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nPufferfish  |  Kinematic controls and phase constraints\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n06 / 10\nFin actuation / stable body keys\nPaired-fin and tail deflection is localized; central body stays nearly rigid, deflated.\nNative diagram; not measured kinematics.\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nSmall rapid pectoral and posterior dorsal/anal movements, minor caudal sweep,\nbody stays nearly rigid and deflated. Preserve body volume and fin attachment;\nuse local deformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nPufferfish  |  Proposed Sarga / DCC production handoff\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nSmall L/R pectorals only\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nInflation corrective shape keys\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 8 axial joints, paired pectoral ray groups, dorsal/anal and caudal flex;\ninflation morph with corrective eye/mouth/fin root shape keys, spinule reveal\nand UV stretch checks.\nMaterial palette / production targets\n#78805C\n#C5C6A7\n#F3E9CD\n#404D39\nFine white spots over olive skin, pale belly stripes, small embedded prickles;\nelastic UV surface and deformation correctives for expansion; fine translucent fin\nrays.\nAsset acceptance checklist\n• Deflated vs inflated clearly different volumes, same\nmarkings/head/attachments, only short skin spinules, no pelvic fins or\nporcupine spines.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nPufferfish  |  Exact catalogue style set / identity retained\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nPufferfish  |  Exact catalogue style set / identity retained\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nPufferfish  |  Source traceability / three exact subvariants\n06 Pufferfish  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nDeflated swimming pose\nStatic streamlined resting body with fins spread.\n01 / 02\nLine 2468\nInflated display pose\nStatic rounded inflated body with surface spines visible where present in the design.\n03 / 04\nLine 2469\nFin-powered swimming loop\nLooping small paired-fin and tail movements with little torso bend.\n05 / 06\nLine 2470\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2468–2470 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

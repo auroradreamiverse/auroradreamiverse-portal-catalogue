@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_01_Griffin_Storyboard.pdf",
+  "sourcePdfSha256": "675069534ecf51da7de68a590356d2b72cecde79b519d15a5e1246cba4c26fb5",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Griffin / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nGriffin / turnaround\nBronze-crowned mountain guardian  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nFour-foot standing pose\nStatic character configuration: griffin in the four-foot standing pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop. Golden\neagle head and taloned forelegs, russet lion torso and hind paws, two shoulder-mounted wings, long tufted\nlion tail. Dark amber eyes, swept bronze crest, no armor.\nProposed scene dimensions\nShoulder height\n1.45 m\nBeak to rump\n2.25 m\nWingspan\n5.8 m\nTail length\n1.1 m\n01 Griffin  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nGriffin  |  Enlarged modeling and material studies\nHooked eagle beak, amber eye and crown feathers\nWing root / overlapping primary and covert feathers\nEagle talon forefoot vs lion hind paw\nLion tail root / transition from fur to feathers\nMaterial and anatomy construction\nGolden upper feather mantle, layered brown flight feathers, tawny russet short fur, dark keratin beak and talons; feather rows must overlap but\nremain separable.\n01 Griffin  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Wings-spread display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWings-spread display pose\nGriffin  |  Exact static configuration / supporting angles\nGrounded, wings spread to full span / front three-quarter\nWide wings spread / lateral-oblique, all feet planted\nExact catalogue requirement\nStatic character configuration: griffin in the wings-spread display pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nGrounded, wings spread to full span / front three-quarter. Four-point standing/crouch on separate ground or rock. When wings spread, feather tips avoid shoulder\nand flank. Primary feathers follow wrist; tucked paws do not intersect belly.\n01 Griffin  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Wingbeat flight cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWingbeat flight cycle\nGriffin  |  Four illustrated intended key poses, not measured animation\nA / High upstroke / above body\nB / Mid downstroke / wings near horizontal\nC / Low downstroke / wings below shoulder\nD / Recovery upstroke / wings rising and slightly folded\nExact catalogue requirement  |  1.40 s / 168 frames at 120 fps\nAnimated sequence: griffin in the wingbeat flight cycle configuration. Articulated wings, body balance and trailing appendages follow the flying state.\nDesign and production intent\nWingbeat: paired wing roots rotate through high, neutral, low and recovery; elbow and wrist fold late on recovery; body gently rises at downstroke, foretalons and\nhind paws tucked, tail counters pitch. No ground contact in flight.\n01 Griffin  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Perched crouch",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nPerched crouch\nGriffin  |  Exact static configuration / supporting angles\nPerched crouch on independent flat rock / side\nPerched crouch / anterior oblique showing foretalon contact\nExact catalogue requirement\nStatic character configuration: griffin in the perched crouch configuration. The mesh, pose and visible appendages preserve the parent creature anatomy;\nany support surface is a separate prop.\nDesign and production intent\nPerched crouch on independent flat rock / side. Four-point standing/crouch on separate ground or rock. When wings spread, feather tips avoid shoulder and flank.\nPrimary feathers follow wrist; tucked paws do not intersect belly.\n01 Griffin  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nGriffin  |  Proposed key timing / contact and loop constraints\nWingbeat flight cycle\n1.40 s / 168 frames at 120 fps (proposal)\nWing elevation / relative\nHigh\nNeutral\nLow\n0%\n25%\n50%\n75%\n100%\n100% repeats 0%; root movement handled separately.\nMotion and deformation\nWingbeat: paired wing roots rotate through high, neutral, low and\nrecovery; elbow and wrist fold late on recovery; body gently rises at\ndownstroke, foretalons and hind paws tucked, tail counters pitch. No\nground contact in flight.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n01 Griffin  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nGriffin  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / neck\nWing L\nWing R\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nFour-point standing/crouch on separate ground or rock. When wings spread, feather tips avoid shoulder and flank. Primary feathers follow wrist;\ntucked paws do not intersect belly.\nAcceptance checks\nTwo wings, four limbs, eagle foretalons and lion hind paws, continuous chest transition; broad spread poses, grounded crouch, airborne wingbeat keys.\nFeather overlap and talon clearance need 3D validation.\n01 Griffin  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nGriffin  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nBody / skin\nUnified shoulder-to-lion transition\nEagle head\nSkull and beak hinge\nForelegs / talons\n2 IK chains, grasp digits\nHindlegs / paws\n2 lion-leg IK chains\nWing L / R\n3 bone segments + feather fans\nTail\nTapered FK spline and tuft\nRock / ground\nIndependent contact prop\nRig and deformation\nChest root, quadruped spine, independent eagle skull/jaw, 4 leg IK\nchains, 2 wings with shoulder/elbow/wrist and feather fan controls, 12 tail\ncontrols. Perch is a separate origin; wing stroke driver phased with body\nrise.\nMaterial palette / production targets\n#A77943\n#593D28\n#C7A66B\n#343331\nGolden upper feather mantle, layered brown flight feathers, tawny russet short\nfur, dark keratin beak and talons; feather rows must overlap but remain\nseparable.\nAsset acceptance checklist\nTwo wings, four limbs, eagle foretalons and lion hind paws, continuous\nchest transition; broad spread poses, grounded crouch, airborne wingbeat\nkeys. Feather overlap and talon clearance need 3D validation. Validate\nclean UVs, LODs, material interchange and DCC export.\n01 Griffin  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nGriffin  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n01 Griffin  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nGriffin  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n01 Griffin  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nGriffin  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nFour-foot standing pose\nStatic character configuration: griffin in the four-foot standing pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2748\nWings-spread display pose\nStatic character configuration: griffin in the wings-spread display pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n03 / 07\nLine 2749\nWingbeat flight cycle\nAnimated sequence: griffin in the wingbeat flight cycle configuration. Articulated wings, body balance and trailing\nappendages follow the flying state.\n04 / 06\nLine 2750\nPerched crouch\nStatic character configuration: griffin in the perched crouch configuration. The mesh, pose and visible appendages preserve\nthe parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2751\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2748–2751 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n01 Griffin  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

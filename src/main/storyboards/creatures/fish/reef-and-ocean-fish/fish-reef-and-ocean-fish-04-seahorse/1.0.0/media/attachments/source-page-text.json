@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_04_Seahorse_Storyboard.pdf",
+  "sourcePdfSha256": "caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Seahorse / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nSeahorse / turnaround\nAdult golden yellow / subtle dark speckles  |  Hippocampus kuda\n04 Seahorse  •  Original concept storyboard / proposed production targets\n01 / 10\nUpright hover / lateral\nAnterior / front\nPosterior / dorsal fin\nAnterior three-quarter\nUpright hovering pose\nStatic upright fish with curled prehensile tail and head angled forward. Natural upright seahorse, horse-like\nhead with thick tubular snout, small rounded low coronet swept backward, bony ringed trunk, pale golden\nyellow with brown fine speckles, curled prehensile tail without caudal fin, small transparent dorsal fin on\nrear trunk and tiny paired pectorals near gills, no pelvic fins.\nProposed scene dimensions\nUpright height\n0.145 m\nMaximum trunk width\n0.028 m\nHead / snout length\n0.033 m\nCurl diameter\n0.048 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nSeahorse  |  Species-specific modeling and material close-ups\n04 Seahorse  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / snout and coronet\nRinged trunk and golden mottling\nDorsal fin / small pectoral root\nPrehensile tail / curl\nMaterial and anatomy construction\nSubtle bony ring relief, golden/mottled matte skin, clear pale fin membranes and transparent rays. Use smooth skin weights across rings; no hard mechanical\nhinge.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Tail-gripping pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nTail-gripping pose\nSeahorse  |  Exact catalogue configuration study\n04 Seahorse  •  Original concept storyboard / proposed production targets\n03 / 10\nTail grip / side\nTail grip / opposite\nTail grip / three-quarter\nContact / enlarged tail and\nstem\nExact catalogue requirement\nStatic tail wrapped around a separate seagrass stem.\nConfiguration intent\nPrehensile tail curves around independent thin green seagrass stem with visible separated contact; upright trunk stable.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nSeahorse  |  Independent elements and pose constraints\n04 Seahorse  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nSeparate seagrass\nGrip / contact\nSeagrass a separate mesh with stem collider and independent origin; tail grip\nconstraint, no tail interpenetration; free release.\nScene assembly\nSeagrass a separate mesh with stem collider and independent origin; tail grip constraint, no tail interpenetration; free release. Prehensile tail curves around\nindependent thin green seagrass stem with visible separated contact; upright trunk stable.\nAcceptance checks\nPreserve upright head/snouted profile, rounded coronet, bony rings and curled tail, no fish tail fin; grip must visibly wrap stem. Confirm all clearances and\ncontinuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Dorsal-fin hovering loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nDorsal-fin hovering loop\nSeahorse  |  Four illustrated movement states / intended loop keys\n04 Seahorse  •  Original concept storyboard / proposed production targets\n05 / 10\nA / upright fin neutral\nB / fin flexes to one side\nC / passes neutral\nD / opposite fin flex\nCycle intent  |  0.25 s / 30 frames at 120 fps (review cycle) (proposed)\nLooping small dorsal-fin motion while maintaining upright posture. Upright body remains almost stationary, dorsal membrane undulates rapidly, tiny paired pectorals\nsteer; curl remains stable, no caudal fin. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nSeahorse  |  Kinematic controls and phase constraints\n04 Seahorse  •  Original concept storyboard / proposed production targets\n06 / 10\nDorsal-fin flutter / edge keys\nSchematic of dorsal fin membrane, not whole-body sway. A small traveling wave\nmoves along the fin. Native diagram; not measured kinematics.\nWave to rear\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nUpright body remains almost stationary, dorsal membrane undulates rapidly,\ntiny paired pectorals steer; curl remains stable, no caudal fin. Preserve body\nvolume and fin attachment; use local deformation channels rather than disjoint\nmeshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nSeahorse  |  Proposed Sarga / DCC production handoff\n04 Seahorse  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nSmall L/R pectorals only\nMedian / tail fins\nDorsal flutter; no caudal fin\nSpecialized control\nDorsal flutter / prehensile tail\nIndependent scene\nSeagrass / water volume\nRig and deformation\nRoot + 10 axial joints, multi-segment 20-joint prehensile tail, spline\ngrip/collision constraints, dorsal fin ray lattice, two small pectorals,\nhead/jaw/eye controls.\nMaterial palette / production targets\n#D9A748\n#8A6432\n#E7C77B\n#BF9451\nSubtle bony ring relief, golden/mottled matte skin, clear pale fin membranes and\ntransparent rays. Use smooth skin weights across rings; no hard mechanical\nhinge.\nAsset acceptance checklist\n• Preserve upright head/snouted profile, rounded coronet, bony rings and\ncurled tail, no fish tail fin; grip must visibly wrap stem.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nSeahorse  |  Exact catalogue style set / identity retained\n04 Seahorse  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and\npigments.\n02 Semi-realistic\nSoftened surface detail;\nbelievable form.\n03 Stylized\nGrouped forms and designed\nshape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic\noutlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nSeahorse  |  Exact catalogue style set / identity retained\n04 Seahorse  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft /\norigami\nLayered paper and folded\nsurfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nSeahorse  |  Source traceability / three exact subvariants\n04 Seahorse  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nUpright hovering pose\nStatic upright fish with curled prehensile tail and head angled forward.\n01 / 02\nLine 2462\nDorsal-fin hovering loop\nLooping small dorsal-fin motion while maintaining upright posture.\n05 / 06\nLine 2463\nTail-gripping pose\nStatic tail wrapped around a separate seagrass stem.\n03 / 04\nLine 2464\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2462–2464 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

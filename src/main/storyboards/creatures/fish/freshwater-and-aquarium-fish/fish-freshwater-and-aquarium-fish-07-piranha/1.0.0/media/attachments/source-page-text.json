@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Freshwater_and_Aquarium_Fish_07_Piranha_Storyboard.pdf",
+  "sourcePdfSha256": "2450b67eb79e9f05141b584f5f0b8ac769dc06fc0d3b0f7754e20965bb218039",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Species identity & turnaround",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nSpecies identity & turnaround\nPygocentrus nattereri • Adult red-bellied piranha; original model-design concept.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n01 / 10\nLeft profile\nFront / head-on\nDorsal / top\nRear / caudal\nPROPOSED MODEL SCALE\n0.24 m total length; 0.12 m fin-inclusive height; 0.05 m width\nSilver-gray micro-scales and gold flecks, orange red throat and belly, dark fins with translucent rays, small ivory teeth when mouth\nopens.\nSURFACE PALETTE\nIndicative swatches\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Anatomy & material detail",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nAnatomy & material detail\nEnlarged original studies reveal the structures required for modeling, surfacing and deformation. Confirm anatomy before sculpting.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n02 / 10\nBlunt head / lower jaw and small teeth\nSilver flecked scales and red belly\nDorsal, adipose and anal fin detail\nDark forked caudal and peduncle\nANATOMY / MATERIAL INTENT\nSilver-gray micro-scales and gold flecks, orange red throat and belly, dark fins with translucent rays, small ivory teeth when mouth opens.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Required static pose studies",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nRequired static pose studies\nSeparate level swim and turning configurations. Lateral bend is in the water plane; no vertical body twist.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n03 / 10\nLevel swimming pose\nFins deployed and body substantially level.\nTurning pose\nRear trunk curves; fins angle to stabilize the turn.\nPOSE ACCEPTANCE\nWaterborne support only. No floor contact; maintain natural fin roots and body profile. Head and tail maintain coherent anatomy across both configurations.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Turning geometry & fin clearance",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nTurning geometry & fin clearance\nDorsal / high-angle views expose changes in curvature and the separation between paired fins.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n04 / 10\nLevel swimming / dorsal support\nStraight or near-straight axial alignment.\nTurning / lateral bend and fin trim\nBody curvature seen from above; fins follow turn.\nCLEARANCE / SCALE TARGET\nTail tip ±0.04 m; turn radius 0.31 m; yaw target 25°. Keep fish, water volume, surface and tank/terrain independent; allow space for full fin deployment and turn arc.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nForward swimming loop\nFour ordered key-pose concepts; dorsal diagram on next page is the timing and direction authority.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n05 / 10\n01 / Tail sweep A\nTail displaced toward one side.\n02 / Neutral crossing A\nPosterior spine passes toward neutral.\n03 / Opposite sweep B\nOpposite lateral displacement.\n04 / Neutral crossing B\nReturn passage; reverse velocity.\nACTION CHARACTER\nCompact tail-driven lateral wave and controlled posterior bend, head stable. Fin stabilization and slight caudal fold; no sudden attack or caricature mouth motion.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Tail propulsion / phase and loop closure",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nTail propulsion / phase and loop closure\nDorsal schematics show the actual lateral bending direction; concept artwork illustrates intent, not tracked motion.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n06 / 10\n01 / 0%\nUpper sweep\n02 / 25%\nNeutral / crossing A\n03 / 50%\nLower sweep\n04 / 75%\nNeutral / crossing B\nRepeat pose 01 at 100% / position and tangent match\nNORMALIZED TAIL / POSTERIOR BODY CHANNELS\n0%  0.00s\n25%  0.20s\n50%  0.39s\n75%  0.58s\n100%  0.78s\nCaudal yaw\nRear body yaw\nPectorals: trim\nNominal 0.78 s in-place loop. Opposite crossing velocities at 25% and 75%; matching start/end transforms and tangents. World translation and steering remain independent.\nMOTION ACCEPTANCE\nCompact tail-driven lateral wave and controlled posterior bend, head stable. Fin stabilization and slight caudal fold; no sudden attack or caricature mouth motion.\nProposed scale: Tail tip ±0.04 m; turn radius 0.31 m; yaw target 25°.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Rig, constraints & component architecture",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nRig, constraints & component architecture\nProposed Blender-to-Unreal hierarchy; technical diagram describes control topology, not an implemented mesh or armature.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n07 / 10\nDorsal control schematic / posterior wave\nHead held\nLateral bend increases aft\nCaudal fin\nProfile fin roots / ray fans (schematic)\nHead / gill\nPosterior chain\nTail rays\nComponent hierarchy\nroot / swim_CTRL\nMeters, +Z up / -Y forward / X width in Blender; export to UE +X forward.\nbody / spine_01..06\nPosterior yaw wave with proximal falloff; species-specific joint count; protect head.\nhead / jaw / operculum\nSmall mouth hinge and respiratory cover; eyeballs as independent controls.\ncaudal / fin-ray chains\nCaudal bend/twist, membrane ray fan and delay; preserve tail silhouette.\npaired fin controls\nIndependent pectoral and pelvic pitch/yaw; dorsal and anal fans trim and fold.\nmaterial / env interfaces\nBody and translucent fins separate slots, water surface/tank as separate geometry.\nMaterial, rig & deformation\nDeep torso stays coherent, 4 posterior spine bones and caudal fan. Jaw hinge\nwith matching teeth parented to upper/lower jaw, gill-cover, paired\npectoral/pelvic controls, small adipose follows trunk.\nUse editable masks, stable UVs and explicit deformation weights. Export baked\ntransforms and test each intended state; separate environmental geometry.\nScale, morphology & contact\n0.24 m total length; 0.12 m fin-inclusive height; 0.05 m width. Tail tip ±0.04 m; turn\nradius 0.31 m; yaw target 25°.\nSilver-gray micro-scales and gold flecks, orange red throat and belly, dark fins with\ntranslucent rays, small ivory teeth when mouth opens.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01-05",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nVisual styles 01-05\nFive distinct visual construction and material approaches; preserve recognizable species anatomy and functional silhouette.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n08 / 10\nPhotorealistic\nNatural silhouette and proportions; physically based surface,\ntranslucency and microdetail.\nSemi-realistic\nBelievable silhouette and anatomy; softened microdetail and\ncontrolled material variation.\nStylized\nArt-directed geometry and value grouping; simplify while\nretaining distinguishing structures.\nCartoon\nReadable rounded shapes and clear colors; retain the species-specific functional anatomy.\nAnime\nGraphic linework and cel shading; preserve silhouette, distinguishing colors and anatomy.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06-10",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nVisual styles 06-10\nFive distinct visual construction and material approaches; preserve recognizable species anatomy and functional silhouette.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n09 / 10\nLow-poly art\nFaceted mesh and economical surfaces; keep principal joints\nand contact/fin geometry.\nVoxel\nGrid-aligned voxel construction; preserve appendage count,\noverall shape and palette.\nClay / claymation\nMatte sculpted clay; subtle seams and tool texture, tactile\nmorphology without lost anatomy.\nPaper-craft / origami\nFolded or layered paper, crisp facets/creases; separate pieces indicate functional anatomy.\nToy-like / miniature\nMolded or painted collectible miniature; controlled gloss, subtle part joins and preserved\nsilhouette.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue brief & coverage",
+      "text": "AURORA DREAMIVERSE  /  CATALOGUE STORYBOARDS\n5.30  /  FRESHWATER & AQUARIUM FISH  /  07  PIRANHA\nExact catalogue brief & coverage\nCatalogue wording is reproduced verbatim. Exemplar, design dimensions, timing and rig proposals remain subject to user approval.\nSOURCE  •  Catalogue rev 0.7  |  Section 5.30  |  Original concept / proposed production targets\n10 / 10\nCATALOGUE VARIANT / PIRANHA\nSUBVARIANT / SOURCE LINE\nEXACT EXPLANATION\nPAGE\nLevel swimming pose\nLine 2507\nStatic fish with fins extended and streamlined body.\n03\nForward swimming loop\nLine 2508\nLooping lateral tail propulsion with fin stabilization.\n05-06\nTurning pose\nLine 2509\nStatic curved torso and angled fins showing a swimming turn.\n03-04\nIdentity / technical targets\nAdult red-bellied piranha (Pygocentrus nattereri). Proposed dimensions: 0.24 m\ntotal length; 0.12 m fin-inclusive height; 0.05 m width.\nCycle target 0.78 s in-place. Compact tail-driven lateral wave and controlled\nposterior bend, head stable. Fin stabilization and slight caudal fold; no sudden\nattack or caricature mouth motion.\nStyles: pages 08-09. Anatomy: page 02. Rig: page 07. All visual studies are original\ngenerated concept illustrations.\nSource / research / validation\nAurora_Dreamiverse_Portal_Catalogue.adoc | rev 0.7 | 2026-12-12 | subtype styles line\n535; detail table lines 2482-2510.\nCalifornia Department of Fish & Wildlife – Piranhas\nDeep body, colour and short powerful jaw morphology.\nGenerated views and poses are concepts, not scans or tracked frames. Verify exact\nmorphology, fin or appendage counts, pose mechanics, contact, weights and timing in\n3D. Awaiting user approval.\n"
+    }
+  ]
+}

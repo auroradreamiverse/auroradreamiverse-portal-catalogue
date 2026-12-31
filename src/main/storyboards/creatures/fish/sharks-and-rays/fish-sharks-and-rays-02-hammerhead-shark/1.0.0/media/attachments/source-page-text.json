@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Sharks_and_Rays_02_Hammerhead_shark_Storyboard.pdf",
+  "sourcePdfSha256": "bad081d89fe72c4907333eaf697cf82eac4a46d30d9d6f0e1b41994be46551b4",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Hammerhead shark / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nHammerhead shark / turnaround\nGreat hammerhead / adult gray olive  |  Sphyrna mokarran\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Distinct broad flat cephalofoil with nearly straight front\nmargin and shallow central notch; eyes at outer ends and nostrils near outer leading edge, mouth ventral,\nfive gill slits behind head on each side; tall strongly swept first dorsal, smaller rear dorsal, paired pectoral\nand pelvic fins, anal fin and asymmetrical vertical caudal fin, olive-gray dorsum and pale belly.\nProposed scene dimensions\nTotal length\n4.10 m\nMaximum trunk width\n0.60 m\nPectoral span\n1.85 m\nVertical depth incl. fins\n1.95 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nIdentity and anatomy details\nHammerhead shark  |  Species-specific modeling and material close-ups\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n02 / 10\nDorsal cephalofoil / full body\nHead underside / mouth and gills\nHigh first dorsal / pectoral root\nCaudal fin / peduncle\nMaterial and anatomy construction\nSubtle gray-olive denticle texture and white ventrum; cephalofoil holds firm flattened profile; fin trailing edges thin; round dark eyes.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nTurning pose\nHammerhead shark  |  Exact catalogue configuration study\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / dorsal three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nBanked three-quarter / fin and tail angle\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nCurved posterior trunk, yaw and banking pectoral fins; keep head rigid relative to skull and maintain broad flattened lateral shape.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nControl, contact and clearance\nHammerhead shark  |  Independent elements and pose constraints\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nSeparate water volume; root centered behind gills, keep fin collision envelopes and\nrigid cephalofoil; no props.\nScene assembly\nSeparate water volume; root centered behind gills, keep fin collision envelopes and rigid cephalofoil; no props. Curved posterior trunk, yaw and banking pectoral\nfins; keep head rigid relative to skull and maintain broad flattened lateral shape.\nAcceptance checks\nPreserve nearly straight cephalofoil, lateral eye placement, tall recurved first dorsal, five gills, correct vertical tail and continuous fin roots. Confirm all clearances\nand continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nForward swimming loop\nHammerhead shark  |  Four illustrated movement states / intended loop keys\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  1.65 s / 198 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Horizontal lateral tail oscillation with small anterior sway; broad head follows smooth yaw without flexing like a\nwing; stable roll and fin pitch. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nLocomotion mechanics and loop closure\nHammerhead shark  |  Kinematic controls and phase constraints\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nHorizontal lateral tail oscillation with small anterior sway; broad head follows\nsmooth yaw without flexing like a wing; stable roll and fin pitch. Preserve body\nvolume and fin attachment; use local deformation channels rather than disjoint\nmeshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nModular build and rig specification\nHammerhead shark  |  Proposed Sarga / DCC production handoff\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 16 spine joints; rigid cephalofoil parented to skull; separate eyes at\ntips, jaw, pectoral/pelvic L/R, dorsal and anal support, peduncle and caudal fin\ncontrols.\nMaterial palette / production targets\n#6D7770\n#434F4D\n#E1E0D6\n#9DA9A1\nSubtle gray-olive denticle texture and white ventrum; cephalofoil holds firm\nflattened profile; fin trailing edges thin; round dark eyes.\nAsset acceptance checklist\n• Preserve nearly straight cephalofoil, lateral eye placement, tall recurved first\ndorsal, five gills, correct vertical tail and continuous fin roots.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 01–05\nHammerhead shark  |  Exact catalogue style set / identity retained\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 06–10\nHammerhead shark  |  Exact catalogue style set / identity retained\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nExact catalogue briefs and coverage\nHammerhead shark  |  Source traceability / three exact subvariants\n02 Hammerhead shark  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2432\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2433\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2434\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.28\nFish > Sharks and rays • rows 2432–2434 • subtype style list, line 533. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

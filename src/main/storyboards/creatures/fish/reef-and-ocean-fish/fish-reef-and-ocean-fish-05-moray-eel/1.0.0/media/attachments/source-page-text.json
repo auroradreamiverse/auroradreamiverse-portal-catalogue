@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_05_Moray_eel_Storyboard.pdf",
+  "sourcePdfSha256": "12d12786b77d1d3202778b61414250a171795b5f861cad913526b323bffc8a11",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Moray eel / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nMoray eel / turnaround\nAdult giant moray / brown leopard-like spots  |  Gymnothorax javanicus\n05 Moray eel  •  Original concept storyboard / proposed production targets\n01 / 10\nEmerging / profile and rock opening\nEmerging / three-quarter\nIsolated entire body / lateral\nIsolated entire body / overhead\nCrevice-emerging pose\nStatic head and forebody emerging from a separate rock opening. Long snake-like muscular eel with blunt\nhead, rounded small eyes, slightly protruding jaw, dark spots on golden-brown skin, dark small circular gill\nopening, paired nostril tubes, continuous low long dorsal fin extending from behind head around tail into\nanal fin, no pectoral or pelvic fins. Natural short pointed teeth, non-gory.\nProposed scene dimensions\nTotal length\n1.65 m\nMaximum trunk width\n0.12 m\nMaximum body depth\n0.22 m\nRock opening diameter\n0.28 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nMoray eel  |  Species-specific modeling and material close-ups\n05 Moray eel  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / mouth gill opening and nostrils\nSpot pattern / skin\nContinuous dorsal fin root\nTapered rear body and median fin\nMaterial and anatomy construction\nSlick subtly mottled skin, brown irregular dark spots and dark gill region; continuous dorsal/anal membrane and delicate rays; separate inner mouth, teeth and\neyes.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Open-jaw pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nOpen-jaw pose\nMoray eel  |  Exact catalogue configuration study\n05 Moray eel  •  Original concept storyboard / proposed production targets\n03 / 10\nOpen jaw / curved body\nOpen jaw / alternate angle\nOpen jaw / full curve overhead\nJaw and teeth / non-gory detail\nExact catalogue requirement\nStatic head with mouth open while the rear body remains curved.\nConfiguration intent\nOpen mouth showing small natural teeth, remaining body in smooth S-curve; no rock needed; non-gory neutral studio.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nMoray eel  |  Independent elements and pose constraints\n05 Moray eel  •  Original concept storyboard / proposed production targets\n04 / 10\nCrevice emergence / independent rock\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nSeparate rock\nClear opening\nIndependent rock opening with clear passage larger than forebody diameter; root\nslides through without clipping. Jaw and teeth independently editable.\nScene assembly\nIndependent rock opening with clear passage larger than forebody diameter; root slides through without clipping. Jaw and teeth independently editable. Open\nmouth showing small natural teeth, remaining body in smooth S-curve; no rock needed; non-gory neutral studio.\nAcceptance checks\nNo pectoral/pelvic fins, small gill opening, continuous long median fin and tapered tail; preserve spot UVs, opening clearance and jaw anatomy. Confirm all\nclearances and continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Undulating swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nUndulating swimming loop\nMoray eel  |  Four illustrated movement states / intended loop keys\n05 Moray eel  •  Original concept storyboard / proposed production targets\n05 / 10\nA / first S-wave\nB / wave moves posteriorly\nC / reversed S-wave\nD / wave approaches closure\nCycle intent  |  2.20 s / 264 frames at 120 fps (proposed)\nLooping sinuous whole-body movement with long dorsal fin following the torso. Anguilliform swimming; lateral wave travels along nearly full length; long dorsal/anal\nfins follow body, head yaw small; no paired fins. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nMoray eel  |  Kinematic controls and phase constraints\n05 Moray eel  •  Original concept storyboard / proposed production targets\n06 / 10\nWhole-body swimming wave / top-view keys\nHead at left, tail at right. Bending waves travel along the long body, dorsal fin\nfollows the silhouette. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nAnguilliform swimming; lateral wave travels along nearly full length; long\ndorsal/anal fins follow body, head yaw small; no paired fins. Preserve body\nvolume and fin attachment; use local deformation channels rather than disjoint\nmeshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nMoray eel  |  Proposed Sarga / DCC production handoff\n05 Moray eel  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nNo paired fins\nIntegrated eel body / no paired\nmeshes\nMedian / tail fins\nContinuous dorsal / anal fin\nSpecialized control\nLong body + dorsal fin\nIndependent scene\nRock / water volume\nRig and deformation\nRoot + 32 spine joints or spline controls, tapered body weighting; continuous\ndorsal/anal fin ray controls; jaw pivot, tooth meshes, eyes and nostrils, rock\ncollider.\nMaterial palette / production targets\n#8C6C42\n#4C3828\n#C4A373\n#292824\nSlick subtly mottled skin, brown irregular dark spots and dark gill region;\ncontinuous dorsal/anal membrane and delicate rays; separate inner mouth, teeth\nand eyes.\nAsset acceptance checklist\n• No pectoral/pelvic fins, small gill opening, continuous long median fin and\ntapered tail; preserve spot UVs, opening clearance and jaw anatomy.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nMoray eel  |  Exact catalogue style set / identity retained\n05 Moray eel  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nMoray eel  |  Exact catalogue style set / identity retained\n05 Moray eel  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nMoray eel  |  Source traceability / three exact subvariants\n05 Moray eel  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nCrevice-emerging pose\nStatic head and forebody emerging from a separate rock opening.\n01 / 02\nLine 2465\nUndulating swimming loop\nLooping sinuous whole-body movement with long dorsal fin following the torso.\n05 / 06\nLine 2466\nOpen-jaw pose\nStatic head with mouth open while the rear body remains curved.\n03 / 04\nLine 2467\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2465–2467 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

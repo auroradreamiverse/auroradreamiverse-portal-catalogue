@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: insects-beetles-and-crawling-insects-03-praying-mantis
+  title: Praying mantis
+  description: Praying mantis — original Insects Beetles and crawling insects production storyboard. All 10 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Praying mantis — original Insects Beetles and crawling insects production storyboard. All 10 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-03-praying-mantis
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - insects-beetles-and-crawling-insects
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Praying mantis / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Praying mantis / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Praying mantis / forelegs-extended pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Praying mantis / slow walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Praying mantis / contact and independent surfaces'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Praying mantis / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Praying mantis / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Praying mantis / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Praying mantis / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Praying mantis / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Praying mantis / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: d580d058c3a5f906a73b12c71ab40661e15903e2ce4ee4e19b6c3bd3aa928420
+    mediaSha256: c26e0d5c4222dff26a6f8129793324b78c22007dd5fbcc799be2514473db01d7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Praying mantis / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: c359937fc2f50006868a7b46cce0fafefba668c0543473c1448a64c001efa3fd
+    mediaSha256: 4a676d46ed35611a84453bcbc36ef3752eea5879b57b4a7a09fa17dfff44b0ae
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Praying mantis / forelegs-extended pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: 3d2be98ee350157d407583e394adc9593f00b540031bbef239d5f54dc440389b
+    mediaSha256: 1e48789dba1283abb369bacbf240c2d59ec9451150e10b9d1fd55a6ba576ac3a
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Praying mantis / slow walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: e66d7790c191ac39edc07b78800ad4e35febefc68d0f50d0819fe7623ca1dd91
+    mediaSha256: 04d57380f1f01f1b15ab32ff35bc328945b2b8214672d99db270302cb828ed21
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Praying mantis / contact and independent surfaces'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: 90315b44a5f3cbff414c4c110471567179b70864b3638f252c992e4e2984c8af
+    mediaSha256: fc7252c7c9c00371669ae2ba226b721b70b0074102c6ea9f2a74e61cfbfa2f7c
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Praying mantis / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: 5aedbc6583de8a69c80beab86ff0c1fb4b7ac84ed578272a4a15c00e26c397c5
+    mediaSha256: cc9eb85a8b969c901123689d59fa4f5d9580d51ca73938108b20377b880886c5
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Praying mantis / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: 1557e0e7b228d56406cfe0c4c4546bc606882ea0dd18febfc31e20b2eab0fdd2
+    mediaSha256: 96a4c20866bf5104b24cbce0ce8b6db66a216a0b83dbde7b0514b0fd541780e9
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Praying mantis / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: f6364c7658e7698feb048709bb6ca4501bc77f63decb904011d51f6c66fa570f
+    mediaSha256: ff75cc1cb6dd8cbe7b17287c40fc42f376796d0b0ab42ae0e6594f81527da459
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Praying mantis / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: 7bb002d3c26504403d32f7673d055d9c98b791854c80846110b00e4b76ea8cd6
+    mediaSha256: 2a1874f890f3d4260a636405f9616b132b73fb3e0da0e71e9f5016fbea17cde7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Praying mantis / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    renderedRgb8Sha256: 6c631999686636fd702c8947c7882b24f3f1ce67c625884692b2717c0b884e8e
+    mediaSha256: fbe9b5a222090eb935ba654a8f96151729c958fcf9d2331383ce13c1c4da01d8
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: ffa8bcbb926784a26d0ed0ccacac92ee18ebd4d02f808bda0ef767bb369deb8c
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Finsects%2Fbeetles-and-crawling-insects/insects-beetles-and-crawling-insects-03-praying-mantis/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: ffa8bcbb926784a26d0ed0ccacac92ee18ebd4d02f808bda0ef767bb369deb8c
+    mimeType: application/json
+source:
+  pdf:
+    path: Insects_Beetles_and_crawling_insects_03_Praying_mantis_Storyboard.pdf
+    sha256: b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

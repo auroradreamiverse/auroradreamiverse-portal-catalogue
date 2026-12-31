@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: extinct-animals-05-woolly-mammoth
+  title: Woolly mammoth
+  description: Woolly mammoth — original Extinct animals production storyboard. All 11 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Woolly mammoth — original Extinct animals production storyboard. All 11 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-05-woolly-mammoth
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - extinct-animals
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Woolly mammoth / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Feeding pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Control, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Locomotion mechanics and loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Woolly mammoth / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: ddc2af9e0c7279f5f0ed4c2953f10d917aae9892208ece184571f8100ffb387d
+    mediaSha256: 105e5afc7e4572155fa588da6c3ef88adf7b04413b32bb42e20f2dc8d9b5edc7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 6aea26bf0fede4ea04400904f00e64f0a7db1de1e843e1c0e8696c83d467b9b6
+    mediaSha256: 1199bbfbabbfb3927bf5b536fc42bbf86012a35f07270031b3ac15bca188b04d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Feeding pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 324b3cbabc9d24d442490afa520b6c05874872d362a5009d250381c0fc7e3d3e
+    mediaSha256: 4d2f5f6ad3dab7d82e2a87527cf27a0c6f0b262b23c9d7a6c048ecadbb8392a7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: e91f78f524f1ebc31fa2cc3440d9fc22f78f84d09cd3fe518d9147146ae3003d
+    mediaSha256: cdde9e68c9bae33d3292e4c47c082ada4ec27ed30fba99057a8467d826669016
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Control, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 99d08930984b2a588db7f1580fb0bfeb6c3a5df8c77a7e66f9810e5408eedf7c
+    mediaSha256: 7cc5396cd903676c5119724a81dfac89bfc1a28c503e4480d11e116f553ad670
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 0e5dd408800710bc2194132a553484af3e6d195b7a381948cf2996cdc825e660
+    mediaSha256: c5937ca57518ca2cafe110a2d93f5c4f6b0d24c99907d839bbc887c0ff565a7c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Locomotion mechanics and loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 88e8d73c0a96917c817f3f8ac544566f480f244b90e520c77cf7c17fb5a425b4
+    mediaSha256: f2d5c5b2d5016548d46ac60ebcc86618595994b1a9cf6e57bddba8307921c3b2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 9ac39de734dedb70721e3b8ec0e5c8e77f89b14ffb9b56c4ff943251dda15e75
+    mediaSha256: 3f9d79fa1882efcce139a651d26614f220b17bfa9a216e2bf8c3048553a7656b
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 1fae58794b067ba48bf5687edb2ce0f3d27afc6785093b294b4ad0e8e0c23127
+    mediaSha256: 4714698e0c4d22da217ca44976af305b96c417ccee5036c892510186da570d52
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 737ffd7c7d40ec298a6968f3418cbb580a16b0c670eb673fff1912e06b987b00
+    mediaSha256: 9a41441ddfdc9a9c5268d2e087171dd1b949e2fff06c1956742c7e4e16c2d107
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    renderedRgb8Sha256: 42c19d60b692f6fa80ac1e17f823eacb559128a6769bac61baf5290d10af9fcb
+    mediaSha256: da758628788930b860b720972bc1d029a4dcb7a2cdb6aecb5044f88695a08e3d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: cfa1934c15c5200588dbb7e02e8dfe94d24463d304ba5505f783706bbe852bd2
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fextinct-animals/extinct-animals-05-woolly-mammoth/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: cfa1934c15c5200588dbb7e02e8dfe94d24463d304ba5505f783706bbe852bd2
+    mimeType: application/json
+source:
+  pdf:
+    path: Extinct_animals_05_Woolly_mammoth_Storyboard.pdf
+    sha256: 234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

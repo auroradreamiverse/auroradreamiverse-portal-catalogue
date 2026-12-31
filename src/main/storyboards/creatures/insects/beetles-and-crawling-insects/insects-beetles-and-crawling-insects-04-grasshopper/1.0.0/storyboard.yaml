@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: insects-beetles-and-crawling-insects-04-grasshopper
+  title: Grasshopper
+  description: Grasshopper — original Insects Beetles and crawling insects production storyboard. All 10 source
+    PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Grasshopper — original Insects Beetles and crawling insects production storyboard. All 10 source PDF
+    pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-04-grasshopper
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - insects-beetles-and-crawling-insects
+  phase: visual_development
+  format:
+    resolution:
+      width: 5000
+      height: 3542
+    aspect_ratio: 5000:3542
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Grasshopper / identity and turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Grasshopper / anatomy and materials'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Grasshopper / jump launch pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Grasshopper / walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Grasshopper / contact and independent surfaces'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Grasshopper / motion timing and mechanics'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Grasshopper / rig and production controls'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Grasshopper / visual styles 01-05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Grasshopper / visual styles 06-10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Grasshopper / catalogue coverage and acceptance'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Grasshopper / identity and turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 459e870c1613cd3dfcccd9a440ab58328f3e5d46c06d91b3ee3690018416599e
+    mediaSha256: 6503a0cf7b0a1c8b2bf36228ebbd48fa3b54a8de0c6890a66bfa51ea63582e49
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Grasshopper / anatomy and materials'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: bb398fed96f8ae85b30eaacb08dab28588ce2693038c474e51118284a0c12ef8
+    mediaSha256: 187fc7ea8212b4fe74719dec7a29bc32c7fd87c0f94367b40c81328002f568c7
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Grasshopper / jump launch pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 11f5c551129af43fe2faeb02d48af2537d4f75cde4c2c18d09181e6489f0666c
+    mediaSha256: 25f8783b2975e397207fcb2d3f9ea6a39877bee01106be3603888cd5213bda55
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Grasshopper / walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 4758a67b07fc1a92174ac299ab0e02e90a9b10bd1d21f3b4042902dd15400912
+    mediaSha256: 00f6f2896474d024a20336f16d550fb0be38437219cdd182f09b8ba9b34ff096
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Grasshopper / contact and independent surfaces'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 3c99e96080558779da1c64e5a751a0a1fa45e96b0cc2681db11a2b8511a01486
+    mediaSha256: acbe7e9d6d6c8146ecdc3ed60b95550455d83559cd40b62a1f39afe28c178049
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Grasshopper / motion timing and mechanics'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 5649a55c61ff2ee0be0113f357a1e9688bb89fc499dfcdcedeb040d1ed717062
+    mediaSha256: fa18d39dadcbd4aa9910fa058df904febf279ed495ff11cfdec90672ad1fd791
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Grasshopper / rig and production controls'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 6efa32436293bdc420835b0ca0fd7ba5cfaf0993fa16a763dab85329af9c5ba2
+    mediaSha256: ee1e5984c2e0cc8f26554e4a2653c2c7bafbe5f28211d7960b00c4ca9927cf26
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Grasshopper / visual styles 01-05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: d4257ac5d7df791d311934647e80cd57b98b27461eb1edbbefd3ec0532e624ff
+    mediaSha256: 25251d625b8133d18b4e62c97e0b8b3fb29da6dae8b699778a16e99c7f09e061
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Grasshopper / visual styles 06-10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: 1f438310bdede7aa7859535a57d6fd1a1c89777bbab35e45ec793823af3be8be
+    mediaSha256: 04261e1c1d2f74ecf6b2067997f0d4f2c18b5e65b20735f3eb650a28fa79f732
+    width: 5000
+    height: 3542
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Grasshopper / catalogue coverage and acceptance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    renderedRgb8Sha256: ed1fd6ce055edc91c1f7fd775bac751688c5391ddbbc3798b557f58c05b3361a
+    mediaSha256: 94e00d94e1bcc1485e0fb07b61ab6d79f42d6e3407297a32930d99ec087d66be
+    width: 5000
+    height: 3542
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 2d70986542971c82578cff098767fc580243c0ad02b9249b604a878ac92de7c2
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Finsects%2Fbeetles-and-crawling-insects/insects-beetles-and-crawling-insects-04-grasshopper/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 2d70986542971c82578cff098767fc580243c0ad02b9249b604a878ac92de7c2
+    mimeType: application/json
+source:
+  pdf:
+    path: Insects_Beetles_and_crawling_insects_04_Grasshopper_Storyboard.pdf
+    sha256: 3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

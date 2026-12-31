@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_08_Manticore_Storyboard.pdf",
+  "sourcePdfSha256": "b1195996992579bc3b3eed3635f8a08829477af4dd082735b1cefb2165d2a756",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Manticore / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nManticore / turnaround\nCrimson desert prowler  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nFour-foot standing pose\nStatic character configuration: manticore in the four-foot standing pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\nPersian-inspired wingless red-brown lion body, mature humanlike masculine face integrated with tawny-red\nbeard and deep mane, four feline paws, one segmented dark scorpion tail ending in sting. No extra\nappendages; sinister but non-gory.\nProposed scene dimensions\nShoulder height\n1.55 m\nHead to rump\n2.55 m\nTail arc length\n2.0 m\nSting length\n0.25 m\n08 Manticore  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nManticore  |  Enlarged modeling and material studies\nHumanlike face and lion mane\nChitin tail segmented joints and sting\nFeline paw claws and shoulder coat\nTail root / fur to chitin seam\nMaterial and anatomy construction\nRust red-brown lion fur and rough mane, dark chitin tail with copper edges and articulated segment seams, dark claw keratin. Humanlike face skin\nblends into fur.\n08 Manticore  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Tail-raised display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nTail-raised display pose\nManticore  |  Exact static configuration / supporting angles\nTail-raised display / lateral, tall curled scorpion tail\nTail-raised display / posterior oblique, all paws planted\nExact catalogue requirement\nStatic character configuration: manticore in the tail-raised display pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nTail-raised display / lateral, tall curled scorpion tail. All four feline paw chains lock in standing, display and crouch. Tail sections have limited pivots and rigid shell\nclearance, tip must stay away from own body or floor. Crouch abdomen support is separate floor.\n08 Manticore  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Prowling cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nProwling cycle\nManticore  |  Four illustrated intended key poses, not measured animation\nA / Low stalking posture / LH forward, body low\nB / LF reaches forward, shoulders glide\nC / RH contact / opposite side weight shift\nD / RF contact / tail counters curvature\nExact catalogue requirement  |  2.30 s / 276 frames at 120 fps\nAnimated sequence: manticore in the prowling cycle configuration. The mesh, pose and visible appendages preserve the parent creature anatomy; any\nsupport surface is a separate prop.\nDesign and production intent\nLow feline lateral-sequence prowl, LH→LF→RH→RF. Crouched shoulders and hips move nearly horizontally; paws place softly, segmented tail counterbalances with\nslow FK overlap. No tail tip or body intersections.\n08 Manticore  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Crouched rest pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nCrouched rest pose\nManticore  |  Exact static configuration / supporting angles\nCrouched rest / chest near ground, folded limbs\nCrouched rest / anterior oblique, tail relaxed away from body\nExact catalogue requirement\nStatic character configuration: manticore in the crouched rest pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nCrouched rest / chest near ground, folded limbs. All four feline paw chains lock in standing, display and crouch. Tail sections have limited pivots and rigid shell\nclearance, tip must stay away from own body or floor. Crouch abdomen support is separate floor.\n08 Manticore  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nManticore  |  Proposed key timing / contact and loop constraints\nProwling cycle\n2.30 s / 276 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nPlanted / IK lock\nSwing / free\nL/R = creature left/right; F/H = fore/hind.\nMotion and deformation\nLow feline lateral-sequence prowl, LH→LF→RH→RF. Crouched shoulders\nand hips move nearly horizontally; paws place softly, segmented tail\ncounterbalances with slow FK overlap. No tail tip or body intersections.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n08 Manticore  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nManticore  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / upper torso\nTail / spline\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nAll four feline paw chains lock in standing, display and crouch. Tail sections have limited pivots and rigid shell clearance, tip must stay away from\nown body or floor. Crouch abdomen support is separate floor.\nAcceptance checks\nOne humanlike head, lion trunk/four paws, one segmented tail and terminal sting, wingless. Tail raised vs resting visibly distinct; lowered prowl and\nstaggered footfalls.\n08 Manticore  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nManticore  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nLion torso\nLow prowl spine chain\nHumanlike head\nFace, jaw and eye controls\nMane / fur\nGroom and skin blend\nForelegs L/R\nPaw IK and claw controls\nHindlegs L/R\nHock and paw IK\nSegmented tail\nRigid segments, tip pivot\nFloor\nSeparate contact plane\nRig and deformation\nQuadruped pelvis/spine, humanlike face jaw/eye controls, 4 feline paw IK\nchains, segmented scorpion tail with 10 proposed rotational joints and\nterminal stinger, mane groom and shoulder deformation.\nMaterial palette / production targets\n#9D5337\n#552E25\n#343431\n#C58458\nRust red-brown lion fur and rough mane, dark chitin tail with copper edges and\narticulated segment seams, dark claw keratin. Humanlike face skin blends into\nfur.\nAsset acceptance checklist\nOne humanlike head, lion trunk/four paws, one segmented tail and\nterminal sting, wingless. Tail raised vs resting visibly distinct; lowered\nprowl and staggered footfalls. Validate clean UVs, LODs, material\ninterchange and DCC export.\n08 Manticore  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nManticore  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n08 Manticore  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nManticore  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n08 Manticore  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nManticore  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nFour-foot standing pose\nStatic character configuration: manticore in the four-foot standing pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2776\nTail-raised display pose\nStatic character configuration: manticore in the tail-raised display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n03 / 07\nLine 2777\nProwling cycle\nAnimated sequence: manticore in the prowling cycle configuration. The mesh, pose and visible appendages preserve the\nparent creature anatomy; any support surface is a separate prop.\n04 / 06\nLine 2778\nCrouched rest pose\nStatic character configuration: manticore in the crouched rest pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2779\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2776–2779 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n08 Manticore  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

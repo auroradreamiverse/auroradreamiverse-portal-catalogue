@@ -1,0 +1,254 @@
+---
+schemaVersion: 3
+metadata:
+  id: hybrid-creatures-06-minotaur
+  title: Minotaur
+  description: Minotaur — original Hybrid creatures production storyboard. All 11 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Minotaur — original Hybrid creatures production storyboard. All 11 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-06-minotaur
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - hybrid-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Minotaur / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and component details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Seated resting pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Arms-raised display pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement mechanics and transition timing'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance and attachment'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Minotaur / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: bf7fd985c5b7f298194e2131c22eaaeebfc3728902db266b5ce3fb73c7324343
+    mediaSha256: 427b4c8b9ceffa6e6025b66dc0c95551d5f4ad9a4457dfc9bd6cfc7159c652b5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and component details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: d2b6932c2c938a75ab41fb5c7de55a1a842444f7ee2f1f6e8accd621033aeadc
+    mediaSha256: a529c84fe8e91a6b18b58de1717bf5049fd43f94585975de08dfa7f7cf3a419e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: ef5e6bc435f60ada8f29da7faa4a03847e56682e58f57bf9b7ace78f5ed02b44
+    mediaSha256: 691e3166b781abf65ca279fdcd518fc95704c51cd4af82a994801eb0316739a0
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Seated resting pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: a490e926068285669ed38d609e5bfdeb7073ea88c0019efa2911bebead25c9f8
+    mediaSha256: f1a0d02135645b39e3aeda5c42a4201fbc36423fa1ed014e75e5331807f01e9d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Arms-raised display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: f48915a420a358383b5ed142e9fe7b3c5589e3796af26af9faff94e0e98578a9
+    mediaSha256: b623658c315846c6ed99ff023230067b9daee8505e5e25433d9257422ae7cb44
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement mechanics and transition timing'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: e26b750e0b9099c0b6498288c5b9ce01acebeaefb8fb553103528497264f2ede
+    mediaSha256: 9b9310ff77ad3e00e3362a58d0f089c51e50de47afbaef6da8111312a30c0e44
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance and attachment'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: 808d31c64c6f6866851a26d1ad0db12fd6c0e89061fc607dda2f5e3b9934ff5b
+    mediaSha256: 7a9169f4532a44f5036693abdc3f018fccee5e1e9322d85d3351ea323df74939
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: 0d6c9a21ca42e3babb084057673754e6bcbd2986f2976c8b48327ff2b0988a76
+    mediaSha256: 7de2b222ebc7e49e95df3af0f340f346f9686480dde876d51b0bc503943e8263
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: f9e6d8fe928997b0d987e070f7d4e9eb7526e42cccd8f26dfd32de3c60d01335
+    mediaSha256: dc611bd5fe2b9ef2fc3ca14bbbf971427d179b79b4f63da520bdf2cead49707d
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: f8990a59770897056981eac434c77b119a03a9e4f558c6d172408a8c247608bd
+    mediaSha256: 512d0acff27e19fe40fb420465d313725471d7fb0a54ccf6ebc0211a2f62c87c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    renderedRgb8Sha256: e31f85df6b0fa80a955efd18c10f411b104fce550f2a4240cccc8eec1b89b79a
+    mediaSha256: 140c3ff31968f70ccb358a5cc5001c4078ae7a5ea641d939023e376f5cc5ebe7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: f0f44286800bd72b7a5ddecb94a336d2cefa9e72b8e824025051eca8ff98a4b5
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fhybrid-creatures/hybrid-creatures-06-minotaur/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: f0f44286800bd72b7a5ddecb94a336d2cefa9e72b8e824025051eca8ff98a4b5
+    mimeType: application/json
+source:
+  pdf:
+    path: Hybrid_creatures_06_Minotaur_Storyboard.pdf
+    sha256: 81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

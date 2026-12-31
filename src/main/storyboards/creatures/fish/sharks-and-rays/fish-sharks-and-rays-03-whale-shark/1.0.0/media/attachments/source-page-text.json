@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Sharks_and_Rays_03_Whale_shark_Storyboard.pdf",
+  "sourcePdfSha256": "0cc4ced087bf662eeedb65f7ee1d661adaaade8b96df8d98275e549f88960a0a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Whale shark / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nWhale shark / turnaround\nAdult blue-gray / cream spots and stripes  |  Rhincodon typus\n03 Whale shark  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Huge robust shark, broad flattened blunt head with\nlarge transverse near-terminal mouth, small eyes on sides, five large gill slits per side; blue-gray dorsum\nwith cream white spotted grid and pale vertical stripes, longitudinal dorsal ridges, pale underside; two\npectorals, pelvic pair, two dorsal fins, anal fin, broad semi-lunate vertical tail with longer upper lobe.\nProposed scene dimensions\nTotal length\n9.00 m\nMaximum trunk width\n1.85 m\nPectoral span\n4.00 m\nVertical depth incl. fins\n3.00 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nIdentity and anatomy details\nWhale shark  |  Species-specific modeling and material close-ups\n03 Whale shark  •  Original concept storyboard / proposed production targets\n02 / 10\nBlunt head / terminal mouth and eyes\nDorsal ridges / spot and stripe pattern\nFive gills / pectoral root\nCaudal fin / spotting transition\nMaterial and anatomy construction\nFine denticles, blue-gray skin and cream spot/stripe texture, pale ventrum. Assign continuous UV spots across lateral and dorsal surfaces; no random spot\nchanges during deformation.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nTurning pose\nWhale shark  |  Exact catalogue configuration study\n03 Whale shark  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / dorsal three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nFin and tail angle / close view\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nBroad slow yaw, slight posterior bend and modest banking pectorals; maintain volume and avoid angular kinks.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nControl, contact and clearance\nWhale shark  |  Independent elements and pose constraints\n03 Whale shark  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nIndependent water/scene; long fins and head require collision-clearance envelope.\nNo feeding props.\nScene assembly\nIndependent water/scene; long fins and head require collision-clearance envelope. No feeding props. Broad slow yaw, slight posterior bend and modest banking\npectorals; maintain volume and avoid angular kinks.\nAcceptance checks\nBlunt broad terminal mouth, five gills, dorsal ridges and distinctive cream spot-grid; keep length and body girth, correct tail orientation. Confirm all clearances\nand continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nForward swimming loop\nWhale shark  |  Four illustrated movement states / intended loop keys\n03 Whale shark  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  3.20 s / 384 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Slow posterior lateral body wave, broad vertical caudal sweep, stable broad head; keep paired fins extended with\nsubtle roll control. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nLocomotion mechanics and loop closure\nWhale shark  |  Kinematic controls and phase constraints\n03 Whale shark  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nSlow posterior lateral body wave, broad vertical caudal sweep, stable broad\nhead; keep paired fins extended with subtle roll control. Preserve body volume\nand fin attachment; use local deformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nModular build and rig specification\nWhale shark  |  Proposed Sarga / DCC production handoff\n03 Whale shark  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 20 spine joints, caudal peduncle/lobes, paired pectoral/pelvic fins, two\ndorsals and anal, jaw and eyes; gently damp head and trunk; spot-preserving\nskin corrections.\nMaterial palette / production targets\n#496674\n#304B59\n#E6E0C8\n#90ACB6\nFine denticles, blue-gray skin and cream spot/stripe texture, pale ventrum. Assign\ncontinuous UV spots across lateral and dorsal surfaces; no random spot changes\nduring deformation.\nAsset acceptance checklist\n• Blunt broad terminal mouth, five gills, dorsal ridges and distinctive cream\nspot-grid; keep length and body girth, correct tail orientation.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 01–05\nWhale shark  |  Exact catalogue style set / identity retained\n03 Whale shark  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 06–10\nWhale shark  |  Exact catalogue style set / identity retained\n03 Whale shark  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nExact catalogue briefs and coverage\nWhale shark  |  Source traceability / three exact subvariants\n03 Whale shark  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2435\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2436\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2437\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.28\nFish > Sharks and rays • rows 2435–2437 • subtype style list, line 533. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

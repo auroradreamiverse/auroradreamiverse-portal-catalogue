@@ -1,0 +1,254 @@
+---
+schemaVersion: 3
+metadata:
+  id: hybrid-creatures-09-chimera
+  title: Chimera
+  description: Chimera — original Hybrid creatures production storyboard. All 11 source PDF pages in original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Chimera — original Hybrid creatures production storyboard. All 11 source PDF pages in original order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-09-chimera
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - hybrid-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Chimera / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and component details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Independent-head display pose'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Reclining rest pose'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Movement mechanics and transition timing'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Contact, clearance and attachment'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Chimera / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 1b3c1eb372d5beba7fea2715abc2d7f5615d71421e6f508c20db93a04082f716
+    mediaSha256: 4e169924ca3d116aef3a8d334c774f9f1e9569ae9bc3f78b64ca0e42198a1392
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and component details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: ba0fd76666dc47bfcbd7334876a296de562712aa5028b7a3d1dbba17a26d0538
+    mediaSha256: b6adb6348ecace469dc6cafecaf6147fdf2fcfa325b71d7ff5c19cf0c95e9b33
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 7e3451430ada6bfa81efc74819b0d729972837ddf76ec571d562ebfde4113bfc
+    mediaSha256: 44491693ef2cccfa962b4aeb23867bef2a8fe5b0979af48c763f4aafb2a802e6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Independent-head display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 7a786921f7dd1beda2d573fe225bf127c8928e4701b9a130ac001638aba6a948
+    mediaSha256: 94528fd2004328a19d5bde839c018a97e5e321fa8993ba7ed0fd070d19a0e39c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Reclining rest pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: aa351ce7894378782890bd56872c023f02c856f651724299e9258eaadfd5d713
+    mediaSha256: ee16cbab1c88494f1f20c53c561b0c93594e95d6b4a25c5dc1a761229af46293
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Movement mechanics and transition timing'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 0f12efb589662e8b374f21ad9bcd8d6234c24a405a29777b64a1151928e1bc29
+    mediaSha256: a26779c584f72591f52dcda249a7a39ee66e4d3184bff2a464cf874ef54796f2
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Contact, clearance and attachment'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 59b812050c5858a54b64608241e6c4dba08222dbf568989480e2cb560b0a9d5e
+    mediaSha256: 9ac34cd53d4acd3d2554f9dc08bd156446bfb2b65035cf53aec50dd6de19012c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: b4e6c27b3b8815533f745551cc25407d5254eb156d994978967de4f4ada15791
+    mediaSha256: bd0130d13a250cc234543a984775deedbc8f5bb6b04ac3f81cbe6a5913ad4abf
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 8a533541ffa8d464228e27924da9c0c3f53bf36df80a910f29eaf869f648f500
+    mediaSha256: a4955cb1e8c711106bdc37acd7df4a7f75a6146c049b058510f1a18aa60a5c46
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: ed639c2c72f0ee72180f46e87ed40760e1ecf827ffdfb9c5ebf883d78ced959a
+    mediaSha256: 1a0721a1c813f3a71eab7670322a2dc897ba605e0d0da8bd9409d52ccce64e8e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    renderedRgb8Sha256: 583cd31812850c9c72355c3f40171211cb6d4def0ccd44bcd9b53126d3a3955c
+    mediaSha256: 7c92bffed40b4a2d5b80c55aff79bbffd285405845fa535ebc942ce28f35e29f
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 5db642298156e35bac0f88210811370188efc828b4e23b77214dffd0775d9e96
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fhybrid-creatures/hybrid-creatures-09-chimera/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 5db642298156e35bac0f88210811370188efc828b4e23b77214dffd0775d9e96
+    mimeType: application/json
+source:
+  pdf:
+    path: Hybrid_creatures_09_Chimera_Storyboard.pdf
+    sha256: d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

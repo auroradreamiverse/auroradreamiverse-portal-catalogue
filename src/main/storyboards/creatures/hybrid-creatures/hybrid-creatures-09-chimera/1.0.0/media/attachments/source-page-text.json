@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_09_Chimera_Storyboard.pdf",
+  "sourcePdfSha256": "d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Chimera / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nChimera / turnaround\nObsidian ridge chimera  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nMulti-head standing pose\nStatic character configuration: chimera in the multi-head standing pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\nThree-headed original: primary lion head front, a horned grey goat head on separate neck rising from upper\nshoulder/back behind lion head, single green-black serpent head at end of scaled snake tail. One powerful\nfour-legged tawny lion body; no wings, extra tails or limbs.\nProposed scene dimensions\nShoulder height\n1.65 m\nGoat head height\n2.25 m\nTrunk length\n2.55 m\nSnake tail length\n1.8 m\n09 Chimera  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nChimera  |  Enlarged modeling and material studies\nLion head and mane / primary neck\nGoat head and separate horned neck root\nSerpent tail head and segmented scales\nShared shoulder junction / coat and paw\nMaterial and anatomy construction\nTawny short lion fur, dark mane, grey goat fur and ridged cream horns; serpent tail green-black overlapping scales, distinct eyes and jaws. Three\ndifferentiated surface zones.\n09 Chimera  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWalking cycle\nChimera  |  Four illustrated intended key poses, not measured animation\nA / Hind-limb step / other paws grounded\nB / Forelimb step / body stays level\nC / Opposite hind step / raised tail remains clear\nD / Forelimb step / return to first contact\nExact catalogue requirement  |  2.10 s / 252 frames at 120 fps\nAnimated sequence: chimera in the walking cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages follow\nthe movement.\nDesign and production intent\nFour-limb lateral-sequence walk: LH, LF, RH, RF; torso and shoulder transfer. Lion and goat neck chains apply independent subtle counter-rotation; snake tail and\nhead lag behind. All heads remain distinct, four total paws.\n09 Chimera  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Independent-head display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIndependent-head display pose\nChimera  |  Exact static configuration / supporting angles\nStanding independent heads / lion looks left, goat looks right, snake\nlooks upward\nIndependent heads / opposite oblique, neck roots separated\nExact catalogue requirement\nStatic character configuration: chimera in the independent-head display pose configuration. The mesh, pose and visible appendages preserve the parent\ncreature anatomy; any support surface is a separate prop.\nDesign and production intent\nStanding independent heads / lion looks left, goat looks right, snake looks upward. Lion and goat necks have independent head limits and collision buffers. Snake\ntail head avoids legs and ground. Reclining uses folded limbs and chest support; separate floor. All three skulls have distinct eye/jaw controllers.\n09 Chimera  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Reclining rest pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nReclining rest pose\nChimera  |  Exact static configuration / supporting angles\nReclining / lion legs folded, all three heads independently relaxed\nReclining / side including raised goat and snake tail head\nExact catalogue requirement\nStatic character configuration: chimera in the reclining rest pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nReclining / lion legs folded, all three heads independently relaxed. Lion and goat necks have independent head limits and collision buffers. Snake tail head avoids\nlegs and ground. Reclining uses folded limbs and chest support; separate floor. All three skulls have distinct eye/jaw controllers.\n09 Chimera  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nChimera  |  Proposed key timing / contact and loop constraints\nWalking cycle\n2.10 s / 252 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nPlanted / IK lock\nSwing / free\nL/R = creature left/right; F/H = fore/hind.\nMotion and deformation\nFour-limb lateral-sequence walk: LH, LF, RH, RF; torso and shoulder\ntransfer. Lion and goat neck chains apply independent subtle\ncounter-rotation; snake tail and head lag behind. All heads remain\ndistinct, four total paws.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n09 Chimera  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nChimera  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / upper torso\nGoat neck\nSerpent head\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nLion and goat necks have independent head limits and collision buffers. Snake tail head avoids legs and ground. Reclining uses folded limbs and\nchest support; separate floor. All three skulls have distinct eye/jaw controllers.\nAcceptance checks\nExactly three heads: lion forward, goat rising from back, serpent at tail tip. Four lion paws only. Show independent head directions and supported recline;\nconfirm separate head collision envelopes in 3D.\n09 Chimera  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nChimera  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nLion trunk\nShared spine and pelvis\nLion head\nNeck, jaw, eyes\nGoat head\nIndependent neck and horns\nSnake-tail head\nSpline chain and jaw\nForelegs L/R\nTwo paw IK chains\nHindlegs L/R\nTwo paw IK chains\nGround\nIndependent support\nRig and deformation\nQuadruped root and four IK legs, lion skull and neck, separate goat\nneck/skull/horn controls, serpentine tail with 15 proposed spline controls\nand third head jaw; head aim constraints and cross-collision envelopes.\nMaterial palette / production targets\n#C29159\n#433A2F\n#86908B\n#395B46\nTawny short lion fur, dark mane, grey goat fur and ridged cream horns;\nserpent tail green-black overlapping scales, distinct eyes and jaws. Three\ndifferentiated surface zones.\nAsset acceptance checklist\nExactly three heads: lion forward, goat rising from back, serpent at tail\ntip. Four lion paws only. Show independent head directions and supported\nrecline; confirm separate head collision envelopes in 3D. Validate clean\nUVs, LODs, material interchange and DCC export.\n09 Chimera  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nChimera  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n09 Chimera  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nChimera  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n09 Chimera  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nChimera  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nMulti-head standing pose\nStatic character configuration: chimera in the multi-head standing pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2780\nWalking cycle\nAnimated sequence: chimera in the walking cycle configuration. The specified limb-contact sequence and body-weight shift\ndrive the rig; appendages follow the movement.\n03 / 06\nLine 2781\nIndependent-head display pose\nStatic character configuration: chimera in the independent-head display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n04 / 07\nLine 2782\nReclining rest pose\nStatic character configuration: chimera in the reclining rest pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2783\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2780–2783 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n09 Chimera  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

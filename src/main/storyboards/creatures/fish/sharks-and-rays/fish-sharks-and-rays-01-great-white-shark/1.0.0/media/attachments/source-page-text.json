@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Sharks_and_Rays_01_Great_white_shark_Storyboard.pdf",
+  "sourcePdfSha256": "297243405154957a2cccca99b48d7575a744c1048cfe3d36314cf19b28cb8fd1",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Great white shark / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nGreat white shark / turnaround\nAdult slate-gray / ivory white  |  Carcharodon carcharias\n01 Great white shark  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Large torpedo-shaped shark with short conical snout,\nblack round eyes, five lateral gill slits on each side behind head, distinct slate/white countershading, large\nupright triangular dorsal fin, two pectoral fins, paired pelvic fins, small second dorsal and anal fins, lunate\nvertically oriented two-lobed caudal fin, upper lobe slightly longer; muscular narrow keeled peduncle.\nProposed scene dimensions\nTotal length\n4.50 m\nMaximum trunk width\n0.80 m\nPectoral span\n2.20 m\nVertical depth incl. fins\n1.75 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nIdentity and anatomy details\nGreat white shark  |  Species-specific modeling and material close-ups\n01 Great white shark  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / eye and gill slits\nSkin / countershading boundary\nPectoral / dorsal attachment\nCaudal fin / peduncle keel\nMaterial and anatomy construction\nSmooth-looking denticle-rich skin; slate dorsum and irregular white ventral boundary; subtle abrasion, black eyes; fins with thin trailing edges and visible support.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nTurning pose\nGreat white shark  |  Exact catalogue configuration study\n01 Great white shark  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / dorsal three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nFin and tail angle / close view\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nModest curved posterior torso and asymmetric pectoral pitch, slight body bank; caudal fin banks with peduncle, no twisting away from anatomy.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nControl, contact and clearance\nGreat white shark  |  Independent elements and pose constraints\n01 Great white shark  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nRoot in water volume, separate water/scene; neutral buoyancy reference for\nanimation, no floor constraints; preserve fin and body clearance.\nScene assembly\nRoot in water volume, separate water/scene; neutral buoyancy reference for animation, no floor constraints; preserve fin and body clearance. Modest curved\nposterior torso and asymmetric pectoral pitch, slight body bank; caudal fin banks with peduncle, no twisting away from anatomy.\nAcceptance checks\nCheck five gills per side, one main dorsal, ventral white boundary, vertical caudal orientation and keeled peduncle; no extra appendages. Confirm all clearances\nand continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nForward swimming loop\nGreat white shark  |  Four illustrated movement states / intended loop keys\n01 Great white shark  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  1.80 s / 216 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Posterior body and vertical caudal fin oscillate left/right in horizontal plane; head remains relatively stable, pectoral\nfins damp roll; no dolphin-style tail flapping. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nLocomotion mechanics and loop closure\nGreat white shark  |  Kinematic controls and phase constraints\n01 Great white shark  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nPosterior body and vertical caudal fin oscillate left/right in horizontal plane;\nhead remains relatively stable, pectoral fins damp roll; no dolphin-style tail\nflapping. Preserve body volume and fin attachment; use local deformation\nchannels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nModular build and rig specification\nGreat white shark  |  Proposed Sarga / DCC production handoff\n01 Great white shark  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nBody root + 16 spine joints, separate pectoral L/R, paired pelvic L/R,\nfirst/second dorsal and anal flex, peduncle and caudal lobes, eyes and jaw;\nposterior amplitude envelope and roll/pitch controls.\nMaterial palette / production targets\n#576B73\n#35464D\n#D8D9D0\n#B3C4C9\nSmooth-looking denticle-rich skin; slate dorsum and irregular white ventral\nboundary; subtle abrasion, black eyes; fins with thin trailing edges and visible\nsupport.\nAsset acceptance checklist\n• Check five gills per side, one main dorsal, ventral white boundary, vertical\ncaudal orientation and keeled peduncle; no extra appendages.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 01–05\nGreat white shark  |  Exact catalogue style set / identity retained\n01 Great white shark  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 06–10\nGreat white shark  |  Exact catalogue style set / identity retained\n01 Great white shark  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nExact catalogue briefs and coverage\nGreat white shark  |  Source traceability / three exact subvariants\n01 Great white shark  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2429\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2430\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2431\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.28\nFish > Sharks and rays • rows 2429–2431 • subtype style list, line 533. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

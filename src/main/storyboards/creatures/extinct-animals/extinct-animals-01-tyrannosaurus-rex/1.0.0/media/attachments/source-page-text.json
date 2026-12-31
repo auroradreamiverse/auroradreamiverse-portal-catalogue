@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Extinct_animals_01_Tyrannosaurus_rex_Storyboard.pdf",
+  "sourcePdfSha256": "f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Tyrannosaurus rex / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nTyrannosaurus rex / turnaround\nAdult tyrannosaur, olive-umber scaly reconstruction  |  Tyrannosaurus rex\nLeft lateral / balanced horizontal tail\nAnterior three-quarter / two arms\nPosterior three-quarter / tail and hips\nDorsal-oblique / trunk and tail\nStanding alert pose\nStatic bipedal dinosaur with balanced tail and small forelimbs held near the chest. Original\nscientific-inspired adult T. rex with massive deep skull, broad hip and robust thighs, exactly two small\ninward-facing two-fingered forelimbs close to chest, exactly two powerful hind limbs with three\nweight-bearing forward toes; long horizontal tapering tail counterbalances trunk. Olive-grey pebbled scales,\ndark umber dorsal mottling, warmer pale underside. Closed jaw soft tissue covering teeth as a proposed\nreconstruction; no fantasy horns, feathers or dorsal sail.\nProposed scene dimensions\nTotal length\n12.0 m\nHip height\n3.6 m\nMaximum standing head height\n4.7 m\nTail length\n5.5 m\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n01 / 10\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nIdentity and anatomy details\nTyrannosaurus rex  |  Species-specific modeling and material close-ups\nSkull / eye and closed lips\nTwo-fingered forelimb / inward palms\nHind foot / three principal toes\nTail root / scaly material\nMaterial and anatomy construction\nSmall irregular scaly integument, larger textured patches on face and legs, muted dusty olive-grey base with umber dorsal mottling and creamy\nunderside; dark amber eyes, separate lips/teeth, warm matte oral tissues and keratin claws. Skin palette is a proposed artistic reconstruction.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n02 / 10\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Open-jaw display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nOpen-jaw display pose\nTyrannosaurus rex  |  Exact catalogue configuration study\nRaised head and open jaw / lateral\nOpen-jaw display / anterior three-quarter\nOpen-jaw display / lateral variation\nOpen jaws / skull and mouth detail\nExact catalogue requirement\nStatic grounded biped with head raised and jaws open.\nConfiguration intent\nStatic grounded adult biped with head tilted upward moderately and mouth visibly wide open, teeth and tongue visible, both feet planted, two tiny forelimbs held\nnear chest, long tail held behind for counterbalance (not dragging), no other creature, blood or prey.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n03 / 10\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nControl, contact and clearance\nTyrannosaurus rex  |  Independent elements and pose constraints\nConfiguration / supporting reference\nContact and control schematic\nProposed control model, not calibrated biomechanics.\nSeparate floor plane\nJaw pivot\nTail counterbalance\nFoot IK\nScene assembly\nFeet planted on independent ground plane; tail remains off ground. Open-jaw pivot at skull hinge, lips separate from teeth and oral cavity, throat\ndeforms with moderate head pitch. Preserve center of mass near hips and do not lift feet during display.\nAcceptance checks\nBiped, two tiny two-fingered arms, no pronated wrists, robust hips and three principal weight-bearing toes per foot, horizontal tail. Display both feet planted\nwith jaw and head raised; walk exhibits reciprocal contacts. Exact scale, soft tissues and teeth require paleo/3D review.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n04 / 10\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nWalking cycle\nTyrannosaurus rex  |  Four illustrated movement states / intended loop keys\nA / left stance, right swing\nB / right foot reaches / contact\nC / right stance, left swing\nD / left foot reaches / contact\nCycle intent  |  1.60 s / 192 frames at 120 fps (proposed)\nLooping bipedal steps with horizontal tail counterbalance. Alternating biped walking with left heel/toe or digit contact, support passing phase, opposite\nfoot placement and reciprocal phase. Short steps, weight transferred over support foot, tail extending horizontally as counterbalance; foot IK locks the\ntoes against floor. Palms face each other, not downward.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n05 / 10\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nLocomotion mechanics and loop closure\nTyrannosaurus rex  |  Proposed gait phase / contact constraints\nFoot contact timing / native schematic\nPhases are engineering targets, not motion capture. L/R = animal left/right.\nAlternating biped steps.\nCycle phase\n0%\n25%\n50%\n75%\n100%\nLeft foot\nRight foot\nPlanted / IK lock\nSwing / free\nIllustrative timing. Frame 100% repeats 0% after root stride.\nMotion and deformation intent\nAlternating biped walking with left heel/toe or digit contact, support\npassing phase, opposite foot placement and reciprocal phase. Short\nsteps, weight transferred over support foot, tail extending horizontally\nas counterbalance; foot IK locks the toes against floor. Palms face each\nother, not downward.\nPrimary movement reference\nLoop closure and contact validation\nAt 100%, match the cycle start after the intended forward root offset.\nKeep planted feet locked to the ground during stance; smoothly lift\nand place swinging feet. Preserve appendage clearance, balanced\nweight, torso movement and shape. Reference art shows illustrative\nkeys; exact foot timing must be checked in 3D.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n06 / 10\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nModular build and rig specification\nTyrannosaurus rex  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulations, surfaces and scene\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nRoot / pelvis\nBody mesh, COG and scale\nSpine / neck\nSegmented axial chain\nSkull / mouth\nJaw hinge, lips, eye, tongue\nForelimbs L/R\nTwo fingered arms with limits\nHindlegs L/R\nAnkle/toe IK and digit roll\nTail\nHorizontal counterbalance spline\nGround\nSeparate floor / contact plane\nRig and deformation\nRoot at pelvis, axial spine and neck chain, head/jaw hinge and lip/tongue\nsurfaces; two forelimb chains including two finger controls each, two\nhindleg chains with digit roll and foot IK, long tapered tail FK/spline with\n18 proposed controls. Center-of-mass guide and planted foot locks.\nMaterial palette / production targets\n#626451\n#414538\n#A29673\n#77553E\nSmall irregular scaly integument, larger textured patches on face and legs,\nmuted dusty olive-grey base with umber dorsal mottling and creamy\nunderside; dark amber eyes, separate lips/teeth, warm matte oral tissues and\nkeratin claws. Skin palette is a proposed artistic reconstruction.\nAsset acceptance checklist\nBiped, two tiny two-fingered arms, no pronated wrists, robust hips and\nthree principal weight-bearing toes per foot, horizontal tail. Display both\nfeet planted with jaw and head raised; walk exhibits reciprocal contacts.\nExact scale, soft tissues and teeth require paleo/3D review. Validate clean\nUVs, LODs, material interchange and DCC export.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n07 / 10\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nVisual styles 01–05\nTyrannosaurus rex  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n08 / 10\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nVisual styles 06–10\nTyrannosaurus rex  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n09 / 10\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.35 / EXTINCT ANIMALS\nExact catalogue briefs and coverage\nTyrannosaurus rex  |  Source traceability / three exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding alert pose\nStatic bipedal dinosaur with balanced tail and small forelimbs held near the chest.\n01 / 02\nLine 2626\nWalking cycle\nLooping bipedal steps with horizontal tail counterbalance.\n05 / 06\nLine 2627\nOpen-jaw display pose\nStatic grounded biped with head raised and jaws open.\n03 / 04\nLine 2628\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.35\nExtinct animals • rows 2626–2628 • subtype style list, line 540. Ten illustrated\nstyles on pages 08–09.\nReview status and limits\nOriginal generated concept artwork and proposed engineering targets. No actual\nmesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity and surface detail in 3D.\nAwaiting user approval. Extinct colors and soft tissues are artistic reconstruction.\n01 Tyrannosaurus rex  •  Original concept storyboard / proposed production targets\n10 / 10\n"
+    }
+  ]
+}

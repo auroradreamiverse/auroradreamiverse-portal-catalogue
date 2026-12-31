@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Sharks_and_Rays_04_Manta_ray_Storyboard.pdf",
+  "sourcePdfSha256": "7c28764d9909576ecf6566423ec08e1bb4602149a729e765a75ab57120fe2eb1",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Manta ray / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nManta ray / turnaround\nGiant oceanic manta / dark dorsal and white belly  |  Mobula birostris\n04 Manta ray  •  Original concept storyboard / proposed production targets\n01 / 10\nGliding / dorsal three-quarter\nDorsal disc / overhead\nVentral disc / underside\nAnterior low three-quarter\nGliding pose\nStatic broad pectoral fins spread with cephalic lobes visible. Wide flattened diamond-like body with\nimmense triangular pectoral fins smoothly fused to body, pointed swept wing tips, broad forward-facing\nterminal mouth, two curled cephalic lobes beside mouth, eyes on head sides, black-charcoal dorsum with\ndistinct pale shoulder patches, white belly with dark ventral marks and five gill slits per side underneath,\nsmall dorsal fin near tail base and long thin whiplike tail, no dangling stingray barb.\nProposed scene dimensions\nDisc width\n5.60 m\nDisc length\n2.25 m\nMax central thickness\n0.35 m\nTail length\n2.10 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nIdentity and anatomy details\nManta ray  |  Species-specific modeling and material close-ups\n04 Manta ray  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / paired cephalic lobes\nDorsal shoulder pattern\nVentral mouth and gill rows\nPectoral trailing edge / tail base\nMaterial and anatomy construction\nSmooth slightly textured charcoal skin, pale shoulder patches and white underside. Skin weighting must preserve continuous disc surface between central body\nand pectoral fins.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Banked turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nBanked turning pose\nManta ray  |  Exact catalogue configuration study\n04 Manta ray  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / three-quarter\nRaised fin / dorsal view\nLowered fin / opposite view\nBanking deformation / fin detail\nExact catalogue requirement\nStatic body tilted into a turn with fins at different heights.\nConfiguration intent\nBanked turn with one pectoral elevated and opposite lowered; broad central disc tilted, cephalic lobes stay at front, trailing tail follows turn.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nControl, contact and clearance\nManta ray  |  Independent elements and pose constraints\n04 Manta ray  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nIndependent water volume; zero ground contact, no prop; root centered at thick\nbody, pectoral flex without hard mechanical hinge.\nScene assembly\nIndependent water volume; zero ground contact, no prop; root centered at thick body, pectoral flex without hard mechanical hinge. Banked turn with one pectoral\nelevated and opposite lowered; broad central disc tilted, cephalic lobes stay at front, trailing tail follows turn.\nAcceptance checks\nPreserve terminal mouth, two cephalic lobes, triangular continuous disc, ventral gill rows, shoulder pattern, long trailing tail; no dorsal gills or detached wings.\nConfirm all clearances and continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Pectoral-fin swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nPectoral-fin swimming loop\nManta ray  |  Four illustrated movement states / intended loop keys\n04 Manta ray  •  Original concept storyboard / proposed production targets\n05 / 10\nA / fins level\nB / both fins raised\nC / fins pass level\nD / both fins lowered\nCycle intent  |  2.80 s / 336 frames at 120 fps (proposed)\nLooping vertical undulation of the broad pectoral fins. Mobuliform propulsion: broad paired pectoral fins oscillate vertically with smooth spanwise bending and modest\nchordwise lag; tail only trails, never drives like a shark. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nLocomotion mechanics and loop closure\nManta ray  |  Kinematic controls and phase constraints\n04 Manta ray  •  Original concept storyboard / proposed production targets\n06 / 10\nVertical pectoral stroke / frontal keys\nFront cross-section, both pectoral fins move in phase with smoothly flexing tips;\ncentral body remains stable. Native diagram; not measured kinematics.\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nMobuliform propulsion: broad paired pectoral fins oscillate vertically with\nsmooth spanwise bending and modest chordwise lag; tail only trails, never\ndrives like a shark. Preserve body volume and fin attachment; use local\ndeformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nModular build and rig specification\nManta ray  |  Proposed Sarga / DCC production handoff\n04 Manta ray  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nBilateral fin lattice and lobes\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 10 centerline joints, bilateral multi-row pectoral span/chord control\nlattice (6 span × 4 chord stations per side), cephalic lobe L/R, eyes, jaw, small\ndorsal, trailing tail; independent roll and camber.\nMaterial palette / production targets\n#26333C\n#455762\n#D9DBD4\n#7A8B92\nSmooth slightly textured charcoal skin, pale shoulder patches and white\nunderside. Skin weighting must preserve continuous disc surface between central\nbody and pectoral fins.\nAsset acceptance checklist\n• Preserve terminal mouth, two cephalic lobes, triangular continuous disc,\nventral gill rows, shoulder pattern, long trailing tail; no dorsal gills or detached\nwings.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 01–05\nManta ray  |  Exact catalogue style set / identity retained\n04 Manta ray  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 06–10\nManta ray  |  Exact catalogue style set / identity retained\n04 Manta ray  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nExact catalogue briefs and coverage\nManta ray  |  Source traceability / three exact subvariants\n04 Manta ray  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nGliding pose\nStatic broad pectoral fins spread with cephalic lobes visible.\n01 / 02\nLine 2438\nPectoral-fin swimming loop\nLooping vertical undulation of the broad pectoral fins.\n05 / 06\nLine 2439\nBanked turning pose\nStatic body tilted into a turn with fins at different heights.\n03 / 04\nLine 2440\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.28\nFish > Sharks and rays • rows 2438–2440 • subtype style list, line 533. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_05_Centaur_Storyboard.pdf",
+  "sourcePdfSha256": "52067c5292e825fd61859b685bd751e7794481adb3b77d4e1f1d9cf3b9cd662a",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Centaur / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nCentaur / turnaround\nSouth Asian woodland envoy  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nFour-hoof standing pose\nStatic character configuration: centaur in the four-hoof standing pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop. Adult\nSouth Asian male human torso and arms attached organically to chestnut horse body at withers, warm\nbrown face, dark tied wavy hair, short beard, teal shoulder wraps with bronze waist harness. Two human\narms, four horse legs, one horse tail, no horse head or neck and no human legs.\nProposed scene dimensions\nHead height\n2.55 m\nWithers height\n1.48 m\nEquine length\n2.0 m\nArm span\n1.75 m\n05 Centaur  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nCentaur  |  Enlarged modeling and material studies\nIndividual South Asian face and tied dark hair\nHuman torso / equine shoulder junction\nHuman hand and textile / bronze harness\nEquine hoof and tail strands\nMaterial and anatomy construction\nWarm brown skin, dark hair groom, chestnut coat, woven teal cloth, brushed bronze hardware and dark hoof keratin. Seam at torso-to-withers\ncovered by fitted wrap but continuous underlying skin.\n05 Centaur  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Trotting cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nTrotting cycle\nCentaur  |  Four illustrated intended key poses, not measured animation\nA / Diagonal LH + RF support; human arms loosely counter-swing\nB / Suspension / all four hooves airborne\nC / Diagonal RH + LF support, torso balanced\nD / Opposite suspension / recover to first contact\nExact catalogue requirement  |  1.20 s / 144 frames at 120 fps\nAnimated sequence: centaur in the trotting cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages follow\nthe movement.\nDesign and production intent\nEquine diagonal trot, alternating diagonal contact pairs and short suspension. Upper human torso counter-rotates independently at withers; arms balance without\nflailing; cloth and human hair lag behind motion.\n05 Centaur  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Human-torso greeting bow",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nHuman-torso greeting bow\nCentaur  |  Exact static configuration / supporting angles\nGreeting bow / human torso inclines, one hand to chest, four hooves\nplanted\nGreeting bow / side, clear hinged upper torso, horse back level\nExact catalogue requirement\nStatic character configuration: centaur in the human-torso greeting bow configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nGreeting bow / human torso inclines, one hand to chest, four hooves planted. Human greeting bow rotates through waist/spine, four hooves remain grounded;\nrear shifts combined mass toward hind support, forelegs lifted. Waist garment skinned across transition, no clipping into equine shoulders.\n05 Centaur  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Rearing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nRearing pose\nCentaur  |  Exact static configuration / supporting angles\nRearing / hind hooves grounded, forelegs lifted, arms balance\nRearing / anterior three-quarter, human torso leans for balance\nExact catalogue requirement\nStatic character configuration: centaur in the rearing pose configuration. The mesh, pose and visible appendages preserve the parent creature anatomy; any\nsupport surface is a separate prop.\nDesign and production intent\nRearing / hind hooves grounded, forelegs lifted, arms balance. Human greeting bow rotates through waist/spine, four hooves remain grounded; rear shifts\ncombined mass toward hind support, forelegs lifted. Waist garment skinned across transition, no clipping into equine shoulders.\n05 Centaur  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nCentaur  |  Proposed key timing / contact and loop constraints\nTrotting cycle\n1.20 s / 144 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLH + RF\nRH + LF\nPlanted / IK lock\nSwing / free\nAlternate diagonals; unfilled gaps are suspension.\nMotion and deformation\nEquine diagonal trot, alternating diagonal contact pairs and short\nsuspension. Upper human torso counter-rotates independently at\nwithers; arms balance without flailing; cloth and human hair lag behind\nmotion.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n05 Centaur  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nCentaur  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nHollow: lifted forelegs; gold: planted hind hooves\nHead / upper torso\nLeft arm\nRight arm\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nHuman greeting bow rotates through waist/spine, four hooves remain grounded; rear shifts combined mass toward hind support, forelegs lifted.\nWaist garment skinned across transition, no clipping into equine shoulders.\nAcceptance checks\nOnly two human arms and four hooves, one human head, no horse neck or duplicate pelvis. Greeting bow and rearing must differ; balance and transition skin\nreviewed in 3D.\n05 Centaur  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nCentaur  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nEquine body\nHorse spine and pelvis\nHuman torso\nWithers joint and torso FK\nFace / hair\nDistinct head/face and groom\nArms L/R\nShoulders, elbows, hand IK\nFour horse legs\nFour hoof IK chains\nCloth / harness\nSkin weights and attachments\nTail / ground\nSpline and independent floor\nRig and deformation\nHorse root at pelvis, equine spine and 4 hoof IK; human spine chain at\nwithers with shoulder/arms and hands, separate face/hair controls; tail\nspline, straps and cloth secondary; COG offset for upper torso.\nMaterial palette / production targets\n#9B5B37\n#65402E\n#216C6B\n#B98D54\nWarm brown skin, dark hair groom, chestnut coat, woven teal cloth, brushed\nbronze hardware and dark hoof keratin. Seam at torso-to-withers covered by\nfitted wrap but continuous underlying skin.\nAsset acceptance checklist\nOnly two human arms and four hooves, one human head, no horse neck\nor duplicate pelvis. Greeting bow and rearing must differ; balance and\ntransition skin reviewed in 3D. Validate clean UVs, LODs, material\ninterchange and DCC export.\n05 Centaur  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nCentaur  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n05 Centaur  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nCentaur  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n05 Centaur  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nCentaur  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nFour-hoof standing pose\nStatic character configuration: centaur in the four-hoof standing pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2764\nTrotting cycle\nAnimated sequence: centaur in the trotting cycle configuration. The specified limb-contact sequence and body-weight shift\ndrive the rig; appendages follow the movement.\n03 / 06\nLine 2765\nHuman-torso greeting bow\nStatic character configuration: centaur in the human-torso greeting bow configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n04 / 07\nLine 2766\nRearing pose\nStatic character configuration: centaur in the rearing pose configuration. The mesh, pose and visible appendages preserve\nthe parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2767\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2764–2767 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n05 Centaur  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

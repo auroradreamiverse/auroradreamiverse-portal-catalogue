@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_10_Merfolk_Storyboard.pdf",
+  "sourcePdfSha256": "980fda4e5bd967f55d996ec7672137d605e2a70c6899fa53e296ad66803351dc",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Merfolk / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMerfolk / turnaround\nIndian Ocean reef envoy  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nUpright underwater pose\nStatic character configuration: merfolk in the upright underwater pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop. Adult\nmerfolk with distinctive Indian South Asian feminine face, deep warm brown skin, long black braid with gold\nsea-glass beads, fitted opaque teal-and-gold high-neck sleeveless bodice, two human arms and one single\nfish tail from waist, turquoise scales, broad two-lobed horizontal tail fluke and lateral fins. No human legs.\nProposed scene dimensions\nTotal length\n2.55 m\nHead to waist\n0.84 m\nTail length\n1.7 m\nFluke span\n0.92 m\n10 Merfolk  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nMerfolk  |  Enlarged modeling and material studies\nDistinct Indian face, dark braid and beads\nOpaque bodice / continuous waist-tail seam\nOverlapping turquoise scales and lateral fins\nTwo-lobed horizontal fluke membrane\nMaterial and anatomy construction\nWarm brown skin, black hair strands, gold bead hardware, opaque teal shell-textured fabric, layered iridescent turquoise scales and flexible\ntranslucent aqua fin membrane.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Tail swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nTail swimming loop\nMerfolk  |  Four illustrated intended key poses, not measured animation\nA / Extended streamlined horizontal swim / tail straight\nB / Fluke arcs upward, bend propagates from waist\nC / Fluke travels downward beneath neutral axis\nD / Recovery upward / tail straightens toward start\nExact catalogue requirement  |  1.60 s / 192 frames at 120 fps\nAnimated sequence: merfolk in the tail swimming loop configuration. The tail, fins or mantle provide aquatic propulsion and the limb placement stays clear of\nthe body.\nDesign and production intent\nDorsoventral tail propulsion: bend initiates near waist, travels through tail spline to broad horizontal fluke, alternate up/down stroke and restore neutral. Arms\nstay streamlined; hair and fins delay behind body. No human legs or floor support.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Rock-seated pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nRock-seated pose\nMerfolk  |  Exact static configuration / supporting angles\nRock-seated pose / torso upright, tail draped over independent rock\nRock-seated pose / side, hip and tail support readable\nExact catalogue requirement\nStatic character configuration: merfolk in the rock-seated pose configuration. The mesh, pose and visible appendages preserve the parent creature anatomy;\nany support surface is a separate prop.\nDesign and production intent\nRock-seated pose / torso upright, tail draped over independent rock. Rock seated places waist/tail transition on independent rock with tail supported or draped\nand fluke free. Turning uses a distributed C-bend rather than kink. Swimming root remains buoyant; avoid arm/fin overlap.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Curved-tail turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nCurved-tail turning pose\nMerfolk  |  Exact static configuration / supporting angles\nCurved-tail turning pose / pronounced side C-curve, torso rotated\nCurved-tail turning pose / anterior oblique, fluke follows arc\nExact catalogue requirement\nStatic character configuration: merfolk in the curved-tail turning pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nCurved-tail turning pose / pronounced side C-curve, torso rotated. Rock seated places waist/tail transition on independent rock with tail supported or draped and\nfluke free. Turning uses a distributed C-bend rather than kink. Swimming root remains buoyant; avoid arm/fin overlap.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nMerfolk  |  Proposed key timing / contact and loop constraints\nTail swimming loop\n1.60 s / 192 frames at 120 fps (proposal)\nTail fluke elevation / relative\nHigh\nNeutral\nLow\n0%\n25%\n50%\n75%\n100%\n100% repeats 0%; root movement handled separately.\nMotion and deformation\nDorsoventral tail propulsion: bend initiates near waist, travels through\ntail spline to broad horizontal fluke, alternate up/down stroke and\nrestore neutral. Arms stay streamlined; hair and fins delay behind\nbody. No human legs or floor support.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nMerfolk  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nNo floor contact during this configuration\nHead / neck\nArm L\nArm R\nTail spline\nFluke\nBody / root\nScene assembly and contact\nRock seated places waist/tail transition on independent rock with tail supported or draped and fluke free. Turning uses a distributed C-bend rather\nthan kink. Swimming root remains buoyant; avoid arm/fin overlap.\nAcceptance checks\nTwo arms, one tail with horizontal fluke, no human legs; opaque bodice and distinct face retained. Show rock support, curved turn, and clearly distinct\nundulation keys, with proposed timing.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nMerfolk  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nHuman torso\nSkin and upper-body rig\nFace / hair\nFace controls, braid groom\nArms L/R\nArm and finger IK\nTail root\nSeam and distributed flex\nTail / fins\nSpline, fluke and membranes\nBodice / beads\nOpaque garment and attachments\nRock / water\nSeparate prop and volume\nRig and deformation\nRoot at waist with torso/neck/face, 2 arm/finger IK chains, one 16-control\ntail spline with fluke left/right and lateral-fin controls, skin/scale blend,\nhair and cloth secondary, rock contact constraint and water-volume root.\nMaterial palette / production targets\n#8D5539\n#0F6571\n#3FA9A2\n#D0AA5C\nWarm brown skin, black hair strands, gold bead hardware, opaque teal\nshell-textured fabric, layered iridescent turquoise scales and flexible\ntranslucent aqua fin membrane.\nAsset acceptance checklist\nTwo arms, one tail with horizontal fluke, no human legs; opaque bodice\nand distinct face retained. Show rock support, curved turn, and clearly\ndistinct undulation keys, with proposed timing. Validate clean UVs, LODs,\nmaterial interchange and DCC export.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nMerfolk  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nMerfolk  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nMerfolk  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nUpright underwater pose\nStatic character configuration: merfolk in the upright underwater pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2784\nTail swimming loop\nAnimated sequence: merfolk in the tail swimming loop configuration. The tail, fins or mantle provide aquatic propulsion and\nthe limb placement stays clear of the body.\n03 / 06\nLine 2785\nRock-seated pose\nStatic character configuration: merfolk in the rock-seated pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n04 / 07\nLine 2786\nCurved-tail turning pose\nStatic character configuration: merfolk in the curved-tail turning pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2787\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2784–2787 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n10 Merfolk  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

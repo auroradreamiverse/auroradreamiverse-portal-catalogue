@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_09_Salmon_Storyboard.pdf",
+  "sourcePdfSha256": "44025225d04ed82eb564bbe13b47e987679dad588275505f9fe853247d962c58",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Salmon / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nSalmon / turnaround\nAdult Atlantic salmon / marine silver phase  |  Salmo salar\n09 Salmon  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Natural adult ocean-phase Atlantic salmon,\nspindle-shaped silver body with blue-gray darker back, scattered small dark spots mostly above lateral line\nand on gill cover, pointed head, slightly forked vertical caudal fin, single main dorsal fin plus small fleshy\nadipose fin behind it before tail, paired pectoral/pelvic and anal fins; no spawning hump or hooked jaw.\nProposed scene dimensions\nTotal length\n0.78 m\nMaximum trunk width\n0.125 m\nPectoral span\n0.30 m\nVertical depth incl. fins\n0.26 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nSalmon  |  Species-specific modeling and material close-ups\n09 Salmon  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / eye and operculum\nSilver scales / dark flank spots\nMain dorsal and adipose fin\nCaudal peduncle / forked tail\nMaterial and anatomy construction\nReflective fine silver scales and slate blue back, discrete dark spots, subtle fin ray transparency and softer adipose fin, natural eye.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nTurning pose\nSalmon  |  Exact catalogue configuration study\n09 Salmon  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nFin and tail angle / close view\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nCurved posterior trunk with fin angle and banking, maintain smooth tapered spindle body; tail follows.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nSalmon  |  Independent elements and pose constraints\n09 Salmon  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nIndependent water volume; free root with fin clearance, no stream bed or\nspawning props.\nScene assembly\nIndependent water volume; free root with fin clearance, no stream bed or spawning props. Curved posterior trunk with fin angle and banking, maintain smooth\ntapered spindle body; tail follows.\nAcceptance checks\nCheck marine silver/blue coloration, small dark spots, adipose fin, no tuna finlets, no hump or kype, correct tail orientation. Confirm all clearances and continuous\nfin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nForward swimming loop\nSalmon  |  Four illustrated movement states / intended loop keys\n09 Salmon  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  1.10 s / 132 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Posterior lateral tail propulsion with modest trunk flex and paired-fin stability, small adipose fin follows body\nsurface. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nSalmon  |  Kinematic controls and phase constraints\n09 Salmon  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nPosterior lateral tail propulsion with modest trunk flex and paired-fin stability,\nsmall adipose fin follows body surface. Preserve body volume and fin\nattachment; use local deformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nSalmon  |  Proposed Sarga / DCC production handoff\n09 Salmon  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 16 axial joints, caudal fan, main dorsal/anal, adipose flex, paired\npectoral/pelvic L/R, eyes and jaw; posterior amplitude envelope.\nMaterial palette / production targets\n#5B7782\n#C9D7D7\n#829DA4\n#354B51\nReflective fine silver scales and slate blue back, discrete dark spots, subtle fin ray\ntransparency and softer adipose fin, natural eye.\nAsset acceptance checklist\n• Check marine silver/blue coloration, small dark spots, adipose fin, no tuna\nfinlets, no hump or kype, correct tail orientation.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nSalmon  |  Exact catalogue style set / identity retained\n09 Salmon  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nSalmon  |  Exact catalogue style set / identity retained\n09 Salmon  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nSalmon  |  Source traceability / three exact subvariants\n09 Salmon  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2477\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2478\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2479\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2477–2479 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

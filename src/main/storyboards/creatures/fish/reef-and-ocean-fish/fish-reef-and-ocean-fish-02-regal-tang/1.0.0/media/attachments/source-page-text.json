@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_02_Regal_tang_Storyboard.pdf",
+  "sourcePdfSha256": "ea3a9add09e29bbfc8d2c972df0bb0e6fb3deac5399347ad3f93d8b6efed74da",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Regal tang / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nRegal tang / turnaround\nAdult cobalt blue / yellow tail  |  Paracanthurus hepatus\n02 Regal tang  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Laterally compressed oval surgeonfish with bright\ncobalt blue flank, dark navy-black curved palette pattern from eye over upper body to peduncle, yellow\nvertical tail with dark margins, small pointed mouth, natural-size eyes, continuous dorsal and anal fins,\npaired pectoral and pelvic fins; small caudal-peduncle spine.\nProposed scene dimensions\nTotal length\n0.24 m\nMaximum trunk width\n0.035 m\nPectoral span\n0.12 m\nVertical depth incl. fins\n0.14 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nRegal tang  |  Species-specific modeling and material close-ups\n02 Regal tang  •  Original concept storyboard / proposed production targets\n02 / 10\nMouth / natural eye and dark pattern\nFlank palette marking / scale detail\nDorsal/anal membranes and pectoral fin\nYellow tail / peduncle spine\nMaterial and anatomy construction\nSatin blue scales, black curved pigment patch with crisp boundary, lemon yellow tail and dark margins; translucent fin rays and realistic eyes.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nTurning pose\nRegal tang  |  Exact catalogue configuration study\n02 Regal tang  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nFin and tail angle / close view\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nPosterior yaw and slight flex, asymmetrical fin pitch and controlled bank; retain body oval and pigment pattern.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nRegal tang  |  Independent elements and pose constraints\n02 Regal tang  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nWater volume independent; free root with clearance around peduncle and long\nmedian fin margins.\nScene assembly\nWater volume independent; free root with clearance around peduncle and long median fin margins. Posterior yaw and slight flex, asymmetrical fin pitch and\ncontrolled bank; retain body oval and pigment pattern.\nAcceptance checks\nCheck blue-black palette marking, yellow tail, laterally flattened oval, small mouth, continuous median fins and narrow peduncle. Confirm all clearances and\ncontinuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nForward swimming loop\nRegal tang  |  Four illustrated movement states / intended loop keys\n02 Regal tang  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  0.90 s / 108 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Small caudal left-right strokes with paired-fin stabilization; moderate dorsal/anal flex, avoid excessive torso\ndeformation. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nRegal tang  |  Kinematic controls and phase constraints\n02 Regal tang  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nSmall caudal left-right strokes with paired-fin stabilization; moderate\ndorsal/anal flex, avoid excessive torso deformation. Preserve body volume and\nfin attachment; use local deformation channels rather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nRegal tang  |  Proposed Sarga / DCC production handoff\n02 Regal tang  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 12 axial joints, caudal fan, flexible dorsal/anal membranes,\npectoral/pelvic L/R, mouth, eyes, spine area protected from deformation.\nMaterial palette / production targets\n#3263D9\n#172844\n#F1CF35\n#86B6E9\nSatin blue scales, black curved pigment patch with crisp boundary, lemon yellow\ntail and dark margins; translucent fin rays and realistic eyes.\nAsset acceptance checklist\n• Check blue-black palette marking, yellow tail, laterally flattened oval, small\nmouth, continuous median fins and narrow peduncle.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nRegal tang  |  Exact catalogue style set / identity retained\n02 Regal tang  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nRegal tang  |  Exact catalogue style set / identity retained\n02 Regal tang  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nRegal tang  |  Source traceability / three exact subvariants\n02 Regal tang  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2456\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2457\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2458\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2456–2458 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

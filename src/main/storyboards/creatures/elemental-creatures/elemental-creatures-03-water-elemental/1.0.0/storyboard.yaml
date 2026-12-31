@@ -1,0 +1,256 @@
+---
+schemaVersion: 3
+metadata:
+  id: elemental-creatures-03-water-elemental
+  title: Water elemental
+  description: Water elemental — original Elemental creatures production storyboard. All 11 source PDF pages in
+    original order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Water elemental — original Elemental creatures production storyboard. All 11 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-03-water-elemental
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - elemental-creatures
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Water elemental / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Anatomy & material detail'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Required static state studies'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Contact, clearance & component relationships'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Flowing torso loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Motion control & loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Reforming pool motion'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Rig & modular component architecture'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-011
+  title: 'Page 11: Exact catalogue brief & coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Water elemental / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: ef69d60465750aa75fa5ecf246f12f7d73920486e34e894400e74153f23d65ee
+    mediaSha256: e1526cbd28d1f8d0adadc69eadd58dd72430685117f5dd5da7a508b86cfb3eb5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Anatomy & material detail'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 261d7eb26db69dbae32e9ca32a37dd15910389aecfb8c168835f871c2315d3bd
+    mediaSha256: 8a8403a16b4524bd31199e368690fa01867eac5abae83f03c45e3cf57e82c91a
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Required static state studies'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 687c167c8c0079639d25f537804903cd6fb1b89d9b3de8017c9bb3c3e3fad02b
+    mediaSha256: e83c2232a3f96db092780d506576e87725f43119faae20a83675c33b4e9a63d8
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Contact, clearance & component relationships'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 00607f659cc5f13c7d35724d3bff210921ba7e6327ff5a80e5ceb1dd193e09eb
+    mediaSha256: 33171dc5890651bbab931c9f2f238cf28cc61776f379742c9ae891afc130cafd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Flowing torso loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 1bd355152a144dfba67729912a152a65ee13834f693080070aad37bcfff285d4
+    mediaSha256: 159c524ab8bc93283c24ad8f49de1c80f689754b7959f8054d91e28c50d6fc85
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Motion control & loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 1553ac1776b05359394861d5a7d4fdb47a5e4e05a9d1c2bb3fe224c62f2c95d7
+    mediaSha256: 79bcd988e5388e5b78854371cf6918d8108e65c84318acae80e34096bbeeb144
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Reforming pool motion'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 110d752e4a09c7917849a26648d1fefbfaea98a081780369d0ce994f0f1578fb
+    mediaSha256: 43025d33aeaf04dd326d7e7f7519a36aa133bd1bf5d6b5aebd54902142ece0dc
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Rig & modular component architecture'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 4d7b8e0c8a0630d0a5eb56f014e2886f42bc19d4abbdef503c323b0135669812
+    mediaSha256: df86ad37f103e86b76e2db793f2f2ca49dba3851bb0f6f9a1e8a1391dde58e68
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 07ccc7cd8b92805b743e0733363149c81d98d119e6fa0fc4ae0785f70180fe80
+    mediaSha256: 98b3c457a365aba390a3bf5883007baa2e02a0cc2052ae655d7c3bb445a6d1b1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: c01ec0599e8cccf2aaea7eb207e1efd485a677a569a7d66e4d5c109990c1ef39
+    mediaSha256: b55572ad130a7be023aadead987edf8307dbc3f55a05a1ac56d3d94ceb13f4da
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0011-page-011-image
+  group: group-root-page-011
+  image: media/page-011.avif
+  caption: 'Page 11: Exact catalogue brief & coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 11
+    originalSha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    renderedRgb8Sha256: 6a00dfd70fc9d053b85ec919d97cf502659100487584e08ed19bc7e68f7e66f7
+    mediaSha256: 0b707446b10858a37c8c96fad1af5e326a74458656581dfa5d22b602ce5bc8c4
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 7e1081a64a56b770ddde56071c6a65af99895fd65fede33ec02be2cb4ff41cc8
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Felemental-creatures/elemental-creatures-03-water-elemental/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 7e1081a64a56b770ddde56071c6a65af99895fd65fede33ec02be2cb4ff41cc8
+    mimeType: application/json
+source:
+  pdf:
+    path: Elemental_creatures_03_Water_elemental_Storyboard.pdf
+    sha256: db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b
+    pageCount: 11
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

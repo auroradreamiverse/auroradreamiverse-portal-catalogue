@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: extinct-animals-01-tyrannosaurus-rex
+  title: Tyrannosaurus rex
+  description: Tyrannosaurus rex — original Extinct animals production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Tyrannosaurus rex — original Extinct animals production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-01-tyrannosaurus-rex
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - extinct-animals
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Tyrannosaurus rex / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Open-jaw display pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Control, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Walking cycle'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Tyrannosaurus rex / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: 5efe9a69fc32d25f3828be34fd59d15137555f360d024bef0b626e38b55d29e1
+    mediaSha256: f3ddbe077faea5e803e293eb3959177681f310dcbfabbf3fd54bae6ba762ab31
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: 8cdecc2acd875046d557a5189db7c2838e3e33fcc12a1aa2c07b91b9e2939715
+    mediaSha256: 7850e3a133ccd00531857bfbe6eeb939881cb1aa9b8888ced10113892218f775
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Open-jaw display pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: 8c948a246b55793f8a57e8c5183dba7897ef565c6088f615c001f93c434c4986
+    mediaSha256: 8a8af1cb69adfa274557113f3089e61dfccda609192029e7029fde7194f3babd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Control, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: d711d258fbff1da988039aa517c1693b67bda367f274234d45c6e40e17c16fc5
+    mediaSha256: 053512842e118ebc8a2ca7adeb86f9200e3d9f2ec9dceefcd231edef10db1dff
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Walking cycle'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: 52815d477544ababe936ccf84d735e34946f4ab33278a9a979364b3ee28679b7
+    mediaSha256: ea942cceb40dc8913581c601eeaa389db047b0ea1f78b02585e3aea1a8d157a5
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: e1dacaa3f2264197f2a3514c653f0ae009a83cf67a5f7fd743665460ea22ecc4
+    mediaSha256: bbb20a80791c0b9c435c1aacdfd3028acde41759f03a49b6056ddc49c010d811
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: fe3f549f1446a98a2a0f74fb8fece80ef278b8d0c4a1a6f57a2b9744a89660c8
+    mediaSha256: f3e80e6dc97ae040c049a99d9944dd0104a0c2d9e196e26f5a3c97db59907c87
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: 7bd30407e182436b4a0d872fc2f07413a0cd3f5f111de3afd512898027fbcb2d
+    mediaSha256: 1f54e9ce54d66aaac0318b7397a7cd19c2e9897a49817e03d7042b39f60b032c
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: b467962f6639b6c50a8a8d0c336f8461f5d53a87e492bbeda614af437fb9cb64
+    mediaSha256: 46fa5ef0fcb9e95267b92b9fcdfad6490218f58a4de61bbe1bd0a36e37eb1393
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    renderedRgb8Sha256: c07f651f932b6b9fdc9025ae6ee3452a0749a63abcfb0cf86a3e9900b77ae9cb
+    mediaSha256: 9dabf5c16001adabf8ccab94af218f4623c074593b2a01a5ad01d228da1fbd28
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: 54dd925e33c646f49bbc353dcded31547bf482c2e50e210049bd4eb4cf561a94
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Fextinct-animals/extinct-animals-01-tyrannosaurus-rex/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: 54dd925e33c646f49bbc353dcded31547bf482c2e50e210049bd4eb4cf561a94
+    mimeType: application/json
+source:
+  pdf:
+    path: Extinct_animals_01_Tyrannosaurus_rex_Storyboard.pdf
+    sha256: f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

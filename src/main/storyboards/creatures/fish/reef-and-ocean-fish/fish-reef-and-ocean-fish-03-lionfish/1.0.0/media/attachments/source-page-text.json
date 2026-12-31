@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Reef_and_Ocean_Fish_03_Lionfish_Storyboard.pdf",
+  "sourcePdfSha256": "72fd43b66816db8b64bba178b661a1d17e04cdee80c7e0b745e030a3bbc4cbcc",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Lionfish / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLionfish / turnaround\nAdult maroon brown / ivory bands  |  Pterois volitans\n03 Lionfish  •  Original concept storyboard / proposed production targets\n01 / 10\nLevel / lateral profile\nDorsal / top view\nVentral / bottom view\nAnterior three-quarter\nLevel swimming pose\nStatic fish with fins extended and streamlined body. Distinct red lionfish with deep tapering torso, cream\nand reddish-brown vertical striped pattern, large fan-like paired pectorals with long individual fin rays and\ntranslucent striped membranes, long separated dorsal spines (13 anatomical target), eye appendages, soft\ndorsal/anal and rounded caudal fins, no additional wings.\nProposed scene dimensions\nTotal length\n0.31 m\nMaximum trunk width\n0.075 m\nPectoral span\n0.48 m\nVertical depth incl. fins\n0.30 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nIdentity and anatomy details\nLionfish  |  Species-specific modeling and material close-ups\n03 Lionfish  •  Original concept storyboard / proposed production targets\n02 / 10\nHead / eye tentacles and mouth\nStriped flank / translucent texture\nPectoral fan rays / membrane\nDorsal spines and tail rays\nMaterial and anatomy construction\nFine smooth scales, striped body and rays, semi-translucent fan membranes with warm brown bands and tiny spots, firm dorsal spines, separate eye and mouth\nmaterials.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nTurning pose\nLionfish  |  Exact catalogue configuration study\n03 Lionfish  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / three-quarter\nCurved body / overhead\nTurn / opposite three-quarter\nFin and tail angle / close view\nExact catalogue requirement\nStatic curved torso and angled fins showing a swimming turn.\nConfiguration intent\nCurved rear torso and tail, one fan partially swept, other extended for banking; keep dorsal spines individual and anatomically anchored.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nControl, contact and clearance\nLionfish  |  Independent elements and pose constraints\n03 Lionfish  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nYaw / turn\nBank / roll\nSeparate water volume; wide fan clearance, collision envelope for fin rays, never\nmerge paired fins into torso.\nScene assembly\nSeparate water volume; wide fan clearance, collision envelope for fin rays, never merge paired fins into torso. Curved rear torso and tail, one fan partially swept,\nother extended for banking; keep dorsal spines individual and anatomically anchored.\nAcceptance checks\nVerify fan pectorals, striped body, long separated dorsal spines, rounded tail, correct fin-root attachment; avoid invented extra appendages. Confirm all\nclearances and continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Forward swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nForward swimming loop\nLionfish  |  Four illustrated movement states / intended loop keys\n03 Lionfish  •  Original concept storyboard / proposed production targets\n05 / 10\nA / near center\nB / tail deflects one side\nC / center return\nD / opposite deflection\nCycle intent  |  1.50 s / 180 frames at 120 fps (proposed)\nLooping lateral tail propulsion with fin stabilization. Modest tail lateral oscillation while pectoral fans stabilize and gently feather; dorsal spines remain attached and do\nnot whip independently. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nLocomotion mechanics and loop closure\nLionfish  |  Kinematic controls and phase constraints\n03 Lionfish  •  Original concept storyboard / proposed production targets\n06 / 10\nLateral caudal drive / top-view keys\nHead at left, tail at right. Lateral movement increases toward the posterior; paired\nfins stabilize. Native diagram; not measured kinematics.\nForward\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nModest tail lateral oscillation while pectoral fans stabilize and gently feather;\ndorsal spines remain attached and do not whip independently. Preserve body\nvolume and fin attachment; use local deformation channels rather than disjoint\nmeshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nModular build and rig specification\nLionfish  |  Proposed Sarga / DCC production handoff\n03 Lionfish  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nPeduncle amplitude / bank\nIndependent scene\nWater volume / scene origin\nRig and deformation\nRoot + 14 spine joints; segmented pectoral fan rays L/R and membrane\nweights; dorsal spine pivots and soft fin rays; pelvic/anal/caudal; mouth and\neyes.\nMaterial palette / production targets\n#803B33\n#D4AE89\n#F0DFC7\n#472C2A\nFine smooth scales, striped body and rays, semi-translucent fan membranes with\nwarm brown bands and tiny spots, firm dorsal spines, separate eye and mouth\nmaterials.\nAsset acceptance checklist\n• Verify fan pectorals, striped body, long separated dorsal spines, rounded tail,\ncorrect fin-root attachment; avoid invented extra appendages.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 01–05\nLionfish  |  Exact catalogue style set / identity retained\n03 Lionfish  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nVisual styles 06–10\nLionfish  |  Exact catalogue style set / identity retained\n03 Lionfish  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.29 / FISH / REEF AND OCEAN FISH\nExact catalogue briefs and coverage\nLionfish  |  Source traceability / three exact subvariants\n03 Lionfish  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nLevel swimming pose\nStatic fish with fins extended and streamlined body.\n01 / 02\nLine 2459\nForward swimming loop\nLooping lateral tail propulsion with fin stabilization.\n05 / 06\nLine 2460\nTurning pose\nStatic curved torso and angled fins showing a swimming turn.\n03 / 04\nLine 2461\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.29\nFish > Reef and ocean fish • rows 2459–2461 • subtype style list, line 534. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

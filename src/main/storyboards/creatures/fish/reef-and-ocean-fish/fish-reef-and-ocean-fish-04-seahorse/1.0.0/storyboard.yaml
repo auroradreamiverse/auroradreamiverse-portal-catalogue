@@ -1,0 +1,238 @@
+---
+schemaVersion: 3
+metadata:
+  id: fish-reef-and-ocean-fish-04-seahorse
+  title: Seahorse
+  description: Seahorse — original Fish Reef and Ocean Fish production storyboard. All 10 source PDF pages in original
+    order.
+  version: 1.0.0
+  kind: designBoard
+  purpose: Seahorse — original Fish Reef and Ocean Fish production storyboard. All 10 source PDF pages in original
+    order.
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-04-seahorse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  tags:
+  - product-catalogue
+  - visual-development
+  - production-reference
+  - fish-reef-and-ocean-fish
+  phase: visual_development
+  format:
+    resolution:
+      width: 3508
+      height: 2481
+    aspect_ratio: 3508:2481
+groups:
+- id: group-root-page-001
+  title: 'Page 01: Seahorse / turnaround'
+  parent: null
+  description: ''
+- id: group-root-page-002
+  title: 'Page 02: Identity and anatomy details'
+  parent: null
+  description: ''
+- id: group-root-page-003
+  title: 'Page 03: Tail-gripping pose'
+  parent: null
+  description: ''
+- id: group-root-page-004
+  title: 'Page 04: Control, contact and clearance'
+  parent: null
+  description: ''
+- id: group-root-page-005
+  title: 'Page 05: Dorsal-fin hovering loop'
+  parent: null
+  description: ''
+- id: group-root-page-006
+  title: 'Page 06: Locomotion mechanics and loop closure'
+  parent: null
+  description: ''
+- id: group-root-page-007
+  title: 'Page 07: Modular build and rig specification'
+  parent: null
+  description: ''
+- id: group-root-page-008
+  title: 'Page 08: Visual styles 01–05'
+  parent: null
+  description: ''
+- id: group-root-page-009
+  title: 'Page 09: Visual styles 06–10'
+  parent: null
+  description: ''
+- id: group-root-page-010
+  title: 'Page 10: Exact catalogue briefs and coverage'
+  parent: null
+  description: ''
+panels:
+- id: entry-0001-page-001-image
+  group: group-root-page-001
+  image: media/page-001.avif
+  caption: 'Page 01: Seahorse / turnaround'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 1
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: ef485eda0863b28fe77099f33c4371381c6bc66c7f069590f8ef37a8a59394e7
+    mediaSha256: c7b9e14912762bf7eb1b8dba089fc6a8d610aed3f918f9c83771c43b0539f7b1
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0002-page-002-image
+  group: group-root-page-002
+  image: media/page-002.avif
+  caption: 'Page 02: Identity and anatomy details'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 2
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: b96b4912f16dda6fd41c0b666ce44c65bbebce184a8724dd816ed11921bbcf3d
+    mediaSha256: 56d265e74b478602f337681cf7c5e9178c350477e97aa8ac370dee70387f68c6
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0003-page-003-image
+  group: group-root-page-003
+  image: media/page-003.avif
+  caption: 'Page 03: Tail-gripping pose'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 3
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: f80e431d6b279350224c766f6894a38ed8764f7a61ab55fdc884de5c18b8adc5
+    mediaSha256: c6595bb785c4d08e588dc86b0e9dedc7c848aa9ac1d61535585b72a9f0d61e89
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0004-page-004-image
+  group: group-root-page-004
+  image: media/page-004.avif
+  caption: 'Page 04: Control, contact and clearance'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 4
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: 34383dd387faf8a458b19b8e8ddcf3d31d1d7be3962acba35b923b324e986e62
+    mediaSha256: f243fc93b27d4447a3e008e94de628abde53d1b3820a329708fd2f723bb1ce38
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0005-page-005-image
+  group: group-root-page-005
+  image: media/page-005.avif
+  caption: 'Page 05: Dorsal-fin hovering loop'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 5
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: d21bf20a1bddcd07f9d8ced002fbe983d3759b0095faf55d5614156f34ff0889
+    mediaSha256: fbb1859a8829fcf3c519f4340de5ac5f2d6186573a20d6dc78fcc471c80d8893
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0006-page-006-image
+  group: group-root-page-006
+  image: media/page-006.avif
+  caption: 'Page 06: Locomotion mechanics and loop closure'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 6
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: 7fb54339d65bcbbe78f7d7864a4c18093bac8e63c0a3b1063bdf31b00b42cc59
+    mediaSha256: 5b441295523106d956e56b81ae8e4542915cc3466e7c083d1bda22f0d332bb2e
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0007-page-007-image
+  group: group-root-page-007
+  image: media/page-007.avif
+  caption: 'Page 07: Modular build and rig specification'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 7
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: 9b04555601c642153c4734ad86048df09374590eb1d80c30b109d242265e91db
+    mediaSha256: e52d00486464c8da1ff7494b5b342b5ac59ca90f6e4c3c1eb70f1da1cfafaa63
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0008-page-008-image
+  group: group-root-page-008
+  image: media/page-008.avif
+  caption: 'Page 08: Visual styles 01–05'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 8
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: 173827ad49ef564439f5809a6aaeed95aa3154264142ca32248febda6c227304
+    mediaSha256: 15897e64df1e4886b4a0ff2bb6af64ce1f34e24dd79de3856c2802d8d3e06481
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0009-page-009-image
+  group: group-root-page-009
+  image: media/page-009.avif
+  caption: 'Page 09: Visual styles 06–10'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 9
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: 90438720533df224f56701b568aa3474dfd896810f4b3b60512e88407a27c1d8
+    mediaSha256: ae4065b528f23304ac325bc1ee3745214a72eff3aab2967c7aef3e2884b85dd7
+    width: 3508
+    height: 2481
+    renderDpi: 300
+- id: entry-0010-page-010-image
+  group: group-root-page-010
+  image: media/page-010.avif
+  caption: 'Page 10: Exact catalogue briefs and coverage'
+  notes:
+    action: Complete original PDF page, rendered uncropped. Static design reference; no animation timing inferred.
+  source:
+    pdfPage: 10
+    originalSha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    renderedRgb8Sha256: 52dc75dd5bc0fa829b95d10b719c298b411faa2f8cdaa496202592fffb1f5048
+    mediaSha256: ff72be4bcc188b34484e90c49de3da935c4bec70283e6b95512c0c43d472c2cd
+    width: 3508
+    height: 2481
+    renderDpi: 300
+timing:
+  mode: static
+references:
+- id: source-pdf-page-text
+  role: technical
+  description: Searchable text extracted from the original PDF, page by page.
+  media:
+    uri: storyboard-attachment://local/source-page-text.json
+    sha256: d06ec2499fc45a1c1e737efaaf36ac0b5ec75e064088f6c64b459cdd35022637
+    mime_type: application/json
+  current:
+    boardId: artwork.aurora.product-catalogue.storyboards/creatures%2Ffish%2Freef-and-ocean-fish/fish-reef-and-ocean-fish-04-seahorse/1.0.0
+    path: media/attachments/source-page-text.json
+    sha256: d06ec2499fc45a1c1e737efaaf36ac0b5ec75e064088f6c64b459cdd35022637
+    mimeType: application/json
+source:
+  pdf:
+    path: Fish_Reef_and_Ocean_Fish_04_Seahorse_Storyboard.pdf
+    sha256: caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a
+    pageCount: 10
+  conversion:
+    renderDpi: 300
+    renderColor: RGB8
+    renderer: PyMuPDF 2.3
+    encoder: ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP
+      1/13/0/1, depth 8)
+    verification: Independent Pillow/libavif decoded RGB8 SHA-256 exactly matches original raster; dimensions identical
+    input: verified prior 300-DPI RGB8 raster from read-only speed-4 catalogue

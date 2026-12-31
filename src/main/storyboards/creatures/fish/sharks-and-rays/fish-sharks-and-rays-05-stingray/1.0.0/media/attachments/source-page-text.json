@@ -1,0 +1,56 @@
+{
+  "sourcePdf": "Fish_Sharks_and_Rays_05_Stingray_Storyboard.pdf",
+  "sourcePdfSha256": "3574419a1baef0b853d0fb9f9be3f154f090d3b11096ee68d3d7c4766986dd78",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Stingray / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nStingray / turnaround\nSouthern stingray / adult olive-brown  |  Hypanus americanus\n05 Stingray  •  Original concept storyboard / proposed production targets\n01 / 10\nRest / dorsal three-quarter on sand\nDorsal disc / overhead\nVentral disc / isolated underside\nLow resting / sand contact\nSandy-bottom resting pose\nStatic flattened body resting on a separate sand surface with tail extended. Flattened broad angular\ndiamond-shaped disc, olive-brown to gray-green dorsal skin, creamy underside, eyes and spiracles on top,\nsmall ventral mouth and five gill slits on each underside, rounded pointed snout, broad pectoral disc with\nthin rippling margin, separate small pelvic fins and long thin tapered whip tail with modest serrated spine\nnear base; no manta cephalic lobes or large dorsal fin.\nProposed scene dimensions\nDisc width\n1.40 m\nDisc length\n0.98 m\nMax central thickness\n0.11 m\nTail length\n1.36 m\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and anatomy details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nIdentity and anatomy details\nStingray  |  Species-specific modeling and material close-ups\n05 Stingray  •  Original concept storyboard / proposed production targets\n02 / 10\nDorsal eyes / spiracles\nOlive skin / disc margin\nVentral mouth and gill rows\nWhip tail / spine attachment\nMaterial and anatomy construction\nMatte olive sand-compatible skin with subtle mottling, ivory ventral plates, clean flexible disc margin and dark tail. Keep gill and eye areas separate material\nzones.\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Banked turning pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nBanked turning pose\nStingray  |  Exact catalogue configuration study\n05 Stingray  •  Original concept storyboard / proposed production targets\n03 / 10\nBanked turn / three-quarter\nTilted disc / elevated view\nTurn / alternate view\nCurved disc margin / detail\nExact catalogue requirement\nStatic body curved and tilted slightly into a turn.\nConfiguration intent\nTilted slightly in turn above seabed, disc curved and pectoral margins at different heights, whip tail trailing freely.\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Control, contact and clearance",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nControl, contact and clearance\nStingray  |  Independent elements and pose constraints\n05 Stingray  •  Original concept storyboard / proposed production targets\n04 / 10\nConfiguration / component detail\nControl and contact schematic\nNative technical intent, not calibrated dimensions or validated dynamics.\nINDEPENDENT GROUND COLLIDER\nRest / disc support\nBank / clearance\nSeparate sand patch/collider and independent ray root; sand contact only during\nrest, no interpenetration except intentional shallow substrate impression;\nswimming clearance independent.\nScene assembly\nSeparate sand patch/collider and independent ray root; sand contact only during rest, no interpenetration except intentional shallow substrate impression;\nswimming clearance independent. Tilted slightly in turn above seabed, disc curved and pectoral margins at different heights, whip tail trailing freely.\nAcceptance checks\nDistinguish diamond body, dorsal eyes/spiracles, ventral gills, whiplike tail with natural base spine and no cephalic lobes; rest must contact sand, swimming must\nclear it. Confirm all clearances and continuous fin-root deformation in the actual 3D asset; validate root, pitch, roll and prop independence.\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Fin-wave swimming loop",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nFin-wave swimming loop\nStingray  |  Four illustrated movement states / intended loop keys\n05 Stingray  •  Original concept storyboard / proposed production targets\n05 / 10\nA / anterior wave crest\nB / crest moves mid-disc\nC / rear crest / front trough\nD / wave passes trailing edge\nCycle intent  |  1.60 s / 192 frames at 120 fps (proposed)\nLooping pectoral-disc undulation above the seabed. Rajiform movement: traveling ripples run from anterior to posterior along broad pectoral disc margins; central\nmass held relatively level above sand; tail trails. Native phase intent and loop closure on page 06.\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Locomotion mechanics and loop closure",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nLocomotion mechanics and loop closure\nStingray  |  Kinematic controls and phase constraints\n05 Stingray  •  Original concept storyboard / proposed production targets\n06 / 10\nDisc margin traveling wave / edge keys\nSide elevation of paired disc edges. A crest moves head-to-tail along the margin,\nwith central body held level. Native diagram; not measured kinematics.\nWave to rear\nA 0%\nB 25%\nC 50%\nD 75%\nA 100%\nGold markers indicate illustrative control samples, not measured joints. A at 100%\nrepeats 0% local shape and tangents after root translation or hover displacement.\nPrimary swimming/hover reference\nMotion and deformation intent\nRajiform movement: traveling ripples run from anterior to posterior along broad\npectoral disc margins; central mass held relatively level above sand; tail trails.\nPreserve body volume and fin attachment; use local deformation channels\nrather than disjoint meshes.\nLoop closure and contact validation\nAt 100%, match the 0% local shape and tangents after intended root\nmovement. Validate pitch/roll, velocity continuity, fin curvature and water or\nsubstrate clearance. Root-motion and in-place variants proposed where\nappropriate. Still images do not constitute a validated clip.\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nModular build and rig specification\nStingray  |  Proposed Sarga / DCC production handoff\n05 Stingray  •  Original concept storyboard / proposed production targets\n07 / 10\nEditable assembly / controls\nContinuous body skin and fin roots, separate eyes, mouth interior, and\nindependent props; preserve metric scale, material boundaries and local\ntransforms.\nCreature root / scale\nBody mesh + full armature\nBody / axial chain\nSpline or FK deformation\nHead / jaw / eyes\nSkull rotation, jaw, gaze\nPaired fins\nL/R pitch, sweep and flex\nMedian / tail fins\nLocal curvature and drive\nSpecialized control\nDisc-wave lattice / rest\nIndependent scene\nSand patch / water volume\nRig and deformation\nRoot + centerline and articulated tail chain, continuous pectoral-disc control\nlattice (6 chord × 5 span stations/side), bilateral traveling-wave phase, pelvic\nflex, eye and jaw controls, resting ground constraint.\nMaterial palette / production targets\n#777A5E\n#4D523F\n#E2D9BB\n#A49B79\nMatte olive sand-compatible skin with subtle mottling, ivory ventral plates, clean\nflexible disc margin and dark tail. Keep gill and eye areas separate material\nzones.\nAsset acceptance checklist\n• Distinguish diamond body, dorsal eyes/spiracles, ventral gills, whiplike tail\nwith natural base spine and no cephalic lobes; rest must contact sand,\nswimming must clear it.\n• Separate props and consistent UV/material regions.\n• Validate fin roots, deformation, contact and loop.\n• Test style-specific LODs, material and DCC export.\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 01–05\nStingray  |  Exact catalogue style set / identity retained\n05 Stingray  •  Original concept storyboard / proposed production targets\n08 / 10\n01 Photorealistic\nPBR skin, fin membranes and pigments.\n02 Semi-realistic\nSoftened surface detail; believable form.\n03 Stylized\nGrouped forms and designed shape.\n04 Cartoon\nRounded expressive geometry.\n05 Anime\nCel-shaded tones and graphic outlines.\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nVisual styles 06–10\nStingray  |  Exact catalogue style set / identity retained\n05 Stingray  •  Original concept storyboard / proposed production targets\n09 / 10\n06 Low-poly art\nFaceted economical geometry.\n07 Voxel\nCubic grid-aligned construction.\n08 Clay / claymation\nMatte tactile sculpted clay.\n09 Paper-craft / origami\nLayered paper and folded surfaces.\n10 Toy-like / miniature\nMolded collectible; part seams.\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n5.28 / FISH / SHARKS AND RAYS\nExact catalogue briefs and coverage\nStingray  |  Source traceability / three exact subvariants\n05 Stingray  •  Original concept storyboard / proposed production targets\n10 / 10\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nSandy-bottom resting pose\nStatic flattened body resting on a separate sand surface with tail extended.\n01 / 02\nLine 2441\nFin-wave swimming loop\nLooping pectoral-disc undulation above the seabed.\n05 / 06\nLine 2442\nBanked turning pose\nStatic body curved and tilted slightly into a turn.\n03 / 04\nLine 2443\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §5.28\nFish > Sharks and rays • rows 2441–2443 • subtype style list, line 533. Ten\nillustrated styles on pages 08–09.\nReview status and limits\nOriginal AI-generated concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, fins, contact, body deformation and loop continuity in 3D. Awaiting\nuser approval.\n"
+    }
+  ]
+}

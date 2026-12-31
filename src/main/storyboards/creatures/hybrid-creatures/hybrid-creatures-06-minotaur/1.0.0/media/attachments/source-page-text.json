@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_06_Minotaur_Storyboard.pdf",
+  "sourcePdfSha256": "81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Minotaur / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMinotaur / turnaround\nCopper-horned forge sentinel  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nStanding character pose\nStatic character configuration: minotaur in the standing character pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop. Adult\nmuscular fur-covered bull-headed biped, dark red-brown coat, charcoal muzzle, two outward curved horns,\ntwo humanoid five-finger hands, two split-hoof digitigrade legs, short tufted tail. Indigo linen waist wrap,\nbronze belt and wrist cuffs, no weapons.\nProposed scene dimensions\nHead height\n2.35 m\nHorn span\n0.88 m\nShoulder width\n0.94 m\nArm span\n2.4 m\n06 Minotaur  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nMinotaur  |  Enlarged modeling and material studies\nBull face / horns, ears and muzzle\nHuman-like hand and copper bracer\nDigitigrade hock and split hoof\nWaist wrap, belt, fur and tail root\nMaterial and anatomy construction\nDark red-brown fur with charcoal muzzle and hooves, worn copper-bronze cuffs and belt, coarse indigo linen; layered horns with subtle growth rings.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nWalking cycle\nMinotaur  |  Four illustrated intended key poses, not measured animation\nA / Left hoof forward contact, right behind\nB / Left support / right hoof passing\nC / Right hoof forward contact, left behind\nD / Right support / left hoof passing\nExact catalogue requirement  |  1.50 s / 180 frames at 120 fps\nAnimated sequence: minotaur in the walking cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages follow\nthe movement.\nDesign and production intent\nHeavy biped walk: alternate hoof landing, support, opposite contact and passing, hock flex and weight transfer. Arm swing modest, tail and belt respond with lag;\nplanted cloven hoof collision stays on ground.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Seated resting pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nSeated resting pose\nMinotaur  |  Exact static configuration / supporting angles\nSeated resting / on separate stone bench, hooves supported\nSeated resting / side view, hand on thigh and tail clear\nExact catalogue requirement\nStatic character configuration: minotaur in the seated resting pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nSeated resting / on separate stone bench, hooves supported. Separate bench top supports hips, hooves on floor; keep digitigrade hock clearance and tail clear.\nRaised arms pivot through shoulders, cuffs stay parented and horn tips avoid forearms.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Arms-raised display pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nArms-raised display pose\nMinotaur  |  Exact static configuration / supporting angles\nArms raised symmetrically in display / front oblique\nArms raised / lateral oblique showing shoulder clearance\nExact catalogue requirement\nStatic character configuration: minotaur in the arms-raised display pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nArms raised symmetrically in display / front oblique. Separate bench top supports hips, hooves on floor; keep digitigrade hock clearance and tail clear. Raised\narms pivot through shoulders, cuffs stay parented and horn tips avoid forearms.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nMinotaur  |  Proposed key timing / contact and loop constraints\nWalking cycle\n1.50 s / 180 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLeft hoof/foot\nRight hoof/foot\nPlanted / IK lock\nSwing / free\nAlternating stance with brief double support.\nMotion and deformation\nHeavy biped walk: alternate hoof landing, support, opposite contact\nand passing, hock flex and weight transfer. Arm swing modest, tail and\nbelt respond with lag; planted cloven hoof collision stays on ground.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nMinotaur  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / neck\nArm L\nArm R\nLeg L\nLeg R\nBody / root\nScene assembly and contact\nSeparate bench top supports hips, hooves on floor; keep digitigrade hock clearance and tail clear. Raised arms pivot through shoulders, cuffs stay\nparented and horn tips avoid forearms.\nAcceptance checks\nTwo horns, two arms, two cloven hoof legs, one tail; seated bench distinct, hands above shoulders in display. Ground and bench contacts, horn/arm\nclearance require functional testing.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nMinotaur  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nBody / spine\nFur-covered biped mesh\nHead / horns\nBovine skull and rigid horns\nArms L/R\nHands and shoulder IK\nLegs L/R\nDigitigrade hoof IK\nBelt and wrap\nIndependent clothing and cuff locators\nTail\nShort FK spline / tuft\nBench / floor\nIndependent support props\nRig and deformation\nPelvis root, spine, bull skull/jaw/ears with rigid horns; 2 humanoid arm\nIK/finger chains, 2 digitigrade leg IK chains, hoof contact, tail spline, short\ncoat groom and wrap cloth constraints.\nMaterial palette / production targets\n#683B2E\n#272C2A\n#263C62\n#AD7543\nDark red-brown fur with charcoal muzzle and hooves, worn copper-bronze cuffs\nand belt, coarse indigo linen; layered horns with subtle growth rings.\nAsset acceptance checklist\nTwo horns, two arms, two cloven hoof legs, one tail; seated bench\ndistinct, hands above shoulders in display. Ground and bench contacts,\nhorn/arm clearance require functional testing. Validate clean UVs, LODs,\nmaterial interchange and DCC export.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nMinotaur  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nMinotaur  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nMinotaur  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nStanding character pose\nStatic character configuration: minotaur in the standing character pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2768\nWalking cycle\nAnimated sequence: minotaur in the walking cycle configuration. The specified limb-contact sequence and body-weight shift\ndrive the rig; appendages follow the movement.\n03 / 06\nLine 2769\nSeated resting pose\nStatic character configuration: minotaur in the seated resting pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n04 / 07\nLine 2770\nArms-raised display pose\nStatic character configuration: minotaur in the arms-raised display pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2771\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2768–2771 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n06 Minotaur  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}

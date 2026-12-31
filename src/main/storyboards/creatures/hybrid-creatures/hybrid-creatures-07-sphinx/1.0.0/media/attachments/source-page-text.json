@@ -1,0 +1,61 @@
+{
+  "sourcePdf": "Hybrid_creatures_07_Sphinx_Storyboard.pdf",
+  "sourcePdfSha256": "f8091903a75f72ebf6d65afbd9e5ff299bcbd45068df92b6bf2780c54467bbdb",
+  "pages": [
+    {
+      "number": 1,
+      "heading": "Page 01: Sphinx / turnaround",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nSphinx / turnaround\nSunstone desert guardian  |  Original fantasy creature concept\nLateral / silhouette\nAnterior three-quarter\nPosterior three-quarter\nElevated oblique\nReclining guardian pose\nStatic character configuration: sphinx in the reclining guardian pose configuration. The mesh, pose and\nvisible appendages preserve the parent creature anatomy; any support surface is a separate prop.\nEgyptian-inspired adult female human-headed wingless sphinx with distinctive North African olive\ncomplexion, striped lapis-gold headcloth and collar, four tawny lion legs/paws, tufted lion tail, no human\narms/wings. Organic guardian, not a statue.\nProposed scene dimensions\nShoulder height\n1.4 m\nHead height standing\n2.05 m\nNose to rump\n2.5 m\nTail length\n1.3 m\n07 Sphinx  •  Original concept storyboard / proposed production targets\n01 / 11\n"
+    },
+    {
+      "number": 2,
+      "heading": "Page 02: Identity and component details",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nIdentity and component details\nSphinx  |  Enlarged modeling and material studies\nDistinct human face and lapis-gold headcloth\nHuman neck / lion shoulder transition\nLion forepaw and claw detail\nTail tuft, collar and coat\nMaterial and anatomy construction\nTawny lion fur, warm olive human skin, deep blue woven headcloth with muted gold stripe, brushed gold bead collar, dark claws and tail tuft.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n02 / 11\n"
+    },
+    {
+      "number": 3,
+      "heading": "Page 03: Four-foot standing pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nFour-foot standing pose\nSphinx  |  Exact static configuration / supporting angles\nFour-foot standing / lateral, all four paws planted\nFour-foot standing / anterior oblique\nExact catalogue requirement\nStatic character configuration: sphinx in the four-foot standing pose configuration. The mesh, pose and visible appendages preserve the parent creature\nanatomy; any support surface is a separate prop.\nDesign and production intent\nFour-foot standing / lateral, all four paws planted. Reclining guardian chest and forepaws on independent ground, rear limbs folded; standing four paws lock.\nObservation raises head via cervical chain, collar and headcloth avoid shoulder penetration.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n03 / 11\n"
+    },
+    {
+      "number": 4,
+      "heading": "Page 04: Slow walking cycle",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nSlow walking cycle\nSphinx  |  Four illustrated intended key poses, not measured animation\nA / LH lands, other limbs grounded or swing\nB / LF reaches forward, rear weight transfers\nC / RH lands / opposite rear support\nD / RF reaches, return to sequence\nExact catalogue requirement  |  2.00 s / 240 frames at 120 fps\nAnimated sequence: sphinx in the slow walking cycle configuration. The specified limb-contact sequence and body-weight shift drive the rig; appendages\nfollow the movement.\nDesign and production intent\nDeliberate feline walk, LH→LF→RH→RF contacts with overlap. Shoulder blades glide, pelvis subtly shifts, neck and human head stable, tail slow counterbalance.\nHeadcloth and collar move with restrained secondary motion.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n04 / 11\n"
+    },
+    {
+      "number": 5,
+      "heading": "Page 05: Raised-head observation pose",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nRaised-head observation pose\nSphinx  |  Exact static configuration / supporting angles\nRaised-head observation / reclining body, head pitched upward\nRaised-head observation / anterior oblique, eyes and headcloth clear\nExact catalogue requirement\nStatic character configuration: sphinx in the raised-head observation pose configuration. The mesh, pose and visible appendages preserve the parent\ncreature anatomy; any support surface is a separate prop.\nDesign and production intent\nRaised-head observation / reclining body, head pitched upward. Reclining guardian chest and forepaws on independent ground, rear limbs folded; standing four\npaws lock. Observation raises head via cervical chain, collar and headcloth avoid shoulder penetration.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n05 / 11\n"
+    },
+    {
+      "number": 6,
+      "heading": "Page 06: Movement mechanics and transition timing",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nMovement mechanics and transition timing\nSphinx  |  Proposed key timing / contact and loop constraints\nSlow walking cycle\n2.00 s / 240 frames at 120 fps (proposal)\n0%\n25%\n50%\n75%\n100%\nLH\nLF\nRH\nRF\nPlanted / IK lock\nSwing / free\nL/R = creature left/right; F/H = fore/hind.\nMotion and deformation\nDeliberate feline walk, LH→LF→RH→RF contacts with overlap. Shoulder\nblades glide, pelvis subtly shifts, neck and human head stable, tail slow\ncounterbalance. Headcloth and collar move with restrained secondary\nmotion.\nPrimary movement reference\nReview and loop closure\nIllustrations are intended keys, not a measured animation. Match 100%\nto 0% after root offset for loops; for a one-way transition, hold the\nspecified end state. Keep contacts locked while planted, clear limbs\nand prop surfaces, interpolate articulated appendages and secondary\nmotion. Validate exact phases, local coordinates and collisions in 3D.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n06 / 11\n"
+    },
+    {
+      "number": 7,
+      "heading": "Page 07: Contact, clearance and attachment",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nContact, clearance and attachment\nSphinx  |  Separate props, articulated attachments and support constraints\nConfiguration / supporting reference\nAttachment / support schematic\nTopology guide; not a measured skeletal drawing.\nIndependent floor / support plane\nHead / upper torso\nTail / spline\nFore L\nFore R\nHind L\nHind R\nBody / root\nScene assembly and contact\nReclining guardian chest and forepaws on independent ground, rear limbs folded; standing four paws lock. Observation raises head via cervical\nchain, collar and headcloth avoid shoulder penetration.\nAcceptance checks\nSingle human face, four lion paws, no wings/human arms. Distinct reclining, standing and raised observation; slow walk contacts rather than static\nduplicates.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n07 / 11\n"
+    },
+    {
+      "number": 8,
+      "heading": "Page 08: Modular build and rig specification",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nModular build and rig specification\nSphinx  |  Proposed Sarga / DCC production handoff\nEditable assembly / controls\nSeparate deforming meshes, independent articulation, material zones and\nprops. Preserve metric scale, pivots, joint limits and editable material\nboundaries.\nLion body\nSpine and shoulder blades\nHuman head\nFace / eye controls\nNeck / collar\nCervical chain and ornament\nForelegs L/R\nPaw IK / claws\nHindlegs L/R\nPaw IK / hocks\nTail and textiles\nSpline and cloth constraints\nFloor\nIndependent prop\nRig and deformation\nQuadruped spine and 4 feline IK legs; head/neck with facial and eye\ncontrols, collar rigid segments, headcloth skin/cloth, tail spline. Separate\nfloor asset, recline support controls.\nMaterial palette / production targets\n#BA8B54\n#9B6444\n#264B74\n#C4A15C\nTawny lion fur, warm olive human skin, deep blue woven headcloth with muted\ngold stripe, brushed gold bead collar, dark claws and tail tuft.\nAsset acceptance checklist\nSingle human face, four lion paws, no wings/human arms. Distinct\nreclining, standing and raised observation; slow walk contacts rather than\nstatic duplicates. Validate clean UVs, LODs, material interchange and DCC\nexport.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n08 / 11\n"
+    },
+    {
+      "number": 9,
+      "heading": "Page 09: Visual styles 01–05",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 01–05\nSphinx  |  Exact catalogue style set / identity retained\n01 Photorealistic\nPBR scale, skin/fur and surface microdetail.\n02 Semi-realistic\nBelievable forms, selective detail and soft shading.\n03 Stylized\nGrouped shapes, controlled palette and form.\n04 Cartoon\nExaggerated but recognizable functional proportions.\n05 Anime\nCel shading, crisp outlines and graphic tones.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n09 / 11\n"
+    },
+    {
+      "number": 10,
+      "heading": "Page 10: Visual styles 06–10",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nVisual styles 06–10\nSphinx  |  Exact catalogue style set / identity retained\n06 Low-poly art\nFlat facets and optimized silhouette geometry.\n07 Voxel\nGrid-aligned cubes; stepped form and color.\n08 Clay / claymation\nMatte sculpted clay, tactile tooling marks.\n09 Paper-craft / origami\nFolded or layered paper, sharp creases.\n10 Toy-like / miniature\nMolded collectible, seams and simplified finish.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n10 / 11\n"
+    },
+    {
+      "number": 11,
+      "heading": "Page 11: Exact catalogue briefs and coverage",
+      "text": "AURORA DREAMIVERSE / CREATURE PRODUCTION LIBRARY\n6.3 / HYBRID CREATURES\nExact catalogue briefs and coverage\nSphinx  |  Source traceability / four exact subvariants\nSUBVARIANT / EXACT EXPLANATION\nVISUAL PAGE(S)\nReclining guardian pose\nStatic character configuration: sphinx in the reclining guardian pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n01 / 02\nLine 2772\nFour-foot standing pose\nStatic character configuration: sphinx in the four-foot standing pose configuration. The mesh, pose and visible appendages\npreserve the parent creature anatomy; any support surface is a separate prop.\n03 / 07\nLine 2773\nSlow walking cycle\nAnimated sequence: sphinx in the slow walking cycle configuration. The specified limb-contact sequence and body-weight\nshift drive the rig; appendages follow the movement.\n04 / 06\nLine 2774\nRaised-head observation pose\nStatic character configuration: sphinx in the raised-head observation pose configuration. The mesh, pose and visible\nappendages preserve the parent creature anatomy; any support surface is a separate prop.\n05 / 07\nLine 2775\nAuthoritative catalogue source\nAurora_Dreamiverse_Portal_Catalogue.adoc • Rev. 0.7 (2026-12-12) • §6.3\nHybrid creatures • rows 2772–2775 • subtype style list, line 543. Ten\nillustrated styles on pages 09–10.\nReview status and limits\nOriginal generated fantasy concept artwork and proposed engineering targets. No\nactual mesh, rig or validated motion clip. Scale and timing are proposals. Verify\nanatomy, contact, deformations, loop continuity, surface and FX in 3D. Awaiting\nuser approval.\n07 Sphinx  •  Original concept storyboard / proposed production targets\n11 / 11\n"
+    }
+  ]
+}
