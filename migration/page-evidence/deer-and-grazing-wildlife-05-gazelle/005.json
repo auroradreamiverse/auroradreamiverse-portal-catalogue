@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Walking cycle / four phase targets",
+  "sourceSha256": "b354dcdc1da2f6dad29e2111d43fee1fd86112bfd575d3ccc6760080cb66a487",
+  "inputSha256": "abbee94aed170b3659190410427ada6496ec40b1391f556973a88231507637d4",
+  "inputBytes": 2776857,
+  "rgb8Sha256": "1d9f445de052de217040cce81376275f2b49e51ed878ce70030b7ad3df85c2b5",
+  "sha256": "220b0f8d1096667df0cbb39600fd57b8b319ee928e362b92d089b6f0516cb8d9",
+  "bytes": 3417242,
+  "seconds": 2.8383,
+  "encodeSeconds": 2.4211,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

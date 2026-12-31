@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Atlantic puffin / wings-open pose",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "d4ffb1710a42e002f7936e65913c2a10b0de3d255e5d1dc37ea44a4f9534df38",
+  "inputBytes": 2846422,
+  "rgb8Sha256": "8594f29127beb498824d081d3d49e67ac5d5a437465949586c87e4a49225498c",
+  "sha256": "c6fdf0529f9f50783523e63bd188ae2af4d34ff11f7c49a0bf2ea7f33952080d",
+  "bytes": 4127572,
+  "seconds": 3.6158,
+  "encodeSeconds": 3.2198,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

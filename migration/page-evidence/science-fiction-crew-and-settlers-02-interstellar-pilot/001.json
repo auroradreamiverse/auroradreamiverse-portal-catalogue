@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  INTERSTELLAR PILOT - CHARACTER ASSEMBLY",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "a43f81d00055217403496e4eb54fdffe42038b469b663cd9de9b5d9ee91273b2",
+  "inputBytes": 3000093,
+  "rgb8Sha256": "c1b63380af8045ac3860797a642bcb27afec5e6f0abf18b1dec5f8c786da102c",
+  "sha256": "deb2dc4b0f846f336a121da0956d391423e3298c63790c524f7a9560122f7e9f",
+  "bytes": 4007733,
+  "seconds": 3.5748,
+  "encodeSeconds": 3.0608,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

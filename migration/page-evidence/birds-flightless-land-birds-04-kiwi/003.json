@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Ground-probing motion",
+  "sourceSha256": "87b2a0c46c5816e4833c8620f1611e36e7e2e91c9e7d4881c9b1be0474fd90bb",
+  "inputSha256": "a6478356ba9e0794d024a11d40aa0330dabc56b0fd6f7a380e1e9f26e166cec2",
+  "inputBytes": 2090922,
+  "rgb8Sha256": "7bf1776c0646dc68e6ef222020b7bddf38a1708242d884eccf817222fa94fcd5",
+  "sha256": "23266c655555b0cb58e3f4dc63a1148d481ae0cbcd4145667215a160490ff73b",
+  "bytes": 2433439,
+  "seconds": 2.6226,
+  "encodeSeconds": 2.301,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

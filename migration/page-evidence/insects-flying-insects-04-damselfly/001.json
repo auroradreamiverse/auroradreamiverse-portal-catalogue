@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Damselfly / identity and turnaround",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "b44ddbd433f4a9d69f1f46194da05da682d00201989d421a78ee27099f1d3adb",
+  "inputBytes": 2290478,
+  "rgb8Sha256": "76415ef5ef6415f60ffb1a8c367e9998db0005f61ccd5ea150436687e82fb769",
+  "sha256": "864a3d7e86c3eec07b188449af1a3faac8def81e321e3de2547b7e252a54a8f1",
+  "bytes": 3167069,
+  "seconds": 3.881,
+  "encodeSeconds": 3.4127,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

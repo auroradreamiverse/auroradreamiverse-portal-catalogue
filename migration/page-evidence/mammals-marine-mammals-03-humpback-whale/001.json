@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Humpback whale / turnaround",
+  "sourceSha256": "d2c8358a5f5f41232c1be427e77367261338693c859bccaf2b324626b2baa38e",
+  "inputSha256": "c8bcbfa2d886c0446517053556076fa00ca33cb75dd5f19fe6036d21cc99227b",
+  "inputBytes": 1576841,
+  "rgb8Sha256": "60deb0aac41e32021233b17a83cd73c757c8cd767fce855aceddd165bb06dbcc",
+  "sha256": "b4b7d2b923a221715ec7d6489a15a2b3f2bc7b454dc9297147343528563c4db3",
+  "bytes": 1919500,
+  "seconds": 2.24,
+  "encodeSeconds": 1.8932,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

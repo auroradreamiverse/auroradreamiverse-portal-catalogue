@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  CHEF - PAN STIRRING LOOP",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "fdf64727f7272058e8476138883a1993a77c4b259cd88f836d3b198b84d61a1f",
+  "inputBytes": 2987435,
+  "rgb8Sha256": "6bfb4c0026dacbbb5689566b893a01d375a8ec442a34c8ff21dfc8f21808593f",
+  "sha256": "3c91a6a68cc106c22afc96f5bd8e4c6340a09359756c403d130c0e9d57e8faa5",
+  "bytes": 4158523,
+  "seconds": 4.1661,
+  "encodeSeconds": 3.7005,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

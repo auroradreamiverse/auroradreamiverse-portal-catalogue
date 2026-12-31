@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Rearing pose",
+  "sourceSha256": "52067c5292e825fd61859b685bd751e7794481adb3b77d4e1f1d9cf3b9cd662a",
+  "inputSha256": "47c0020037c1e774937e47758888fa30a68af0283b73fd476a6b6cd0e13f05f4",
+  "inputBytes": 1461234,
+  "rgb8Sha256": "ab68b71f50eb73c2f26d944a6a18eb97838489e85c9318df0f3a05c7eb722da7",
+  "sha256": "737b0697aa824eea4ec2c86793d73a348bc1307cfeb54908938e0d81ae3d81f7",
+  "bytes": 2251851,
+  "seconds": 2.4651,
+  "encodeSeconds": 2.1238,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

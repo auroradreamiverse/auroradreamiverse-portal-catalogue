@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Flying fox / contact and prop separation",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "a4cbb3a6ba35c4f663108fd97303c83d5db5196a08addd99fdbd75398d0051c4",
+  "inputBytes": 3248075,
+  "rgb8Sha256": "60980de3b5ee60d6c710aef000509de7054ea3ba606742af526c0d752bb20e37",
+  "sha256": "ef052359bb7987dfdc057accaa9aaffedd2ce72bd28bb656d59a106d691d0c47",
+  "bytes": 4520207,
+  "seconds": 4.4029,
+  "encodeSeconds": 3.8637,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Orc / visual styles 01-05",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "a67229c30db1d11ec468d8fb5a30084e38f9a3d34a7dbd6f60db58993f75f794",
+  "inputBytes": 2762373,
+  "rgb8Sha256": "caab7bc2fafbca14fb9abf18be64dc1ba57b0e76824f0989c55f1e524949abd6",
+  "sha256": "e8fbaf1189a8c9f63b678e31eabfc16b73951889ad8bad01ddbac8d8a8efbe21",
+  "bytes": 3434758,
+  "seconds": 3.5992,
+  "encodeSeconds": 3.1992,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

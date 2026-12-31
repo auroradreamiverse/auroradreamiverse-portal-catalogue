@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Elf / catalogue coverage and acceptance",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "075c1c62adf8bd973a868eb2eb3b8272c03fe759767bd5dbab049666b69a1fc0",
+  "inputBytes": 598348,
+  "rgb8Sha256": "3eeab09f7315a70b100097d1142705c2bab56476e3b33af830afc933715a9d27",
+  "sha256": "22a9e2a9b94a20c13fc33218bfd1e83e5bb9ba274fdafa821665de48dc08d27a",
+  "bytes": 1854150,
+  "seconds": 2.7495,
+  "encodeSeconds": 2.3077,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

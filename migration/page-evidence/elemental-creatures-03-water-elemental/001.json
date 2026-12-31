@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Water elemental / turnaround",
+  "sourceSha256": "db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b",
+  "inputSha256": "56c209677f118f3f2dd0c59750764ddb97e9d5d5a95d852a9b894f43796acaa1",
+  "inputBytes": 1833434,
+  "rgb8Sha256": "ef69d60465750aa75fa5ecf246f12f7d73920486e34e894400e74153f23d65ee",
+  "sha256": "e1526cbd28d1f8d0adadc69eadd58dd72430685117f5dd5da7a508b86cfb3eb5",
+  "bytes": 2245696,
+  "seconds": 2.5695,
+  "encodeSeconds": 2.2647,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

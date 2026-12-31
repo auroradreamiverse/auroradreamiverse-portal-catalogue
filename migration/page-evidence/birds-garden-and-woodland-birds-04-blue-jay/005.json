@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Blue jay / motion key-pose studies",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "a163d2e32fda76b6ab0c422ea9b30f08d555b8a248093ecd6b7f042f09e2f4fc",
+  "inputBytes": 3738343,
+  "rgb8Sha256": "74a37da16b92bb577d6a91680397261b0f064ee885ea77e1bfb6ba91b9034b6a",
+  "sha256": "9272e16f34f5a9c6a719aeae5d5a5d9d8133f54f2584b80acda2576ad36c66b6",
+  "bytes": 4691375,
+  "seconds": 3.8935,
+  "encodeSeconds": 3.4527,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

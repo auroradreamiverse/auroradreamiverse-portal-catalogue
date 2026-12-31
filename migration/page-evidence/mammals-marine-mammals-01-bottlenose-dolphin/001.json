@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Bottlenose dolphin / turnaround",
+  "sourceSha256": "6baa1e99a0c4b9274a5a7054793beacee705b7e48ff929e77463c46edc09d191",
+  "inputSha256": "ba8396006a3d22a64ed223f25989bc4fbc3e4746c58d2c2393831f6a91d098c3",
+  "inputBytes": 1523430,
+  "rgb8Sha256": "26bbe26f6361de6ba916be2d2dc70945c6a24b6019c6428ce816131f1bc9e21f",
+  "sha256": "f68d75ae2554c7ac9f8957c2a0a50fac409f581d6f0258fd936df13deeb9a680",
+  "bytes": 1913144,
+  "seconds": 1.9711,
+  "encodeSeconds": 1.6689,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Cave exploration robot / turnaround",
+  "sourceSha256": "ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c",
+  "inputSha256": "a37e535d4862f5cd52691aeb0e6aae4c7e9b3a9c11deca2510918913a52e7647",
+  "inputBytes": 1665262,
+  "rgb8Sha256": "b31b4d2ab22f1cca7f7e4918992c836c5adede3a8d7dca0630d3257e1ea5f8ac",
+  "sha256": "ed38b17d8f974007ef4a53c35353c08cd0a0975ab4e92e9b78001b39d59661d1",
+  "bytes": 2047961,
+  "seconds": 2.3195,
+  "encodeSeconds": 1.9644,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Chameleon / catalogue coverage and acceptance",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "899c51185a6c1e6227bdb0c1f83287a19edec4e29505a72e57a4ae25ac2358e8",
+  "inputBytes": 505309,
+  "rgb8Sha256": "d7aa1d85a1d1f568079b61796f461ef98ea5d6d89e2a2c97c7e16635ef25bdcf",
+  "sha256": "55a5ec78271576bd7e7580111240e079839eb98855005a89d4fa341a23f4af62",
+  "bytes": 1500588,
+  "seconds": 2.4191,
+  "encodeSeconds": 2.1385,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

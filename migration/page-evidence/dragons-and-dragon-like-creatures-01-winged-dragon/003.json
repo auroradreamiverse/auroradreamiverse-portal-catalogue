@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Winged dragon / wings-spread display pose",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "c95cad668ff5b336cdb94506d80216ff26417a28faa2f39cf6122b87ff975ef4",
+  "inputBytes": 3367743,
+  "rgb8Sha256": "ccaed5b35049fe1c472f3ae868a3bd3fb439b041bfd62981f3f52de98fb93f79",
+  "sha256": "ff460205b09f4021b0e182a00ed899ce29f76b5879be1028231d9a07b5855283",
+  "bytes": 4512011,
+  "seconds": 3.7328,
+  "encodeSeconds": 3.1936,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Lift-platform-raised form",
+  "sourceSha256": "4d5089b0fe95b90c1c51ed36356663976106e77eb3629f184f92b069dee3d465",
+  "inputSha256": "28ed33ccaf4dafa78a456f468bb7b60b16360040cd30ffad393cdfea52bb43c6",
+  "inputBytes": 1841697,
+  "rgb8Sha256": "0320befdaf57d3b8bfd7848e088c7a643748bcd5b7c162fbc80bd3b117be77ff",
+  "sha256": "9754a5aeb0031db5ef18bfe90e90da8312ea51a10be36184aef4c7895b011e0e",
+  "bytes": 2557584,
+  "seconds": 2.3934,
+  "encodeSeconds": 2.0747,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

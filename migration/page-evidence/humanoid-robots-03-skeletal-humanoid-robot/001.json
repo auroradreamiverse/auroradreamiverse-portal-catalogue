@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Skeletal humanoid robot / chassis identity and turnaround",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "bf9dc915acbd3c2eea437a33ce530db9ee1b71b642b233ea28fcaf03b63660d8",
+  "inputBytes": 2821722,
+  "rgb8Sha256": "c5f159f8fee5a705d59c10dea7c9b8e6c0fe032fd15e2e02f77e81d213c31af1",
+  "sha256": "a41114d4b51ec9f5746e2d0c626d266b119db85e71ca9ce54a256de489a5ad23",
+  "bytes": 4011955,
+  "seconds": 4.1799,
+  "encodeSeconds": 3.7489,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

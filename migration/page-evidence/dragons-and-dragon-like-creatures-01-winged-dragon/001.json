@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Winged dragon / identity and turnaround",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "bfd64855d1072c317ca2a8361bf72d05336dfc9d704c9d02b3efcc6b3406a860",
+  "inputBytes": 3455423,
+  "rgb8Sha256": "088dbbd14e6905a89c96f17596fc4da7ccc5e571402e30c4957a208f5cdf495c",
+  "sha256": "eb83b4ae1d329a822cdfeddf1fa895ec5caa8a4fc0cd156b1c7f6c62a7fcc0bb",
+  "bytes": 4555011,
+  "seconds": 4.6514,
+  "encodeSeconds": 4.0257,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

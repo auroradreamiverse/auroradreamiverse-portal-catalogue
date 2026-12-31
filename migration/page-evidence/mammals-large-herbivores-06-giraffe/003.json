@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  GIRAFFE - STATIC POSE STUDIES",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "4bc5a7ae18d21f70de059ba78535e203d44da3f15b2eb0de2425914213917de8",
+  "inputBytes": 1850687,
+  "rgb8Sha256": "ec840a6fdffed32b66eff2ecff65cbe2bd0115f65cf55124467c83d18e3f7776",
+  "sha256": "05abc3d53163223c437b77bf1a96cbd9cfba95bccb4c318236c366ab43081d9a",
+  "bytes": 2522130,
+  "seconds": 2.728,
+  "encodeSeconds": 2.4015,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

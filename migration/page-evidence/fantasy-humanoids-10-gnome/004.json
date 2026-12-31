@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Gnome / walking cycle",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "2a6f16ba8a832cfbba97555a5dfb374ce7083132609c8c7b5d22d3e869ff57b9",
+  "inputBytes": 2524447,
+  "rgb8Sha256": "600072c399f9c610f8007873bd0256105d2f9cb10118212a943927bc6bae7ae1",
+  "sha256": "2baa807ebdf69629349208dcb6b2619efbe1b8bacdc7b794770b6852f2580139",
+  "bytes": 3412530,
+  "seconds": 3.5145,
+  "encodeSeconds": 3.0806,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

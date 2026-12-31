@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Blue morpho butterfly / wings-folded resting pose",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "bf24a8c34faaf2acb210a86475e3afe85e4cd6378636d65d10a23c6f26f74089",
+  "inputBytes": 2665066,
+  "rgb8Sha256": "c461b0f1838e91dd2b93fe9da5d91071a90a97674f713ac0472d770ce860d400",
+  "sha256": "a3f4f8ee97e7b3d1ad142935ce2f79872a550671b9ef1ee0102803eddef9de33",
+  "bytes": 3507495,
+  "seconds": 4.2384,
+  "encodeSeconds": 3.7417,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

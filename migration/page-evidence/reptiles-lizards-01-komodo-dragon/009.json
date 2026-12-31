@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Komodo dragon / visual styles 06-10",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "d33a647571722d568c562d5c18b7c99059131add6225c56ccb50c91130b86ad9",
+  "inputBytes": 3065564,
+  "rgb8Sha256": "fb9de13b4da2428d93fbf9c00b51b7f567dae41f05042c634f7b424b2c694fa8",
+  "sha256": "76e880f24ed10572c8d295af9f6a92c1ce73333c440a2a7a860dbf4a0e3dcfca",
+  "bytes": 3918943,
+  "seconds": 3.737,
+  "encodeSeconds": 3.2801,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

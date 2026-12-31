@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 07: Rig controls, contact and deformation",
+  "sourceSha256": "24dbe2699b1a7e0541b30e249f160a18cb3c06829820db67555eced759f7f635",
+  "inputSha256": "2d0125456f8df336d800194f8675b3a3733f21939cca29c2d90a4c6fcec219f9",
+  "inputBytes": 683368,
+  "rgb8Sha256": "60891ab993e22aafae76f7cd4021c7643f21cee2fddf91363fc7cc90b2fea07c",
+  "sha256": "fb749ae99ce61d7dd7ab4e9a684f124c2405b72e67388ce8f69c5e1e28fb93df",
+  "bytes": 1554249,
+  "seconds": 2.5532,
+  "encodeSeconds": 2.2503,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

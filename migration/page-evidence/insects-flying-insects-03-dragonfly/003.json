@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Dragonfly / perched wings-visible pose",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "8e578912e83c2e1244ab870b0c08d1d83f16afa03a5112267007fdc5547d1830",
+  "inputBytes": 2384134,
+  "rgb8Sha256": "e0e8d303d2e9b9de460758e3d3e6ea5b5fddcd147904efd3c61bcf7eca7c2561",
+  "sha256": "6094f8095d08e2d23239ce9d4e11736195daa464c15d3db991dd67d13c427cee",
+  "bytes": 3224373,
+  "seconds": 4.0643,
+  "encodeSeconds": 3.6447,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  ALPACA - CONTACT AND RIG PLAN",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "2b860c1d015eeae5371555cf9922b1feb8ab79c74a6068b15f45afa8065c3b60",
+  "inputBytes": 1091276,
+  "rgb8Sha256": "1fa015f0835857ff1754ba2f6ef50f04faae2a05f8bea0690601a83088b9c2e6",
+  "sha256": "1c92f33396a07e5b7d3e19b76b5c444094d51fac17c8c4feb525eda5c3d1ed9a",
+  "bytes": 1990318,
+  "seconds": 2.4036,
+  "encodeSeconds": 2.0981,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

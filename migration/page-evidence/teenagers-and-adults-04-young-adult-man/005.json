@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  YOUNG ADULT MAN - GREETING HAND-WAVE",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "6a0b00a06fcb602b24d4d83f39169d653bde64313a104c5d1be0bca55607ad64",
+  "inputBytes": 2350422,
+  "rgb8Sha256": "28803853fea28b8e642a6d96516fd36380dcd93ed3eb48e27fdbd8283ec85c2f",
+  "sha256": "2970d92c6f417a1da45ee4be3ea1cbf1eed39c73bb8cf23daf60809db971b10a",
+  "bytes": 3343566,
+  "seconds": 3.5886,
+  "encodeSeconds": 3.1486,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

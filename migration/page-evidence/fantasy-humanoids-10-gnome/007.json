@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Gnome / rig and production controls",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "54c605d6504dee716ba57897dd24504c1d3ba4e3220fe1c56b5a09e068f9bc5b",
+  "inputBytes": 502662,
+  "rgb8Sha256": "8be52898b80cfdca0fe4b396466a382db1421b1234ad3d036418a9f15e4f34f6",
+  "sha256": "b2f7732b4b8483f06cf84f6bdf161adc9b60a12449b0ceadf338fe652a88811f",
+  "bytes": 1560602,
+  "seconds": 2.4977,
+  "encodeSeconds": 2.1835,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

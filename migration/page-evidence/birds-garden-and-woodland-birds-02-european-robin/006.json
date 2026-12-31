@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: European robin / timing and motion controls",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "5613a0abd042c9eb0143c3a330aa7199a47f6be6fd22844c18f1b09920ef5931",
+  "inputBytes": 841912,
+  "rgb8Sha256": "1865b62e34b37f96abac5f45e7aa99cfd642e6a2cb0ce9afbb9dd560e56e4a0f",
+  "sha256": "367397ef7a1f4370a85e02174a1e35364c99f9f50db89681179da181a44b798e",
+  "bytes": 1736551,
+  "seconds": 2.3603,
+  "encodeSeconds": 2.086,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

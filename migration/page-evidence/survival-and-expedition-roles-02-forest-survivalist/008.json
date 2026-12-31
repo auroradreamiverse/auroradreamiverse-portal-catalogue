@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: 08  FOREST SURVIVALIST - VISUAL STYLES 06-10",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "f0b024c2e1d8c8bc40adb76ee3876b5db8234b5f8f0e429c73d6fb579c62965b",
+  "inputBytes": 2374049,
+  "rgb8Sha256": "8744e0ad83d45ad0453765ad47e05b49f1323725bd7b9799e581186d6cb375f9",
+  "sha256": "41665bdf81bb319fa34a55d6e3750947d04d2803b1a2045886b03a56eb2bd05f",
+  "bytes": 3284557,
+  "seconds": 3.7921,
+  "encodeSeconds": 3.2907,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

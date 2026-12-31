@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Sloth bear / feeding and prop contact",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "97e8743666be2aeb7d4c7601397baa66f3dfdcf77cbf81aa8ca6c39d02a222ba",
+  "inputBytes": 4094474,
+  "rgb8Sha256": "e174f2fcc676ca59d130c20b2c49c8871b3120d84b119c6291b3ce3312798c0a",
+  "sha256": "5f4636724a8b07e78cc5a576e241f5f9a3d954b0b93560ebbb652aff81c2face",
+  "bytes": 5546339,
+  "seconds": 4.5568,
+  "encodeSeconds": 3.9758,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

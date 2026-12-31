@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  FIREFIGHTER - FIT, PROPS & CONTROLS",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "ce0ac59f334504f9c20c58f3312a41968a29a04455e4b03ab0134e9d46bdcbc3",
+  "inputBytes": 1887371,
+  "rgb8Sha256": "0946fb27a489737b09159628b389fa289ba9c96b739e3a7700f3792a4bafc0a5",
+  "sha256": "f8f67dbcc523745be5fb88164425eaf4e01980f4d20a37381687ecba6b14cddf",
+  "bytes": 2778305,
+  "seconds": 3.4206,
+  "encodeSeconds": 2.9559,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Red panda / visual styles 06-10",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "3244d449d0c7a79ebb16b622583b723abde014522255a4aba050f96ac1dbe5ac",
+  "inputBytes": 3537802,
+  "rgb8Sha256": "5b2608cfc4586dda49a166b409be4f550bd42932e60430b1aabebf5b5100b160",
+  "sha256": "3272dc471e6b32b4bd0966a96bb4e564188325a319445c9759957c6ab2fa9005",
+  "bytes": 4444363,
+  "seconds": 3.5716,
+  "encodeSeconds": 3.0013,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

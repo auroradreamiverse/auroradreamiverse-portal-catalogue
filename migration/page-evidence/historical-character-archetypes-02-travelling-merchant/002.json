@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  TRAVELLING MERCHANT - BASE & COMPONENT DETAILS",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "5ed68aaa6c561b6788d81579c5cdb7a00cd92916dc3dc654233848e38d0bb771",
+  "inputBytes": 2637312,
+  "rgb8Sha256": "fdf828a666f55d9fc818d1bca0489a899ce4bb64661e417c9a59058618ca0beb",
+  "sha256": "9d68130a5e602421e0f830d0dd6f634456ac55652403def57ef24cb78ec77ad4",
+  "bytes": 3745827,
+  "seconds": 4.2296,
+  "encodeSeconds": 3.7995,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

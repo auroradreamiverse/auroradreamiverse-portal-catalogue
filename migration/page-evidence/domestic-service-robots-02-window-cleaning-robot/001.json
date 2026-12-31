@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Window-cleaning robot / chassis identity and turnaround",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "76ba5ae01ddad96966d9e2c3453b3be4a5529f293f080873ca40308e8d4b0fff",
+  "inputBytes": 2958738,
+  "rgb8Sha256": "430bdf824a1e6a43bcd20ae66929ae090c5a475f07ce6e782d795b7e883e4e0e",
+  "sha256": "a2fca77f43d861182249904c99788f4ac3e22bfafcdc022e799fc5e2c7888841",
+  "bytes": 4202117,
+  "seconds": 3.7515,
+  "encodeSeconds": 3.3287,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

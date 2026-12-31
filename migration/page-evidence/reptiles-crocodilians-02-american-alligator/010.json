@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: American alligator / catalogue coverage and acceptance",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "bf34e97ef0fabb838846a7e339439ca284e59f43698f8ef66b492f90685c7f24",
+  "inputBytes": 638449,
+  "rgb8Sha256": "74c2cb08b91b62590c6b126e2dde0cdc49581a65340a8d2409b3ef228c3c0df6",
+  "sha256": "b3a18616cf5ff73f3a28d02d77f67f55b6bbd319b5fb9bd103097316c439e256",
+  "bytes": 1573999,
+  "seconds": 2.6207,
+  "encodeSeconds": 2.2537,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

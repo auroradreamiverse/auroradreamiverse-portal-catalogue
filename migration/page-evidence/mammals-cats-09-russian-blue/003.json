@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  RUSSIAN BLUE - SEATED AND GROOMING POSES",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "a2ed75221a4ec8c4d191f3a2797eb7aa18f1bb64313e5bfb04f162617db40ec9",
+  "inputBytes": 2056890,
+  "rgb8Sha256": "7f63bfc3d7a9507d21724efb8c6cdac827bcc41eb88ee4c4e1965b2b0eccac1b",
+  "sha256": "43b6cb39cc497cc9f7f9c6e7cab627eb33e8774519c07e012c7c98dee6291ac3",
+  "bytes": 2703796,
+  "seconds": 3.1632,
+  "encodeSeconds": 2.7409,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Hedgehog / timing and motion controls",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "8c5b1831c90e2aa4f97a68c5759ca99ed4c22121e3852f41449ead872cd82c66",
+  "inputBytes": 453942,
+  "rgb8Sha256": "bc59a0f325e86bea1e6c580176e643dfaa1ee48525984fb8f746521c8c7b0d3b",
+  "sha256": "996e81242cb9b4928f2b193f63d94755703bde08476ffbf6ff36f8d176a05fd1",
+  "bytes": 936890,
+  "seconds": 2.8021,
+  "encodeSeconds": 2.402,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

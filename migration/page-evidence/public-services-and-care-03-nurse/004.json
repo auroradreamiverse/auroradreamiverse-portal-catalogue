@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  NURSE - ALTERNATE CONTACT VIEWS",
+  "sourceSha256": "9df6f1f5f019635077234c0ee7d81a68bbaa1091bf67449c485bb4a6af8aae78",
+  "inputSha256": "e4001d5fa52cd32a19f67aa1b4a5e7749d842721c4e244142178a29ed70204d3",
+  "inputBytes": 2995266,
+  "rgb8Sha256": "600919d766b11abc1a3562e132b07eac65a29ad0b2aa5840b9ab3ccad42d935a",
+  "sha256": "d5132665c87d3b953ef2af6bbcd54f043bc8d34ecd6f2c15affd53019024c558",
+  "bytes": 3986594,
+  "seconds": 3.5389,
+  "encodeSeconds": 3.0602,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

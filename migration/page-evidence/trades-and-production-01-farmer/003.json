@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  FARMER - STATIC POSE STUDIES",
+  "sourceSha256": "b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56",
+  "inputSha256": "6332eb6e9bb479ffede8d95ff32d5754ef104ae72980dd8ffd2ffb96b48a2645",
+  "inputBytes": 2353059,
+  "rgb8Sha256": "fac37eff4b1ccdbd8fc325b35b47b303d3fe65fa0bb69511a2a2d27843b7ce59",
+  "sha256": "585cd0c0cd88f4ab82d88de282c386603569c10a105ceca137368c8eeea2c9f6",
+  "bytes": 3290967,
+  "seconds": 3.9509,
+  "encodeSeconds": 3.4592,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

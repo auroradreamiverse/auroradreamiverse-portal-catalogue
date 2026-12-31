@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Flying fox / rig and production controls",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "fe7922d9228b4434e4a60905ed71520b61f0879c61d3f9afd9dfedf59cf93a09",
+  "inputBytes": 585860,
+  "rgb8Sha256": "3ef77192e6132b2509166c0c4594053ff63c63821abff03622eb78fba5942f02",
+  "sha256": "f3a00c4ed1d2e3bd04fba47be62c8cda31483853b86641b162c92d134f43d66f",
+  "bytes": 1614493,
+  "seconds": 2.2338,
+  "encodeSeconds": 1.9114,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

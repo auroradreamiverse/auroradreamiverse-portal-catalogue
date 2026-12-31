@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Fairy / visual styles 01-05",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "b1670ff9608f0a01bb928ae3745708589b01ca0522c968af0e1f24d6d20ba155",
+  "inputBytes": 3758574,
+  "rgb8Sha256": "3fe7eeb18c5c36c8c3b6fc1e9ea97cf5086c7ba4748e4f6bc290c1a8122196be",
+  "sha256": "bdcd5c2852e6620acb54031c4c06fff20d58d2f1c1ecf9940af611afbfc183c3",
+  "bytes": 4565196,
+  "seconds": 3.8534,
+  "encodeSeconds": 3.4294,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

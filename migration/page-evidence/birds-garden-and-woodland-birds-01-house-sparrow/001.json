@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: House sparrow / turnaround",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "2e80427defa774e5f98aa7244227730ac83a9d519f8c9b6e2154e2c4eb5010b1",
+  "inputBytes": 3705123,
+  "rgb8Sha256": "96b0cf0c5616c964c48b032e7f8551db18caf6c196457a26a4f89b6cca6b9020",
+  "sha256": "d0e52c89101ad90409b407c136005de06f06e96c1cd6d70e2c927e528906aa77",
+  "bytes": 5130629,
+  "seconds": 4.121,
+  "encodeSeconds": 3.6661,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

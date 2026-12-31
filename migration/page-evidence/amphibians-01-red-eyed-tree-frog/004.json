@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Red-eyed tree frog / hop-and-land motion",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "1242ba0e990d121b18fca28e9e7b2768faafdd94f94b32a3282390c82c2acc33",
+  "inputBytes": 2103533,
+  "rgb8Sha256": "cb96a98c1b0667660817cdfb2050cd34be7311645bd02dc17625f1b9220fca84",
+  "sha256": "ec59b1c25eca3244d7efacd839ef143478919dab5df94ba363fadde5971e83c4",
+  "bytes": 2692994,
+  "seconds": 2.5808,
+  "encodeSeconds": 2.2336,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

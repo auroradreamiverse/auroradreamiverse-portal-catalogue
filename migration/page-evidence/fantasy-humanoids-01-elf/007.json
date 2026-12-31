@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Elf / rig and production controls",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "ca7bd749755f2de79963987853aa38a69e7d1b2d8671ce9564244e5a464fe015",
+  "inputBytes": 509342,
+  "rgb8Sha256": "e275d295f4e30f3ea2a14a15c439ee44cb72eaf76abf7a518dabdc62f2676a66",
+  "sha256": "59b6b9f627ac033a9f3a3fbf59c8024a6c54c64aa25dbe641eae98ff8c5e6b97",
+  "bytes": 1549205,
+  "seconds": 2.3418,
+  "encodeSeconds": 2.0705,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

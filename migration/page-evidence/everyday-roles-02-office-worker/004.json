@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 OFFICE WORKER - TYPING MOTION LOOP",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "970e9afed1c3e88cfed0cebb06d6fbbb8ffb2dbc929196966349a2187a6c0e1b",
+  "inputBytes": 3473620,
+  "rgb8Sha256": "2c2d940fc08228ce4628e34ac3ced59cd8778ba2542ee35baf586efe4be50e68",
+  "sha256": "98236149c04d55cbde812070bc3cb283cf2d90326c71d06b0084f2e80601719f",
+  "bytes": 4461057,
+  "seconds": 3.6091,
+  "encodeSeconds": 3.0644,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

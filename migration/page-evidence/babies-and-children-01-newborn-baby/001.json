@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  NEWBORN BABY - CHARACTER ASSEMBLY",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "6336200b4175e6b55d0e56c2b4984186fe6d22ea72e3e6f10d72d71e3c8ed7df",
+  "inputBytes": 4877106,
+  "rgb8Sha256": "60f3d1c8cdf8f2f18c62c79511e72c6ffd2bfa94c35a4a33004386bf2fd14cae",
+  "sha256": "ce1153a2beca5a8377260372519afd167d29d81b6479c0d7ea0cc7e93ef1d837",
+  "bytes": 5706131,
+  "seconds": 3.454,
+  "encodeSeconds": 2.8819,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

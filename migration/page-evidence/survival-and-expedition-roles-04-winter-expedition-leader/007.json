@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: 07  WINTER EXPEDITION LEADER - VISUAL STYLES 01-05",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "fdb37a663d497c45ff59528d469e5a2eb930c77566a6bdbdb442bd98dc8da32f",
+  "inputBytes": 2774895,
+  "rgb8Sha256": "a16242599a999e3a0a92af293399aacf1a911deb22309caa6a00e12433010534",
+  "sha256": "f1e31370244ce1f8d96091fc63577c589ca2ae52ad007c33f6d25260c2523b80",
+  "bytes": 3847190,
+  "seconds": 4.1773,
+  "encodeSeconds": 3.6737,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

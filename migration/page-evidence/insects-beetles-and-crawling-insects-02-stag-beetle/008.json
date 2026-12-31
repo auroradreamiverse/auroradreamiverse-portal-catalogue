@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Stag beetle / visual styles 01-05",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "baf986eec3d9543a0851c94a72004f948673549e533613191be2d2a62eb3a800",
+  "inputBytes": 4426601,
+  "rgb8Sha256": "0ebf7fe6e29d609b7e7894cc896f40a958cf803b91de9edeab7e6bf67727a6b6",
+  "sha256": "c4b1f09b89bff3e796b0e5895ddad315b8993c1f5ac1f0ab76732cea157df8a0",
+  "bytes": 5325037,
+  "seconds": 4.7344,
+  "encodeSeconds": 4.2255,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

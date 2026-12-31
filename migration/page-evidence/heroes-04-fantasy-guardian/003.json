@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 03: 03  Postures and readable gestures",
+  "sourceSha256": "6350fe84b7515249a032870c7ab55977caef274c32f2959e693578c97d6eb069",
+  "inputSha256": "f187a7e42b8df4bc501fae7e36e9692e77aa5b326931f69574eea3ac92656d43",
+  "inputBytes": 3585939,
+  "rgb8Sha256": "eed47e660d737ea70216e7a142eb5f022b510bcd3e1de4d82735f1e2cd772cf4",
+  "sha256": "9ad54a2734bf1ecbfdeecba600037e787de53a19d325594cc26c6f5b384308ce",
+  "bytes": 4259487,
+  "seconds": 3.9453,
+  "encodeSeconds": 3.5511,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Chimera / turnaround",
+  "sourceSha256": "d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870",
+  "inputSha256": "0a347298c66d3a4e26dad5c5e59379cbf58c6134521f82ea2db13963c05a75d9",
+  "inputBytes": 2261391,
+  "rgb8Sha256": "1b3c1eb372d5beba7fea2715abc2d7f5615d71421e6f508c20db93a04082f716",
+  "sha256": "4e169924ca3d116aef3a8d334c774f9f1e9569ae9bc3f78b64ca0e42198a1392",
+  "bytes": 2789829,
+  "seconds": 2.7968,
+  "encodeSeconds": 2.4313,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

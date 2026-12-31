@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Bumblebee / identity and turnaround",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "6a2bd0e6e63ba0368e4f3865d271e2706c76c6ff4779d529e967b6de24388f6e",
+  "inputBytes": 2858911,
+  "rgb8Sha256": "f043c751b6dd64c1d34bf382592f33428dd50604a336b8d831467141a64d1909",
+  "sha256": "62ccf9bd78312b65b18bcef11f50fbe2236f821acf5c17de260fa0acf8aca88a",
+  "bytes": 3687350,
+  "seconds": 4.2068,
+  "encodeSeconds": 3.7494,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

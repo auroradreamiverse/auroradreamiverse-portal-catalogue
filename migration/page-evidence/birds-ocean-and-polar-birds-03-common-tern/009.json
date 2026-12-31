@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Common tern / visual styles 06-10",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "486bf73e99635b5772b4395ad27bbbde135f96ed8097086ac6666d820a928aa0",
+  "inputBytes": 4139455,
+  "rgb8Sha256": "304ae26b232b9fb7d4528c0772d233f8d05327513d9175f448753a26b3c808d2",
+  "sha256": "26039d7ff966608791f15f34ed7f724979e03e5db320906b022fe8e4c49fe3bd",
+  "bytes": 4991688,
+  "seconds": 3.5899,
+  "encodeSeconds": 3.111,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

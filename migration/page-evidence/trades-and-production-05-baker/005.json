@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  BAKER - PROP & CONTACT STUDIES",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "6af85c658e3e17cc3b4b3c43aa1d4cfd4ce8beee2e89c92c9003cbc80346e82e",
+  "inputBytes": 2574340,
+  "rgb8Sha256": "1f4da8f01b700cbcc5d043bce75bc7927d1f8c65b15717b95e0cb95162d3eb4a",
+  "sha256": "2f7149924efacaef176d3ef979cf6dfae52db7dbdaa52df641ac45694250b727",
+  "bytes": 3473135,
+  "seconds": 3.4846,
+  "encodeSeconds": 3.1152,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

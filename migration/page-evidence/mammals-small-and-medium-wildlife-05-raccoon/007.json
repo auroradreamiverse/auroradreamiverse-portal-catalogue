@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Raccoon / rig and production controls",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "d3176dc70879641edb3a3e82c18c7a70eb4df13a8f0fadd014a8fd31f3e40049",
+  "inputBytes": 520773,
+  "rgb8Sha256": "5bd8b417705521ea622392e860639e8771d616e5fa43b4669354edaf45bcd473",
+  "sha256": "a8d0cb52ef2d96e7be8535080a257773198ccf9aaed4c24f420a6b0dfb5f5f84",
+  "bytes": 1495107,
+  "seconds": 2.3645,
+  "encodeSeconds": 2.0115,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

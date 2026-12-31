@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Jet-swimming loop",
+  "sourceSha256": "a15f9319b0f584f248fa64ef76978c627e759122ab6892be7b4f22f75d978860",
+  "inputSha256": "65640f4a2fa8e7aa709fa5ffbf6f51960c23ee3e05822eb86c9e92eb39d4992b",
+  "inputBytes": 2888375,
+  "rgb8Sha256": "412ec96fbe1f8d8f6ad6f9542267eef31067d14451621c7e76e7a7419244b3d7",
+  "sha256": "b7024439703542a78c910829203d56181f54a86b6d5fc6d5bf70ecfc7a91f12d",
+  "bytes": 3670293,
+  "seconds": 3.5692,
+  "encodeSeconds": 3.1289,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

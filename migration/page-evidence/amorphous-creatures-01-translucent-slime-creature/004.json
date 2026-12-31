@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Extended reach shape",
+  "sourceSha256": "c95fffbb237f93cd018540538f963225fdaba9f0f83488fcb26d4301bf22d637",
+  "inputSha256": "0c14ad0226a75714e47168b0896a6454190b50a1fa8b330537fbf2ecae413074",
+  "inputBytes": 1626900,
+  "rgb8Sha256": "33fa16e63bd7e26148e6972ee8f36cefeee52009cdc0b676bd45141beade995a",
+  "sha256": "7fb496e11481bd137ed4fbf3dee3bc1915dad71004aeba814ba9172ef539cb7c",
+  "bytes": 2346353,
+  "seconds": 1.8033,
+  "encodeSeconds": 1.5223,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

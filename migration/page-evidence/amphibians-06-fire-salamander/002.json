@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Fire salamander / anatomy and materials",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "3f742557330b764dd6bcc855f12b349fc472fd511882806296a97293753cc9a5",
+  "inputBytes": 3836941,
+  "rgb8Sha256": "696e081aa6b48a25c3e360d3d06e92a8508de23183b7f8565c12b3474001c8e7",
+  "sha256": "0b2320e5090499d3df655c39603db2ef8babc8bcd7a55e61f9ffcbd2674e0282",
+  "bytes": 4742086,
+  "seconds": 4.0082,
+  "encodeSeconds": 3.5572,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

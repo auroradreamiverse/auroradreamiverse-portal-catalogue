@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Polar bear / feeding and prop contact",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "a0bdd02c0bb8cdad5b4c425ee365438fd7f07aad94d6251d48cf1f0c7f2bd195",
+  "inputBytes": 3204439,
+  "rgb8Sha256": "109ed47fe1ab819823c91ec334b972d70f0db550b6e25a138c0ebf5a27718cab",
+  "sha256": "63e588c12d8ccdd2b48c254aff1bb44483f0a44b31d06e9ee2d23e7f9998c9ad",
+  "bytes": 4732832,
+  "seconds": 3.7423,
+  "encodeSeconds": 3.231,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

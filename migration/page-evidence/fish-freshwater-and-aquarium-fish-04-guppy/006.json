@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Tail propulsion / phase and loop closure",
+  "sourceSha256": "dda84b3cfc4fc308425c16e93cdc384995bf79e8575175c70eb8d8a9ad6ed49d",
+  "inputSha256": "27f6ecbf6b31f9a1aec993c41292ee2fafe5e946bb1e4f8b44f3d27daa3a3354",
+  "inputBytes": 778473,
+  "rgb8Sha256": "3f32adb5b84c4d44144212cef9dff8a1c49aa373ab6b30996d6ee5a14774ce40",
+  "sha256": "b2923d0376d3aa30ed2898d51e570810fc1b582246cbaf2df9b5fa8b7ba98e5d",
+  "bytes": 1293034,
+  "seconds": 2.5089,
+  "encodeSeconds": 2.2264,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

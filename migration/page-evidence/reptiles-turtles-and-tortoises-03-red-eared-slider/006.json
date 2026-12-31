@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Alternating freshwater paddles",
+  "sourceSha256": "d6eda8e43fc9f804dcc4f3923478b9f3f814792b555f64205d24bad572faf954",
+  "inputSha256": "437d4683e44cf084b4c70ac4a10354919e51ed7cafd27e7c62841a4a37a4ee57",
+  "inputBytes": 662801,
+  "rgb8Sha256": "a98cdaee32cddfdd437c53119dbdff288169dff3b5914c05d07a5b6ecd1e119c",
+  "sha256": "6a22b1105c915593478cae6330a39573eb959045955fee20c0e84a633a6b97d3",
+  "bytes": 1210217,
+  "seconds": 2.3997,
+  "encodeSeconds": 2.0989,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

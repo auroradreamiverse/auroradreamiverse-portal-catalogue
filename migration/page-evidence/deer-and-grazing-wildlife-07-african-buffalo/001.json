@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: African buffalo / turnaround",
+  "sourceSha256": "97ea09f60d08a7bce0b314e579e5730eaf9641c54a43532bdcddb90f6306cba6",
+  "inputSha256": "209563519f9ba47cfc378f1c43fca67fdff568e00cc3703c7078eab9d72dfe78",
+  "inputBytes": 2804864,
+  "rgb8Sha256": "f223a2375ba458363ecaf4a77618e844eaf7a9fbdd991ffb3373aeb5f11d11f6",
+  "sha256": "25d38b6b70d637daecad450fd77f94f083538d065f10a67cf9158c9c44f779e9",
+  "bytes": 4013415,
+  "seconds": 3.0843,
+  "encodeSeconds": 2.651,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

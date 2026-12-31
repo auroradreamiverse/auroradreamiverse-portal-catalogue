@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Motion control & loop closure",
+  "sourceSha256": "2cdff46895b000c3cdc63e8ec491d5a08062919bee9f8761dff5c3ab28e7a408",
+  "inputSha256": "6a62527e53ddfa5b75bb9799fe83c18deec2a2cb070556e839eadfe3500da0a4",
+  "inputBytes": 406789,
+  "rgb8Sha256": "ed5ba60a4332611dfa2041bd37769c25e5072d8114f22c749c755fe7b1f7460a",
+  "sha256": "2e9472922b3e78a2faf9b70b286353ca2548bb16d46e50b3845deb165dc9c016",
+  "bytes": 726978,
+  "seconds": 1.2828,
+  "encodeSeconds": 1.0894,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

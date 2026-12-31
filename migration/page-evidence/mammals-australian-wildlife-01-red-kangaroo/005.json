@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Hopping cycle",
+  "sourceSha256": "118c925132d82c48041601914525a36bae7ec4190e5224e23baa85d10ac917c1",
+  "inputSha256": "e0e97e12f1303af89043f660b0cf9004d3e0cd8eca2777245f78caca602f5458",
+  "inputBytes": 3531912,
+  "rgb8Sha256": "17c48e6629ae5a33988a658daa18b3c3a4d95e82445cf7bdca7891c14a43a2c3",
+  "sha256": "c8fe8718dbd891efff8bad75b9f817ba504ee24dea0d11ad69515a30d1e1a9ab",
+  "bytes": 4322569,
+  "seconds": 4.1165,
+  "encodeSeconds": 3.638,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

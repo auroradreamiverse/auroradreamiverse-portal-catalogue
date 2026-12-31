@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Water monitor / rock-basking pose",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "6de02c7ffa68b1582241a012bcb52bb61cbd24ff9c265ec61941fef6d152c473",
+  "inputBytes": 3751813,
+  "rgb8Sha256": "6a566994cb5a73f24951df9cfc8dfc47181ebe2468e04f372e2877d7bab5543c",
+  "sha256": "fbf316ad577a1bc27ff120f5a73860d21218bd2b3c0899acd20ae9df54a2674f",
+  "bytes": 4856628,
+  "seconds": 4.8661,
+  "encodeSeconds": 4.3672,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

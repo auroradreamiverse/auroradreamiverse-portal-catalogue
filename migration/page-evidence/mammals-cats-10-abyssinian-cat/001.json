@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  ABYSSINIAN CAT - QUADRUPED ASSEMBLY",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "a20c058d22bcfb6aa65ead816857da091dc938315f7469c27ece63d3c940c744",
+  "inputBytes": 1684763,
+  "rgb8Sha256": "fc9da29c069ce9b65a7e8c772738ebce5f16777fb834c89d00a79041171cd6de",
+  "sha256": "4acc14416e45cc2200da2c3dab1fb1740e98e2c66a346411e2994d024d2dbafb",
+  "bytes": 2239428,
+  "seconds": 2.552,
+  "encodeSeconds": 2.2119,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

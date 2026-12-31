@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Helmet pivots and rescue harness",
+  "sourceSha256": "b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d",
+  "inputSha256": "ef2da2c6c108492abcbceed8721b921e9d7eb66c97e620cf3b6e6da8a9e16644",
+  "inputBytes": 2781912,
+  "rgb8Sha256": "619bc4a36af10db793d8907a1d03154420454e043e3cceab65b1f4b5ff612b06",
+  "sha256": "eba619b7c6fd0bdec46ff4cb5a13d7fe8bc5c41fdcc307d699c45a2dbe2a2a8a",
+  "bytes": 3445783,
+  "seconds": 3.7279,
+  "encodeSeconds": 3.2591,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

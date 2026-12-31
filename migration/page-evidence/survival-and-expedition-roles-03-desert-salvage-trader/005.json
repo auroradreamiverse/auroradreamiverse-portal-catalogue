@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: 05  DESERT SALVAGE TRADER - PRESENT SAMPLE INTERACTION",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "852cd41530e098ddb081c242419b17d6bffa3ecc1187f3726f05dbe34dbf2fae",
+  "inputBytes": 4106238,
+  "rgb8Sha256": "beb884062e0ab3324f976015b21a83a1daaa024906d9d5a01b7bdc60a2a2e2f4",
+  "sha256": "9de7a70bdfc2aed450d35ae40b25849c2faab32a33fbd86893d182f52b827007",
+  "bytes": 5269876,
+  "seconds": 4.9057,
+  "encodeSeconds": 4.3762,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

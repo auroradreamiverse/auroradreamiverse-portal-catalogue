@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  VACUUM MAINTENANCE ASTRONAUT - VISUAL STYLES 06-10",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "7300d751c1ef0000cf603fe160cebd179ddb10e5fcc604a3f7b536761351338c",
+  "inputBytes": 2442257,
+  "rgb8Sha256": "d992f2dd6e0b6f065b00fcba8a95b5cdacadca5d933bf8de41fe405a56a0d844",
+  "sha256": "4951f5b8f690ba1ae87a34f7da5319a9920722b81510d02cd575d2c3c59cbabd",
+  "bytes": 3475344,
+  "seconds": 3.4143,
+  "encodeSeconds": 3.0139,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

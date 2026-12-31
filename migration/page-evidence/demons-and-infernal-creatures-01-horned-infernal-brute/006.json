@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Horned infernal brute / motion timing and mechanics",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "56b2301604f191fd82d34396c6d579c45152bc687df7964c28f6017293c382da",
+  "inputBytes": 616245,
+  "rgb8Sha256": "45f9e9dd185b7d6d53abb297a7806fa517560891f78265807a927e6fad1667a5",
+  "sha256": "d882e87d179840f48cb306e8417e8f9ceb814128629973c9424fecc1f750ecbd",
+  "bytes": 1040275,
+  "seconds": 2.2589,
+  "encodeSeconds": 1.9482,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Extended reach pose",
+  "sourceSha256": "1e62f78d4dc62c05a939df09414d1aa97aa0759d97e384032dcc735228b42082",
+  "inputSha256": "ad50a48d532a99b9c3a7e5c8ced2c3cce91d038bda1f3d11c48171860e0039ed",
+  "inputBytes": 967798,
+  "rgb8Sha256": "5eb1c5aa1da4ca85c9adce78efdc5e1865ea04759fce2d14812aae9ee88b8f61",
+  "sha256": "70994a188325f632db16bb390e76efcca909fec53360381cfe0bc91bd4b1c5ca",
+  "bytes": 1385020,
+  "seconds": 1.7625,
+  "encodeSeconds": 1.4612,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

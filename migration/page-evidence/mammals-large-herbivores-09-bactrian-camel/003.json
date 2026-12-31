@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  BACTRIAN CAMEL - STATIC POSE STUDIES",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "7afcc8ba9c28fe012091b07895e8e8191fd15aa812c378c68d1a34853e4bfb19",
+  "inputBytes": 2894475,
+  "rgb8Sha256": "a83e4088e025c796c859d77b25b27a6a5bc76c4db0b84c603f7ff3e54d1fe236",
+  "sha256": "41d4becddb56cf6913d10dd5fc0516111ba1882038909088ba76993dd213f1d1",
+  "bytes": 3526532,
+  "seconds": 3.2799,
+  "encodeSeconds": 2.8485,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

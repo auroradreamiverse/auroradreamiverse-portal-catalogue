@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Undulating swimming loop",
+  "sourceSha256": "12d12786b77d1d3202778b61414250a171795b5f861cad913526b323bffc8a11",
+  "inputSha256": "06cb085c46d9b3bf307b4e21a7c0caff1951fba9a16ac5f1f8d97d0ff2b1821a",
+  "inputBytes": 1738443,
+  "rgb8Sha256": "2ec1ffe2dba56dd53e27702ea14c5e8f80d1a15130ee675273af511bd516bf82",
+  "sha256": "9e3b77458edf5e035cf80eb12f5b18d0135c3ad8212f63eb12b55be02e099ef1",
+  "bytes": 2046932,
+  "seconds": 2.4928,
+  "encodeSeconds": 2.1743,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

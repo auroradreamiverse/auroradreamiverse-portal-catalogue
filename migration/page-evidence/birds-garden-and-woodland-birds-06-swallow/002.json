@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Swallow / anatomy and materials",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "2cac369f17bc82b19e22db5d2a66220bf350edd5cc151cac1f8fe129b7b6c869",
+  "inputBytes": 4624900,
+  "rgb8Sha256": "d094083eeea421b2d95f3d3a5a85b2bae7dae36dc515d96bdbcb1ba4b4d50741",
+  "sha256": "35f671aaba104ec656c122e520d946e3f1aa2e596257e53c3fb624c379f2bc29",
+  "bytes": 5736483,
+  "seconds": 4.5623,
+  "encodeSeconds": 4.0313,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

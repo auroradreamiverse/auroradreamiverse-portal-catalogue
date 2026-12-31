@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Raccoon / catalogue coverage and acceptance",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "9100674d3cd4bc6eed4885c774b3cc2c28e54cef891e268e1653aa07df8c86f9",
+  "inputBytes": 553865,
+  "rgb8Sha256": "e31c14085e8be7126fcab64c5a27a7345dbd842621a61dee1e10ab7ecb3d73ca",
+  "sha256": "2220b7f5d6d2e2a9b3881559444e1fc7a17dc2fb9cc91413459ded4612a6b057",
+  "bytes": 1618727,
+  "seconds": 2.639,
+  "encodeSeconds": 2.3187,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

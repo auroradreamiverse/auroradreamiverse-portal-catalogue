@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: 02  DESERT SALVAGE TRADER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "d3757d9c4c6dc428144ec1d115a27639e272e51802c2e640515cd07acd5c9228",
+  "inputBytes": 2961920,
+  "rgb8Sha256": "5ac66c1dd493f47438c93fbb1e66d0f7b32312145812fcf616a146029a8b3557",
+  "sha256": "72dbdbcb8549e5109cf103a30ea64671e54e8b962185d14d4876c97fd18e9f27",
+  "bytes": 4252571,
+  "seconds": 4.457,
+  "encodeSeconds": 3.8947,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

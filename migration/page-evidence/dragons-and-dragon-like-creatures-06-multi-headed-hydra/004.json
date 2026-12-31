@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Multi-headed hydra / staggered neck-strike motion",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "c4edacf335adb1b6b23b74e65beaf2a2ff24987ceb4d3c175177c0778283ec12",
+  "inputBytes": 3196352,
+  "rgb8Sha256": "2d1f9e92503c5886700c3e204a68da65257eb50fd3735b51999d9555679d50f6",
+  "sha256": "829922483b532a312253d903dc108253b91e72da2da0a7ad50701e6554108c09",
+  "bytes": 3996470,
+  "seconds": 3.6769,
+  "encodeSeconds": 3.2932,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

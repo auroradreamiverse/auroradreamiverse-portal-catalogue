@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Ant / contact and independent surfaces",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "b7b6765e5772066fbd420b85cb27252c4150d83bb2bd001ba2d8f0a6eca3c14f",
+  "inputBytes": 2579774,
+  "rgb8Sha256": "09363a3f99551b7009299d52f71c6ff7f927a4d2e8b9d4a0edaf444ef9b5cf63",
+  "sha256": "2004984083a5cf8e1272981ff21e7bbd52787e7677e85ba1847332a8e9fdad0f",
+  "bytes": 3880612,
+  "seconds": 3.6706,
+  "encodeSeconds": 3.1383,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

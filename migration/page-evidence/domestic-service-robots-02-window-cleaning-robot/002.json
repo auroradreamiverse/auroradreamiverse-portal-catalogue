@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Window-cleaning robot / mechanical details and materials",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "f4058b5e64c22fdebf4297f3b1707f3aa08acf5a8829016ed5d1ff08f1a262ce",
+  "inputBytes": 3361346,
+  "rgb8Sha256": "df00ed4bb29e94a89eb7fbc250f93e3573e87bdc47ad4ce06d1965c9a2b5c545",
+  "sha256": "6258216f04f7c731cbcec674bc3e0fa1bed4a6aac24c279a56038cbe227628c0",
+  "bytes": 4528469,
+  "seconds": 3.9056,
+  "encodeSeconds": 3.3932,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Curved-tail turning pose",
+  "sourceSha256": "980fda4e5bd967f55d996ec7672137d605e2a70c6899fa53e296ad66803351dc",
+  "inputSha256": "7b57e95e4f21897ab84ce07e17f7545ad7c5245e148c547629925a9e08a92111",
+  "inputBytes": 1411199,
+  "rgb8Sha256": "325e5babcde0663525efdace992bfd3e26b961c330695363c0fc97005766a745",
+  "sha256": "8157e5159e8cabb1cfc3604ca13f81ecd80570b378fd9e839cea00e51e43c2fc",
+  "bytes": 2155475,
+  "seconds": 2.4934,
+  "encodeSeconds": 2.199,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

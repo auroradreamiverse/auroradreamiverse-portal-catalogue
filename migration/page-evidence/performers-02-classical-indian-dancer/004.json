@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04 KATHAK - BASE POSE AND FIT DETAILS",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "1338e1e2868d3a0364e197beca5a391919ea0cd9dc69ccda08dd45cdcb25a80c",
+  "inputBytes": 4661647,
+  "rgb8Sha256": "16ecfd10d157047b787030d26e7c55e0b7dec45482084bd2463a478ee7e151aa",
+  "sha256": "88c765d7db29392315dfc29404695d6e8a0bf756c182f4990124c8364c6de70e",
+  "bytes": 5502703,
+  "seconds": 4.5587,
+  "encodeSeconds": 4.0309,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

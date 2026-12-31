@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Hedgehog / anatomy and materials",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "13fdfd7f7bcb6b97adddde1338e3521133d4280efcf60b359b32a3c875857a2a",
+  "inputBytes": 6610542,
+  "rgb8Sha256": "007f5da50d05a3002ad9924c96d4fed0a8b4d89c6ff9dd63fe4366f779f17f82",
+  "sha256": "0cdb20c90dad67ce0c421f9ba4dc81f84c0dd4166172b26f10e3c3e1b3f59787",
+  "bytes": 7588698,
+  "seconds": 6.4527,
+  "encodeSeconds": 5.767,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Open-jaw pose",
+  "sourceSha256": "12d12786b77d1d3202778b61414250a171795b5f861cad913526b323bffc8a11",
+  "inputSha256": "9e3a7ccbabe92cca93abadfc412c45c1bac6754aee9a1dfecfb657ac357d9077",
+  "inputBytes": 2263757,
+  "rgb8Sha256": "770a4eab485c196b0bd1337ce69534f057d405ebf9310944735b09094f7e1b2a",
+  "sha256": "b1e290835355eaffcab96d763c6cac1aa2c817363e7b4e296a90b7d21f5d78f4",
+  "bytes": 2748619,
+  "seconds": 2.9273,
+  "encodeSeconds": 2.5889,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

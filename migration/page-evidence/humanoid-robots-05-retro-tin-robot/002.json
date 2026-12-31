@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Retro tin robot / mechanical details and materials",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "2952415ae5136fac9cc1112b4d627a34fb0d586da2f3543f6e1e0627a1edd304",
+  "inputBytes": 4475621,
+  "rgb8Sha256": "1d27c2f383649127e312c7c9bd14826dddb2ca986b51b5f28cae935f75b8796f",
+  "sha256": "766d8375980a4930aaaf080206da9e4e5b7e00077d67292e909a2a568f6b2d6d",
+  "bytes": 5622110,
+  "seconds": 4.9843,
+  "encodeSeconds": 4.4417,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

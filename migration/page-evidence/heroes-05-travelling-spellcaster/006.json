@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Staff gesture",
+  "sourceSha256": "a32113b545909d92cde3bf7653c5c5a13bbc326c5bfb24392a24ba5eb4d8752a",
+  "inputSha256": "35db644fa1165e66245ec43b5ba2f8ce914d5dcf6682f8feebac204b1b99f676",
+  "inputBytes": 2875625,
+  "rgb8Sha256": "0347a1235c3ce2d822b9026496a4c5b07a026d33ebee579db863e9107bca33cb",
+  "sha256": "9c681ee99e0e64fe34198c77216bb15d85e908aaaf98336a7cce7fa1b62d0b9f",
+  "bytes": 3379194,
+  "seconds": 3.3751,
+  "encodeSeconds": 2.8865,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Polar bear / turnaround",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "d12c27640c6bf4e8648dc722f39d31291a886b19d4d19b5b06b74ac21a40916e",
+  "inputBytes": 3061206,
+  "rgb8Sha256": "18ffdb83a10d7fafb6fec71c4f08b449acb9828e218ecbf54d6c9dccf571a670",
+  "sha256": "3ca720d3fa6851d6f2f4e40eccd47c7af4d268401d749ef2673ce5574aba1da7",
+  "bytes": 4535218,
+  "seconds": 3.7155,
+  "encodeSeconds": 3.1862,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

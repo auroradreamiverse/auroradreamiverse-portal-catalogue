@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  DOCTOR - BASE & COMPONENT DETAILS",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "fbfe8f894044123d3a0a12f4e6771bb3eac048f9c32217d5d0e378ebc4f58898",
+  "inputBytes": 2054095,
+  "rgb8Sha256": "4eac93e0e8f467d46fa3b7254865532c3ce0db7d7ce4d819f0a11abf47de5aef",
+  "sha256": "b5f11d8f2b32c1212d510dcbc36756a8990221729d8ca077886799b4e89e4f29",
+  "bytes": 2757336,
+  "seconds": 3.1785,
+  "encodeSeconds": 2.8263,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

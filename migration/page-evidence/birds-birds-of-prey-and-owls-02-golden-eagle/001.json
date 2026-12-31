@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Golden eagle / turnaround",
+  "sourceSha256": "c00d4f5c0663e0975cc7a0082678525c710ee2f4c8ddd99752d3c6386cf28526",
+  "inputSha256": "520c751d9c5b2a07467259be58965fc9ff4e2cbc64a35769405011eff01f1afb",
+  "inputBytes": 2935605,
+  "rgb8Sha256": "894437f9a230401bf5b1188a1beb0686f3ef7fdd5247c01451c3eaa70c425220",
+  "sha256": "c5c43bf0d4281e22b170629759e36239f90aee9238c474f97079397adb1cccea",
+  "bytes": 3491428,
+  "seconds": 2.6615,
+  "encodeSeconds": 2.2485,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

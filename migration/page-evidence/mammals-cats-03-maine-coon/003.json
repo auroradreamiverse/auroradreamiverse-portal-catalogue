@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  MAINE COON - SEATED AND GROOMING POSES",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "6dabe124a06a5d969f6b457583741ab788fb595ff0865efc4d0b3e517301c86d",
+  "inputBytes": 2341677,
+  "rgb8Sha256": "0647d5442a3e6df23d632ad75f8dc667ac2a587d7a1c5b80d0786c7192c6f236",
+  "sha256": "6e7f46fcd1a923ef78ba24ed9b626348ef9d9b8a61618844bcd7898be65c2b14",
+  "bytes": 3037280,
+  "seconds": 3.2674,
+  "encodeSeconds": 2.7932,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

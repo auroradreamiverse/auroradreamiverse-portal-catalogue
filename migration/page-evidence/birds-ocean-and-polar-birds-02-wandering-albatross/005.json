@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Wandering albatross / motion key-pose studies",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "ada677645c5f654c41aabc1eda216b222158f29475b2d851c346c8574f1f63fe",
+  "inputBytes": 2372274,
+  "rgb8Sha256": "e4f3316000ab67edc1c3d101b793d504224fd8658e71cccf5d1c309e64611551",
+  "sha256": "7be61c0daf7508dce245bf634259f2191a697f3da6828c7183229b2fd23553cd",
+  "bytes": 3432032,
+  "seconds": 3.1118,
+  "encodeSeconds": 2.7287,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

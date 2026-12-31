@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Troll / identity and turnaround",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "4205741f2808abc7665a3f104edd8ca427ae283baa0b83a35fe4f450286c2d3e",
+  "inputBytes": 3193312,
+  "rgb8Sha256": "68b32518ba69628b5a0eb7ed38d2c020700c9bbd8aef952b2eb1fa370ffe9ad0",
+  "sha256": "c9d41e83302afeaed1a7840ca2a6da7750c6f1cb6b969c72e8413915ea933079",
+  "bytes": 4584990,
+  "seconds": 4.1269,
+  "encodeSeconds": 3.5848,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

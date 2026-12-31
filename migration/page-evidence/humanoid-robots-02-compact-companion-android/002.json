@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Compact companion android / mechanical details and materials",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "ca6c5a7075a89ea8db95083cc77c6421d13b31091e90d440eb9224f6a992afb4",
+  "inputBytes": 4274876,
+  "rgb8Sha256": "5967b544009c97ea7c01410139551692a3b1657595d23d96f3c2b964bc10c2b7",
+  "sha256": "415d646c3a978a73b20977a5fc1fa29981518f683d97cccb6859d2dd6028e332",
+  "bytes": 5418993,
+  "seconds": 4.775,
+  "encodeSeconds": 4.2151,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Giant panda / rig and production controls",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "a3cd5495eac5ae70a66ea69855370707a22b4fe7c0483b5919cf54399c51beb5",
+  "inputBytes": 513545,
+  "rgb8Sha256": "85ccc392f8360099695bfc7d388459b3be6acf7ff809c93765e3d188acb1e316",
+  "sha256": "6ebf15ee42b30ee33f52733a76b042712875b530820e767cba0125372afc778a",
+  "bytes": 1532082,
+  "seconds": 2.5491,
+  "encodeSeconds": 2.1359,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

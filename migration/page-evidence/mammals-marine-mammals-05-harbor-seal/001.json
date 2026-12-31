@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Harbor seal / turnaround",
+  "sourceSha256": "5b9f1b4321758d8d099b96bd25386f01a9477acabf3b0c9d40ed21b88cf04342",
+  "inputSha256": "257cca61c458151161eba070c56b551f74b00eac0e73426369217c9049369d3e",
+  "inputBytes": 2085922,
+  "rgb8Sha256": "6cd4f1fa4cbb9324a8077188c6dfcf56fcf7c2de16c8c61c9df4731e86359ba7",
+  "sha256": "9b59bfaae71e1090c4084039af4d44c3fe8f341ef0e13e67dd15024b0df8f980",
+  "bytes": 2438985,
+  "seconds": 2.5959,
+  "encodeSeconds": 2.2404,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

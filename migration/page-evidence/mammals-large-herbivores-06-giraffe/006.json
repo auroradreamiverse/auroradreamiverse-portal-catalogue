@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  GIRAFFE - VISUAL STYLES 01-05",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "cd995fe2659fceb05e62dddf52768c8741ba240610b91c6b2de854f0b6d6947b",
+  "inputBytes": 1199278,
+  "rgb8Sha256": "be0dbef79e85e169d8e5241b87a81afb2abf710cf64dfac2b87b8bb0665fef98",
+  "sha256": "bc3d3ae10a609140b5ded71448e9fca3b5b9a6370f0f9bac230732a3ebf7c0ee",
+  "bytes": 1532875,
+  "seconds": 1.9741,
+  "encodeSeconds": 1.6912,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

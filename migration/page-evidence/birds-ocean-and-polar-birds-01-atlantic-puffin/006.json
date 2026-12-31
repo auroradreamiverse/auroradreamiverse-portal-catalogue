@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Atlantic puffin / timing and motion controls",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "321efc1fcf3ba96675c3b06ca17f12361b68008d48d3dbcbffd459cf735abbcc",
+  "inputBytes": 950475,
+  "rgb8Sha256": "cbc77dd3d0e02b2b193df52b94877d746099c1b294f985e2d4e73a8fcd5b35bd",
+  "sha256": "b518a6ad8695ab36b7f64975fef327e9c2a855653e1368b9463b3d5a9d61dcff",
+  "bytes": 1980806,
+  "seconds": 2.4807,
+  "encodeSeconds": 2.1436,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

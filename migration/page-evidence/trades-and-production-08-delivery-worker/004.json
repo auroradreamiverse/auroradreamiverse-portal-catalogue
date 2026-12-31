@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  DELIVERY WORKER - DOORSTEP HANDOVER MOTION",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "d042d045299cbf8596dbbcda02f91f3150ca282498c090ae176c563e2a0c3193",
+  "inputBytes": 2829304,
+  "rgb8Sha256": "f85af4b5b3c29fccb90924b53b3edc8c01a22797204515cca728cd24ebf377f3",
+  "sha256": "97174f59097ee759cb4b2996e4d503bb5be36d5479336ffec20d5f890e54d6f7",
+  "bytes": 3965688,
+  "seconds": 3.4306,
+  "encodeSeconds": 3.0438,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Separated component presentation",
+  "sourceSha256": "48c262891a207415bc0de0c929ccd366b5e7c81d12694ada98c0800523960bfb",
+  "inputSha256": "5169c6c9b457f2a44d3b2afcf50e38d48e7c36d6984bd5c94bc0bef699ac4393",
+  "inputBytes": 1944533,
+  "rgb8Sha256": "f677e1ef406ea4b2ff86105ae71ba423d20a32296ed9e392549a73679e89c25b",
+  "sha256": "abcaefd4f8c86902b2aadab9f449dac25982133f3e080e323d07da47ef13b10c",
+  "bytes": 2982955,
+  "seconds": 3.0574,
+  "encodeSeconds": 2.6924,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

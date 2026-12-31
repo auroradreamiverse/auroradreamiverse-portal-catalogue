@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Articulated factory robot / turnaround",
+  "sourceSha256": "1e62f78d4dc62c05a939df09414d1aa97aa0759d97e384032dcc735228b42082",
+  "inputSha256": "1d414a7b2b923a563a52a6b90e63403002770aac5603cda81a86c218115c5deb",
+  "inputBytes": 817201,
+  "rgb8Sha256": "41f80897bf7e7226f5c0671f51c5c13087749cfb2fe34948739e1ac05c1c1fc0",
+  "sha256": "7dcf7ab249962bae87d6890882335996e37577a8a82a86d6b1e6fd675a8169a0",
+  "bytes": 1313434,
+  "seconds": 1.9096,
+  "encodeSeconds": 1.6668,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

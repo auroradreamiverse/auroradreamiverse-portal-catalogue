@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Rattlesnake / turnaround",
+  "sourceSha256": "6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6",
+  "inputSha256": "0845737a50a89b7c87790feb05c90b789217287184c4964d596fd47f3599a2b7",
+  "inputBytes": 2459584,
+  "rgb8Sha256": "29c60d5be15a8db0a09a8ad77298bba1150b8477f765781d8c646a0ec6791c61",
+  "sha256": "c3f391d5a5594be58fa656b34d5e128df3ed7869d59b63edaf1b36a6df1c70a2",
+  "bytes": 2816227,
+  "seconds": 3.354,
+  "encodeSeconds": 2.9971,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

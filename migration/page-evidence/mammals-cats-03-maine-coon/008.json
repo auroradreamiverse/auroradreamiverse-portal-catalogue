@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  MAINE COON - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "cd11cfcf45223d2f2b0d53093ad8186dace0d7f347ea6bc329c64b6e97b5cd13",
+  "inputBytes": 428656,
+  "rgb8Sha256": "e47cc92136a6f7de58ad89c9640065219f49bc79dabd64d50c6e00299ec8b90c",
+  "sha256": "c2f2c75852033d06fc16c46d7e94f03e544d09447f5fb50b0e0a60972a5fa544",
+  "bytes": 983072,
+  "seconds": 1.6293,
+  "encodeSeconds": 1.4283,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

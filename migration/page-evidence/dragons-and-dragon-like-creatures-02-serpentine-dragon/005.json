@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Serpentine dragon / spiral flying pose",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "920e2b5d727268e19f32ed0d35c8a7e0d8b2dc4424280d15df219dccd8f1a5b2",
+  "inputBytes": 3069036,
+  "rgb8Sha256": "990422eaaa67c348db512654a402f2dd87215991849414dad0a30f693ffef222",
+  "sha256": "bbcf894913f02bfdc24c3692c7794a11c2c8146fbeb2fbb859c6e604aa0fe169",
+  "bytes": 4214276,
+  "seconds": 3.9388,
+  "encodeSeconds": 3.5469,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Heavy landing performance",
+  "sourceSha256": "b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d",
+  "inputSha256": "3ecac6eb5a08b92fe2f50f987f9c2bdfb4add67370910f5a7b49b2ae617617d6",
+  "inputBytes": 3329439,
+  "rgb8Sha256": "7dffef6ceeae86029de0379179731f18f3e6f589328fffd3d7e3b6255a92b095",
+  "sha256": "c2991f2d978c2fc7cd9ee21ad0cd89923d65ec943ac200acfc83bfd360c2de64",
+  "bytes": 3933444,
+  "seconds": 3.8445,
+  "encodeSeconds": 3.4264,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

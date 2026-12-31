@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 PARENT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "9f8a0642babdc394e74d0758ba0c0bf1c6a7b1115e22c7efb646cd918b88a71a",
+  "inputBytes": 523304,
+  "rgb8Sha256": "7e2e48ecb6656fa69e5e5ae605ecd8313c0b0f3a766b6fa7ab1d2a0c0acbb267",
+  "sha256": "2ceaf1cc5ce3075c94537df2ddeef7dfd83e1cb40ac654b1cf4d6d46e73d3037",
+  "bytes": 1850639,
+  "seconds": 2.4264,
+  "encodeSeconds": 2.0924,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

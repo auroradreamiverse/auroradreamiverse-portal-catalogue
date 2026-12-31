@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Gripper-release pose",
+  "sourceSha256": "d21276e8fd50bf8dd30ded296de3268a653e0f51f50626cfad4220766515809b",
+  "inputSha256": "f2ca1bcae4a9d246f90bec19a7f365af0f0efb2ba675044f9ad9e72cfa09b1f2",
+  "inputBytes": 1099387,
+  "rgb8Sha256": "d11e70fa31feb5c2e300652803d299a79230768a440b4493042a04305082dd80",
+  "sha256": "04a951579e90ef383e82774b45cc6ba5ac028a78996b54ee13819ee23b67e85f",
+  "bytes": 1536072,
+  "seconds": 2.0384,
+  "encodeSeconds": 1.7655,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

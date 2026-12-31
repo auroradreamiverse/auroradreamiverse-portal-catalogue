@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  HIPPOPOTAMUS - STATIC POSE STUDIES",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "a646304f61b9358a16357a91adaababc2bba4f9eb18c58997388149c23823011",
+  "inputBytes": 2752032,
+  "rgb8Sha256": "b649c39421d6eb0a09796d32fff3635bcab749e7e3272375ab15d620abe6d70f",
+  "sha256": "6572bf8dde900e48d21f8d8d1d373f07331fbf19ec5d23270766c2aac9514843",
+  "bytes": 3356344,
+  "seconds": 3.1108,
+  "encodeSeconds": 2.7023,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

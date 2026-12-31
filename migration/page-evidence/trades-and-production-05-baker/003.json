@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  BAKER - STATIC POSE STUDIES",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "9767c227cc2f5c057a97fb2bfb7c858d92d69b7dbaa44c47916b4c59ac6e0c96",
+  "inputBytes": 1948424,
+  "rgb8Sha256": "b6df69b0b5c03d574526b2307f29b410e0d48aa8beee0e0ccb76f9cbf3d33601",
+  "sha256": "cfaf85be493f0631e48023a20dbe553fa753523da9e5dd432be8383b7452ac2d",
+  "bytes": 2864892,
+  "seconds": 3.2979,
+  "encodeSeconds": 2.838,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

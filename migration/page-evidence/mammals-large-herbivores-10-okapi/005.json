@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  OKAPI - CONTACT AND RIG PLAN",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "9dbf6e401b9f965e819445db97d973c2567c127757d1301e398bff3c5bd87ddf",
+  "inputBytes": 916395,
+  "rgb8Sha256": "6ed419f19ebe9f10890b075c2a7b68ed0ca36280ed10e15aaff3a41869463e52",
+  "sha256": "610b1f839383e5524ba7c4e9768d9cfb4491ca71559b237c803a9c2c3929c810",
+  "bytes": 1696535,
+  "seconds": 2.0047,
+  "encodeSeconds": 1.7255,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

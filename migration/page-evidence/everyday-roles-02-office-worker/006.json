@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06 OFFICE WORKER - VISUAL STYLES 01 - 05",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "cff1670d21a0c9a20d51d3979244b2bd8b3a0237b560657a0545a67ece541fee",
+  "inputBytes": 2167766,
+  "rgb8Sha256": "6cc94708bfb99a5a545fc1447877ca6e132da915cc45095fb5d9313395296519",
+  "sha256": "40ff515b3fd43b87aed20bb4ae7ae35260a05aa892f96efd2270cea1c74a48bf",
+  "bytes": 3105915,
+  "seconds": 3.2254,
+  "encodeSeconds": 2.8266,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

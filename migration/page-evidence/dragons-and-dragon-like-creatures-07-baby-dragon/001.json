@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Baby dragon / identity and turnaround",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "af2a847a9d5fda61325fd16fb9df0d03f8d8720589adbfb92386d1c816092b15",
+  "inputBytes": 3459814,
+  "rgb8Sha256": "dd04105672406894a39689770f6e08267901f6fc87a8dc0e7ccea71a920c9288",
+  "sha256": "c49a3c0dbac5db712bde1ff927ecb598f6ed16c1cf3c59e8b8f02d4ca2ee0369",
+  "bytes": 4974049,
+  "seconds": 4.5663,
+  "encodeSeconds": 3.9625,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

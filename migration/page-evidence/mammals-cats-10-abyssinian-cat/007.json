@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  ABYSSINIAN CAT - VISUAL STYLES 06-10",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "87881e4b06d79690766a9cdfa51b861fb3e36162b413445eb0a803c152542ab3",
+  "inputBytes": 1709129,
+  "rgb8Sha256": "6b6b0fbfb992954e7da13c92537200bf4cb8aab693e847912dfd0b1c312610b4",
+  "sha256": "70551b7819edb5cc88da7e0d1be8d3c327efcafa600ae1a98cf65bdfb00bcd95",
+  "bytes": 2160682,
+  "seconds": 2.472,
+  "encodeSeconds": 2.1839,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Movement mechanics and transition timing",
+  "sourceSha256": "59dfb11a94cd3af1a532a54ac54e859b711d84c13051ceec325f6ab5945b9f95",
+  "inputSha256": "d6527b3729f8f0aeb9d6d1c1a17aec252faa41bae181b20c869b913669b0ac3f",
+  "inputBytes": 662697,
+  "rgb8Sha256": "50b37b71a8e6f74621dbc7efbda17470c87c29e716606dee9a449af8cf04c946",
+  "sha256": "6561bb60cbc1ccee68dde1285df8e7abbbe92e156a219928a31e29a4ef45f51d",
+  "bytes": 1072683,
+  "seconds": 1.9597,
+  "encodeSeconds": 1.6755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

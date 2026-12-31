@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Brown bear / static body and resting poses",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "bfdba1d10b5748c9defb495f06850df55e281857aaaaa4d95daad5bc730a9e95",
+  "inputBytes": 4319342,
+  "rgb8Sha256": "f347211b1e6bd18365923346183f1a8580e84809d544c0ce218567f5844af6b2",
+  "sha256": "32744f5f19936532b02acf393e2370dee2de29b12f8da92b0ad7d32234ed3124",
+  "bytes": 5434467,
+  "seconds": 4.4159,
+  "encodeSeconds": 3.92,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

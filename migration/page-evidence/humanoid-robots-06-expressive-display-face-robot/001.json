@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Expressive display-face robot / chassis identity and turnaround",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "5566ff4b3c63d94b7fc9c558f8dae3d2e2a97e59de24213f6172b148081c3dcb",
+  "inputBytes": 2612416,
+  "rgb8Sha256": "a7e089c46526930f5b953a90b5c1e2513c17879fe9db673f917771ba3a4ce596",
+  "sha256": "cb443e0def547328eeaf99193a2f19cb2f2690c2af6104f024fcb1d6378d89a2",
+  "bytes": 3807918,
+  "seconds": 3.8321,
+  "encodeSeconds": 3.3942,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

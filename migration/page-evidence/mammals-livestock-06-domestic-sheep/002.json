@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  DOMESTIC SHEEP - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "1c92b23f9a05e1442dcff0935e103a440a2215048f4668e8b3e51a55ed1f1e28",
+  "inputSha256": "760a79a5f4db739345cca7916593e1b35119fa9867508683d553a493ea8b1d6a",
+  "inputBytes": 2641184,
+  "rgb8Sha256": "24f1093ea7d19c1db2c3130c4debddfd0924720bbf88324064b21363ac65827c",
+  "sha256": "8ebf9312b2a635bdb99b7f11d7bdea7773610b8cf7b74f8e52ea155b0b363ede",
+  "bytes": 3281972,
+  "seconds": 3.0832,
+  "encodeSeconds": 2.6815,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

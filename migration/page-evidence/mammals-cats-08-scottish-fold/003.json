@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  SCOTTISH FOLD - SEATED AND GROOMING POSES",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "6b0d5a7ae80eeaae16cde0e5fc01cb5b1726e4aaaebf80239c06747927d1e7fe",
+  "inputBytes": 2563391,
+  "rgb8Sha256": "e38a641846f5d1c7238f11f63526d1904a4bd6193cb82e85f83c3bfa567f5363",
+  "sha256": "c45350cd810bd106ef9db94a07003f814ae9cd4f344347cfdd2f370ac56f807a",
+  "bytes": 3331946,
+  "seconds": 3.5639,
+  "encodeSeconds": 3.1541,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

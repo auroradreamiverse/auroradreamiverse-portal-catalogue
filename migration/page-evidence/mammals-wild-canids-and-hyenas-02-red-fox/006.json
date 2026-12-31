@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Red fox / Rig and contact design",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "f125fe45a4f8203b9f20453a9114a717981dbd6b5d685d7a5b13ac6971a011b6",
+  "inputBytes": 647046,
+  "rgb8Sha256": "56695e71a0f475c28e1532e06dc5e1a5026a6fad5a4cd0b79123cb08df3561d6",
+  "sha256": "7abc43698df51f17bc68616b481d0a59d5dbde4213bcc3355a4cd6b37b2d8793",
+  "bytes": 1410931,
+  "seconds": 2.4585,
+  "encodeSeconds": 2.069,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

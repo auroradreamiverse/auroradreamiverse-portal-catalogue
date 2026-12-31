@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  YOUNG BOY - CHARACTER ASSEMBLY",
+  "sourceSha256": "200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459",
+  "inputSha256": "fb9c4b2b84c96f98f560cf3e21223012e7a993113dc130db71a8dd8c5434d602",
+  "inputBytes": 3058006,
+  "rgb8Sha256": "b17732de379b9a2f1ecdfa3c8c7f7b9b9aa9f201da9d060829e1926f5bed6b44",
+  "sha256": "a33a3ffc2ac2cdfb671fcd13ccdf1949cf56ee70ee0ad69bcdfcb02c1e1582d3",
+  "bytes": 3806366,
+  "seconds": 3.1684,
+  "encodeSeconds": 2.6857,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Hummingbird / timing and motion controls",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "0e8feadf39decb0f3fd676aa3b1f1f207fc6a3a6741fcbec7fababdffe441761",
+  "inputBytes": 863532,
+  "rgb8Sha256": "54cfba8aafd57e6a0ceb35c9cf27eaf831699cd2e18940f35317db0837db4760",
+  "sha256": "aabf81e7897422d5537edc9bbae22cbbd29a6f369f1480c77621f36364408f49",
+  "bytes": 1813229,
+  "seconds": 2.4436,
+  "encodeSeconds": 2.1575,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

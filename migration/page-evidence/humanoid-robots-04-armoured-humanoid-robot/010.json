@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Armoured humanoid robot / catalogue coverage and acceptance",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "8135a13aacd4eed82b8381e39e6cd7b524fecaa31b2cb341f04beab27f6d41f9",
+  "inputBytes": 659100,
+  "rgb8Sha256": "ace7f8567a01656fce767fd7a3e8fea0da7bf3a0a066e84a8ee1569167e85592",
+  "sha256": "d792c3e25ec0405c1a8bde3cc07ebf0eff4398e0b43be9cf842c1515ef63f18b",
+  "bytes": 1988982,
+  "seconds": 2.6199,
+  "encodeSeconds": 2.2464,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

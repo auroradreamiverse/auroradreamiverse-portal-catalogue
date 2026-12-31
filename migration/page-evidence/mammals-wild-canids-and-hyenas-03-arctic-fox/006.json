@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Arctic fox / Rig and contact design",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "270febf7754786c58a6c34270034825fb26d7aa6740989d7857d630bab9e4815",
+  "inputBytes": 664297,
+  "rgb8Sha256": "fc65467a05c9cd5354ecea2a01f95b6f9c11faf3fa3fe8cf6a70385b1f18bb47",
+  "sha256": "7d9f26425fa2f07b8d05248a9e721adc5166dbc05b1466bb541c846e226f8a42",
+  "bytes": 1432932,
+  "seconds": 2.6351,
+  "encodeSeconds": 2.2213,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

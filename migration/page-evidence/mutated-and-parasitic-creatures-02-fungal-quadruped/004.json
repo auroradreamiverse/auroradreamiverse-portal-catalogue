@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Back-growth expanded configuration",
+  "sourceSha256": "3665325da6ef042b0893e2c749f6f9d218fc6c73bbedbc61131d0903cfa98967",
+  "inputSha256": "ca6fb65cf3edb28b580f4395f3404ee2d97a04f07dc11a716a9d6ad2d6020897",
+  "inputBytes": 2832015,
+  "rgb8Sha256": "72e4ca7c03ec105d93eb9a1b04a188f820ddd7eeb5742bcb34d0f669672aab40",
+  "sha256": "85fe0a6a6426e70b52a794df78eff69eb878e4a509a79f53ac7f844cea69a2cb",
+  "bytes": 3414719,
+  "seconds": 3.6391,
+  "encodeSeconds": 3.2308,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

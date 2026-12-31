@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  SPHYNX CAT - VISUAL STYLES 06-10",
+  "sourceSha256": "004302ab0526d8d86c0135b77cd5eda7319764df5ec909248338e82c95f8b6fb",
+  "inputSha256": "774f12cb7a8274703c073fcb7a151cee227778a56c5eabfe2c528a9a618df140",
+  "inputBytes": 1623837,
+  "rgb8Sha256": "b4f573353880a996b29ab11a3b43f3872ab8672ef702f05e6bd08708aeeddb1d",
+  "sha256": "48cc1dcb2cbc8cbf4393785edea363684324e5fb89f53aa68cf26d2c3d9d8ca6",
+  "bytes": 2036627,
+  "seconds": 2.3127,
+  "encodeSeconds": 1.9909,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

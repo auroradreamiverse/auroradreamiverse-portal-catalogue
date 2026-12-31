@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Fairy / hovering pose",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "da894a997e3301ef272f0ff97621ae64c4d0cdcaabcc64b77b02c9be8a2aaada",
+  "inputBytes": 2211585,
+  "rgb8Sha256": "74f84f0841a74d5f4e2e84151b092c006b4140de4888b72ca96f283359180cba",
+  "sha256": "9ae24e7babc7cfe28f8957db45a85877470bcb286da2e7e7ea11028d40bc6792",
+  "bytes": 3221385,
+  "seconds": 3.6762,
+  "encodeSeconds": 3.2172,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

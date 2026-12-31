@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Serpentine dragon / motion timing and mechanics",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "1ff85640e63e75830142439fd5fa30cdc7bd8b12493889b7cd60e12e910a00f5",
+  "inputBytes": 660852,
+  "rgb8Sha256": "9c1ef2a307e063f5397569b3e45382f6db307d3de8f890283c64e8f4c46e8221",
+  "sha256": "d066d59bcf917c16d799bf954f3ebe96265741ea7fcf970cbd8019562c3bb889",
+  "bytes": 1569034,
+  "seconds": 2.7359,
+  "encodeSeconds": 2.4054,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

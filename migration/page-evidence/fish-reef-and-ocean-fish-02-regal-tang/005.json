@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Forward swimming loop",
+  "sourceSha256": "ea3a9add09e29bbfc8d2c972df0bb0e6fb3deac5399347ad3f93d8b6efed74da",
+  "inputSha256": "8158e334075527e16296c98948881908b5a8e077651078a4e79eaa4ff3d34a68",
+  "inputBytes": 1805613,
+  "rgb8Sha256": "866392943e55c690317b4951aed6e0a53cded6fc2ffd7105e5b6b0f4ac07fcec",
+  "sha256": "94b55671f8b5a120a52323ade420f71edb9ed3387f806fc2f298adfb264ded25",
+  "bytes": 2260611,
+  "seconds": 2.4454,
+  "encodeSeconds": 2.1068,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

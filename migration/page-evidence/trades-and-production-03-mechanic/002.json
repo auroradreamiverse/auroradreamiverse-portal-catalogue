@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  MECHANIC - BASE & COMPONENT DETAILS",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "d54f2b88ff122a40701847566846356c62f5240cb2183b163b70c96e0bb34f58",
+  "inputBytes": 2260016,
+  "rgb8Sha256": "bd75b9b59c47e6821ee29f78dd4efe8a0fc468f7b093646eecad6ccb0ebe45b2",
+  "sha256": "0412b174df0ab79eb169d6b229c9f37a71b4cbf0912d262fdeae5648e027dbf3",
+  "bytes": 3371972,
+  "seconds": 3.4034,
+  "encodeSeconds": 3.0254,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  RUSSIAN BLUE - SLOW WALK CYCLE",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "3d96d46dbe4abf25f47633530b33fe836b50598d1dd46bba8eafb8d377ca73b1",
+  "inputBytes": 2198133,
+  "rgb8Sha256": "12e23f5dfd93202aebcccb67f9a7670044055258ff7e5e95b0385e7b4631160c",
+  "sha256": "7da41535096f5329b888e84a79b5f717bf3e87533ced11eeb0380a199b244ef5",
+  "bytes": 2799523,
+  "seconds": 2.5117,
+  "encodeSeconds": 2.1512,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

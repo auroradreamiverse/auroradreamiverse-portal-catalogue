@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Human-torso greeting bow",
+  "sourceSha256": "52067c5292e825fd61859b685bd751e7794481adb3b77d4e1f1d9cf3b9cd662a",
+  "inputSha256": "2d1d0ee7ff48b2e5e826463c3ff9de3e742e0816fe20d11273d4e8b6e2c16744",
+  "inputBytes": 1624133,
+  "rgb8Sha256": "cb927cf8540649fb75c0a65b0cdc9315c1d056b86833e29160162cfd8a147f2c",
+  "sha256": "3fde8b48ee3e5aa53410073f05b471ff1ad9091cb971036eaba2c3ecb59ef5a0",
+  "bytes": 2423967,
+  "seconds": 2.613,
+  "encodeSeconds": 2.2999,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

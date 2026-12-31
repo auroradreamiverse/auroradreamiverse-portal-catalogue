@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  DOCTOR - STATIC POSE STUDIES",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "baee53932e2344e2874e1b52b36bc772beb0211cbe46fc1a22767992018e5af3",
+  "inputBytes": 2391810,
+  "rgb8Sha256": "1eac4498297e010c791348f744e94832c93b901e56077519accb62acd90c4b02",
+  "sha256": "d15a4d9f62c581185ea567e7e951a365c03b370b664f021e9e8e9076d3fb8bca",
+  "bytes": 3449609,
+  "seconds": 3.6552,
+  "encodeSeconds": 3.2746,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

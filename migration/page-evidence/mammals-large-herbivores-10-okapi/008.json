@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  OKAPI - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "dcd98b85a9450a2ee1384d718c3328faae793c719b5d75d1e5beadaecc534ad6",
+  "inputBytes": 464829,
+  "rgb8Sha256": "180ad196b5433dd31c965d60ec8af72aacdf83079fdbb4614a768172c6c8b652",
+  "sha256": "fa2771040488f111afd14a9e0985b4df9a5fa0d4b4b9812c776c2018bfd46f5b",
+  "bytes": 884478,
+  "seconds": 1.7077,
+  "encodeSeconds": 1.4625,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

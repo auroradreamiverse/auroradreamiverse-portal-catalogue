@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05 INFANTRY PATROL SOLDIER - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "e9a5214efd8dc38a5c8a2bdc1ea6c956dc3b7ca9021d8942494ff231f19a3d03",
+  "inputBytes": 902347,
+  "rgb8Sha256": "78d799bb6a7f4283937cd1f907209882ca9dc346dc04a3fe3556cbe8da2d3fdc",
+  "sha256": "18f21d3f8449d6ff6f53e1b7266919ad4b8a2af5ffbb85dcf3feaf91462a4233",
+  "bytes": 1689439,
+  "seconds": 2.2116,
+  "encodeSeconds": 1.8911,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

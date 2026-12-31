@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Wyvern / identity and turnaround",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "4b57d4a6c5851a9dfe296e38af23a01818369073fb2287e6e05c60eecd493e2e",
+  "inputBytes": 3212014,
+  "rgb8Sha256": "67541b4ae76d3e23d5d258cb723857085bbd1515044f04c16be132414651a7cc",
+  "sha256": "c53988b4e296a64718fc3bff8ccb4fa2f60f8dd8b87dcddf78934d22782a384c",
+  "bytes": 4639292,
+  "seconds": 4.4588,
+  "encodeSeconds": 3.9962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

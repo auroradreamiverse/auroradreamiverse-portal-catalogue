@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  BRITISH SHORTHAIR - SEATED AND GROOMING POSES",
+  "sourceSha256": "e6adb194dd899e5780a775ffa2216711a396988ab0070cc57d3b173b1a4fd2b1",
+  "inputSha256": "74b0c9f23c9d4797c66e21c85d10161b42b6b792db35bbd2edcc4d3285b513fe",
+  "inputBytes": 2442556,
+  "rgb8Sha256": "9341181838722fcc0e6f1be17f57ab73a852d9018a6bbafd2fc1929f89603957",
+  "sha256": "56e80772a9dc1896510e36a970d368161124a8751210bb83c66d0464686f22fc",
+  "bytes": 3406860,
+  "seconds": 3.1754,
+  "encodeSeconds": 2.7339,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

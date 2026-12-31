@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  VICTORIAN STREET DETECTIVE - VISUAL STYLES 06-10",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "44df251803bae84cccb715a69c611724400e301e7affa1f6c32ee7c19f57c2c9",
+  "inputBytes": 2147971,
+  "rgb8Sha256": "3a6bdc3c04c30baa4405e2c81edbb1324329ea29000f499c9eaa67e5a2e53849",
+  "sha256": "b9fbf6fc347d092fdea7a770366e6c00ab732abdeb6cf82a5a25404ce53cbe2a",
+  "bytes": 3211726,
+  "seconds": 3.5258,
+  "encodeSeconds": 3.0747,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

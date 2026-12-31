@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Winged imp / anatomy and materials",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "22f696471a21701ccf61feda0d6af7e55a3ba03b73729403cf4e988d4d21db6c",
+  "inputBytes": 5213660,
+  "rgb8Sha256": "5086af05b082ee08e6901d141f9fe060664ff12482e52fdd1ae5adccbd8c5145",
+  "sha256": "10418fcace512c80fc19c242be3fe522c13d7f5df12264eb7ce9869a9e9f7742",
+  "bytes": 6539110,
+  "seconds": 5.0522,
+  "encodeSeconds": 4.4906,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

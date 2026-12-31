@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  FORGE BLACKSMITH — HAMMERING PERFORMANCE LOOP",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "1131c0efb496a9d5b13562f3156a0811c30c8d5f3dbd08c1ece302ebcd1accbd",
+  "inputBytes": 1921985,
+  "rgb8Sha256": "8061b282eeb70826be5c6e4dbdf9aa1d02d5309a336a748db451cc885301ed3c",
+  "sha256": "4c173c6c3cf5b4634bb5e28593bc1eee15e090e6a9834403bd5071ecd8a13b9c",
+  "bytes": 2346105,
+  "seconds": 2.7103,
+  "encodeSeconds": 2.3762,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

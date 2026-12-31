@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Original armoured rescuer - fitted assembly",
+  "sourceSha256": "b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d",
+  "inputSha256": "c3d69dcafb9372c3f755bcd73c9f866dc6b54c9def4fe7f7c476d4ff0b6c5421",
+  "inputBytes": 4044116,
+  "rgb8Sha256": "e21a24da4c0c87216fc6f7c60b88f81f4b7d48085b06d3a13d442bb5aef27478",
+  "sha256": "52836d08c714cae71c773fe304eb637416d3652b54b3b9d8803ef9635118eb22",
+  "bytes": 4996931,
+  "seconds": 4.4203,
+  "encodeSeconds": 3.8863,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

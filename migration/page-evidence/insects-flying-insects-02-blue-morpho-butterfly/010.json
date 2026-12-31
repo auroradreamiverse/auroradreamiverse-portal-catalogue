@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Blue morpho butterfly / catalogue coverage and acceptance",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "30eea16f946c03a6c864744548aa844cd93129635149a9efa8cc2679c3c8e3ef",
+  "inputBytes": 540528,
+  "rgb8Sha256": "022ccb1c81b8ffdcfb119425beab8ad374c77b5f8b18a80fad8b8c7fedb215ab",
+  "sha256": "92d041aa0ddfeba879f42a5921e1e396680ecf741015210f4664f402875b73c3",
+  "bytes": 1376088,
+  "seconds": 2.7103,
+  "encodeSeconds": 2.3813,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

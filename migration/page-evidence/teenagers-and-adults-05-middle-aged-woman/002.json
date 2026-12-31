@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  MIDDLE-AGED WOMAN - BASE & COMPONENT DETAILS",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "2667916b74add2155fd135aacc68f5e2e221a9754dde6e0f5cd63355df7675e8",
+  "inputBytes": 2247143,
+  "rgb8Sha256": "4ae44c403020b4522889c728a9cd6db7937b1cdcd23f1448506d57f62b8c7a35",
+  "sha256": "3d155f91f95f3e038c651055bc2484d7c846b657017e6f80fc777b38b6b8f6c1",
+  "bytes": 3291173,
+  "seconds": 3.6729,
+  "encodeSeconds": 3.1139,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

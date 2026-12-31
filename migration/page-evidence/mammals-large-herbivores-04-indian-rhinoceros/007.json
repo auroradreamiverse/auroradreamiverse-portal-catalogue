@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  INDIAN RHINOCEROS - VISUAL STYLES 06-10",
+  "sourceSha256": "445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2",
+  "inputSha256": "b067daee76a537fd37060ca6e1fdda5866377924b82e1ae9683bced104cc0acc",
+  "inputBytes": 2186712,
+  "rgb8Sha256": "7c796a46a3cafaef88811856ccbcf42bb03a3b4b74e2fd5615f342c7e1c93fde",
+  "sha256": "f79f341a0083caeb149deb066c3fd4eb0c42bb474959db577e20cbe867569e2a",
+  "bytes": 2677597,
+  "seconds": 2.6223,
+  "encodeSeconds": 2.2581,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

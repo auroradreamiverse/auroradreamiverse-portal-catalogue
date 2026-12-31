@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Monarch butterfly / nectar-feeding pose",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "12e928fb26be219421f1870f728a6487a71072a1c9e159eaa5df6efa8732c20b",
+  "inputBytes": 2872173,
+  "rgb8Sha256": "04efc8fbb088e2fd3e6b85a92763691eaea4e1b9f1d5516b46bb26805a98bbda",
+  "sha256": "a94dd33835310c7160a412606283684a911560691c144004c2874d69730a7a5a",
+  "bytes": 4010453,
+  "seconds": 4.5121,
+  "encodeSeconds": 4.0969,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

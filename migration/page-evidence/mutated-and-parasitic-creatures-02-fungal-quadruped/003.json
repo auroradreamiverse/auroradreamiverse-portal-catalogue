@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Resting crouch pose",
+  "sourceSha256": "3665325da6ef042b0893e2c749f6f9d218fc6c73bbedbc61131d0903cfa98967",
+  "inputSha256": "e12cb3571035daf6cffba398149adf73fa4c6684481ac7547d828fc15803e264",
+  "inputBytes": 2139955,
+  "rgb8Sha256": "dbcbe84d1a91d2ec429d85107f5d6145b6142fa8e92b2c1ad206b038664d6976",
+  "sha256": "6ab74f8c43844beb231ec57e037135f05b37cb72cfc17107de13f88c2ba55cd0",
+  "bytes": 2722853,
+  "seconds": 3.3925,
+  "encodeSeconds": 3.0382,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

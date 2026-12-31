@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  DROMEDARY CAMEL - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "ae22e3cf0fb2090b509244495df49df20a4821474f4762729fd36cff345d568f",
+  "inputBytes": 471824,
+  "rgb8Sha256": "eb6e1c476617986a6eadf4eda059a10bb9151079b3739cf6f5928a3b05057b11",
+  "sha256": "dde58bb557615c205043240471756317da20f5f7a27f4ba3bb9333b4df78a3dc",
+  "bytes": 910063,
+  "seconds": 1.5524,
+  "encodeSeconds": 1.3022,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

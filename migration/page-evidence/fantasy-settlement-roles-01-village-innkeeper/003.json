@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  VILLAGE INNKEEPER — STATIC CONFIGURATIONS",
+  "sourceSha256": "6a3d6efbac1ccb49adb5d631e78badf41c157dd6f55d0e2db051e45f7ed60123",
+  "inputSha256": "2c41834384092984f8799a133ef6a598c8f4a11448c3bb8280d90f04ea4eef0a",
+  "inputBytes": 1891300,
+  "rgb8Sha256": "84da7f19611dd6b55387889d774da29b14a07403e075b03bddfe4fe32baee3a3",
+  "sha256": "2843f490f7e705ba8b3cca33de43be5c96bc60850181c9eb470f439edadddbdf",
+  "bytes": 2481985,
+  "seconds": 2.9782,
+  "encodeSeconds": 2.6044,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

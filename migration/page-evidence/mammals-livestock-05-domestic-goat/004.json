@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  DOMESTIC GOAT - WALKING CYCLE",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "8115cf000611d0132faabcc5ff3f41f71fd5a459f9bd5d857954710caa2de19b",
+  "inputBytes": 1472496,
+  "rgb8Sha256": "34a8b20ec5f8fcb84bd9b0c6ad1eccffc374265834cacb1973370bc28b403d2d",
+  "sha256": "38fb97897ca791753c466b2d5322c6e992034f9aa0d68342821309893839d84a",
+  "bytes": 1950761,
+  "seconds": 1.9131,
+  "encodeSeconds": 1.6228,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

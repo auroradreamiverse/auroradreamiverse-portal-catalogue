@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Red panda / motion key-pose studies",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "f1444c1bbeeed2cd232067dc7cd70a2b938aebf7d0242ab55c947a211572ec0b",
+  "inputBytes": 3973613,
+  "rgb8Sha256": "56ac881cd2bc28d133f7d35a13b8e812386af496e0c4e26243e82f2cd1de6a15",
+  "sha256": "0dceee0261f1cc16760b37829b830ea7116b086b6b08da86d48a388149659af5",
+  "bytes": 4901383,
+  "seconds": 4.3475,
+  "encodeSeconds": 3.9425,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

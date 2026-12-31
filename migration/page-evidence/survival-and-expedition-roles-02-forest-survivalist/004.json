@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: 04  FOREST SURVIVALIST - CAMPFIRE PREPARATION POSE",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "5b3678652342999b2faffd0db93fd2e0a252c0d5163280aaa007cfff98d1c11e",
+  "inputBytes": 3042073,
+  "rgb8Sha256": "1d6ff751b4b4c960c6035b5a665886c3cabff9b4dd2db56ac0c2ffacdebd1582",
+  "sha256": "0df7b034b3bb90e3fbff327004c237d8b10a9536f0fd73e595b808104b5a7757",
+  "bytes": 4026682,
+  "seconds": 4.4869,
+  "encodeSeconds": 3.8843,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Goblin / walking cycle",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "7d1ce9492b39c3098f1c2904c5c900ac4ba72afef521c5aae6fdbb61fb238427",
+  "inputBytes": 2565976,
+  "rgb8Sha256": "731c87056ade1d97acbae13a213659ec8820be84648a1165ff0453ec0e7da005",
+  "sha256": "d0d0edb55e62e35eb79bd43c935a9be9fe176bd7a4c15ec250c34ef3989ff82a",
+  "bytes": 3436701,
+  "seconds": 3.7989,
+  "encodeSeconds": 3.4073,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Dwarf / visual styles 06-10",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "82d484ec8dd66dcd73b2e40ebc54d2db72f3eaa6a1076e54fb15ccf9298262db",
+  "inputBytes": 3890715,
+  "rgb8Sha256": "82a5bdefbb5e2e34b4dee674911ea1b6d7fd010f68a1fca11125f5cbae8bb251",
+  "sha256": "e760db5f0714224f01416566cfb83dda5cca394a5cd5025553d737a76af6f3b6",
+  "bytes": 4691122,
+  "seconds": 4.259,
+  "encodeSeconds": 3.7883,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

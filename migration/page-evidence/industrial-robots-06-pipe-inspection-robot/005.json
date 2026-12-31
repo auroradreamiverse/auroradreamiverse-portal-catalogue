@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Pipe traversal loop",
+  "sourceSha256": "ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a",
+  "inputSha256": "6f08906dce7268281567cad07178a31681a5fdc2d6d876999e18e4f08905eb0e",
+  "inputBytes": 1473436,
+  "rgb8Sha256": "5236cfb3c1bb23ef6408aad337b2fc8ff2fd9e1ee85507fc8a26442023942935",
+  "sha256": "a81345646221af7d2c5cebf849ddf916261816e734aa8c3bab448dac3cd020ea",
+  "bytes": 2079429,
+  "seconds": 2.6887,
+  "encodeSeconds": 2.3467,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

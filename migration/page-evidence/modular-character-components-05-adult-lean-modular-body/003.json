@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: Assembled neutral configuration",
+  "sourceSha256": "48c262891a207415bc0de0c929ccd366b5e7c81d12694ada98c0800523960bfb",
+  "inputSha256": "ecdb0b2b588d602766e545b25e61eb9cac234137e39c032baea1ac22711e7d63",
+  "inputBytes": 2102620,
+  "rgb8Sha256": "a5633cf9667c3a2277f4fa4969926e5ca271e4b434036a61c3fc6616c0b94fab",
+  "sha256": "5df57734f6a2688956d3bb0acf349e25cae05644d8ee4c7c8ca3db34ba94b771",
+  "bytes": 3415589,
+  "seconds": 3.2011,
+  "encodeSeconds": 2.8243,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

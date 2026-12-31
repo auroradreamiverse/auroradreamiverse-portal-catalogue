@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Horned infernal brute / anatomy and materials",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "1f15f027bafa4f2bb0fb627081d68933a2918b83888750315940ffcb29a5ec0c",
+  "inputBytes": 5287393,
+  "rgb8Sha256": "a056c752baf75baaa30c01f58a8f81a293b3bf92417912aa22a8abe60f9a7766",
+  "sha256": "c432284381ffb508960003059f4866e88a9c4dfdcec1415a61566800d7ad03b5",
+  "bytes": 6627832,
+  "seconds": 4.5937,
+  "encodeSeconds": 3.9649,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

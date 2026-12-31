@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: Identity and anatomy details",
+  "sourceSha256": "7c28764d9909576ecf6566423ec08e1bb4602149a729e765a75ab57120fe2eb1",
+  "inputSha256": "51a4de30ecb9b00b92c41097b239530ea7016a02b2e19a708521894f2602aad8",
+  "inputBytes": 1507721,
+  "rgb8Sha256": "b4d97597c59ccf8525a201cfaa088e7c13ae749dd847151ff3dc26f1b362049f",
+  "sha256": "05f88897b6112275c946cf22bd05c6a9dcba55c03b89698c777c9db16dd6503c",
+  "bytes": 1990818,
+  "seconds": 1.8878,
+  "encodeSeconds": 1.6144,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 TOURIST - STATIC ROLE POSES",
+  "sourceSha256": "14682c47a380b6d2e9c17b8bec22143024ed3dc80d94ed6079251681419b7d8e",
+  "inputSha256": "ad4dc5d8edcc65fed7b76d02c92b8fafe9c17f9d7d8e1481597bdf2a8b6c7bae",
+  "inputBytes": 1603719,
+  "rgb8Sha256": "37dfe9da4c473c86be59d48a59fb7e1420fe55991ce642242c3559d131ccd1d6",
+  "sha256": "717a0def4369afc73cf036b6138b01c3c4f77bf64552d3e69f9db985549a69f3",
+  "bytes": 2598229,
+  "seconds": 3.016,
+  "encodeSeconds": 2.6677,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

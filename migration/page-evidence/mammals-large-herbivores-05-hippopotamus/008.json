@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  HIPPOPOTAMUS - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "5b5cd669de61d4e10a0a6bfa6d0f99bd9b2a743b438407007e14aa123732fd58",
+  "inputBytes": 472396,
+  "rgb8Sha256": "db538dd9c9a530e2214fdfe4790e6c3df4e12a7471aa297a6149fa81ac5d8791",
+  "sha256": "726a7c3b35548a348d83f45011f9c398e38caf1dc6438ee5d806ae313e73e9bf",
+  "bytes": 871104,
+  "seconds": 1.5663,
+  "encodeSeconds": 1.3505,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

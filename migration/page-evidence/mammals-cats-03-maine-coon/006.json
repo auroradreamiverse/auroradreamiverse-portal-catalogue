@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  MAINE COON - VISUAL STYLES 01-05",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "346380fad6c8b4088164570e6c392f3e5afd9101cfbeb007ab643b21fc8e266f",
+  "inputBytes": 2163150,
+  "rgb8Sha256": "f2c2614e9cf7f5e02fd2e15b5bab85ea49f62fc44b162cb1d09e41931e4bb1a5",
+  "sha256": "81af2cb0b893e320d8053d1c6b41853732e5e49dd5511b491ca3fdc267733d4f",
+  "bytes": 2682698,
+  "seconds": 2.6982,
+  "encodeSeconds": 2.351,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

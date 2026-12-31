@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  OKAPI - STANDING ALERT POSE",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "61e4c64dbf4a9fba0ff55bc4ce29c9c2a51077e58a25b4cf67369d61f56b3459",
+  "inputBytes": 1380923,
+  "rgb8Sha256": "2631f77456499e4a113842281f61e4dcb5d420bcc328e191710b9fe5ea8545a7",
+  "sha256": "bfd56b0bf6b8399f4c5d9b6d10892c84001331e2bb07785a024b754a2efacb9b",
+  "bytes": 2336933,
+  "seconds": 2.3025,
+  "encodeSeconds": 1.9541,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

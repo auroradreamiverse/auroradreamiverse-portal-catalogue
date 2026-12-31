@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: Mechanical anatomy & materials",
+  "sourceSha256": "95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8",
+  "inputSha256": "4eff292934fa0fb5a52e85b6a878f583a7d2d3baac26f0291fa7cc3b2007f791",
+  "inputBytes": 1701575,
+  "rgb8Sha256": "5476cecdafcea11d99bbccc4545406bd75168908900e39580a50bfb085ca1448",
+  "sha256": "18887b4c53dcb4757a07e636860d67767a9a286605e99caa1fe5ea86a72fa9d9",
+  "bytes": 2020135,
+  "seconds": 2.5502,
+  "encodeSeconds": 2.2743,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

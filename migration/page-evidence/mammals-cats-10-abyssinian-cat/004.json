@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  ABYSSINIAN CAT - SLOW WALK CYCLE",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "03d484c2cbe97c1869b2a267734307c7886e7e2a948c4f30788959dc7134d204",
+  "inputBytes": 2332113,
+  "rgb8Sha256": "545a06125376a3d22380f415232506c85753f0c882d8a5d7c065bb9583c4ebf5",
+  "sha256": "996ca38e02e5e51d69aac3366958addcf1f1d1e32b56d45eb6bcc3db98564ae9",
+  "bytes": 2893163,
+  "seconds": 3.3012,
+  "encodeSeconds": 2.9275,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

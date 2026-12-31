@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Armoured humanoid robot / shoulder-panel-open inspection pose",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "5df4d010dade59081b497060837249564660b074d546707862d763c8447d0087",
+  "inputBytes": 2872397,
+  "rgb8Sha256": "d444aee07dc2caf7d565ae9000c40bc1c3689547ea6f8f428ece53da005175a6",
+  "sha256": "8353bf26870bb049e4a768194e99472763b967a1825979eb54309b1e2a696d4a",
+  "bytes": 3888861,
+  "seconds": 4.0232,
+  "encodeSeconds": 3.5856,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

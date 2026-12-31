@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Red squirrel / motion key-pose studies",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "4fc099d05e9030a8a2d4e39ed7a1f375414af601d17addd3619362a58f1472ad",
+  "inputBytes": 4958844,
+  "rgb8Sha256": "234d4b10439f06663cb83a30ab6e5a1d0ff5aa429dc8a0de25c1cd3a9b4b8006",
+  "sha256": "6c50872eb5a4432df4e889889a15d2b13914516e373fd47fd6ede12e49ea9d44",
+  "bytes": 5900331,
+  "seconds": 4.9275,
+  "encodeSeconds": 4.5003,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

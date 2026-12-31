@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07 PARENT - VISUAL STYLES 06 - 10",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "85304ad46dbee063d1fb63f99c629273164a523d223502370123f854c08415f0",
+  "inputBytes": 2615056,
+  "rgb8Sha256": "8b8a8d926be23f4420ba1f31ae3afa665404de9a383e009cdc8c519b28c0b70f",
+  "sha256": "18134ef9434b0326f3abca52c768c5914c3ca76507ae8f3a122da965774826b9",
+  "bytes": 3495624,
+  "seconds": 3.0856,
+  "encodeSeconds": 2.7062,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

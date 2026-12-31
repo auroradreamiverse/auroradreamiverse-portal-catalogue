@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Bird-like robot / turnaround",
+  "sourceSha256": "388484030fdb4ef8e26191c0ad02da9e50e4d3ae98ad7229cb5b50bf3af58df5",
+  "inputSha256": "9fbcb403d66f2cd0fe6d434bda9edf0e2c4a68edcebddad33c4778db826ea0b3",
+  "inputBytes": 1562121,
+  "rgb8Sha256": "a7c5358e8b025215d2c6f82b0def965930882717aa41a7dfd3df5ddd57e1f8c1",
+  "sha256": "cdd56bb8f8aca532ff7e8e6c366da44c52d7a5b1a37aedb8e469a0187ef9ad93",
+  "bytes": 1949768,
+  "seconds": 2.5014,
+  "encodeSeconds": 2.1653,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

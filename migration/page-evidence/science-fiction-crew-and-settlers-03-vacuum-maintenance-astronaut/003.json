@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  VACUUM MAINTENANCE ASTRONAUT - STATIC CONFIGURATIONS",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "8ded4edcd0a9f43cd98e389762e320acd50ef573f20c46b9d4c853af71d53407",
+  "inputBytes": 2009014,
+  "rgb8Sha256": "a19f2028b0b850fc0caa7a4a552b09496828ad07b95921baa9d0de60af4fdf66",
+  "sha256": "4078817ba76c009151297f60f5c93579157d7d8bdff0fe9f795be01461995a79",
+  "bytes": 3132695,
+  "seconds": 3.5638,
+  "encodeSeconds": 3.1302,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

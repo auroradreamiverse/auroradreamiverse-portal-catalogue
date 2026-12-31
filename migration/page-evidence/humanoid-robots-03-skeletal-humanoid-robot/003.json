@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Skeletal humanoid robot / mechanical walking cycle",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "4aec61900ee7a6feec039b4a750c7d9eaff628e16053d5e7b1f928f318102147",
+  "inputBytes": 2139277,
+  "rgb8Sha256": "c9a592f4c5b81ce2388bbd4e8602b8581c30d62edea4466c930180d93d17e9dc",
+  "sha256": "3c22e3927d9b44ddb2cd9478e0bc15cc68cbbd5bc564c30d566303e00b5a91c0",
+  "bytes": 2823364,
+  "seconds": 3.7494,
+  "encodeSeconds": 3.323,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

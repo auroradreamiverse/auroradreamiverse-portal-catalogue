@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Ant / anatomy and materials",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "8cdd380afd283f0129a9623246a0d8f018959c8d5b6318ca57676cf075e9b32a",
+  "inputBytes": 3447408,
+  "rgb8Sha256": "b868355ac0270243680172c95b8231f9c08f7fc69df0ad2ade974e737c1a1bf8",
+  "sha256": "aa85a1389020cffc9dd5d901f915014841632c4bc7686f3701bf9e1e2ee88577",
+  "bytes": 4456106,
+  "seconds": 4.399,
+  "encodeSeconds": 3.817,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

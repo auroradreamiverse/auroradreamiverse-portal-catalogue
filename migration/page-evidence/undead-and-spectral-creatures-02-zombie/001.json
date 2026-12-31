@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Zombie / turnaround",
+  "sourceSha256": "50496d1e9c08456892ab55d229bf3d904604fb1e6e07302bdfcc7d1e6bb7d6be",
+  "inputSha256": "e8215166eb5ea244555ea3d520eaffee8affc70b096eebc73905bf2c89ca9e8b",
+  "inputBytes": 806519,
+  "rgb8Sha256": "d17495537e26f7af6db6c24f8a065dd9277a3255d6a6ffc8662d32fb9c7cef5f",
+  "sha256": "331d3dd1d5c7b1b54c0375442a66f213db354038add3351c4269283abac21231",
+  "bytes": 1207774,
+  "seconds": 2.2576,
+  "encodeSeconds": 1.9707,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

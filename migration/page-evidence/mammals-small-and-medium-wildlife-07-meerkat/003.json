@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Meerkat / static pose library",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "3fc005a5da4158a45b4bdabe508a92236cf26bc178ad4cfb4742c48ad2a825d9",
+  "inputBytes": 4378646,
+  "rgb8Sha256": "453abb2e4c545fbae6ec010a8f05918d9329a08c10b7081eed41142365e59087",
+  "sha256": "00f9e86dc09bc349dd2b8de0f6164d5e649cf2495ca681ddf96723b097cbec9a",
+  "bytes": 5375352,
+  "seconds": 5.5276,
+  "encodeSeconds": 4.9539,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Arms-extended spectral pose",
+  "sourceSha256": "5dc18fa3ebef8b4b10cb7130b5d860e75388ebab935efb855aa8ae766ddc7c07",
+  "inputSha256": "c4bfb5b5d0be1fc7fe063db9db8338f73e0276ecd7c21a3c06fb6acf1acbcf12",
+  "inputBytes": 1649438,
+  "rgb8Sha256": "d680d79430b2441bad0103da48de777a18ac9f5a399068493fb42e119363a923",
+  "sha256": "19dbb4d0f160eed03f54ff90fbe3bf05a652ceb0eca160d78ff7a4997649fc06",
+  "bytes": 2428074,
+  "seconds": 2.434,
+  "encodeSeconds": 2.1339,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

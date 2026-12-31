@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Woolly mammoth / turnaround",
+  "sourceSha256": "234419981785c036ba49d516784d357a83c85e4ed9c0d83385d405b16f5440d7",
+  "inputSha256": "1330756b2117d3fa79eb1c51ba42d88e42f597ce66ffcc91ffcb9d255ba081e2",
+  "inputBytes": 2195014,
+  "rgb8Sha256": "ddc2af9e0c7279f5f0ed4c2953f10d917aae9892208ece184571f8100ffb387d",
+  "sha256": "105e5afc7e4572155fa588da6c3ef88adf7b04413b32bb42e20f2dc8d9b5edc7",
+  "bytes": 2814011,
+  "seconds": 2.7492,
+  "encodeSeconds": 2.3579,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

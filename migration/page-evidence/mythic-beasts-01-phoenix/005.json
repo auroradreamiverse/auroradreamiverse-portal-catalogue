@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Phoenix / ash-reforming motion",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "a3f71763be4691ae09bf891e9f1c06496cf805a8fa287a28ac5477c2108947d8",
+  "inputBytes": 4119620,
+  "rgb8Sha256": "aab89a229f3abd7bf45e00d73f2e6244cfff49b864d1f66648b7d3f81f3b6f3e",
+  "sha256": "e3e0d901a0ae9b0c4068457f6187848466284c9c25cea3a9efa72a43ebd4989c",
+  "bytes": 5012448,
+  "seconds": 4.3017,
+  "encodeSeconds": 3.8644,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

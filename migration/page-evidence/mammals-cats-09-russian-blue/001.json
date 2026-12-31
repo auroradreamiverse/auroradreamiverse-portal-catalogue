@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  RUSSIAN BLUE - QUADRUPED ASSEMBLY",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "c484b5cb78361c44424c611ec1b8a02c6068bfbad38c0998c34ef17e972b57c2",
+  "inputBytes": 1719278,
+  "rgb8Sha256": "a36e45dd4f5caa9de120d51c54713f2ffde9ddc6c3bf53abb25e15fab0f1e226",
+  "sha256": "58d95934a8810cfb74a9d8be2edff08bff39516e09e58facf3d8cf4199f68967",
+  "bytes": 2285814,
+  "seconds": 2.5776,
+  "encodeSeconds": 2.2278,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Meerkat / turnaround",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "1bd4ab8f34122696d31c4b89fd1f4517ae8d176c0cd13e520bc880c6ae8401be",
+  "inputBytes": 3243363,
+  "rgb8Sha256": "1162bb3eeeb903c94fa408f791692807ec8b0e875753920e7692d966bc58ecfe",
+  "sha256": "6db712443053109cf9cc97de9d1bdc8096835514cb02780902241ff42e3800a3",
+  "bytes": 4459351,
+  "seconds": 4.5251,
+  "encodeSeconds": 4.0323,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Wyvern / rig and production controls",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "ecd6d7aa70fca09ffd5ce06a9b17f9d1d8d24d0736cfeb234cd6e1306f162f80",
+  "inputBytes": 575102,
+  "rgb8Sha256": "18587f096e05a71d83c8179f8c924bef0bf3642d7306185f25e124cf1f24bda3",
+  "sha256": "dc844f252dd05533e04f870cda9db338f0aab73a4702b7fb3749503877243c6d",
+  "bytes": 1560214,
+  "seconds": 2.8188,
+  "encodeSeconds": 2.5459,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

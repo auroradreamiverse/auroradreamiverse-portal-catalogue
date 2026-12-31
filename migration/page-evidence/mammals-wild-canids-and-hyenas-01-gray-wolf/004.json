@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Gray wolf / Resting pose",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "2c6009f3b710caebaafb705fe7c6261cc0e8deb312e3b02e69045f3a40220c99",
+  "inputBytes": 3844317,
+  "rgb8Sha256": "03480a579d865bf35422e2d76f5dc1452a24c56207583fefc3cb1bf3762b2ca9",
+  "sha256": "7d3e5872cf76c0e0a44384e6d63afbff0191251f024c44270959ac1336ca9983",
+  "bytes": 5236744,
+  "seconds": 4.5714,
+  "encodeSeconds": 4.0157,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Emperor penguin / rig and production controls",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "bf90b9176ed5f24e7dbbda72d03653b51306fc0611f50de7b0d30c4efcc97f2d",
+  "inputBytes": 566574,
+  "rgb8Sha256": "3fdde10d2dff081608ffdec508f3601de396b56d6e099a1b2c124edb3198ef8d",
+  "sha256": "38161de0c1236427cdaa6343c40525dea32f6562b9c887c67c5283ace7d8b07a",
+  "bytes": 1654212,
+  "seconds": 1.9139,
+  "encodeSeconds": 1.6035,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

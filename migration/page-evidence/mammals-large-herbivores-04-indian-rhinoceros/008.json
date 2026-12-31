@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  INDIAN RHINOCEROS - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2",
+  "inputSha256": "56dfe7f90c2af2a142a74ca0f6374647c821e271367a7124ed34df7418dfda0e",
+  "inputBytes": 474554,
+  "rgb8Sha256": "d8c3f9deff1b6b3643511e9bd6836b6ab3cd442bef129400963787a1ffb8ed27",
+  "sha256": "38d1dca8ed7f1481841b4ad3a18f4f7758e6ecff80a958cd00aab2af8f6b9454",
+  "bytes": 913181,
+  "seconds": 1.5528,
+  "encodeSeconds": 1.3523,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

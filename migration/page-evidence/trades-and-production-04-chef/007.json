@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  CHEF - VISUAL STYLES 06-10",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "b8e5eb5551586a23cb149d230c99ba00b34436b9b627f876f6c20cc20d14c3a8",
+  "inputBytes": 1916585,
+  "rgb8Sha256": "08c5b7756084b235afb7db3800a5c3684e86109ad5307a8418aa1c676458eee0",
+  "sha256": "12319c72e02aa3c29f01cb1d6902ef58bfd1f337c148bee6df49d5dac5881c91",
+  "bytes": 2803455,
+  "seconds": 3.3914,
+  "encodeSeconds": 3.006,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

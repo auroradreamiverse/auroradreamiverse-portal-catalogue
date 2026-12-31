@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Komodo dragon / rock-basking pose",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "782cac9cb49d3f7c306a479e4e83c86ec9c24f349e6e6b4fecd3c1f5d4ac02bb",
+  "inputBytes": 3564749,
+  "rgb8Sha256": "3c331e6c00d87062622de0bc6888e90e62092b8c999c90ace5705c628d01250f",
+  "sha256": "39c0b5c015c57d299b6cd431e52fbbe45fdee14fa499356454d45501650886cc",
+  "bytes": 4680447,
+  "seconds": 4.7481,
+  "encodeSeconds": 4.0679,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

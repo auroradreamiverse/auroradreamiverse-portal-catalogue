@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Kingfisher / timing and motion controls",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "caa0fc66292f16ce315373deb6d968a74b21f650fb3aa9c0f5158f43a1c492f1",
+  "inputBytes": 869721,
+  "rgb8Sha256": "145aa181641b12c80ba6d2ebf733d3329354fd2680317d63ba51c19846022397",
+  "sha256": "be7ff7c1bd668a31543abf6f423b8337b2ec52dbc10e537607fa531efee9190d",
+  "bytes": 1777317,
+  "seconds": 2.2601,
+  "encodeSeconds": 1.953,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

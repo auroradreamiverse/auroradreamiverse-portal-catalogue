@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  OKAPI - VISUAL STYLES 01-05",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "a8adba295743f21208a33fe2f854c9d87ddcf4aa4319d9ff17c8a5e8cdafdc18",
+  "inputBytes": 1266906,
+  "rgb8Sha256": "7165830080c7fd47397854f8cec08c04d110acdeb6c639ed708ddbca624db27c",
+  "sha256": "5c2465a8e8dbdd3841f56f8bd83c75aa8ad8abd168a9f91551a72f922a23f41a",
+  "bytes": 1586535,
+  "seconds": 1.808,
+  "encodeSeconds": 1.5251,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

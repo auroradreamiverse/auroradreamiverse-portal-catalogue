@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: House sparrow / wings-open flight pose",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "0755bb5827479dcaa24ba6140a7e010ebd763d059ce13b16d4dc937cb7c2aec3",
+  "inputBytes": 2850540,
+  "rgb8Sha256": "5cd8370961e9178b444e617d596e0b98d084b776c4598346c049f1b2f1446a5b",
+  "sha256": "fda010a76638c6ab2844be00121db1f44d7170f168d1c2de3a5a20ab4f282296",
+  "bytes": 3994868,
+  "seconds": 3.4704,
+  "encodeSeconds": 3.0482,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

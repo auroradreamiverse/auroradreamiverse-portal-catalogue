@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Merfolk / turnaround",
+  "sourceSha256": "980fda4e5bd967f55d996ec7672137d605e2a70c6899fa53e296ad66803351dc",
+  "inputSha256": "9052e680369b63174faec490770609c95c2bd3db6aa2538037b5c508772efad8",
+  "inputBytes": 895167,
+  "rgb8Sha256": "97a6df4ccd49ea246052f2effba962e598224dcb5c48b94af0a1ac71cf6ee2a7",
+  "sha256": "f91dc90d191d0d510f0da635b02272c3899cfcf2a921b08cdd9664f8cfe427a2",
+  "bytes": 1279875,
+  "seconds": 1.9097,
+  "encodeSeconds": 1.6228,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

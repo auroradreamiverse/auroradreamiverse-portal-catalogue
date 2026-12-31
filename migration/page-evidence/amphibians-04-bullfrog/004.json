@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Bullfrog / hop-and-land motion",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "34ba0a6ccae5671e185002fae7363794ff95ff1ce30d9fe32356e69fbd958a76",
+  "inputBytes": 2161115,
+  "rgb8Sha256": "a91212ebec86d27b3f3f56f9cbbb5ef6fb081e28b0e0958c1ea914be579b4be3",
+  "sha256": "b90a037c22679f0dfe11ec0b8d94aa7ce3da917443529b97798bf07ed57e6d5b",
+  "bytes": 2723557,
+  "seconds": 2.5835,
+  "encodeSeconds": 2.2284,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

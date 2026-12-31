@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Bullfrog / jumping pose",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "9371d98967fb9b8a49a0094ef680a43c4d0f3b974761d0e99aacd8ef113e9aa6",
+  "inputBytes": 2369364,
+  "rgb8Sha256": "fc0a70fb372baf55f0d809c61cc1b51bef6653379c15c3b7f99a406dcabd7898",
+  "sha256": "b7a2469302fa4be47be2ff73ca49b86f29722475c3ea747d1a95988f00da8b98",
+  "bytes": 3414541,
+  "seconds": 3.0462,
+  "encodeSeconds": 2.5982,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

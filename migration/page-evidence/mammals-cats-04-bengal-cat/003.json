@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  BENGAL CAT - SEATED AND GROOMING POSES",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "38b2ba76f3ece910f116d850464ea70bb36ae3dfd175f2c3eba59496289e7234",
+  "inputBytes": 2331843,
+  "rgb8Sha256": "ab6ff338b4fb688b433740d69784c311e2685fc61329542384f35340670d7ee9",
+  "sha256": "2549bdd850702daf6b9e03090c90621c8119bb1f67522dcba151263a5f880acc",
+  "bytes": 2959760,
+  "seconds": 3.3686,
+  "encodeSeconds": 2.9313,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

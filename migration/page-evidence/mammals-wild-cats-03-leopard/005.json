@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: Running cycle",
+  "sourceSha256": "f8c58b2dbf3e73bbcf71effadcedb6e354b44266a75a0bc7b4c6a72ff681a8fe",
+  "inputSha256": "5d9c6ba4124379c72507fc314cceb6f2602bcf59137327ffe79215c97dc02f55",
+  "inputBytes": 4014587,
+  "rgb8Sha256": "e40f7a13589c6827ce632bcd964c5274ae723aa50593cc00c03eb1c46dc30564",
+  "sha256": "0169d40bb5e562c2ac8dee8ecfc2fc4a949d0cbcc0f2366a89465932cabb101e",
+  "bytes": 4937892,
+  "seconds": 4.2833,
+  "encodeSeconds": 3.8263,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

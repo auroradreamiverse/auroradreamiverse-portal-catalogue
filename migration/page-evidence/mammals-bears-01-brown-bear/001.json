@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Brown bear / turnaround",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "ecc018cce203892ff142fac3e23655b87b19436399ae2c6c50404e43565c5664",
+  "inputBytes": 3727418,
+  "rgb8Sha256": "a9385a583d5ea1a49a68f8ac5762bf3f192e1e22a443b48608566f0d1176c618",
+  "sha256": "71c3c1e7466791420c510ff1b8af468f0a8fbf5215fd17b1ccd3d253907a7ea4",
+  "bytes": 4979210,
+  "seconds": 4.7072,
+  "encodeSeconds": 4.1199,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Hospital transport robot / turnaround",
+  "sourceSha256": "0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b",
+  "inputSha256": "fd8030ea47b334dcb013ef3573d72722b1e85689384ff97c9bc09d98030924e0",
+  "inputBytes": 769151,
+  "rgb8Sha256": "8d06b7d81db6c67baa2583b51f4e49e1ae33199a9960985516079776dcc794fe",
+  "sha256": "45df70774aaa2903c80565da1a7e375a5bd6c33038b5c37eb918a67f21a85d78",
+  "bytes": 1298205,
+  "seconds": 1.6972,
+  "encodeSeconds": 1.4458,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Goldfinch / anatomy and materials",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "4ee212a0677f5e8f5cffb2c5772dd4af7b03b9b79a1b10a7c510972ef82b019a",
+  "inputBytes": 4990201,
+  "rgb8Sha256": "4e1cfd687b3b4a0fc71a02b236ebc6392fc578260b46568d6d0684e31ce33a77",
+  "sha256": "9f85a5ab501d0fb42344dcc0b0281c3759b6a64f69eb2cef1b2db0105c72fd61",
+  "bytes": 6115963,
+  "seconds": 4.6526,
+  "encodeSeconds": 4.0518,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

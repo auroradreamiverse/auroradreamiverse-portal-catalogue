@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  DOMESTIC GOAT - CONTACT AND RIG PLAN",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "af104f2b0444e0d979f6e7a2b88f0c11f8e823792a067ef23e4860583a8f727a",
+  "inputBytes": 1060036,
+  "rgb8Sha256": "bdca2d563ec7a2f0d61c139a7e504e01840db4cef69c53d3b7a4fc7901cb0a63",
+  "sha256": "161519d941b480fd6c522bc0e5f28d6a43ea625217492e8ada3778eff14560d2",
+  "bytes": 2029676,
+  "seconds": 2.2412,
+  "encodeSeconds": 1.9297,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

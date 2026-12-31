@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Pegasus / turnaround",
+  "sourceSha256": "c44b5f1b341dee65379d814af1333dce48703aa804652d1d4146665b1fdc607a",
+  "inputSha256": "3853113dc50d9b360d547d8669a12ca33061c6f9125df2c8d479942b56abdee2",
+  "inputBytes": 1700030,
+  "rgb8Sha256": "071704a367844262f8122b550de09d03df6c249cdd46c7fafb6592b25720511e",
+  "sha256": "57ed92fc61035167b8777c1dd13d07c1dac76203683a64f5cf3809537dfcc6e6",
+  "bytes": 2205070,
+  "seconds": 2.6268,
+  "encodeSeconds": 2.2894,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

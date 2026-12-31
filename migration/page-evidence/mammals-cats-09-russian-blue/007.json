@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  RUSSIAN BLUE - VISUAL STYLES 06-10",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "c07ed74687311a7066b7df9c0f264c73720e1990634e8e9dde60e3ef74051ede",
+  "inputBytes": 1511699,
+  "rgb8Sha256": "ef50463d744ba7d062cf216501c12686f4cc349753178e6d92c5dcd4f8ccf5e3",
+  "sha256": "35cf03829d43d0541585db46d8fd4fe6e38e000b2e7e40b97da0d44a01d60315",
+  "bytes": 1958290,
+  "seconds": 2.4935,
+  "encodeSeconds": 2.1541,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

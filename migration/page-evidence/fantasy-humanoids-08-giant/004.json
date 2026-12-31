@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Giant / walking cycle",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "6bb5c17b374beedf514953ec696571d471808579f4ec4698db71449233029467",
+  "inputBytes": 2364889,
+  "rgb8Sha256": "d26a73de0d8ac68a88f5b8ecfaf9f5164f9c268acc9aa550e6a92cccd57c1e0f",
+  "sha256": "a6001cd0b90bd8b5c52c3cb8f63fc4146e5753c86e10fbe72f4d696d04658324",
+  "bytes": 3030816,
+  "seconds": 3.4882,
+  "encodeSeconds": 3.062,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

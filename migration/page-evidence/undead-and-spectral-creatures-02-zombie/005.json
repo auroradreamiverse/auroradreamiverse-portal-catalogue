@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Arms-raised display pose",
+  "sourceSha256": "50496d1e9c08456892ab55d229bf3d904604fb1e6e07302bdfcc7d1e6bb7d6be",
+  "inputSha256": "28efdc17caa0dc8a801505b17af3566a7aaaba983ab4378cc57509a3c5135fcb",
+  "inputBytes": 1287477,
+  "rgb8Sha256": "4b883ea956f89805be793cd726bb9e5f043582cb0f8707babd5fee1788842ea7",
+  "sha256": "5b415d8905c307f4a3d55a2ac40a19dcc790282cb822f6917e41754b7c63ce83",
+  "bytes": 2076074,
+  "seconds": 2.5645,
+  "encodeSeconds": 2.1676,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

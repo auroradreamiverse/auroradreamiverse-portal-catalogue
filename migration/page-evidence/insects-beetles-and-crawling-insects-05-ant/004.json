@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Ant / walking cycle",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "74e1df9dc9bcd74d57a3a144e0ef2bedc3cdf5dbf2252bd485408624d8ca795e",
+  "inputBytes": 2482252,
+  "rgb8Sha256": "5747b1fbc5b22c62bd6de3c0248be0fac5320acc5d9afa9b20539847dcdc4abd",
+  "sha256": "478778af76a30c12496d16d0e77790ed5ff20236e4fd8869b8da178cd69d6574",
+  "bytes": 3088723,
+  "seconds": 3.6866,
+  "encodeSeconds": 3.3154,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Fire salamander / motion timing and mechanics",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "33914c106aae494f80270937c9307e72d73293a06698c864a56eb3774dcda5bf",
+  "inputBytes": 620755,
+  "rgb8Sha256": "1f5eb20de54172ee122e1f2e7e50c1cc7e343026f3ff246d87c0e45d8a77ede4",
+  "sha256": "fd6708dea30b3b1be30edb17d97fee85ddabda545ecf6c6175b46fdbe709840a",
+  "bytes": 1328017,
+  "seconds": 1.9716,
+  "encodeSeconds": 1.6933,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

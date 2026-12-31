@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  RAGDOLL - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "82a3a305c768fbe926dffb932081425727e176a6635b3892f34ec5e828e75e55",
+  "inputSha256": "67a284f9fdba14536a0f317730cceff29d5f74a6b8547647b08b9af38cb890c3",
+  "inputBytes": 1122069,
+  "rgb8Sha256": "7aa9c6af1ce3913cab37f79e8a2ab1b3d0cc9f54ef13a78ae23d6e92a45a0431",
+  "sha256": "46eae7ca529277658c814e9ff528f576352533128b225c4ef8c8768baf03727b",
+  "bytes": 1946921,
+  "seconds": 2.0262,
+  "encodeSeconds": 1.7286,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

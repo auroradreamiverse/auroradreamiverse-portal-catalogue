@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Red squirrel / visual styles 06-10",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "efd09471f2acf3e07aa733dda5db729103400bcb59b26d9ebc2afdbb7168b4be",
+  "inputBytes": 4279825,
+  "rgb8Sha256": "6e1d7b58e4f16923b089edb97180ce1161e5f1072788f855cfa9ca4cdac3f093",
+  "sha256": "fa64ee5b443626bb189c2f6dbbce5521b51cf71ef40a6278b68701724366f825",
+  "bytes": 5241079,
+  "seconds": 4.1994,
+  "encodeSeconds": 3.643,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

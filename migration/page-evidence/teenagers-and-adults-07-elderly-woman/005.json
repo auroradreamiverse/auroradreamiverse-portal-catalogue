@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  ELDERLY WOMAN - GREETING HAND-WAVE",
+  "sourceSha256": "2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55",
+  "inputSha256": "5258af1433e01884b6300174a18a7c91f6458f628ed29c4894198963ccb3c8d5",
+  "inputBytes": 2726017,
+  "rgb8Sha256": "01e6478760a8e98037b5eeffb1477184cf85c14090707fd081e7e7e7c086087c",
+  "sha256": "fc9e215b83db7daf124f679027147d6fba52ce5ec9d08cb89cf296df33cce033",
+  "bytes": 3846334,
+  "seconds": 3.7027,
+  "encodeSeconds": 3.3232,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

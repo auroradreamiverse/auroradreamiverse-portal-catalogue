@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Mask, fabric and running contacts",
+  "sourceSha256": "f0299c39e88736aba3c0b03f8a1f1dca3ab7d392fd55de802a3e994da90aecb6",
+  "inputSha256": "4e68feaf59c066f09e655c07c46e11e80570ef430687a763da4f7e31142f8767",
+  "inputBytes": 2168067,
+  "rgb8Sha256": "b4c6c6349444d5c8cb2664d956a61243c38fa74fe7ad49c2f627d4a463c31724",
+  "sha256": "0939a100ab0c589ecf80a8383a7b185f7b1428662a4668a8b213f2ca4e51d216",
+  "bytes": 2916106,
+  "seconds": 3.3906,
+  "encodeSeconds": 3.0201,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

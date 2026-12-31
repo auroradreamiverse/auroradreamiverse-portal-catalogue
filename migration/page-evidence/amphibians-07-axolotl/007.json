@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Axolotl / rig and production controls",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "4d03d976f0ec5f81bd6031e4a03e5c5f9e94615e3e251b5c3c4881581381b1a9",
+  "inputBytes": 611477,
+  "rgb8Sha256": "dd36631684b031cfdb4b08b669735793f2acd035d0863497f97bc47e12889fe1",
+  "sha256": "3a8ab98e8c113aac8af39d053fc7042d819e2c840dd56e4089c494489b758a0c",
+  "bytes": 1533510,
+  "seconds": 2.105,
+  "encodeSeconds": 1.792,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

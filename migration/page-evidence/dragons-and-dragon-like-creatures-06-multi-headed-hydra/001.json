@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Multi-headed hydra / identity and turnaround",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "a4f703fdfe70f4b1eb7dc2b0f4778f7f9b4f411ed840ab3bffa656c167e5f155",
+  "inputBytes": 3520529,
+  "rgb8Sha256": "5a2c4198f9d78c43ca1765b8d92ae8f8890ee454caa7eed3113392dfff7b6d2a",
+  "sha256": "dd322bd376af3f67549efb78aca990d98f0b7cc7a8efac73c5b36afd031492ee",
+  "bytes": 4697008,
+  "seconds": 4.5704,
+  "encodeSeconds": 4.006,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

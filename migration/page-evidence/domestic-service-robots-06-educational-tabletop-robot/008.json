@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Educational tabletop robot / visual styles 01-05",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "a722fa3f3a8d75a93758279b891030bafce7ed03fecebea21ae3c5fa7fc249ee",
+  "inputBytes": 2770501,
+  "rgb8Sha256": "29d1bc1914cb5188344f979bfa02dcc7739b72080b8039b61dd58b226fe0d783",
+  "sha256": "24fcf57faec7dbc26cd4f0f42d23502dcc7efdc4fe60a39aaa7a40fabbe2f106",
+  "bytes": 3602458,
+  "seconds": 3.0788,
+  "encodeSeconds": 2.7179,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "id": "mammals-primates-04-baboon",
+  "pageCount": 10,
+  "reportSha256": "c5b5420ea8b7125bba61c0fc511152edfab7a02bc1aa76738d23366379df71dc",
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "checkedAt": "2026-12-30T16:37:43+01:00"
+}

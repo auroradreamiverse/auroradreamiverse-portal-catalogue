@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  SCOTTISH FOLD - SLOW WALK CYCLE",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "1d86cca4fee007baed1c57a9f656bd7008ac922bba6c4d0d4dd3605dfe738fa3",
+  "inputBytes": 2792131,
+  "rgb8Sha256": "4aed9b459bb40db9463e68eb8c81219cee3bc5a8dbd75ae6905ff8562a6a135c",
+  "sha256": "691493c3982a0638fabf58627f9402aece6b0e8a13495634a35842c9f9393985",
+  "bytes": 3359353,
+  "seconds": 2.9663,
+  "encodeSeconds": 2.5342,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

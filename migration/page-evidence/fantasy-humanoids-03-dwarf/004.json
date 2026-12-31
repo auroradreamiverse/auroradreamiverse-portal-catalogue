@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Dwarf / walking cycle",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "49edb06cf31ec87b540b7912210e338de1c0276eabf4d4a4088140ff170514d6",
+  "inputBytes": 2909899,
+  "rgb8Sha256": "829694269cbeeeca48d8828f35ff8cdc48bad2870e22fe6f7aeb67bbf4490796",
+  "sha256": "a5815de834ae384ab9e2c55cdd6342170b8c3c7a731f07c610cb405b2b03c22a",
+  "bytes": 3766721,
+  "seconds": 3.8197,
+  "encodeSeconds": 3.22,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

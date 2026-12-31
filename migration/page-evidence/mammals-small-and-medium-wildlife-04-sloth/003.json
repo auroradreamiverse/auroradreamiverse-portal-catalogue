@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Sloth / static pose library",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "b449808704fc499e04e7fbc03b88138d6b2c47c0e9d902504017d1b6bca4876d",
+  "inputBytes": 4537541,
+  "rgb8Sha256": "fcfda339d51d70496a01ee1bd505bc774d3118df9e11a3608bb6a7993ddf37b5",
+  "sha256": "f8f118facdd3c22352d76604c7c609480bc31f9de95cc1a82147ab2e26750e2a",
+  "bytes": 5396680,
+  "seconds": 5.5303,
+  "encodeSeconds": 5.045,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

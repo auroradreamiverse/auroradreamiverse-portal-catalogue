@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  INTERSTELLAR PILOT - VISUAL STYLES 06-10",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "9db4d6d979993fb803f85558138fd7064aaa8fc3fb4511c4bb86dadddc8fa5ed",
+  "inputBytes": 2233033,
+  "rgb8Sha256": "49abcd4c19e363acadef6e3f59bf50460db11c6381f87a86663151c966a4108e",
+  "sha256": "a09e7c4418fffe82fabf7ae187b17fac1897b87a40fbb6b04c496d43c88fd786",
+  "bytes": 3256043,
+  "seconds": 3.37,
+  "encodeSeconds": 2.8862,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

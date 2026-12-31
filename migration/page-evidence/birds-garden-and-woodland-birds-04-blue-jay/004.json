@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Blue jay / preening pose",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "15b3f5dfdb2b6e3529aa6931604354df3ae2232afb81f07167bdb8826d77d448",
+  "inputBytes": 4006090,
+  "rgb8Sha256": "4124817fc29ed639c8e1b24cef6423dbb81f1ccdd244b60055b635df3b83d8a9",
+  "sha256": "2a9ba9370bbe89f03afd9c6691128f4173930211f5f0024c9ed1299e1cb45daf",
+  "bytes": 4838773,
+  "seconds": 4.4929,
+  "encodeSeconds": 4.0175,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

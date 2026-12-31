@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Polar bear / visual styles 01-05",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "d6df1d403be7e288b3d4fbf58d668312f4e2d3708edbd31706baf3561dc02e49",
+  "inputBytes": 3982178,
+  "rgb8Sha256": "d824f31d36dbbe9dacb4acd7418a30cf1833eb04936558148fc9f35bf79efc21",
+  "sha256": "cb233e3d3f51d2ef2eceec3dba3181715fbd3534afb2208630808da47250cd1b",
+  "bytes": 5074659,
+  "seconds": 3.8892,
+  "encodeSeconds": 3.3933,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

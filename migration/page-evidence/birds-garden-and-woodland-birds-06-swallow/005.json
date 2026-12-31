@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Swallow / motion key-pose studies",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "3f7f2076c70375e8cf93d347820558531481706a6839a21ec1e0d2121b087dc9",
+  "inputBytes": 2829126,
+  "rgb8Sha256": "41bfe4d7e0decd305a111700b7eccf08f3c6bd87877194642d6373394fd8ea9d",
+  "sha256": "e3c1e0262b66d8acd580162ceb909cb5a6b184298e6f22bb200df69afc2c3dcd",
+  "bytes": 3895313,
+  "seconds": 3.429,
+  "encodeSeconds": 3.0769,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

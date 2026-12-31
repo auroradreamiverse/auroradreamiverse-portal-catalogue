@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Goldfinch / visual styles 06-10",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "8325f8e5ce7203da60db45ef551f1b11788f823c5a27ceffc1eaf1381f6190a2",
+  "inputBytes": 3920294,
+  "rgb8Sha256": "f7644245721334bac25d3ac98c638dbe834ab9c08b5a291edb48995ff41eb83b",
+  "sha256": "9ffa83c08c12e379b7ab14361a17e25fd818d7e06476d26ba23b9c602973c16b",
+  "bytes": 4837608,
+  "seconds": 3.6465,
+  "encodeSeconds": 3.1898,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

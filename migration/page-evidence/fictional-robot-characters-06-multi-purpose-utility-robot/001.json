@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Multi-purpose utility robot / turnaround",
+  "sourceSha256": "9ac884fab4ba14240732a766291f16ae2745c8912be436798c9d1d6d1b2bb087",
+  "inputSha256": "182e3dbb20a4058481d50257d8850eab9471d0b846e39ec65e4f0df277eb54fa",
+  "inputBytes": 1481943,
+  "rgb8Sha256": "da0ffa046fae83f3b797e9a730e5ea77fb4a7ae3eab9f39dac5c8142dc04ca1f",
+  "sha256": "c0a99cb390ecac972b601bbaf873c06f501334224c1531a6b74e1d8a7d4bd1fb",
+  "bytes": 1929627,
+  "seconds": 2.3925,
+  "encodeSeconds": 1.9903,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

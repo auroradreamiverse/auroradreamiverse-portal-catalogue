@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Common frog / shallow-water swimming loop",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "815c54e98a1c7bf6a5e9051e0a8b7486602351eef07237c89f36d798959d8abd",
+  "inputBytes": 3648568,
+  "rgb8Sha256": "d0b7cb8244df76864e7e1793b270a3ba2e4d3395c52b4eb2a3ab1a671b176bcb",
+  "sha256": "e416889476160c7bd6194abb366fad22b9b10cf17ebfa0822461163d8b761f29",
+  "bytes": 4184087,
+  "seconds": 2.8631,
+  "encodeSeconds": 2.5202,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

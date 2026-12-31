@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  VILLAGE INNKEEPER — COMPONENT AND FIT DETAILS",
+  "sourceSha256": "6a3d6efbac1ccb49adb5d631e78badf41c157dd6f55d0e2db051e45f7ed60123",
+  "inputSha256": "858ef1fa943c671abd8621038bee22c88ebe49ea6bbb9d971e059537981fca37",
+  "inputBytes": 2544852,
+  "rgb8Sha256": "1b97581d13a6f3515b13cc359c45712a4cef5c0347e95aa232a950a18d09bfc2",
+  "sha256": "1b95df4a71436165e2cc8d44e70f7282adb158193fb83b4265998bd230aa0816",
+  "bytes": 3267769,
+  "seconds": 2.9929,
+  "encodeSeconds": 2.5618,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

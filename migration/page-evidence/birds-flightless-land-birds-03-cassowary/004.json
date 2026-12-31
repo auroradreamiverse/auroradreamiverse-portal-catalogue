@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Ground contact and prop separation",
+  "sourceSha256": "7ddf11b8db74865878a518dbe28d7e403a3c6977577075eb244d7e4b229b97d6",
+  "inputSha256": "681a3f49f2ac1493caee1d9fb64b2b7ba3206ebda2403d319ccce3d1be9d61c0",
+  "inputBytes": 1101907,
+  "rgb8Sha256": "faf42387cf5b165790a4ff8fb2a39e82df92400b4c02d3be0547c63a9f0e34fe",
+  "sha256": "6def6b1b2a1b0910d3a1184ff55319a4c33243e61a1ee5d20d1c33a5351e8a3d",
+  "bytes": 1612764,
+  "seconds": 1.9233,
+  "encodeSeconds": 1.6781,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

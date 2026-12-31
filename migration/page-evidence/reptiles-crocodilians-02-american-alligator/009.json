@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: American alligator / visual styles 06-10",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "e1a3dd2659b996e655c8ef86cc99a6857f8a2a71e09ee019df117ec8d4297aae",
+  "inputBytes": 4256727,
+  "rgb8Sha256": "60f0e9a3ddaa4c21761ad5054b2dff9c945f62d0fa487aaa6885ebead7bf8f6b",
+  "sha256": "f00248ee0b7402e2bd96e26a77ca423deffa7e58d75d6a9fe26d4809bf3b9c5c",
+  "bytes": 5175829,
+  "seconds": 4.5881,
+  "encodeSeconds": 4.0703,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

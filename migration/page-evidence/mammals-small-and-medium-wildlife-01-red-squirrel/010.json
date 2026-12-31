@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Red squirrel / catalogue coverage and acceptance",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "050b792f4551f303d83752bd020f4e2ad6a746a6da3f0a09a4e1dc19438b93a2",
+  "inputBytes": 538634,
+  "rgb8Sha256": "aef9c927b72aad9642f2c56d981c64f906aa83e4fffc84db04b16b6efe29ec3d",
+  "sha256": "cffe1c5060a06ffbc9907f9c1ae29b381637bb26deb567c9107429bd5db5de18",
+  "bytes": 1473612,
+  "seconds": 2.5568,
+  "encodeSeconds": 2.1801,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Common toad / catalogue coverage and acceptance",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "411fe2d3286d622b735c761f0b4771043c277b8e984afad18fc5820eaa7a2f8c",
+  "inputBytes": 623688,
+  "rgb8Sha256": "728b4bfe77292757dcda1e30025356f71f76d6e8b31cddd3bc39df4d0e4b5ee8",
+  "sha256": "9d6f9c87bed179719b0b9d9291fc07d147fbc5321045974b1867f0b58c34aebe",
+  "bytes": 1527043,
+  "seconds": 2.1214,
+  "encodeSeconds": 1.7916,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Orc / arms-raised display pose",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "af9b41c0de43a9e2227ab0efd1451314fbe242c6fef472129760138ca43a17a4",
+  "inputBytes": 1975290,
+  "rgb8Sha256": "e5a71f83c3148c45c8cb6845031151a5c6bb6fed56773820592707bf41720e96",
+  "sha256": "4e349c858009e34d254f2113904738cc1b1ed88fb7d6c6fccfa97afe8635ce92",
+  "bytes": 2822156,
+  "seconds": 3.269,
+  "encodeSeconds": 2.8189,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

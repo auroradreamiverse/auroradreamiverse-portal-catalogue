@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Open and close storybook",
+  "sourceSha256": "f92bbf1c007683f43816900351190f8ced115276f7c6626333758ae154d9b174",
+  "inputSha256": "2b09a3f0ec0a2c41f47880d8b2949f8226ce8da37fc95ec9a9e2a9e2362ddb28",
+  "inputBytes": 2998689,
+  "rgb8Sha256": "ad0d6c3115151c105e0a33a62b83c74ee4ba5a89e6d669b810958774a3b548e4",
+  "sha256": "335d194bf4ba86209182192065697ff89e4c5c74e92776a9cd2d387c09d59ab3",
+  "bytes": 3528581,
+  "seconds": 3.7493,
+  "encodeSeconds": 3.295,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

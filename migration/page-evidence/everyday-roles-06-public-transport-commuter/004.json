@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 PUBLIC-TRANSPORT COMMUTER - BOARDING STEP MOTION",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "8f283ba5528079112b0ff85e269a97db1be0bf2a91995a0817a20df1a54c43e6",
+  "inputBytes": 2868268,
+  "rgb8Sha256": "258f00887257c107952a1e3f68baea0dfc561fbea35b3ac7463dea7335c41b4f",
+  "sha256": "9d84ec4cd144931d169ac2a6e5ba6956a6e9db3563b00cb0e2f5303533c4ed40",
+  "bytes": 3948259,
+  "seconds": 3.4594,
+  "encodeSeconds": 2.9688,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Basilisk / catalogue coverage and acceptance",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "ec3da45dcb8303b89bc5ce414c834ac6df9621dac419fca1ab1b32e3e96e520c",
+  "inputBytes": 628913,
+  "rgb8Sha256": "00a4be97e614699f1616b7f0180aa662fe7afad8b4567ca7d5ff01f6206f3440",
+  "sha256": "1507e8bd569ca69d1b5dc1f2abc595ae38ea71c7fc54c1a2f77befe96d5a874f",
+  "bytes": 1801394,
+  "seconds": 2.9628,
+  "encodeSeconds": 2.5693,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

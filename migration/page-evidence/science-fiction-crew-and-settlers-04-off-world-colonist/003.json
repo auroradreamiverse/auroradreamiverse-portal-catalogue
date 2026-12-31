@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  OFF-WORLD COLONIST - STATIC CONFIGURATIONS",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "204b543c855cc5fa52d4bb91df041bb52d5ac0d4d5faa8416bd6d22476855ad5",
+  "inputBytes": 2033591,
+  "rgb8Sha256": "8b4661d26a93b9d63a96c046c4aadda60f9d2d0bdb158b61e84fc0d3b9b67364",
+  "sha256": "6648d4a958f4272d9c228bd6e543e73fb02e67cdb99898e1c763da1fab21c1c0",
+  "bytes": 3297195,
+  "seconds": 3.677,
+  "encodeSeconds": 3.2653,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

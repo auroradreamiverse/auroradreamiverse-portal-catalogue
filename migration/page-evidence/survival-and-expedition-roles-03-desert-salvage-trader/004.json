@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: 04  DESERT SALVAGE TRADER - OPEN SAMPLE-CASE POSE",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "84728796a078bcfadb42f0ac250692e870438033e5db88007e355e779ff73097",
+  "inputBytes": 2450002,
+  "rgb8Sha256": "617f9d2acb5940527eb456edae8751d243e57c953b388d0e0f01bb9196a2d911",
+  "sha256": "fe7b46e8c4b5222192afb8389bf40ed9c60f80162636e22d5824cb8341a823ae",
+  "bytes": 3337953,
+  "seconds": 3.7459,
+  "encodeSeconds": 3.3964,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 UNIVERSITY STUDENT - BACKPACK WALKING CYCLE",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "f9ec173ccf3e3e3a4953a3c714ac13296283c5a818e2a341bdb7640d6b148e8b",
+  "inputBytes": 1888944,
+  "rgb8Sha256": "09440479cbc853d7f988a6d1a92705db04724e0f61f38f2a2682dd41191d2026",
+  "sha256": "a301698d6c882b98d44419564256bb4978202f9739f228335ff8f3116c0bfcd8",
+  "bytes": 2972989,
+  "seconds": 3.1435,
+  "encodeSeconds": 2.755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

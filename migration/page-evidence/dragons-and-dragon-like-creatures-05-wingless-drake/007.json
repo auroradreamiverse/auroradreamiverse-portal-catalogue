@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Wingless drake / rig and production controls",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "5b41a5dca8124bc42a7dbf3211714afead0e75927221937a8cdf32eb329d192a",
+  "inputBytes": 572296,
+  "rgb8Sha256": "2c1675f5f0be7a955f53b17ae5132ac14cfdc897eec1b9d91b85cca7e87d560a",
+  "sha256": "2f5a2c39f5f9d1195609c6fc4f84e0892a6c484fd19ef4ac8579eaa67609975d",
+  "bytes": 1589186,
+  "seconds": 2.086,
+  "encodeSeconds": 1.768,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

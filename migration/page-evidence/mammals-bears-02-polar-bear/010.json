@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Polar bear / catalogue coverage and acceptance",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "966518775130033471515b771ca6e6b4d063a1802e0c3ec916f7070b06e66b35",
+  "inputBytes": 537879,
+  "rgb8Sha256": "4f70b7ef485992bc6f87faae7557f3067e511b5a79fcd326f23fb208a44eb85f",
+  "sha256": "6faf05f02eb250d20b49140d48f711ebe27cabc017e6a7a8ecb328682e640eb8",
+  "bytes": 1629111,
+  "seconds": 2.5067,
+  "encodeSeconds": 2.1734,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

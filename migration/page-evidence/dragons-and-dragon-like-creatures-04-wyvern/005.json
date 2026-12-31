@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Wyvern / landing motion",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "8341b083d3a8c1cd22d71fc915d42fe8c6f7f7c00ad4526dd60a572278d9f1bc",
+  "inputBytes": 3393116,
+  "rgb8Sha256": "dc145663061fca49baae1c475b5aa46694724075ed8c476bddcd646a18caf0e8",
+  "sha256": "5955decb17b465942bbf0f4f60ea93807fb3ab52014777498659d475403626d3",
+  "bytes": 4279158,
+  "seconds": 3.5799,
+  "encodeSeconds": 3.1063,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

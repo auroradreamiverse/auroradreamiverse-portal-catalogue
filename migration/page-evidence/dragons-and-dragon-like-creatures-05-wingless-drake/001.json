@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Wingless drake / identity and turnaround",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "593e545453224c78a271405279fb85999d9a65bd1ce72eb2ac2aca524ebd0a43",
+  "inputBytes": 4523264,
+  "rgb8Sha256": "acac4f6a03bc59a8b50fdb5fd1cfe65780adea87bb1c38a896c25458a9fe5c62",
+  "sha256": "d6aaeb7a4121f5015a097068d32b1c970c9e1b7816add7b1177557c091e9b41a",
+  "bytes": 5902214,
+  "seconds": 5.0374,
+  "encodeSeconds": 4.4891,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

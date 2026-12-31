@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Corridor travel loop",
+  "sourceSha256": "0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b",
+  "inputSha256": "1d951580ff8897172baa1d163f80013fab8754865786d4df784304446288e8b0",
+  "inputBytes": 1682690,
+  "rgb8Sha256": "02a4faa0dc46a0c2eb1d91289ed97cf236d3caf83ea8c87159425e09a3f0db42",
+  "sha256": "14ac1f76b4529afe0bca2df0310bf7ec304aee1edc5017a5d24783db2b615512",
+  "bytes": 2189251,
+  "seconds": 2.0401,
+  "encodeSeconds": 1.7268,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

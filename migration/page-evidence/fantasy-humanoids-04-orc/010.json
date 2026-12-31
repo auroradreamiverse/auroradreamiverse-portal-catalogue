@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Orc / catalogue coverage and acceptance",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "60ae37aea7a513085f69264d9a557d8ee61721fbbb0c62c3d6b693e71968e163",
+  "inputBytes": 603557,
+  "rgb8Sha256": "8801b0950a8c78a18d74f90b822bada5578194a3cb2477d9863369d5649de376",
+  "sha256": "44161a41064eac4dfc3f1429f706f65b5591591fb3c9d230e920150d9f996f83",
+  "bytes": 1854630,
+  "seconds": 2.7091,
+  "encodeSeconds": 2.3074,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

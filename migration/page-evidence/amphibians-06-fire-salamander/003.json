@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Fire salamander / shelter-resting pose",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "5c4c203b9e8fced5d1a8ea9d8cfe7e1e2923869e0e97fab1715b9a24a6e3cc53",
+  "inputBytes": 3631670,
+  "rgb8Sha256": "16ea4bc85d29bc4b27771cedb20895ecd5202d46e02f7c48e081d62ae119f0c6",
+  "sha256": "0fa3635fe72d8d5d480efdf12791fdb42c7dcda30bb800d003e1bd79688e5f1f",
+  "bytes": 4657740,
+  "seconds": 3.7864,
+  "encodeSeconds": 3.3911,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Winged dragon / visual styles 01-05",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "75104b89b782f99ed034a79fcf48baae95a40da79669698173d3b31f0ba29621",
+  "inputBytes": 5709342,
+  "rgb8Sha256": "f39c06b3face5b9e3a175d0992f782701679aa4c8efb568c23706305a1321f37",
+  "sha256": "621d935470c52bdfd2766c5b41385df977607ac132eaea4b049eaef3b75783ca",
+  "bytes": 6937213,
+  "seconds": 5.3503,
+  "encodeSeconds": 4.7811,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: 09  WINTER EXPEDITION LEADER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "eef7a81100330ad6e006e58bdb28f29b04ac741899ae13cd78c6428254bd826c",
+  "inputBytes": 604199,
+  "rgb8Sha256": "1353ae9b0a19bc4aec4c189e2775a2a91caf8a4f3a5d2ea50a711197a4261131",
+  "sha256": "045bb79fe875e2ad9338b0f7157f52d14f00c0c023ab2ba585c30be314a11b4c",
+  "bytes": 1528529,
+  "seconds": 2.6393,
+  "encodeSeconds": 2.2597,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

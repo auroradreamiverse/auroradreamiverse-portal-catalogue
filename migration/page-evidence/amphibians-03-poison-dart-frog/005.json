@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Poison dart frog / shallow-water swimming loop",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "13e89b5e404d636a825891f13f497ed955f516e5e5ed677689337dbf1bd97635",
+  "inputBytes": 3497341,
+  "rgb8Sha256": "2ea4f5aa87dd7445d5e820857c9ac4e562d51fd213b278721ed5dcf374587ade",
+  "sha256": "1d1f42287ce7c079823b95ef2d569719629087b89a693613439dffa14006ef58",
+  "bytes": 4062222,
+  "seconds": 2.9215,
+  "encodeSeconds": 2.5831,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

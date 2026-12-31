@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Wraith / turnaround",
+  "sourceSha256": "4b85a306bf5cd08196f038f9c31f3059faafc89e58912e087c435705d9af491c",
+  "inputSha256": "89a77af9a886c98c4e58e775797c5c6fe64ead556200c3d28caf6b0dba1908d6",
+  "inputBytes": 1099912,
+  "rgb8Sha256": "a2b1f568f0e757beec33a825d338c51a0d375de732e6e33ecc6b206b1210060c",
+  "sha256": "908869f03f282db40dac274f610b34917954bab4d5a0b484f601fa6febc691c7",
+  "bytes": 1609279,
+  "seconds": 1.9452,
+  "encodeSeconds": 1.6884,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

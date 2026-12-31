@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  HOLSTEIN COW - CONTACT AND RIG PLAN",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "03c3ffeb9b7398cd3281dbb524db746c3ad5277313103b0bb488bbf5c71e3771",
+  "inputBytes": 1266892,
+  "rgb8Sha256": "fabc60a18eb2cab65881edd9d341c985bcc87515df9dcf4f6e4088fb4dfcdefb",
+  "sha256": "7bd401b7810a4c6ad47bb94694982990cad8ad132ab0f9180a68fcfacabaa20d",
+  "bytes": 2170387,
+  "seconds": 2.4859,
+  "encodeSeconds": 2.1514,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

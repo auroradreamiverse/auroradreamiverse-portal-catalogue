@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Static forms / articulation and contact",
+  "sourceSha256": "5ebc23179dc082431f467dd067ca129968d1c326f7e794fc09f60259e482c489",
+  "inputSha256": "bf86999a14dc7d2c383174a2ec186d8f180c57047da884f46cd402e91f83b2f5",
+  "inputBytes": 686811,
+  "rgb8Sha256": "b10410740fb9db0c97465992f3158eb1075a625a13ae037ca6e5813e312b5ed6",
+  "sha256": "8470d3c19633ec8b576d092f6682f85f00a2b28e053540da9d9a60997de88fcb",
+  "bytes": 1391466,
+  "seconds": 2.1824,
+  "encodeSeconds": 1.8533,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

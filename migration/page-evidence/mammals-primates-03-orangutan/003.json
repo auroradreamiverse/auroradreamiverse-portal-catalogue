@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Two-hand hanging pose",
+  "sourceSha256": "bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91",
+  "inputSha256": "e623bd4ab4b9ea9d906fc84f1fa2f906fddc31d14bdd8e201154d2c45bcee816",
+  "inputBytes": 1438877,
+  "rgb8Sha256": "ae2b0ea7d8adc9e46bffb33e3622877e46a4e56b373726f3f76b779c3c07bc67",
+  "sha256": "32a0af898317fd84adc62fa22d8655c8cd1b7725011f31dab616bde81d67f2c9",
+  "bytes": 1903387,
+  "seconds": 2.0561,
+  "encodeSeconds": 1.7864,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

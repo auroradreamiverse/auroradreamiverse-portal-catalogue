@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Bumblebee / flying wingbeat loop",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "1c48819058c404fd279ecd6f7e75a64e3cacb883f338b4fb046372a4bca6ae6e",
+  "inputBytes": 2529121,
+  "rgb8Sha256": "04383f519707fa9c5bc01d617d652147a7737e4c23e2e3fcff28f1de976a1b06",
+  "sha256": "01c0d61e23020964500b1ba4597670de28a3ab0a93aa5591b94974c78ba7b7d3",
+  "bytes": 3169949,
+  "seconds": 3.7569,
+  "encodeSeconds": 3.2703,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

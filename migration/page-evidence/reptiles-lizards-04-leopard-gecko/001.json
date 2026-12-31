@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Leopard gecko / identity and turnaround",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "8cdf5cda2758afcb8de5026a220a59b96f47a0937f4723ba2a88cda8dfcb1271",
+  "inputBytes": 4128039,
+  "rgb8Sha256": "2af7773ea20039ca9635ccec287b52094ebca8042b483ffdaf43f9f9502f1c3c",
+  "sha256": "a68832f5c1ab410be5cc48e8d9a7c5f30de5ce2f965f61b9f37b7199617e64f1",
+  "bytes": 5559263,
+  "seconds": 5.2553,
+  "encodeSeconds": 4.7349,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 TOURIST - CHARACTER ASSEMBLY",
+  "sourceSha256": "14682c47a380b6d2e9c17b8bec22143024ed3dc80d94ed6079251681419b7d8e",
+  "inputSha256": "8437cb135093ec159390716957c9de4b5150dbb6b8777f3246706a6cb0c5af56",
+  "inputBytes": 1762400,
+  "rgb8Sha256": "fda531d5ae037ffc9a7622fb600d75983115db3bd5a29b2a8ae469131acff4f9",
+  "sha256": "f0f71fc5aba0d26d2f654d0b3b62180feec36b6b376c53f50f9b8eaa25850073",
+  "bytes": 2825874,
+  "seconds": 2.9401,
+  "encodeSeconds": 2.5591,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

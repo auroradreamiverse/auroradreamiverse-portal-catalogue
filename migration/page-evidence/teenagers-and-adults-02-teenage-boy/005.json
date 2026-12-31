@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  TEENAGE BOY - HAND-WAVE MOTION",
+  "sourceSha256": "8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8",
+  "inputSha256": "b88d3fac758e19c35a219f07fb36256370e32e56ebb89974d8f30ba6150f4bef",
+  "inputBytes": 2401501,
+  "rgb8Sha256": "837ca4c4d27b2ea5fb0f490fb69d39e5cee3ada0bc874984472efbfe28df2152",
+  "sha256": "90a9a002b0dc075d457649747fccd34955dce320ced5ba151c9a06aa627f0c07",
+  "bytes": 3546523,
+  "seconds": 3.4011,
+  "encodeSeconds": 2.9837,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

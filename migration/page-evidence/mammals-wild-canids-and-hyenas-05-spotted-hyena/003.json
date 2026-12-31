@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Spotted hyena / Feeding pose",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "5379f786276c5c268b7a13b300a1e2b92f65853be03429ec24eebd70d343780f",
+  "inputBytes": 3005561,
+  "rgb8Sha256": "b00b89f3846edde980956ebf97962d0edf8523d1d4ab7fd9283f1c250b2cf9aa",
+  "sha256": "971dda80ed9bbaaf574b211ccf5304c02ba6c49862125850fca251d9beb2bd40",
+  "bytes": 4141356,
+  "seconds": 4.3312,
+  "encodeSeconds": 3.7304,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

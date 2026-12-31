@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Hammerhead shark / turnaround",
+  "sourceSha256": "bad081d89fe72c4907333eaf697cf82eac4a46d30d9d6f0e1b41994be46551b4",
+  "inputSha256": "948182bd9a8ff938e45c0f8573f0f9455aece3567cc652671c46368791470fd2",
+  "inputBytes": 1094986,
+  "rgb8Sha256": "050de20e005cc125b6e38126ebdec3def5bccc634a2c08ee1173fb61c5f57bb6",
+  "sha256": "e7b897a11424274185b333bd307cdf5962db8529c11e78ad57004fdafae7962e",
+  "bytes": 1427672,
+  "seconds": 1.6981,
+  "encodeSeconds": 1.4285,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Giant / identity and turnaround",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "3270ec5ad6ede0f12bbc01185b1cd320f2ecf870c8c0f51777a22ea5535c090f",
+  "inputBytes": 3497554,
+  "rgb8Sha256": "4bcec1f4118cc11f41a993bb4e8e9e3fcfb5f3c40c393b5556a66bec836b87fd",
+  "sha256": "b61d1ee43799b4d09bf23df14d24efea2eb7db5fed9891cada57507f57a70b2e",
+  "bytes": 4719206,
+  "seconds": 4.2002,
+  "encodeSeconds": 3.598,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

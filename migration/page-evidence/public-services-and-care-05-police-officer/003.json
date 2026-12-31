@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  POLICE OFFICER - STATIC POSE STUDIES",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "24b32e5cb77ef4cab9d53697fbc073ed0a01ca2c368661a8caca9bec6d4eac72",
+  "inputBytes": 2070574,
+  "rgb8Sha256": "d749b15b0097c74c7f63ee3672ab2b0d7b2b0a8a69c4629948c8c09d53f0d036",
+  "sha256": "c5fe0be37f8269563b7d92169c95e4f9b6426eca87a45e0c866a3ea0b1c11bdc",
+  "bytes": 3031557,
+  "seconds": 3.4234,
+  "encodeSeconds": 3.0712,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

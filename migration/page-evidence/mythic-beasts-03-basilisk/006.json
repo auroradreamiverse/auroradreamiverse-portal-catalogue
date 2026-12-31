@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Basilisk / motion timing and mechanics",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "b62efb0be227d1d427beaa4eba4be4c7538d452e98f354c1c76da995fac11821",
+  "inputBytes": 626754,
+  "rgb8Sha256": "1fc2d4c11b33575b7105f2ca50f53ad669218afbcbd54b4b1e21c533035ebb1a",
+  "sha256": "41c3ae141baecd55b7d648959ad3e55b8701cff7ad9af4bbef264cf79f16d273",
+  "bytes": 1608824,
+  "seconds": 2.7505,
+  "encodeSeconds": 2.4001,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

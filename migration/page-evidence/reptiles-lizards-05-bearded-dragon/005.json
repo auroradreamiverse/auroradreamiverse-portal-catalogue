@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Bearded dragon / contact and independent props",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "4b8020350ea3b0630fdcea2d61eba8d57c950ad51bf35348a02dec0ca84555e2",
+  "inputBytes": 3317886,
+  "rgb8Sha256": "e1befbf1aa46b5bd4afd8f68a3da2cc6b7b401c3f8548db0c53354a1a08a380a",
+  "sha256": "b2d4a5aed21b066808a3fd6a89e4ea4edc4e875863f14ed49969c71577a7b209",
+  "bytes": 4474219,
+  "seconds": 4.4013,
+  "encodeSeconds": 3.8582,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

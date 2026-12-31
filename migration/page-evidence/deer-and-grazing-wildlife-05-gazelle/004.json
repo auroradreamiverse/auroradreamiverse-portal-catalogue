@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Feeding pose / separate food prop",
+  "sourceSha256": "b354dcdc1da2f6dad29e2111d43fee1fd86112bfd575d3ccc6760080cb66a487",
+  "inputSha256": "47ebdda92536f124aced487bcffafeb18edd915bfe9539fa810b24fca6328cc4",
+  "inputBytes": 2182405,
+  "rgb8Sha256": "4196872a81563c963b9f7a56ca3b34f5ed8b7ad1f4be4a08f6788802ea59d55c",
+  "sha256": "b672d5e81595df1b457d2a184b56eb4cbdfebfa7d93ff61833b9601f1fec062d",
+  "bytes": 3311513,
+  "seconds": 3.3303,
+  "encodeSeconds": 2.8631,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

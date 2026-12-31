@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Chameleon / gait timing and contact mechanics",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "0b2e5ecad6f6d342f73997cd2c0d2bab1999385d4014af424742b26d398cd004",
+  "inputBytes": 847320,
+  "rgb8Sha256": "4f137db91a87250deeaaa7a3d2905a17e0b07a13d1e9cb114da0cdab778b461d",
+  "sha256": "ae12277dcd421f5156e81a6af3746af43cd8dc06ebbe2bf91186f98986b62aa9",
+  "bytes": 1860543,
+  "seconds": 2.8642,
+  "encodeSeconds": 2.4474,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

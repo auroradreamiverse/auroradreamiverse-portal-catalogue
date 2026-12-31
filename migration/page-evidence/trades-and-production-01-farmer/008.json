@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  FARMER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56",
+  "inputSha256": "de8377c372bc407a5b4a6efb4d12d014de468ca92cc792233ef2207ce7491d4a",
+  "inputBytes": 567645,
+  "rgb8Sha256": "e0755566817de95f8f1cd44f223f2ec3bf8d5f008932d52affcf4f1ae17963ed",
+  "sha256": "04e37b39ddafbfe3108f93dadd5050820e38f14f9f2c26b8f3437a36789928a6",
+  "bytes": 1494883,
+  "seconds": 2.7732,
+  "encodeSeconds": 2.4601,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Common tern / turnaround",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "d76a7a59d0525040db53d322ca81a1ba8f2709bbf93002160e8f5625fea758af",
+  "inputBytes": 3568014,
+  "rgb8Sha256": "0c63927137240c22bc7eef79ab1478e1cd356388facb0e17f321a91c699aa44e",
+  "sha256": "27d1a5eed7c9a32bb1696bf8501f5793bf9cc1b21d0fcfcb05f151fd5c5384c7",
+  "bytes": 5127231,
+  "seconds": 4.1763,
+  "encodeSeconds": 3.6268,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

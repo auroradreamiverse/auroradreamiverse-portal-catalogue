@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Winged imp / wings-folded perch pose",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "810e8e2e6fd97c399d090f2e71fc802cf1f3a36d82594674546218634a1caa23",
+  "inputBytes": 2644165,
+  "rgb8Sha256": "671b52751a8c5bc0bea7e85af2c56156373b794faa46533433fd0c5f2ba35710",
+  "sha256": "cd4404dffad37b4dd0e19fce6f4d3e4a7984b6ac999574d7d6deb2238e08dd73",
+  "bytes": 3728862,
+  "seconds": 3.5603,
+  "encodeSeconds": 3.1091,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

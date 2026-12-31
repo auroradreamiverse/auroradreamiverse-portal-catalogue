@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Orc / anatomy and materials",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "89d89e4e1f68843c1841511b18add4cdca3887f9c36958b53509a90c5b4095de",
+  "inputBytes": 3579910,
+  "rgb8Sha256": "cb63a74f940d8fa6c288f21d67bbb1f9f2822c59111aa292df7c4df9181e16f2",
+  "sha256": "22fbe9a91034a9c653f559059470de411bcd56e0493ed94a36a64824f794c657",
+  "bytes": 4425552,
+  "seconds": 3.8827,
+  "encodeSeconds": 3.3919,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

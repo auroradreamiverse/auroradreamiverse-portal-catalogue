@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Insectoid alien / turnaround",
+  "sourceSha256": "ce2b67e7f8498699bdcf667066caf288617e02a2fb9029231b7359185d9cba4f",
+  "inputSha256": "dc3cce7c4a0795aac89fb208f8bacc24b55b86bb59d8f84d9fda0d72a9ab33ee",
+  "inputBytes": 1904838,
+  "rgb8Sha256": "28ee0b4cc6f9fcf5061c266506c84c3d0bea260e19776e0b2dc16da89187405b",
+  "sha256": "be4d3fe9c70ae85aaab10cb256c1dd55c8dffac8e3bb3e0dc35a7ffbba3624e6",
+  "bytes": 2623706,
+  "seconds": 2.5651,
+  "encodeSeconds": 2.2435,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

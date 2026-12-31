@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Right-foot kick motion",
+  "sourceSha256": "ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6",
+  "inputSha256": "350d534623641cd4a5fcfbcf635bdae856e41622f07539a3c1d3a9923a18f6ca",
+  "inputBytes": 3057367,
+  "rgb8Sha256": "c7656bfde3896acb69cb0433c4f111d202a3689c5cb38fa0cfe3a1f1da50470d",
+  "sha256": "8014e205aa8d99f086aa1537cdbf0e3de23e82bc1d7b6f04b26b3ae244487d0f",
+  "bytes": 3949777,
+  "seconds": 3.1918,
+  "encodeSeconds": 2.7934,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

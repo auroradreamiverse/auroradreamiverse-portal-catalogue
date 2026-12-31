@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Home companion robot / display greeting motion",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "962f814e4f324188bd057eb852eb5adb312d72343d883750f8d38ea9c897fbbb",
+  "inputBytes": 2180281,
+  "rgb8Sha256": "bd32721cc970fe02ce300988cff0b10a7a3736716d310b72255458d303724f03",
+  "sha256": "52dcb10e5a3db5530c87bd20786a29a17849ce0a1ee8d8ecfd9a8ba8198c8ea5",
+  "bytes": 2923682,
+  "seconds": 3.1077,
+  "encodeSeconds": 2.6672,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

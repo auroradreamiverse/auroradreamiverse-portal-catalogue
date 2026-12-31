@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Kingfisher / visual styles 06-10",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "19eef6a0a8e6651fb5c79836d2ec80d1139a96324ee121b10014af7572a9a63b",
+  "inputBytes": 3721961,
+  "rgb8Sha256": "805dba930561a48e5f48c1c9dce02c9629763b768095949ee6ff068989d4eff9",
+  "sha256": "aebbe0517e6fc5f4d09096de76997b1c9e2bc64f9afee7baafb7ed177195ccd3",
+  "bytes": 4570940,
+  "seconds": 3.5027,
+  "encodeSeconds": 3.0737,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

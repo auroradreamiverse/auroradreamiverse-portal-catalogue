@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: 04  URBAN SCAVENGER - UNLADEN INSPECTION CONFIGURATION",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "bacb9abe4349232bfbd728a33cf51846b592a5ee552f7e472d524e86902c2874",
+  "inputBytes": 2226205,
+  "rgb8Sha256": "ea91aecb7161c480029dcb5d2132d81c6501cb427788a0920277052209f24787",
+  "sha256": "294798934f6a7d0285a2fa69b1c49640371cfe91af8e9815852230bafbef8c9b",
+  "bytes": 3253931,
+  "seconds": 3.4259,
+  "encodeSeconds": 2.9501,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

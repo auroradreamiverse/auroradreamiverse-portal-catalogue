@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Budgerigar / turnaround",
+  "sourceSha256": "78b39430a04aac259ac29285d8aaa225f49ff66621e7e1475165cf1f6902096b",
+  "inputSha256": "325db7c7e5f08a3578f25f072af58e85634ad8185592a65a8de815e8298934ec",
+  "inputBytes": 2401918,
+  "rgb8Sha256": "fee1276955516205de1932e0a9daeb2802d1c205772411fc3da05e3509acb1a7",
+  "sha256": "c09814a9f5577f296d9cb0fa7ba687d849ba003d036c19efd7bd2ef6d8b71626",
+  "bytes": 2995555,
+  "seconds": 2.6798,
+  "encodeSeconds": 2.265,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

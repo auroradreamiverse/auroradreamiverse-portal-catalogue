@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Raccoon / visual styles 01-05",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "297206afa772b3f242b83d7ceb337841d53052ca40dcdcc1257fbfa72d6bfd13",
+  "inputBytes": 4833650,
+  "rgb8Sha256": "036ed56cad3034a4b84995a0d75b3d7e467988e80dbf9af4449d335506bedffc",
+  "sha256": "cb18ebae7c76ba0ad9d379c2626b0635fda4c752dc359ff3619cb5d4dbc83919",
+  "bytes": 5750595,
+  "seconds": 4.8522,
+  "encodeSeconds": 4.3981,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

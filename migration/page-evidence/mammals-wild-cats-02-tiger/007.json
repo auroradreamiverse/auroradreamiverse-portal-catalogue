@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: Fit, contact and deformation study",
+  "sourceSha256": "6bd26986546a5379905ac5393fa38c6f94b57a22158676b601fc09cb7b3a05f8",
+  "inputSha256": "87011572309ed1a11f0bddbcf0d50ab997822c9812da170da6f6dee9134efc19",
+  "inputBytes": 1720985,
+  "rgb8Sha256": "3286758f31b6220b30c7178762b3876519f4ecddb602c75185e741afcb47754f",
+  "sha256": "c9e1cbdabbeee21655852057e23c572ad4ffdc61d543c5b1149ae0fd7fdab407",
+  "bytes": 2769857,
+  "seconds": 3.4323,
+  "encodeSeconds": 3.0108,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

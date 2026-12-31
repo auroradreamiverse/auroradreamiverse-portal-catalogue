@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Kingfisher / turnaround",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "c22bcb3809ce49d0391640b5d4ddb7b3d52dec2d44c0ca70cfcd3e0ff6447850",
+  "inputBytes": 3810447,
+  "rgb8Sha256": "08da7c446cb86bf32010616ada3780d7dfafd43d1a9eacb56f72c53e687ba99b",
+  "sha256": "d2f4f5e5cdce13e322ce9d114f7435db46cdafad9a723fd29f1f42c761e5a238",
+  "bytes": 5193539,
+  "seconds": 4.2385,
+  "encodeSeconds": 3.7735,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

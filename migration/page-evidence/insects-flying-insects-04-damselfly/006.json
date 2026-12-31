@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Damselfly / motion timing and mechanics",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "d5aa4ab21e161d2035078a7cbfb15faffbcf83ce4e74b7b05aa7516e12d308a5",
+  "inputBytes": 767365,
+  "rgb8Sha256": "14a926224e8439075c3e8a4519e75037fa8aacbf296377f1757b1e5245917cc1",
+  "sha256": "85a39bf8c187942046fd206ab227b98dc13f2fe3072a9e43ac29be97ffd422db",
+  "bytes": 1454856,
+  "seconds": 2.6359,
+  "encodeSeconds": 2.3181,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

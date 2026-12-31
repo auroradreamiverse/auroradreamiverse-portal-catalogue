@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Ladybird / visual styles 01-05",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "08c8783ebf8b1c8677fbff1f3e88b5b6649872ffa7e184217c64476663a87f0f",
+  "inputBytes": 4880132,
+  "rgb8Sha256": "24d7b80622a5c9d1f8b5d2039567ea0545c46d70be964e4fe68affb27d3b361e",
+  "sha256": "91dae9d9f4d01cbacc72549ac7d15f17ef5a40468e2cdfa1fdd325f04696c222",
+  "bytes": 6060545,
+  "seconds": 4.8032,
+  "encodeSeconds": 4.258,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

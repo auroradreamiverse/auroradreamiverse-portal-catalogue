@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Ground-feeding motion",
+  "sourceSha256": "53c08212a3d01c697e7a9a2aa748268421b535c21ebcd44a7e6c521b1b39a965",
+  "inputSha256": "b23bdea46374f3c8fd42651859a298ee2fcfa8863b8d7f7f5c0f9b5886a46d00",
+  "inputBytes": 3273159,
+  "rgb8Sha256": "0ff6ac84a94f70089eed927612c4ca30c92f8fabe5a104c9caa81d4ce4ab73bf",
+  "sha256": "4fc6d3320015390bd1fc66703f23471b68801a6db8dc1632bda112c022efb446",
+  "bytes": 3852669,
+  "seconds": 3.1567,
+  "encodeSeconds": 2.7772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

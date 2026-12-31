@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Slow walk and planted limb sequence",
+  "sourceSha256": "1ce0c76dfc79695417866003d275f6dc5d1005bda1dcefd52343de15645461ce",
+  "inputSha256": "0e45fc811627c38e6436a40e9c2aa79ee1bf6e68707ac5595b80b713e734d823",
+  "inputBytes": 696532,
+  "rgb8Sha256": "6f2e1aa19148f64143c2f6f93ce0fd4412d573a242107e529256f4201bb585ce",
+  "sha256": "ea9185dfc06d6ea7a5057959cbed39f2f713350cb0300719056cb49347562399",
+  "bytes": 1302906,
+  "seconds": 2.3854,
+  "encodeSeconds": 2.0141,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

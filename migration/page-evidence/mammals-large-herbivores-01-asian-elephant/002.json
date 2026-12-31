@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  ASIAN ELEPHANT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "23494fbf1c8935b8b221d08e8007829ab9ab93dc9aad9d7618e682bb210a4fd8",
+  "inputBytes": 2760835,
+  "rgb8Sha256": "94b10f4bb3382ff006e1eb1926544d4f3567e804fedf485569cf42005ef7faea",
+  "sha256": "11a5564bd85d12c165037decd275bbcc2bb813829f64e1610252eed06abec6f6",
+  "bytes": 3484355,
+  "seconds": 3.4861,
+  "encodeSeconds": 2.9743,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

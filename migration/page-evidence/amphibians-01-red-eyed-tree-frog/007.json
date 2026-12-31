@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Red-eyed tree frog / rig and production controls",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "0076f6a3167921c0f0dbf64439bc169d6bcb439bab5d67dcc0a4c092480be202",
+  "inputBytes": 596695,
+  "rgb8Sha256": "08f2aa04ada4bcf0e74e96fe4b430189644378c940450229b4e970a0512e9159",
+  "sha256": "46d1d6ad7976a59eec8647efccac4cf65cb4cc693c7fa7de67ccef70c347f8aa",
+  "bytes": 1472077,
+  "seconds": 1.982,
+  "encodeSeconds": 1.721,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

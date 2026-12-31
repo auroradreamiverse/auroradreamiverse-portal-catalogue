@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: American alligator / open-jaw pose",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "6642963bd0d96b849e17ae39b2451ca86023c60753a6f5d7718b12e9ef522cf5",
+  "inputBytes": 3117894,
+  "rgb8Sha256": "2db1c9a14adaf76a2430ee556ca3feab3cd87fb777fea7f5e6b727c1aa0277c3",
+  "sha256": "27853c5773ae3d57f4bc4319fa5bd471050ea6b3039d8d6e751e8fe391a3c728",
+  "bytes": 4221232,
+  "seconds": 4.0375,
+  "encodeSeconds": 3.5987,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 PARENT - STATIC ROLE POSES",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "6848729c7beb9e4ae64aa3732a566c63bd4dcc059de1e413bb73640d24e9d952",
+  "inputBytes": 2659221,
+  "rgb8Sha256": "cbb4fc7700e904e3f8111db96f3670231e7040378f3f7a727bbec1c9c4fbc7a8",
+  "sha256": "1df22b6527d0b937d9f35730c51416db1863a210404327f501f79a34f4b7e0fa",
+  "bytes": 3675861,
+  "seconds": 3.7997,
+  "encodeSeconds": 3.3871,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

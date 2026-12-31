@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Common toad / hop-and-land motion",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "a8404e49511c7900fcd0faf7c8301f55ca3e7583b8e2eb4dacd7c3dd71932176",
+  "inputBytes": 2520116,
+  "rgb8Sha256": "c66eb300b8b9bf56cdaaa3434d6c5f9dd9ac51ed8492f4f5b2fc93ee96e136d5",
+  "sha256": "910f58720125aac4a86b4f9f67de9eb4a5fedce49b897b26c89bf3050d863810",
+  "bytes": 3134850,
+  "seconds": 2.9328,
+  "encodeSeconds": 2.5835,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

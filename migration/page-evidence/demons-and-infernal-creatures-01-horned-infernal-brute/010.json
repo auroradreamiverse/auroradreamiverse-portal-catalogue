@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Horned infernal brute / catalogue coverage and acceptance",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "6728e397d74df8cb7d87ad0e5c59369ce2965a19a399fee6d6c30910bef41846",
+  "inputBytes": 654089,
+  "rgb8Sha256": "5a4c8c9407a5a539ef14b1d982f060d8facd41bda436d348b49c6a450b35928d",
+  "sha256": "248d20536061836f657dba0404a5df5c7fc4b0e307764f1fdb793860a77836db",
+  "bytes": 1730296,
+  "seconds": 2.671,
+  "encodeSeconds": 2.4041,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

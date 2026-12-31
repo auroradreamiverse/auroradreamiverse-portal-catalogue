@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: American alligator / motion timing and mechanics",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "b000d7e7eca7e63dcea7742311ef9047912a52ad5978a7698e8f98db793c197f",
+  "inputBytes": 627779,
+  "rgb8Sha256": "49725b14f62a0d24d8076a32db655b65a42ef81bc707747e54e8d79a1048d754",
+  "sha256": "afaacccf770894873bb02597175d1b193970d31b6489c040bca3164a6a66393c",
+  "bytes": 1279445,
+  "seconds": 2.5155,
+  "encodeSeconds": 2.1349,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

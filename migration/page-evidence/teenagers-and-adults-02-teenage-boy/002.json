@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  TEENAGE BOY - BASE & COMPONENT DETAILS",
+  "sourceSha256": "8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8",
+  "inputSha256": "340409f423c567ffbec4964b3ae69c634975efbb2ab1700c51de9f0594270d37",
+  "inputBytes": 1972466,
+  "rgb8Sha256": "5c5702f1bbd191ad6a0b35079c968c79a928c2fd60f6ec7c2f591a5ae65d9f66",
+  "sha256": "c4275566254d2936f5a5fe085b0e1c2905402304149268ef8ae3593da227b439",
+  "bytes": 2966025,
+  "seconds": 3.3156,
+  "encodeSeconds": 2.9401,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  FIREFIGHTER - VISUAL STYLES 06-10",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "db5a61839fca4e0f759d3278a18c0d0fc7788d2f92471eb545d8423880153411",
+  "inputBytes": 2793217,
+  "rgb8Sha256": "45fc435c4b2e7afc634e5dbdafdaf0cc8db01238433d911208f4ac5befc7e854",
+  "sha256": "9724582ff3dd95b9592f48164b1626e428453932c97e4e83f9714b137072924c",
+  "bytes": 3831307,
+  "seconds": 3.6039,
+  "encodeSeconds": 3.1928,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

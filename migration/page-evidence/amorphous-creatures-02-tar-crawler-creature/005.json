@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Lobe-driven crawl loop",
+  "sourceSha256": "cc1376a940e5a4585869f0449caa2524f25bd724489086e7df6372812db91d43",
+  "inputSha256": "784f06e3cfbe97fd8de2a51a70e674650bb11686d45aa66eae9eda17158bbcb8",
+  "inputBytes": 1949608,
+  "rgb8Sha256": "592a4cf54301643b1e359fa351340924046ebfe8b59d6a01de883c3fd59ddfe1",
+  "sha256": "77e3bf5c2117666e3c0cad73fabd7a3b9214b298040e0bbe50cd457d06ad63c1",
+  "bytes": 2550505,
+  "seconds": 2.0905,
+  "encodeSeconds": 1.7766,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

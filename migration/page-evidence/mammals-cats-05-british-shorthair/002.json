@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  BRITISH SHORTHAIR - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "e6adb194dd899e5780a775ffa2216711a396988ab0070cc57d3b173b1a4fd2b1",
+  "inputSha256": "7677f001f904183d81e122728751e361e83a53d46be37f77602b8de8d4966325",
+  "inputBytes": 2540048,
+  "rgb8Sha256": "1af4446dd29875595899bf691547d25284a07526249a885c2544342599278f71",
+  "sha256": "80a8504871ca5606238c9f08a161b9589ae11ea9e2167b240b559e322762af72",
+  "bytes": 3200467,
+  "seconds": 3.3203,
+  "encodeSeconds": 2.8712,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

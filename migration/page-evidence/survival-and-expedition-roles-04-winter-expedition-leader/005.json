@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: 05  WINTER EXPEDITION LEADER - POLE-ASSISTED WALKING LOOP",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "2a0c6ec69d0563296bbf5436b48b0d21bc3709631ea6110b3a0803d2ad350528",
+  "inputBytes": 2491971,
+  "rgb8Sha256": "db7f26c89aea4a8dc8d107ccacd6c0737fed1684c284a876368c8d53193df45f",
+  "sha256": "aca99120b706e6eacfab0f67c6f56a104666511dba21d8098eef09cf05142c63",
+  "bytes": 3582604,
+  "seconds": 3.8877,
+  "encodeSeconds": 3.4358,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

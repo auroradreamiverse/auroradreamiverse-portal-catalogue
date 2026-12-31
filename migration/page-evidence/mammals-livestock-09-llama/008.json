@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  LLAMA - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "15d7100688e7b5faf9ac85fe209c0fc073d875f84c6f1f873558da7432ad0adb",
+  "inputSha256": "a2b2c7bcbf87bc5c12ce986523c267c3fdac6b481979c2d6843c774a71ad3c35",
+  "inputBytes": 455894,
+  "rgb8Sha256": "a611e5ab1c3a2f1ef9aa4d300f71c273d133ef1533f4663bb1119e2a6ffd8ab2",
+  "sha256": "e5a1a70e1733eef6bac482dcba68fd6b1c07f5016858356ce10b974599543c76",
+  "bytes": 970409,
+  "seconds": 1.522,
+  "encodeSeconds": 1.2975,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

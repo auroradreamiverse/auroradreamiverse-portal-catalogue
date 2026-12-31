@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Bullfrog / visual styles 06-10",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "e72f9f2f7996054c5b090c160979c027a20da23654c6e5ddbb0b6ad7492a8518",
+  "inputBytes": 5474862,
+  "rgb8Sha256": "b809c826c7dd9c8588da0a58b8e68fa5007f47451f18bdde64ed001eaad4b380",
+  "sha256": "cd9f0a999a112035604ed6b9c03e6aa0ccce9c5150386a8d07f1cabd84f29ac2",
+  "bytes": 6637936,
+  "seconds": 4.2818,
+  "encodeSeconds": 3.7692,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

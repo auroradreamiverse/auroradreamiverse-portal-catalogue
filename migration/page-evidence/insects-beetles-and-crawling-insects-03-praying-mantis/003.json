@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Praying mantis / forelegs-extended pose",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "545b964890204db5866fe4ce043a56601c52568171ef3deec73d0932ea880d85",
+  "inputBytes": 2824009,
+  "rgb8Sha256": "3d2be98ee350157d407583e394adc9593f00b540031bbef239d5f54dc440389b",
+  "sha256": "1e48789dba1283abb369bacbf240c2d59ec9451150e10b9d1fd55a6ba576ac3a",
+  "bytes": 3847056,
+  "seconds": 3.6815,
+  "encodeSeconds": 3.2563,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

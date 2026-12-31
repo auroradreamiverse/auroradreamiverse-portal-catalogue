@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Forelegs-raised pose",
+  "sourceSha256": "de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351",
+  "inputSha256": "52fd7cb99a1ded444b327826876453dee833ca522983daa526288ed99bd406d8",
+  "inputBytes": 1923322,
+  "rgb8Sha256": "e8b63872ee74fb227ffc9badfdfba50c9d4b7497e0254f739cb522494ae27b0c",
+  "sha256": "3d3417b9a2d6a32a9927dca8bff67ef007d6caa8db729e0cd08099f551217295",
+  "bytes": 2457256,
+  "seconds": 2.5424,
+  "encodeSeconds": 2.198,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

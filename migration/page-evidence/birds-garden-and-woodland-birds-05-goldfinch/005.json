@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Goldfinch / motion key-pose studies",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "23c8483befc1b697c40911f661faebfb412b44552368b0389e8316cac8dbdf43",
+  "inputBytes": 3388714,
+  "rgb8Sha256": "ceefee0444c165b08954a7230c390d023690dbbfb05acc3aec889729e9b37bba",
+  "sha256": "8885a6325a49f3b40574848e8aa713b82fad0e614f4abdeb8332dce971584411",
+  "bytes": 4415994,
+  "seconds": 3.6984,
+  "encodeSeconds": 3.2337,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Giant panda / feeding and prop contact",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "b5bd4be7dce4c682d0eb71787f236e8b6141d2e8de75557b7f0d3c9930686674",
+  "inputBytes": 3385605,
+  "rgb8Sha256": "22eb743b7e3782e7e150b17e849e61fa20f6738bc43902bd4690f46522440374",
+  "sha256": "fa5842c8f0ebb693f7f4ada0b34da307427ae4637daa98de9ddc885f3a302557",
+  "bytes": 4754143,
+  "seconds": 4.3779,
+  "encodeSeconds": 3.6997,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

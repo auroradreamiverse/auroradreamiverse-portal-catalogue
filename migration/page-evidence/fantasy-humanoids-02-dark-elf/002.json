@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Dark elf / anatomy and materials",
+  "sourceSha256": "f40071db643db9efc8cd3eebc4182a4a0a38e10c6946ff51ec5b3f65ec124bf1",
+  "inputSha256": "beb51d68eb6e9478b22cf78e68bc5d9fe1cbb0eb43763d5ca4dba2db0583a255",
+  "inputBytes": 3881201,
+  "rgb8Sha256": "1b05d60c9c77c3f7a05c038918da2ba9395d81c0ced2f8b5c64ed895a1b4e46e",
+  "sha256": "291f3073549df4f6bf708c5f5e22909fd0f80e43f2f005701846664c72689f34",
+  "bytes": 4783605,
+  "seconds": 3.9632,
+  "encodeSeconds": 3.4441,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

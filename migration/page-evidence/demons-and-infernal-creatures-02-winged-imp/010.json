@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Winged imp / catalogue coverage and acceptance",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "678b87db9472ae159b3e30a74389ef130269569871837e2978bb51d2f8c535e9",
+  "inputBytes": 661407,
+  "rgb8Sha256": "adcea821a53b824f8fcc104b67fca12b92f27aeb2e89e8a9f2b3f1aa06fc5ee6",
+  "sha256": "cc3aad7aa0acb177a194f861155c816d851b60dd74d672fa86c01a312763fb44",
+  "bytes": 1674574,
+  "seconds": 2.5596,
+  "encodeSeconds": 2.2755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 BACKPACKER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "44b3d7b7d80457c2d5a81e07f774ab4842d316e9f7e42ef18738ce1e0a3eacca",
+  "inputBytes": 514948,
+  "rgb8Sha256": "d41d1f88cfeceb984d589949ac744b0acf5a2ac50f394fc6b0cb4a78de46e969",
+  "sha256": "cdc56d76e0639d47ff2daa5cf02cff4dfa3ea0c48ad4f9e10465bdd7b0fa1966",
+  "bytes": 1826480,
+  "seconds": 2.6941,
+  "encodeSeconds": 2.3674,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

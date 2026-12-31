@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  HIGHLAND CATTLE - FEEDING AND RESTING POSES",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "15dfcc7c77a3df7544a37d14e1e377eac0825ee7396c7db7d4d973485d6c5da7",
+  "inputBytes": 2544960,
+  "rgb8Sha256": "03099757e9a22c21488f472b15077ee5710f36eff7c7ba786c273e8b78432254",
+  "sha256": "8791c2299a23d0eb23a1f06049b314e13e4e3b201ba11f6e8bded09db0cd4029",
+  "bytes": 3198242,
+  "seconds": 3.2077,
+  "encodeSeconds": 2.837,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

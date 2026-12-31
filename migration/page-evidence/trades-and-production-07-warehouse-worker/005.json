@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  WAREHOUSE WORKER - PROP & CONTACT STUDIES",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "cc46bd531b8af3dc791d5e8011e244657434ff8c6f39cf66c214a5487485f210",
+  "inputBytes": 1964524,
+  "rgb8Sha256": "2148d8b231dd76405a39baa66e836644e3ec09d1f9b4cbc91224bb09c4e2c0cb",
+  "sha256": "9c985a2e65fa4a1b778f6a9fe28d271f3a1018475554b33066fe88a08f398ab6",
+  "bytes": 2908578,
+  "seconds": 3.0041,
+  "encodeSeconds": 2.6325,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

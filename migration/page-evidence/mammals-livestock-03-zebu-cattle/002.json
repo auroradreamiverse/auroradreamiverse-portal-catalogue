@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  ZEBU CATTLE - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36",
+  "inputSha256": "d6cebea0c085fff1b01a0d5ee0ead21763a14b8301ae08829dab7b0d70f0d361",
+  "inputBytes": 2304740,
+  "rgb8Sha256": "374dc92a01120f83d5b88699c78a2eefd0ba28e694a958a967e1d6f3860052d8",
+  "sha256": "576a9ac61b6535ebf51534b5ec24cc7cd790cfefb3eb16b9545f2fcaecf76910",
+  "bytes": 2979074,
+  "seconds": 2.4542,
+  "encodeSeconds": 2.047,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

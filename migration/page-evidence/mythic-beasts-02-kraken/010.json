@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Kraken / catalogue coverage and acceptance",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "36c2e04b9d3cf590db6d5073a90471e112ef7bbdc22c1ddc01d0d0067d94daa4",
+  "inputBytes": 628818,
+  "rgb8Sha256": "acfca7357abb1bcee2f8090eb63437868749545d28e2fabf54c79821b22dbbbb",
+  "sha256": "79a42adc215186ca7163f494f1abc307117e04a5ef9c78a2801056009efa9a47",
+  "bytes": 1828583,
+  "seconds": 2.7515,
+  "encodeSeconds": 2.4295,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

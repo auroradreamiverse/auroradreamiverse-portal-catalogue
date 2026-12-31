@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Chameleon / visual styles 06-10",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "b94205ac25be1c3985acd202475dea493622a5d3625cdd0dfe7365ebd6245bc7",
+  "inputBytes": 4673540,
+  "rgb8Sha256": "c9928a628d572267442e54c0278fccb2f95372a4cf63d8af8db4788be671caa3",
+  "sha256": "4edf5a85f903a1461e4bab43fd577a039a321384a0f25d8e0f618be8f5e3c955",
+  "bytes": 5426869,
+  "seconds": 4.6009,
+  "encodeSeconds": 4.1594,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

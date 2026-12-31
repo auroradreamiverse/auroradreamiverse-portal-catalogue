@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Caracal",
+  "sourceSha256": "d5417c67260f3b25a9d94611e4e594eb6f83260aa314529e78e3e4cacedb38fd",
+  "inputSha256": "be36ed7bcd11cd7adf0aa301a9275c9008e790541d4d13df937d984eee273e9f",
+  "inputBytes": 2724401,
+  "rgb8Sha256": "e2cd807b10e53e668cf8c943cd7a9d76ca45d81c1bfaa0f156910b00abf47942",
+  "sha256": "549638541259e2faf6a6c91c2ecdedee772859cf07872254f0faa5a1b8f41e8e",
+  "bytes": 4143207,
+  "seconds": 4.067,
+  "encodeSeconds": 3.6019,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

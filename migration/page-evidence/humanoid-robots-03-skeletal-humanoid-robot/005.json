@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Skeletal humanoid robot / folded kneeling pose",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "8ef10bb5c64b63c40f66fca892849240fae61b023f7c75796b5ba0b427e97be7",
+  "inputBytes": 2293008,
+  "rgb8Sha256": "e69752cf6e7ec6e75894200bbda4d7668d6b619fcaeeda8641848ec55c703ba9",
+  "sha256": "05676c0d7224aa0d7b8db74c83a92bbffe2599a273fb9e1b8c2e6333d54994a0",
+  "bytes": 3286613,
+  "seconds": 3.9481,
+  "encodeSeconds": 3.5438,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

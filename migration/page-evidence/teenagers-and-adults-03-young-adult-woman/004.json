@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  YOUNG ADULT WOMAN - WALKING CYCLE",
+  "sourceSha256": "a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94",
+  "inputSha256": "c4e3af3770c9908b4d4d28a6df791aa8c05c7b4376a35c96016df0728dafe402",
+  "inputBytes": 2571621,
+  "rgb8Sha256": "07a37a4214e419409740128b86270f59b4f714d5d5f08d2109c8728a01bc8f9a",
+  "sha256": "81ead2a5b0b1db29d73de2bff8f9074be0961251e13f3f41062a777bd0bdbe25",
+  "bytes": 3909745,
+  "seconds": 3.6886,
+  "encodeSeconds": 3.2526,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

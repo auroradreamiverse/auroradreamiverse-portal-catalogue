@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  BACTRIAN CAMEL - WALKING CYCLE",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "0f75d0a52c875568c9728139f68a98e09f25f58f3472b0f8652989c148290e5a",
+  "inputBytes": 2541897,
+  "rgb8Sha256": "708adb2ac0dd874cd302e1e294d9db0d7263d03a2a5a44438cf0d1433d24ad16",
+  "sha256": "1b4aaee0d5c0f6f78ea43b79993a8febb6459f9ca837894e6e0b9f96b4fa5604",
+  "bytes": 3029525,
+  "seconds": 2.6116,
+  "encodeSeconds": 2.2404,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

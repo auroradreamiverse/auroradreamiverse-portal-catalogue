@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: 03  DESERT SALVAGE TRADER - WRAPPED TRAVEL CONFIGURATION",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "7bac066eb2748229f0cc3ed64e375360304f6a5ffa7542e316748e7aba810fa5",
+  "inputBytes": 2667107,
+  "rgb8Sha256": "71e158aecd14abe975efdb583699b41728d6710ed93ce64b2d137a077f454707",
+  "sha256": "4cbc5634f60b368f29ec95271a76da975bdf99a6500c80acdcc2951032f8db49",
+  "bytes": 3575853,
+  "seconds": 4.1368,
+  "encodeSeconds": 3.7137,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Otter / timing and motion controls",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "dc8667b4478858eb03c8d3b551bc78ab1dd48299bc9b1c57586312521ad2324d",
+  "inputBytes": 1710094,
+  "rgb8Sha256": "855b82d4002bbef21de00097de90523d22e3a2cd119cd6a364851ca89f6b83e7",
+  "sha256": "b2ec4b92330305ee9ab3e6dbfa6b742d3e530a573eee4a943edc64649e7f4f96",
+  "bytes": 2350509,
+  "seconds": 3.0456,
+  "encodeSeconds": 2.6583,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Fairy / rig and production controls",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "1cd653158d98eff1c2a3bf2c36e14059c0a3dc65fdb1fb445d96e30b23186dac",
+  "inputBytes": 570860,
+  "rgb8Sha256": "54151dda055d515b803d11d6fa5501f442d987812b68adb7c9a18f31dc5e03a8",
+  "sha256": "31ae79c787b70d7c9efb600b58b57b54d48f3428e3ad85953905ce96180d7886",
+  "bytes": 1652429,
+  "seconds": 2.3942,
+  "encodeSeconds": 2.0041,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

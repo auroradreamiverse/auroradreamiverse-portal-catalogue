@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Wasp / anatomy and materials",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "de47a7c65d54469baf4a1c6c8f40dd8d999391f51e252ea9aa6a7bccd65ad552",
+  "inputBytes": 4157845,
+  "rgb8Sha256": "05cef31e00b35ae5ff312b02a34c7099844a1fda642ea5991ff90e93bf1009d7",
+  "sha256": "dff9070eb594da35d2f45645507f223ef152d9ecabd6e777451b19874c0c05de",
+  "bytes": 5093258,
+  "seconds": 4.8801,
+  "encodeSeconds": 4.2917,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

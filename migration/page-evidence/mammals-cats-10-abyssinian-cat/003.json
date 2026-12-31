@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  ABYSSINIAN CAT - SEATED AND GROOMING POSES",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "3131c29961020a54fa5e98e02d5d0c1540df072175fe65952dc949fca958a1c9",
+  "inputBytes": 2116748,
+  "rgb8Sha256": "7a9b20df94c6321a78fcbd123d913b6cbe69afe5593b00eed8db3b8632ba20ca",
+  "sha256": "95983348e2715eb6abcc1a150b24b2dd25765efaa3aa45d294ffd417dff816f3",
+  "bytes": 2765279,
+  "seconds": 3.108,
+  "encodeSeconds": 2.7385,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

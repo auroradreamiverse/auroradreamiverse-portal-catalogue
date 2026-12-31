@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 UNIVERSITY STUDENT - CHARACTER ASSEMBLY",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "8cde96b936f14f259bc3356175b87eab2f026a12d8706708d4b54a3321cba6d5",
+  "inputBytes": 1864362,
+  "rgb8Sha256": "9ea2b549244708ff26b106728775a41be3fd345903e61e497085a4fef89ad3a5",
+  "sha256": "6e39241daffecb625194134cbea7814362af5dff463ff9663d44eb751226649c",
+  "bytes": 2970550,
+  "seconds": 2.6533,
+  "encodeSeconds": 2.2962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

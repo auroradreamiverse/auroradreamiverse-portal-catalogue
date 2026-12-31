@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  ABYSSINIAN CAT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "eff0564c69b6d8290f74f45005eb0ffca39bca9740a7297821af033ccce0ba79",
+  "inputBytes": 442926,
+  "rgb8Sha256": "28470de14946be8171e6eda1947fc1e1e9b1661148e8e15adcc45fb1e8a989fe",
+  "sha256": "b64dc1a51fb6f423d8a0cce62367d97e30bc6fa4db9f17b8a43a10ded711f31a",
+  "bytes": 994868,
+  "seconds": 2.1393,
+  "encodeSeconds": 1.8106,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

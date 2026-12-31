@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Grasshopper / visual styles 01-05",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "9fa1ea16b9be338d63276d4c40f2aa115cd8951a6113a2094ac8bd857414c4a9",
+  "inputBytes": 5222641,
+  "rgb8Sha256": "d4257ac5d7df791d311934647e80cd57b98b27461eb1edbbefd3ec0532e624ff",
+  "sha256": "25251d625b8133d18b4e62c97e0b8b3fb29da6dae8b699778a16e99c7f09e061",
+  "bytes": 5997866,
+  "seconds": 4.8617,
+  "encodeSeconds": 4.2966,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

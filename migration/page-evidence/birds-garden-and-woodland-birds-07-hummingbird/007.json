@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Hummingbird / rig and production controls",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "5681648fd525c047bbe3dfad395f88f0aa4ad596cfe81a209bdb1561853f1ac2",
+  "inputBytes": 611891,
+  "rgb8Sha256": "7c341dce0bddf03d1088ce1772d8685dcb849ac87b61468c1bdb0dc0f11c3552",
+  "sha256": "043b426d1339c6ce005b4c98174b26a1526b23718cebe1ccd7ced1026428bf5d",
+  "bytes": 1737084,
+  "seconds": 2.3812,
+  "encodeSeconds": 2.0346,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  YOUNG BOY - VISUAL STYLES 01-05",
+  "sourceSha256": "200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459",
+  "inputSha256": "17620ee6fbd0d2e0e4892e8cd8ffafbbff1d7c7cbead7de277075e51ab1506ec",
+  "inputBytes": 2362016,
+  "rgb8Sha256": "efdf46d17a87baa4dc73cf8232e12fd965be2377191072c7de17991b7e866fc1",
+  "sha256": "fbaac87308ddd27fcf0e4d10a07dcbbb3ebc075c84d4507d16ac0894fcf40723",
+  "bytes": 3345757,
+  "seconds": 2.7812,
+  "encodeSeconds": 2.4331,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

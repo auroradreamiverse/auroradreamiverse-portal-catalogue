@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  TODDLER - VISUAL STYLES 01-05",
+  "sourceSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "inputSha256": "584d583d98feadd23ea3b7f392d5f4843cf291ffbc89919e80d5772f0608d409",
+  "inputBytes": 2383922,
+  "rgb8Sha256": "4318fe09ead2a42478cf530be470935e0428ac05936e29d08ccbc95c82789ae5",
+  "sha256": "361eb1a092a9e13b68b2e9f5c39516a569f12b786822f7a7e0ad433339069daa",
+  "bytes": 3366059,
+  "seconds": 3.0811,
+  "encodeSeconds": 2.6749,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

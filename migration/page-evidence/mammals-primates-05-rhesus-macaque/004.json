@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Fruit-feeding pose",
+  "sourceSha256": "25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a",
+  "inputSha256": "402c205562af88ccb6b07925648834912075263bed2528b25d2a68a4031d31f2",
+  "inputBytes": 1531481,
+  "rgb8Sha256": "f492abd00c97833bc08479b9988c41d3af1ecdcdf2b68514e2016ddb2082ba7e",
+  "sha256": "be2c4fd1a39d1449e07f31ebbf2e9cca554c70ef5159d25fed3b7829abfb68b3",
+  "bytes": 2116181,
+  "seconds": 2.4505,
+  "encodeSeconds": 2.1257,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

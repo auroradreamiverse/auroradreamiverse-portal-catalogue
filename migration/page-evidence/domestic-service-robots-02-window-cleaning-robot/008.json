@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Window-cleaning robot / visual styles 01-05",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "9dc78fdc814149aebc3e39cc7cf8bbe0d59e09a0a1136dabb14ae8cd671f507b",
+  "inputBytes": 3385795,
+  "rgb8Sha256": "4de5edbd8461109449c7d81ef382c7cf02623c222fb0d56d18f1f1a70b6e25f2",
+  "sha256": "43c0e5aea2d9c4026cc982e5cc5a006fe4b58e2777ddfd0fa2a71783b0c2d1a8",
+  "bytes": 4201552,
+  "seconds": 3.7346,
+  "encodeSeconds": 3.3086,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

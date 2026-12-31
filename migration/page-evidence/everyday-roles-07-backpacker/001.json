@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 BACKPACKER - CHARACTER ASSEMBLY",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "1b6d27072629e9fc7c0af3cb90262912bfda682615e7e0987ae101fad1fe9c89",
+  "inputBytes": 1864381,
+  "rgb8Sha256": "8590b718fea23fe16ceeb7d0825bf1c445f0a9cb6572d23ec8db5fb4a8fd842b",
+  "sha256": "f290a1fe2bb03d6315e6b88f35b30f40c1f8df7698a328ed2bc4f13ffc5bb65c",
+  "bytes": 2999704,
+  "seconds": 3.1742,
+  "encodeSeconds": 2.8006,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

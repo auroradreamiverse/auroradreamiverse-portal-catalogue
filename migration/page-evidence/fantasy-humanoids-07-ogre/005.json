@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Ogre / arms-raised display pose",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "650c3b8f0421d2a57207d48411b612fc8232c3671a48fdc3e50b1f359ac9de13",
+  "inputBytes": 2814633,
+  "rgb8Sha256": "653f36a08fd4d38721e1c47e0a24a1cac0c05da531bf254f89671236bab116c1",
+  "sha256": "7b810bb8bffbc7168b9cc9318cce81cfcef3c06b72e1b4b9033b79118102429f",
+  "bytes": 3962448,
+  "seconds": 3.9503,
+  "encodeSeconds": 3.5079,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

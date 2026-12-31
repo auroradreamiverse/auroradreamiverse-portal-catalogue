@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Goblin / arms-raised display pose",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "7bfa1a6dda0dffdc7045eb1d88042945c59c421fe130b28fe4671e33600b16fa",
+  "inputBytes": 2465768,
+  "rgb8Sha256": "26236170fc3510450b2f7264cf9ef81ce50428dfd037ddea1c9f2f867421d8e9",
+  "sha256": "f4bceafec67bf1386a927b8f92ae83acef9187a192fe7a00df36d82727e6f70f",
+  "bytes": 3538953,
+  "seconds": 3.7874,
+  "encodeSeconds": 3.3374,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

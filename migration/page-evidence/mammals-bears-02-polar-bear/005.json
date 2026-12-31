@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Polar bear / walking key-pose studies",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "e4b801e8bb8443aa5e9070f30bcb43608d348ac8b6796904b144269a21ab34b8",
+  "inputBytes": 3055837,
+  "rgb8Sha256": "44b7255d9b2c44418418d72bcd0d7b295030b37ecc31f07735fa6ae723a74b91",
+  "sha256": "6171ee4c3c14a041a088c3c4e8d19027bc3bde904ce24958e03e29df20cb2ff7",
+  "bytes": 4032508,
+  "seconds": 3.4867,
+  "encodeSeconds": 3.085,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

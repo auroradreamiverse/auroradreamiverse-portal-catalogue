@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08 RECONNAISSANCE FIELD SCOUT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "100de6dc72a334304b8849fa30d956a3a00a15152dd6bb2c048b8a1e67fd2eb3",
+  "inputBytes": 446385,
+  "rgb8Sha256": "25d3fd60165488aedad1bd2c8c1a32f602df507246a13d66ea242621edb130fe",
+  "sha256": "2dc759beeb26cc06cf6310a036a5694ce00a338ed6de1e8db82df0eb6bffc3fa",
+  "bytes": 1372573,
+  "seconds": 2.3086,
+  "encodeSeconds": 1.9514,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

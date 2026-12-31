@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Seated resting pose",
+  "sourceSha256": "e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27",
+  "inputSha256": "76e233be9701df40ff386ee295d699757827db2d5faed5af8aa6a81971830f3b",
+  "inputBytes": 1564832,
+  "rgb8Sha256": "99ec3c3e67080127e869646a9dcbb3360a3b7f3c91a7318308c66e1b9a18821c",
+  "sha256": "0d4fc58a572941dbf620d51f213f122d55907ab311696ec83cdbe6b09670e9dd",
+  "bytes": 2343239,
+  "seconds": 2.6862,
+  "encodeSeconds": 2.3304,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

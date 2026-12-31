@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Retro tin robot / stiff-legged walking cycle",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "b03d04e62534fc65e7abd59f0491c17606beaeb63d79c314305cf3dcf51ffab4",
+  "inputBytes": 2312466,
+  "rgb8Sha256": "fb68f6d0672bf7f78366621c81dbb2043108fb9d10e366d1a9b3bf005f743dc0",
+  "sha256": "95d4c68106cd8f0620ee9ff59cc3f329041964164c4ebaddd719c78faa9dcc5e",
+  "bytes": 2973109,
+  "seconds": 3.7132,
+  "encodeSeconds": 3.3399,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

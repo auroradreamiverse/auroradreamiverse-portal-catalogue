@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Rattle motion",
+  "sourceSha256": "6e6242f39d5d47a6a675c61a9944f7085098cfdad38863684b32912a439649f6",
+  "inputSha256": "f3ea9cfef04ba40589d55e3e6bc560f8cb5caa50d56dfb54f8917ab638318c70",
+  "inputBytes": 2147341,
+  "rgb8Sha256": "43379eec43eaaff8d08a103f0c94cb321b1111e2cf30dc8b9cab3371c7e5bf5a",
+  "sha256": "9e6cf8adedc08335a80a84bd8420a8fb721e817cb7f57f88f42d422529771620",
+  "bytes": 2546794,
+  "seconds": 2.9258,
+  "encodeSeconds": 2.5622,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

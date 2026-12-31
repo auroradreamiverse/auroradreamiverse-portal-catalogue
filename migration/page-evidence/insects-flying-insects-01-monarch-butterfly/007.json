@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Monarch butterfly / rig and production controls",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "90f668880cc47d5d5f98f6f5cfc1d6966089560e3994b9398d24acb10720a04d",
+  "inputBytes": 637257,
+  "rgb8Sha256": "fe690b5597a91f7d64302be420393ef6fa3e92bef63cb592e13819f2314d89ad",
+  "sha256": "fc62a10e661f614287976b9ddc8f90fd861d7112087f0d5481d2bb59df0cb2eb",
+  "bytes": 1491595,
+  "seconds": 2.4176,
+  "encodeSeconds": 2.0479,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

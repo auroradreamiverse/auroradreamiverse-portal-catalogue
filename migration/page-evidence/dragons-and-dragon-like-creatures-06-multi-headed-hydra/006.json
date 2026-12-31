@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Multi-headed hydra / motion timing and mechanics",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "f61159809df508ae3bd15e4584caa1570d967a66e4c8408ccde0ff1796fb8493",
+  "inputBytes": 719891,
+  "rgb8Sha256": "4eeb7ab8bba212938e4249adffa9468ea6ed41106543f28844dbaf138e0b0c8b",
+  "sha256": "4fe53a0de804f5dfcfd2dc5da35ff65937bc3e5edd9c84759cfd832f889bd6ea",
+  "bytes": 1657093,
+  "seconds": 2.5633,
+  "encodeSeconds": 2.2783,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

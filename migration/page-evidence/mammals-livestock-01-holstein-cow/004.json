@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  HOLSTEIN COW - WALKING CYCLE",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "3970995e36aae813f7cfbcc030730d9e13546a00ad024979fec43959ae54ab5e",
+  "inputBytes": 1982624,
+  "rgb8Sha256": "d6e82eb87c6b7beaf6fa5c5ca43be8c59b069e04530ce008f75f6c354809e241",
+  "sha256": "f6967723c231e9a190f52f5df698b03083b148bc2f960f4e85f3a44a63603901",
+  "bytes": 2617314,
+  "seconds": 2.2697,
+  "encodeSeconds": 1.8732,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

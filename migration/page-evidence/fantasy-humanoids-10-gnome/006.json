@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Gnome / motion timing and mechanics",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "2f66581c58028ecd42ce32b715880d7279f1cdef471ef8f2fb37659e26d4e648",
+  "inputBytes": 583023,
+  "rgb8Sha256": "9571c11756b63fce334bf912427789ebb43ed7fa55a04299fdee042acc43f927",
+  "sha256": "8a2ccc25e0bf0785065631989f9beb0dda8305ef0fa7fabfa693866d88ca6a06",
+  "bytes": 1438932,
+  "seconds": 2.4691,
+  "encodeSeconds": 2.1826,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Phoenix / anatomy and materials",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "4a157395ae3ef1282a969855e40d014a68368970c1c46fa9b33f5e91d6c45a32",
+  "inputBytes": 5066679,
+  "rgb8Sha256": "c4d3ed1597199be5d3830f6208680263cfe93bd02c1bd385d54c7424e311d0f3",
+  "sha256": "58e0d9ca9e4e8a25e03b5b3d9a365b9a6cbe937b8a4a2cc11d17f338b2457b78",
+  "bytes": 6468394,
+  "seconds": 5.1406,
+  "encodeSeconds": 4.405,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

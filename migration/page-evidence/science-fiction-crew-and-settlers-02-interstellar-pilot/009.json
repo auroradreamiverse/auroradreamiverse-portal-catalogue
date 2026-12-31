@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 09: 09  INTERSTELLAR PILOT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "58621dfc7271cf8862e005cf8e1d22803a3246753100f365de0a87517b352a4a",
+  "inputBytes": 508242,
+  "rgb8Sha256": "e4d38189e3deddd46db01f8cea5ef108cf7618413b0f493519122d8e7ccfcfe6",
+  "sha256": "b637d7d1a55637e127efc5e0add3df7e47cb5c26e4e49e095bad2d22942f0cfd",
+  "bytes": 1218968,
+  "seconds": 2.4521,
+  "encodeSeconds": 2.1336,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

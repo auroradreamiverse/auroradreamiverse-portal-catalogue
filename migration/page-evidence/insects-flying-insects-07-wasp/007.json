@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Wasp / rig and production controls",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "5e1e3d29a5124cb2746fed92b404b6ce9aeae3bf8d5da28f63958975177666d3",
+  "inputBytes": 614066,
+  "rgb8Sha256": "4b05a63e654034b002fd411888a52ddc2e905e38f8d28727230cae194ebf1524",
+  "sha256": "83c991290ad3d6453c77875a6dcb2532e6ac4fee67ca5479ff54b0bf34e26414",
+  "bytes": 1447390,
+  "seconds": 2.7996,
+  "encodeSeconds": 2.415,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

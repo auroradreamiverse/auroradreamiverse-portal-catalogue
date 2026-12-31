@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  MEDIEVAL LONGBOW ARCHER - PROP & CONTACT STUDIES",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "8edaf41026d25ea5ff630cf61b6c4970435fe1f33b941b37b571705d67988772",
+  "inputBytes": 2820437,
+  "rgb8Sha256": "13e53486289b5aceaa63b300f8347a0237e35fb98540f8cb3b9140809689ed6d",
+  "sha256": "d9cfe5a5ee8bbe0acf5dd1b1e55826addfe4b43a3dca944c0375cd1a7068444a",
+  "bytes": 3888921,
+  "seconds": 3.7869,
+  "encodeSeconds": 3.3523,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

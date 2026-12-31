@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  VICTORIAN STREET DETECTIVE - BASE & COMPONENT DETAILS",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "0b99b9e2a3617ef76d52a023f8c4f5e8f0396820b9d59c12eb26a70a26fcf8d0",
+  "inputBytes": 2307648,
+  "rgb8Sha256": "49e40eb8bade3326a48d4921d62a1cd0d04ce63734ba233f452db59171448c3f",
+  "sha256": "101bb880144a67741c63569c312981424cada7d443214ee64ef46b6852387911",
+  "bytes": 3493783,
+  "seconds": 3.8646,
+  "encodeSeconds": 3.4835,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

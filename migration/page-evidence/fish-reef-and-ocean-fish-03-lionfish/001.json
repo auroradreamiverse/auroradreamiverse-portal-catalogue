@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Lionfish / turnaround",
+  "sourceSha256": "72fd43b66816db8b64bba178b661a1d17e04cdee80c7e0b745e030a3bbc4cbcc",
+  "inputSha256": "06042d582457e313d327c5daaf3850b68cafc4f5597453ab513b3c4c4cd50a34",
+  "inputBytes": 2048551,
+  "rgb8Sha256": "118709b3ffab67bb3f015ff6db30110cd2a9f9ffa56406b6e594ad6975b1966f",
+  "sha256": "edad3d39c424d0fb4eeea0ae187759d2d3a8732d9c1b1085ba417a41fb102a55",
+  "bytes": 2475477,
+  "seconds": 3.1569,
+  "encodeSeconds": 2.8553,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

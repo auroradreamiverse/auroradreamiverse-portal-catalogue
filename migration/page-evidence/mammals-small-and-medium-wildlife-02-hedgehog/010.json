@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Hedgehog / catalogue coverage and acceptance",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "a9ce4966acd9b1c952988b0fce248551df86b11bbb5581214c914c1b5d9a79ce",
+  "inputBytes": 559442,
+  "rgb8Sha256": "eb0b4a7f69746692b26a441511ae00388f3824f86e0520a8549012cb7e8cf7cc",
+  "sha256": "56d16e8290d3530a80f27e8403bcbba8011deb186a143614de7224eb78ec6c87",
+  "bytes": 1465536,
+  "seconds": 2.855,
+  "encodeSeconds": 2.4643,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

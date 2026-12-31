@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 MARKET VENDOR - CHARACTER ASSEMBLY",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "d2aee11f02ff9b6e60541af166d884e8f989067214f4aac7515d207ad5f7bab5",
+  "inputBytes": 2133683,
+  "rgb8Sha256": "9ce594e1451f260e446c64ef8ae83a0b1eeac09fa89094edf5f481196a2aeb83",
+  "sha256": "bb7e078c80f844a34eef5b9d2f0334d8ce7ae2f2561b0112255ea19536825fc7",
+  "bytes": 3277381,
+  "seconds": 2.9502,
+  "encodeSeconds": 2.5584,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

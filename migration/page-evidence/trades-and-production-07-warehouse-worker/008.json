@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  WAREHOUSE WORKER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "59221adef8eb19759fbd73add0fec1c656778abbbdfc30714ed1300df7de6e34",
+  "inputBytes": 577843,
+  "rgb8Sha256": "dbaad59407f39c5f8edbbee86fcbdbcb8a828150e83955464129d1eb26518f5c",
+  "sha256": "b54224fd516f8c8416357389ae045d725a14a86791cdf170960c9b12589fabff",
+  "bytes": 1529194,
+  "seconds": 2.2271,
+  "encodeSeconds": 1.9366,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

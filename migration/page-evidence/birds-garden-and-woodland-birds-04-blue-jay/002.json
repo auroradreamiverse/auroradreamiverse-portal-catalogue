@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Blue jay / anatomy and materials",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "1dddfe75ac3531500235510de83f3247a4cb53ace030b53ff281c9d85f554486",
+  "inputBytes": 5239940,
+  "rgb8Sha256": "1571da677ded844e770894b2e4eb50c2df7c50adabce03ffe39ca450c6ae591e",
+  "sha256": "b9a1b1e1ffc9e17ed347b4cd365b07f6be1650fc60181f3cfc7c0979aefce33b",
+  "bytes": 6337867,
+  "seconds": 4.834,
+  "encodeSeconds": 4.2638,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

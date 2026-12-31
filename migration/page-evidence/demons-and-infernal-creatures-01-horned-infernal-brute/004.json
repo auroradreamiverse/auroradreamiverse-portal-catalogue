@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Horned infernal brute / heavy locomotion loop",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "78903f651a8b7773c58708c21f0e1866e31d0ce21125b66d5394166a17072299",
+  "inputBytes": 2704367,
+  "rgb8Sha256": "31869d52d2d67392c98b6d1ac49020f569cb1cfeb6023d006527e5d1b8868550",
+  "sha256": "b4c8879759d378d73ca3cd53e7edeadb079123870d5080aa9bbebf43894bb420",
+  "bytes": 3599149,
+  "seconds": 3.2744,
+  "encodeSeconds": 2.901,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

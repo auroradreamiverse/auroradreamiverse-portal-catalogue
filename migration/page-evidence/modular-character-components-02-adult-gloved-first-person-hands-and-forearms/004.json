@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Palm-button interaction pose",
+  "sourceSha256": "0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e",
+  "inputSha256": "bb5fa5aba528e89b092f0a12c6e44bb44cb83ae1ba3adbb6a8225478aeaf32d2",
+  "inputBytes": 3915406,
+  "rgb8Sha256": "0a4e90fa184e6172b83a3ae1a4f7f628de72a8bad778f58a6e938e6eabc2a6fe",
+  "sha256": "dd8effc6143e71eba92363d5a111832beb6a9519ea75e36dce9ef3cb87c498e7",
+  "bytes": 4664465,
+  "seconds": 3.7879,
+  "encodeSeconds": 3.3266,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 09: 09  VACUUM MAINTENANCE ASTRONAUT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "32524569f718175ff7b253066979bf44fb0e9f0eef538c9353433ca0b302cb89",
+  "inputBytes": 530984,
+  "rgb8Sha256": "439ea35b07c3ec5734cd5795ac8a9bc71cfa99413c8e07ed53c9d940bbb8b4a0",
+  "sha256": "f5d69ac9c3db5020f15f92b79d94f749bfeed5982304fe59a765f865abb67d88",
+  "bytes": 1331668,
+  "seconds": 2.4798,
+  "encodeSeconds": 2.092,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

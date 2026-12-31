@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 02: 02 BALLET - BASE POSE AND FIT DETAILS",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "7c9f14a1977bd534534d7f041649742f6d40d15e52c4d1154d86d3552a178263",
+  "inputBytes": 3499464,
+  "rgb8Sha256": "d4cdb2929e074319cc0f974275303f205b32eb8d91b1c223cf60890be066fba3",
+  "sha256": "9a1b00488ec410388febbbaaa28b96d4bb73a28da832c0c87bb58124e075f5cb",
+  "bytes": 4259899,
+  "seconds": 3.5848,
+  "encodeSeconds": 3.1085,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

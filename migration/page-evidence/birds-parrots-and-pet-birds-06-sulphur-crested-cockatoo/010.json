@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 10: Exact catalogue briefs and coverage",
+  "sourceSha256": "ed5ca392ad56130985b840728bad820daad38f57571048271e38b7ea43f868a0",
+  "inputSha256": "a84f712cff74e792de7bce3a39778feea61942650c7bc381bc393e5e41964a46",
+  "inputBytes": 406076,
+  "rgb8Sha256": "95ec51bf7ebfc75f3596122052e42192957f55b7f5a135794c041309fc84650b",
+  "sha256": "edfa0d11df24efa14ed3e8ad7d09509508c796c8cf0a936c0448cb6352fe0790",
+  "bytes": 904913,
+  "seconds": 1.4694,
+  "encodeSeconds": 1.2641,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

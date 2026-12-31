@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Tail swimming loop",
+  "sourceSha256": "980fda4e5bd967f55d996ec7672137d605e2a70c6899fa53e296ad66803351dc",
+  "inputSha256": "e3406bdbb9d81db335a2ba3b81e33326aa26590d2644fdf05243d91546d952dc",
+  "inputBytes": 939126,
+  "rgb8Sha256": "62c5f622e674671aab55e001cfbe7b62d36f851691f87b31729e2f4bbe6cabec",
+  "sha256": "8c6748b617ea86c7b94c9ae415714664c54e62a904a364962f52c3d238a6901d",
+  "bytes": 1323817,
+  "seconds": 2.03,
+  "encodeSeconds": 1.7178,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

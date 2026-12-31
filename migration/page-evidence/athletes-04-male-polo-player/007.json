@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 07: 07  Right Shooting  -  reference motion",
+  "sourceSha256": "b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949",
+  "inputSha256": "89946113397ab4e9864bb66c8b1ba9decd4aa1e880229e5382bae003f55eb0e1",
+  "inputBytes": 2182273,
+  "rgb8Sha256": "3669255591c278af58b78ef19bf6f0fdf2a65e2d59a09fa64d4c06ccad8ca355",
+  "sha256": "cd1df6413b7d392fbc8bb0e31359d57f2adfc9f5cfd6a2b62cd69562615e1362",
+  "bytes": 2808919,
+  "seconds": 2.9364,
+  "encodeSeconds": 2.5884,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

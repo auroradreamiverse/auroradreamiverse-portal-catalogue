@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Winged dragon / motion timing and mechanics",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "0ca367537976a7c328624ef04445fcd6a89b2bfdeaea02a1061ac5e0eb726d01",
+  "inputBytes": 666681,
+  "rgb8Sha256": "d51f37799fa738cbac8c7cf18779a86f79478deadacd45c248fb5712ea0e2e56",
+  "sha256": "f77544c79cd4f22a96ea4f99f7c670597f1b6fb4a1f753ad44cd136d45833733",
+  "bytes": 1586574,
+  "seconds": 2.3279,
+  "encodeSeconds": 2.0576,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

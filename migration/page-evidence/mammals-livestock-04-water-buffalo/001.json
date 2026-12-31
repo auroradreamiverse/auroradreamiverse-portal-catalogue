@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  WATER BUFFALO - STANDING ALERT POSE",
+  "sourceSha256": "0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc",
+  "inputSha256": "6b949a5dae1c34a2fd98335196697191afda9de267970af7909dd9b7c98d7c1d",
+  "inputBytes": 1862688,
+  "rgb8Sha256": "69cd4ddcf59e27a4ebd9111706966d106cad095ee9e2e43a26a700631bc248cf",
+  "sha256": "375c389373df91c13621eea2c35eb44d92990de8137bc16c8b25c51473a7ffee",
+  "bytes": 2631047,
+  "seconds": 2.3169,
+  "encodeSeconds": 1.947,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

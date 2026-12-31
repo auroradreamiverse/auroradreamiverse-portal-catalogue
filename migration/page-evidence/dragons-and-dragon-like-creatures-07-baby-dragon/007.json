@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Baby dragon / rig and production controls",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "2b7faf5c673da6aa85ca4d239036803b9fae5c9fd4ed5ad65ec6ecd4a52c282b",
+  "inputBytes": 622956,
+  "rgb8Sha256": "08cceb33bed09d5dfbb3aed784ce380315eea5c8c0ffa1e941ef9dee405b3935",
+  "sha256": "0e77b6bd557232be940e5789cf384c2884a0351ff9d782fae9be77178bb591b6",
+  "bytes": 1584142,
+  "seconds": 2.0798,
+  "encodeSeconds": 1.8153,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

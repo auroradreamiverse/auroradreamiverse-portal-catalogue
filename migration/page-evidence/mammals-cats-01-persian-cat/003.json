@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  PERSIAN CAT - SEATED AND GROOMING POSES",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "e410c42ec25de06d7db53850ed7aff955dfc613e6622c0a810b4de1547ab5408",
+  "inputBytes": 2290383,
+  "rgb8Sha256": "abce5b5c6397786a47aeb4922256423cf922e4095294e562e67ce5c8d94379c3",
+  "sha256": "62b3919af009f68b66f2fc3efc0475982791d0436bef2cc29456026cd5585060",
+  "bytes": 3205899,
+  "seconds": 2.7536,
+  "encodeSeconds": 2.2755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

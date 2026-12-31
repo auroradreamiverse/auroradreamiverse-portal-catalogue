@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: Technical assembly and control plan",
+  "sourceSha256": "1938cbc0417e5363973ed0255b37523dd13786f00c3d81a31eff82b8ea8074cb",
+  "inputSha256": "98130ca05587f9576f3491d07e577ae520a79bf9e0e6fc2679647073f919d05c",
+  "inputBytes": 577964,
+  "rgb8Sha256": "bda751f3118cddafad586c91e82652abf139b4dfd5c5656dd41a96fa583eae6b",
+  "sha256": "90f888778cbfd63e807c81dcbd819f5f66be70b61dd5c462c3d1e4b35ca32ce7",
+  "bytes": 1364309,
+  "seconds": 2.3245,
+  "encodeSeconds": 1.9902,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

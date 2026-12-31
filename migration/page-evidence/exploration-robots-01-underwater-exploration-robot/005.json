@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Forward thruster-travel loop",
+  "sourceSha256": "f17a627d456c47526d6cf2f3599f049469ec64eb4179e99706e133ccc2e20aef",
+  "inputSha256": "ee7e5039c055bd5572ad7ca92688f791d852c1380737c18c0402828101110a91",
+  "inputBytes": 1541559,
+  "rgb8Sha256": "8bf58adda64e46740286871d23f71d604c15bb48a35272785a549bae3f0d651b",
+  "sha256": "339a7321145e553900a60fa859363cb6bc32b30fecdd24f2b53beab747baf279",
+  "bytes": 1905993,
+  "seconds": 2.3367,
+  "encodeSeconds": 2.0255,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

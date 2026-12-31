@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  WATER BUFFALO - VISUAL STYLES 01-05",
+  "sourceSha256": "0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc",
+  "inputSha256": "fbd50796d2338e8cc0a4aa8cf45c1eec8721411d31627b65291a10c8046efcef",
+  "inputBytes": 1620130,
+  "rgb8Sha256": "c174a8eabd9cea6eef0abcb041a4260061b52161dd728c78c6807bfa142fa432",
+  "sha256": "cd762c44d18282e524d27d72ac85414976a91eebda56502a99695fd98bc6cfc1",
+  "bytes": 2076216,
+  "seconds": 2.1727,
+  "encodeSeconds": 1.8446,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

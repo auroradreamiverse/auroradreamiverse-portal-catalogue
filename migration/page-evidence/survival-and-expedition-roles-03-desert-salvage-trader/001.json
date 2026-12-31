@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: 01  DESERT SALVAGE TRADER - CHARACTER ASSEMBLY",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "a0f484907c8f6acac3673df2870675baf2e2d71e3d530d9c31c1a2a9e7024ed4",
+  "inputBytes": 2444138,
+  "rgb8Sha256": "14331efa6b1b5638c67db76c344de0495a0cf4ba18cf9c01293834f11cc551aa",
+  "sha256": "304c5e31a63e817c7ce271754ad5abc87defe921b44e802fe28f5967ae4e5899",
+  "bytes": 3764188,
+  "seconds": 4.1105,
+  "encodeSeconds": 3.6198,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

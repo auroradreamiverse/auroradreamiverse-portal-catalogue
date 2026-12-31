@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Raccoon / anatomy and materials",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "03aa8a464b0d13e3c16fc6ca6e8f9d66bda4d546673d07083daa52f9c4960a60",
+  "inputBytes": 5779580,
+  "rgb8Sha256": "6a602a18b78483657d6796c56a587d77ca1acfaf8fdbb7b4e31bf52406750087",
+  "sha256": "52f8de97097acf83348bc1401e15aa0eb7b82cdd48af770cacf71c3ea7595d5e",
+  "bytes": 6634899,
+  "seconds": 5.9916,
+  "encodeSeconds": 5.3835,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

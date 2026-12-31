@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Expressive display-face robot / catalogue coverage and acceptance",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "ec7a0f8675c2c2daf0333e70ef66bb40294e8b0575d6307cad69d72bd60d1d01",
+  "inputBytes": 690972,
+  "rgb8Sha256": "640d00af884b03e7ff6a1476bae1292089f6f2b790cb76cdf6f7ab00ce170a7b",
+  "sha256": "b707a96f248c3ef49b5bd8f1c243ff3851cc3c2c544ef1f88312ce212a5b3892",
+  "bytes": 2041073,
+  "seconds": 2.4146,
+  "encodeSeconds": 2.0796,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

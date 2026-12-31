@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  MECHANIC - SPANNER TURNING MOTION",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "f26998860243bf501ce69c19a812b2d5bb89fd121e6735102252bec44c9f4a71",
+  "inputBytes": 3445949,
+  "rgb8Sha256": "5cb7ab815e66e85b1e2b251c26de3bcfd670fd00b658e42b554d603cbed166e9",
+  "sha256": "dbe61ae5612b36f3ee3c6422ad27d173d2b09ea0b41b7836d5b626e1b73d620c",
+  "bytes": 4730716,
+  "seconds": 4.1695,
+  "encodeSeconds": 3.6884,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

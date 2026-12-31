@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Hedgehog / visual styles 06-10",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "8207ef117a15b370e223675fb9ea4ecdbd849bef0eb8f32fb6d23eee5394229d",
+  "inputBytes": 4620654,
+  "rgb8Sha256": "620538a501f695e1b7ad35e52673d945ac71eafabf3546b87ae7c9744fe04ca7",
+  "sha256": "b9bcebb3d344e4dd19731061d15700118c99d5fc6d6ea13c4906db29fd7257a8",
+  "bytes": 5527551,
+  "seconds": 4.7674,
+  "encodeSeconds": 4.3318,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

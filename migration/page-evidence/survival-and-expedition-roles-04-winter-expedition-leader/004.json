@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: 04  WINTER EXPEDITION LEADER - HOOD-DOWN CAMP CONFIGURATION",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "865b79dac81df40c85622b4f353a6decc288dcf3d4542462ffa4eec70cd2e7ff",
+  "inputBytes": 2381661,
+  "rgb8Sha256": "8dbe8c1fca2db6384b8dcea50359b5a7fa147b1e51ff374413ee380a5e6fa8ed",
+  "sha256": "d443fe4c408006c720c005b2bd45780463a0a38fb01a0c45a16a3d8181d05d8c",
+  "bytes": 3345232,
+  "seconds": 3.4742,
+  "encodeSeconds": 3.0868,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

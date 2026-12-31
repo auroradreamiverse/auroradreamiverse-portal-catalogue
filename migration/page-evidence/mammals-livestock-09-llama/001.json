@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  LLAMA - STANDING ALERT POSE",
+  "sourceSha256": "15d7100688e7b5faf9ac85fe209c0fc073d875f84c6f1f873558da7432ad0adb",
+  "inputSha256": "8f3e510fd74e2927c14485339538146fbcdeb1f917e4a88768ee8ea07d854a8a",
+  "inputBytes": 1302974,
+  "rgb8Sha256": "326828448af517ff5b0de275f964b6a69bb3c1f55c811d16b690ded5fa29251e",
+  "sha256": "3d91d348da93d945104ce00ac5fef9e16b5f435772321bb77d79a5d1fdd13a51",
+  "bytes": 1879665,
+  "seconds": 2.3543,
+  "encodeSeconds": 2.0205,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

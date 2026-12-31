@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Preening, grip & separate perch",
+  "sourceSha256": "a0e6a68764631f2a95088ea8552ccf2be4e9d4ec992bb4de953fe457dd292a0f",
+  "inputSha256": "683d6921b86ba0111e8e88c7c2c4f295a7927181f50b47a7cab2c1642782b4e7",
+  "inputBytes": 4065979,
+  "rgb8Sha256": "211f42f32119beb539a7f8c4e27b0ed002eabbdc22e26b60afdc00e652e9a71c",
+  "sha256": "9d5519a099844267b9a0f820de4948828a6f4e21a239c19ff9a45db709571d81",
+  "bytes": 5514219,
+  "seconds": 4.09,
+  "encodeSeconds": 3.5923,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

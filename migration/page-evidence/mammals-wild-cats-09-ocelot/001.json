@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Ocelot",
+  "sourceSha256": "edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4",
+  "inputSha256": "03b0533f9c523734d45ff7cc867ff9a4cf9374710c26e285b504b7509f88fb2c",
+  "inputBytes": 3257301,
+  "rgb8Sha256": "7b9fdf922643998e46860e4acaf3a0d28eb0aca6aa0a3f1ae29aae2db66e7383",
+  "sha256": "95a2aed035d91c2475498d2c7a463eb2902c0cb90b3e6d97bd0a5f7dcc5213ae",
+  "bytes": 4502053,
+  "seconds": 4.1931,
+  "encodeSeconds": 3.7134,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

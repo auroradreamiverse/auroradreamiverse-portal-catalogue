@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02 INFANTRY PATROL SOLDIER - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "555d5bbcbfa78855da3b83ea881210a6d4f245fb835dddd99cfc1845026037e2",
+  "inputBytes": 2091036,
+  "rgb8Sha256": "fb3990ff6f77e7b4b30f6892d1749e5809590533668bc50ae0bbf55f563a6734",
+  "sha256": "072eb757a80b83fb34a5838169347e01353e6c5063022cc90f7f106ffe0b48e7",
+  "bytes": 2832002,
+  "seconds": 3.0841,
+  "encodeSeconds": 2.6221,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

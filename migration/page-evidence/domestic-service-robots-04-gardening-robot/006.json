@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Gardening robot / motion timing and mechanics",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "8a06183ef609b7b850f5f49f537be1af49b66ddd792795cbc295b4ca3c0617a1",
+  "inputBytes": 559877,
+  "rgb8Sha256": "8f31f86b50f0a25091eb9fe8c7326cae0050e671346ae4bd098786abea2ede1a",
+  "sha256": "eedec9de3285c7aed3a52dafbef166cc98e8491131ca61f683607ab54ff5dde2",
+  "bytes": 1318680,
+  "seconds": 2.4081,
+  "encodeSeconds": 2.0324,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Bell-pulsing loop",
+  "sourceSha256": "70ef2182f10d6e20f5f584a171f964aad6b00305919a11530d59df8f5a235412",
+  "inputSha256": "b27f3b8d35a061e05b6d284ad8573354e7bef955a087d1d625f1389c2d57008a",
+  "inputBytes": 2839546,
+  "rgb8Sha256": "4a7f67e5e74e49f01e08693a35d38231ede9d371d74d86852a220ccf557d8be1",
+  "sha256": "3db81382d1ce67c1f08584b23ae5484d227529e190b7e7275f10d0adb5265420",
+  "bytes": 3698603,
+  "seconds": 3.5022,
+  "encodeSeconds": 3.111,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

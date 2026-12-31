@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  ELDERLY WOMAN - CHARACTER ASSEMBLY",
+  "sourceSha256": "2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55",
+  "inputSha256": "85dae2bd3b4c35c771ec9c69950cf8f0011dfa9cebefb0f14330ea4645b86dd5",
+  "inputBytes": 1950484,
+  "rgb8Sha256": "80dd6997497d5083f17d591788f9beeaa381d88b3eb055ff543db723fcda9f96",
+  "sha256": "d5e9d2a65f281fed2a55951f5ad9e6d2a106d332b59d6ab1712be73f87cefd11",
+  "bytes": 3150765,
+  "seconds": 3.3171,
+  "encodeSeconds": 2.8725,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

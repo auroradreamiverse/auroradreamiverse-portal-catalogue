@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Green iguana / visual styles 01-05",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "2c7e62d220e2f95c27280b3a9202cbba2dc44d04d344bce53cc67e4e00ad81ae",
+  "inputBytes": 3487436,
+  "rgb8Sha256": "e9d305d9ca37e1cfe3647d469b4292418c0fed57d8fdc2eb07e25cfa7109ec0f",
+  "sha256": "63e507e998ccb6c14a5ebeb51186d0bd4360e2e729505a781ea0031fbd8b4008",
+  "bytes": 4241700,
+  "seconds": 4.4225,
+  "encodeSeconds": 3.9583,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

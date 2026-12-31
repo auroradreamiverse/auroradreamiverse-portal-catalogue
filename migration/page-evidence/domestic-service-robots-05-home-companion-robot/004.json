@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Home companion robot / following walking cycle",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "dea042e61607917e09664c53b4ddf84bd223742bab1adff6e7eb69fdb55eea09",
+  "inputBytes": 2138895,
+  "rgb8Sha256": "3479fbcd5dfaca0f2147ef4dbd252aaa69e2297f259da1086c04301632986e75",
+  "sha256": "5bde1b96fe1a36cf4d616ae12ce296e8d0912b4c81273d77eeebc9fd33b28fb7",
+  "bytes": 3012137,
+  "seconds": 3.1788,
+  "encodeSeconds": 2.7752,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

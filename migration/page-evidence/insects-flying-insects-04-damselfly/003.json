@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Damselfly / perched wings-visible pose",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "66bfdaeac270c1e4f34a885ff58fb3594d80bc76d8a8dbf195d3b2efa1a1dc8f",
+  "inputBytes": 1936642,
+  "rgb8Sha256": "ee438e3508b5ba6d7727c422eac54e4c8ecfa419fc3a7c679593df4ba5c7717b",
+  "sha256": "553679d74a8035ec4498891c82203f04bc787689d38b65d1fa0de4b46d199ff2",
+  "bytes": 2787963,
+  "seconds": 3.2465,
+  "encodeSeconds": 2.7787,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

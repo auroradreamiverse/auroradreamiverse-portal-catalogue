@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Elf / seated resting pose",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "f65fcbe1a0ad7059ae208d84e48c4ea71c9920c54481a200c315402f3fd98d7e",
+  "inputBytes": 2048714,
+  "rgb8Sha256": "84089a547e906f32ac6b3281d67db5cd22f7d17c4f870e033213ec377742d022",
+  "sha256": "05b99b6546d3c3901cdef80b7b49f7b27654bb08712643ad0d60830d75794050",
+  "bytes": 3093967,
+  "seconds": 3.2864,
+  "encodeSeconds": 2.8027,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

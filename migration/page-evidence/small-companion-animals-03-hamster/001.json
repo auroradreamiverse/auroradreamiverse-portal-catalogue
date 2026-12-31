@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Hamster",
+  "sourceSha256": "331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e",
+  "inputSha256": "8624e24e63fa487d09a5a0ad8959a21ede470ddfc11c64e994f1ed895f15fbcf",
+  "inputBytes": 3958225,
+  "rgb8Sha256": "855b9c4941183c07cf7482843d091ad966430a4dd8f71e833172e316a480166e",
+  "sha256": "4b095e90a8e7c050f8982c35e87bc2543a0722a7a0ec7b447387cbc59f8c1239",
+  "bytes": 5467766,
+  "seconds": 4.3687,
+  "encodeSeconds": 3.8107,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Tendril parasite / turnaround",
+  "sourceSha256": "214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850",
+  "inputSha256": "0283a71f81ec6e360a18a47dfa4ffe4c16faf1fa8827172b767c1390f882cddb",
+  "inputBytes": 2171239,
+  "rgb8Sha256": "b5c989ca6fe2502c71c3df165b9b58147f860329795c79ce75a1fad1d03b7e9c",
+  "sha256": "ca9196deecd0614573c2b7eb000a174fdd511db5de63d595226022bf680ba4b2",
+  "bytes": 2875649,
+  "seconds": 3.0308,
+  "encodeSeconds": 2.4476,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

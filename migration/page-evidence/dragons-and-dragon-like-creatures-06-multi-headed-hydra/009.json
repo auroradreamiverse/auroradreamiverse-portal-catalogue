@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Multi-headed hydra / visual styles 06-10",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "43fc579d1aa727d218fb3e1140f423eb3a4170507c617785c177865267683207",
+  "inputBytes": 5452549,
+  "rgb8Sha256": "cb14af9de4b4b527715ecc13946606abb4b5a81301227792a5bbc605bcae12cc",
+  "sha256": "7cbcb4b370995529d14453b4a9e3de51678b0b0ba8864308949e803a2164bf71",
+  "bytes": 6738780,
+  "seconds": 4.5437,
+  "encodeSeconds": 4.028,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

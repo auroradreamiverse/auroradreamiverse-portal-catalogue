@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  COURT SCHOLAR - QUILL WRITING MOTION",
+  "sourceSha256": "b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb",
+  "inputSha256": "a90dc100f92ccc7f09a6f318c64400867c3e5ebcf019abb589364e8625cb5783",
+  "inputBytes": 4675957,
+  "rgb8Sha256": "a82c5e2f7fb36ca9cc4b19907ea0d98c0883b06264fb6c35c3815d8bfb000c5e",
+  "sha256": "b5823fd0fb62ce103af1c47c06184bffed202192c4bc5da235aa4a22291e0e0c",
+  "bytes": 6098315,
+  "seconds": 4.8303,
+  "encodeSeconds": 4.1062,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

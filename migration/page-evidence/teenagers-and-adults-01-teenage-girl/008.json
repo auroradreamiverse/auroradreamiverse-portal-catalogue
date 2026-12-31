@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  TEENAGE GIRL - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "f44208aac4cbcb86c6f800b70f419cc07acdc4574e49b386d79ff702d512c35b",
+  "inputSha256": "3462d05f6c7afc522251506d55cb9111a32e4c0c45b4c4b28c8037203180c8a3",
+  "inputBytes": 542219,
+  "rgb8Sha256": "a01c327b88fd0caf59bc7884b29eccc4d9d6ce97ccdf1d6bd4579b4faf59bf41",
+  "sha256": "9ef3f8c587747435632d2497c685bb028581ba3990cb202050a85aa6c0ddc669",
+  "bytes": 1378468,
+  "seconds": 2.597,
+  "encodeSeconds": 2.2089,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

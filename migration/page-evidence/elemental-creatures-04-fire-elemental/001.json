@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Fire elemental / turnaround",
+  "sourceSha256": "41636e8bc23168481b8f809b93e8be4ae21de233a98c4d29ba12ee9b4e2cbc03",
+  "inputSha256": "0ea714a165d16c31cfe674d2cdefe930046629bb96a7bfd5b4ef03627c622edb",
+  "inputBytes": 2094138,
+  "rgb8Sha256": "c352d41a6e592bedf234d675a5fb41212dde2d50c7dc670b415030433908ade0",
+  "sha256": "7e3559b18221465a315fab0222edf56e85903bd73e273e4b4bbdd46d8094abb9",
+  "bytes": 2662176,
+  "seconds": 2.4214,
+  "encodeSeconds": 2.0649,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

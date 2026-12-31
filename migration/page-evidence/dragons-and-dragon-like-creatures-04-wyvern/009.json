@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Wyvern / visual styles 06-10",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "b3a7cfbae49bf9689d34def327ae3ef9944fb1df561374d8190dc0da972de4fd",
+  "inputBytes": 3259313,
+  "rgb8Sha256": "52fa727b9092416cbe8b472360bde38b82b7ce41c42662fe31886b602f1a7b18",
+  "sha256": "1eac6fd2a0b129312aa717f5fdbc406116f9e41a06a08528869430d75538c7e6",
+  "bytes": 4132264,
+  "seconds": 3.4608,
+  "encodeSeconds": 3.0955,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

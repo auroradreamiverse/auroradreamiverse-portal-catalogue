@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Chameleon / rig and production controls",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "4eb1b0b6e29908446fd5559b7c1fb03e142e8aff0b7291d34d482342f159e348",
+  "inputBytes": 625035,
+  "rgb8Sha256": "e23c309232f1d46b8f7945252f5a4403f22eb44ac68ee3c058fbece1ef763fd3",
+  "sha256": "d4a4ebc0ebbff101fdf501389ba8b7902727402a7c66998286814dd147eb100a",
+  "bytes": 1672699,
+  "seconds": 2.3864,
+  "encodeSeconds": 2.0206,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

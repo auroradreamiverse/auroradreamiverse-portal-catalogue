@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  PARAMEDIC - FIT, PROPS & CONTROLS",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "a058388f5c36de7a7375a480998fa5cbd872f7d99e37107afa200f18baa1571a",
+  "inputBytes": 1989186,
+  "rgb8Sha256": "d7a48b21340c26a8c328b34661203c10a7e10ebe97c10252127e2ab99558dabe",
+  "sha256": "78125c5115e1e49d3d0d15d013a36d6e663cd4b71c0990da7e0d42b21302b252",
+  "bytes": 2863324,
+  "seconds": 3.5733,
+  "encodeSeconds": 3.0717,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

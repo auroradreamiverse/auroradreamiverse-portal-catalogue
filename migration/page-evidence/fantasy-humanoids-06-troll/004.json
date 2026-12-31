@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Troll / walking cycle",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "f7f515f2a2aa7a32ff97b30668ab2bf171e0b9977bcd7f8cde89b28fe74c44d9",
+  "inputBytes": 2551706,
+  "rgb8Sha256": "2638f20116edf872940af4182f206cdfd58a4406ac0ce79f1a366ce35f9e8890",
+  "sha256": "26ae992f0a99bdcbc4de3e13a264ba50cf5abf6009606d67509f87b740da9ac3",
+  "bytes": 3314224,
+  "seconds": 3.7016,
+  "encodeSeconds": 3.3049,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

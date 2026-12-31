@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07 TOURIST - VISUAL STYLES 06 - 10",
+  "sourceSha256": "14682c47a380b6d2e9c17b8bec22143024ed3dc80d94ed6079251681419b7d8e",
+  "inputSha256": "4e216daf6d28eb333b3fef791c969d57c94fb981d9f0d9d0bc4ae2cfe6015910",
+  "inputBytes": 2159519,
+  "rgb8Sha256": "32ab71577337aab0765977e1f895a8591cfad65f93d269a6e934615bf8ab6375",
+  "sha256": "12823c298d79539a0889dcd604a7ea4946a37c081102a3d9f036a11e6169551b",
+  "bytes": 3087925,
+  "seconds": 3.0043,
+  "encodeSeconds": 2.6332,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

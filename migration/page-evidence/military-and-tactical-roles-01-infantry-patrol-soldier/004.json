@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04 INFANTRY PATROL SOLDIER - PATROL WALK LOOP",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "9576288d09660fe7efc1fbf97550d54a9a4ee38815117aa3def03ea8e9918c45",
+  "inputBytes": 1825357,
+  "rgb8Sha256": "a183a5f484ca650b645869f37bc6c69924cacd7306fb893ea36cb3273b2cb3c6",
+  "sha256": "aa7f56622c5eefe49baef32c0e1574b02e923bf2d87510707cc8a8309d40e45b",
+  "bytes": 2523394,
+  "seconds": 2.9158,
+  "encodeSeconds": 2.5555,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

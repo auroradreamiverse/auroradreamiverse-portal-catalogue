@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Window-cleaning robot / motion timing and mechanics",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "4a51ddfd34c404857e354557b51ba7602bb7f2ff6b5bf1840e19d15b1a09b66a",
+  "inputBytes": 559001,
+  "rgb8Sha256": "99c222c72c80f52602371ff746b24228af2f574c0ed027c9498eb2b88983596e",
+  "sha256": "ce757d1571fbeca20f5aaefaacac551e87838531d78e618a19a4b14a1509125b",
+  "bytes": 1421616,
+  "seconds": 2.5351,
+  "encodeSeconds": 2.215,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

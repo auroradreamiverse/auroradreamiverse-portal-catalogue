@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Skeletal humanoid robot / motion timing and mechanics",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "f3e7c166962ac62a08c4ebc4fdf8a6a45c791db3f41ca7d40c2d7c0999db2ee0",
+  "inputBytes": 597164,
+  "rgb8Sha256": "0de47f479517f980a1fdb5fec3b995875578a5637827d2ceef960b6fb27cb55b",
+  "sha256": "b544e60d41bf4f494266e97756db79dcecaf23da2128caff6f85a2e68fff4a19",
+  "bytes": 1356311,
+  "seconds": 2.455,
+  "encodeSeconds": 2.0569,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

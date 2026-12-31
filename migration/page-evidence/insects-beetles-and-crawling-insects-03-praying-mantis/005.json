@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Praying mantis / contact and independent surfaces",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "a9b89cc8adb359db07a410377540bb243f5d27990bb9edcefa98f305626a6bf9",
+  "inputBytes": 2233696,
+  "rgb8Sha256": "90315b44a5f3cbff414c4c110471567179b70864b3638f252c992e4e2984c8af",
+  "sha256": "fc7252c7c9c00371669ae2ba226b721b70b0074102c6ea9f2a74e61cfbfa2f7c",
+  "bytes": 3442758,
+  "seconds": 3.3526,
+  "encodeSeconds": 2.9104,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

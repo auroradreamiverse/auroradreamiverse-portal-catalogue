@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: Rig, locomotion and control plan",
+  "sourceSha256": "edd32468693a429368a8be4429baf627f137ef57eb3cd17e2f889e5ae3069bb4",
+  "inputSha256": "924097e1bbad64a285fcd27566b2432fd597de99d229322426ab6a31c77ad211",
+  "inputBytes": 555982,
+  "rgb8Sha256": "d5ded531afe9b6d90500aaffa169cf4858f57015e8f4ed6bc37943a1b8e00738",
+  "sha256": "3771f26677ee809458dcccdb30b41d7475bb76c56fb6b8754e1c27c2afd1d60a",
+  "bytes": 1553275,
+  "seconds": 2.4305,
+  "encodeSeconds": 2.0939,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Nile crocodile / catalogue coverage and acceptance",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "407cc942e8824c0ed6b056ab4913b78d7e44d1cd9ad85a70cb51a562c2bc4449",
+  "inputBytes": 632350,
+  "rgb8Sha256": "5652a8c3a5c47b9389680c759b23d8e2ff859f6cbc42073634e0b3f0b417edba",
+  "sha256": "36a3502aed3899ce9f62506fa7b48bcd7607e5354f3c037274eaeeff444ea058",
+  "bytes": 1521400,
+  "seconds": 2.544,
+  "encodeSeconds": 2.1698,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

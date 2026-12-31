@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: Rig & modular component architecture",
+  "sourceSha256": "6ec20d97ad3cb42229fa4b7916902c1aa69548f3517a820580ffddfeeefeaae9",
+  "inputSha256": "dc0b501480a62cc2527f3c07892a0bdb70017ff79ad3c2cbafb0898c6dbd5317",
+  "inputBytes": 435681,
+  "rgb8Sha256": "d6193d2ce7c049b44088698ee91da51f07c5e6f56d2f8bb1d483cd5de661cf9c",
+  "sha256": "2912bca124e8081748a9261f32bb0a7c819b8d8cfea721de2ffdb31ca99eba20",
+  "bytes": 980818,
+  "seconds": 1.5978,
+  "encodeSeconds": 1.3566,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

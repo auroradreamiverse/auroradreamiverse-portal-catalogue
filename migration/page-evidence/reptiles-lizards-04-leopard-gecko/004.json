@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Leopard gecko / walking cycle",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "46f2fb0b9e70e98fc8bf0a2633b11f08134df464a84f91634a5d9911f593cf2b",
+  "inputBytes": 4500512,
+  "rgb8Sha256": "e20e9fb7667d9fb5263de99952ad6e7af9e66c6c0cae3d7648859181cded0811",
+  "sha256": "e7648aed7107c4bcffc6befceadc7a4fa88d482a51a1895650e780baa870df8b",
+  "bytes": 5703917,
+  "seconds": 5.0152,
+  "encodeSeconds": 4.4069,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

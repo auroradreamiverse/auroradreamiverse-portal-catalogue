@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Expressive display-face robot / rig and production controls",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "47490aa6fa120ce109cc6dd7ed16c63871e06ca71225a2d7c9985dcde094ac0f",
+  "inputBytes": 607986,
+  "rgb8Sha256": "57f0af3aec226667d7a0f3eff3c880e56ac89a64675c7a08f57b48aad5298f7a",
+  "sha256": "763b1324ef32ad6eee0da7aba32c0c26a76fd85c01fc0f30285017492acd7dbe",
+  "bytes": 1500337,
+  "seconds": 2.3011,
+  "encodeSeconds": 1.968,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

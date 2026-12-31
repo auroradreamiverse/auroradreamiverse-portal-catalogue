@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  TRAVELLING MERCHANT - PROP & CONTACT STUDIES",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "d5cf2cfae53a234212fff0cb9a1d87e26c83e8d4778e2f856531d12e6a94de16",
+  "inputBytes": 2793238,
+  "rgb8Sha256": "0183db68f811f9a598aed27db360a904ebb1da35317915d52bc56cfc22c712b9",
+  "sha256": "d742a499ad604c4e51720f2472a19edfda3f252af3efd4aa56f18dacc6a34afe",
+  "bytes": 3778055,
+  "seconds": 4.095,
+  "encodeSeconds": 3.7066,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

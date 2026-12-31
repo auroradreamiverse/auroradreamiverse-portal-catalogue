@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Wyvern / wingbeat flight cycle",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "d779cc111d94097f4e2fb0c44daadce9fd9ebc67c802bbf81f6dcc26f776a33f",
+  "inputBytes": 2273863,
+  "rgb8Sha256": "163cc802c50d181f469859b04633580664c717260d25d9397e8c0a1853fad4d2",
+  "sha256": "5e084abfdb037f8f60848466f4661ad430251274035c85599b878ccbca8c7cd7",
+  "bytes": 3271866,
+  "seconds": 3.3603,
+  "encodeSeconds": 2.9747,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

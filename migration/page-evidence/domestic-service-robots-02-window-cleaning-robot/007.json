@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Window-cleaning robot / rig and production controls",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "b27a8559507bb0b3d84f95ecce5d3ca6b18a9b57cbfa718c3cd9752135ce79f5",
+  "inputBytes": 507037,
+  "rgb8Sha256": "b6db022131ab5e95e5bb190fa9e35539e0a6d0fff1d8d506f6c9e35226c9963c",
+  "sha256": "4a3fa9da3c4ae1ed73023f5728da038aabac3907e8a4e85c2dab3fb09027d03c",
+  "bytes": 1441187,
+  "seconds": 2.2088,
+  "encodeSeconds": 1.9453,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

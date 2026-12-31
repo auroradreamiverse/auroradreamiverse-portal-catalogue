@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  RAGDOLL - SLOW WALK CYCLE",
+  "sourceSha256": "82a3a305c768fbe926dffb932081425727e176a6635b3892f34ec5e828e75e55",
+  "inputSha256": "daec040b79329ed45fad1a3eba0b35aab529f04f1c463ba3ffc68afbe76728d3",
+  "inputBytes": 2120030,
+  "rgb8Sha256": "3f17eb8bc4b2a8bec13baa0231dd92992e6534a95b1de5dea6b1866e375dc320",
+  "sha256": "ffcc3c68597f9380b11a7b63b95a99be44c6e979c4d120e01580b9702d669e96",
+  "bytes": 2844350,
+  "seconds": 2.2796,
+  "encodeSeconds": 1.9239,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

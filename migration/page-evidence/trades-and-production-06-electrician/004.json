@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  ELECTRICIAN - TOOL-BAG WALKING CYCLE",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "134906918a8f7468b03c80fd480d80466ebbe33020ba887212f36efd4fe9c202",
+  "inputBytes": 1775319,
+  "rgb8Sha256": "e75f2a3f05b2de7ff1e17ec57544530b59c20aa1a8aa3971602c3fc8b19f8568",
+  "sha256": "07c1ae16da429c69af6e55150a34aae19b83e07928b69dedc18494e2ead3a4b1",
+  "bytes": 2811326,
+  "seconds": 2.8433,
+  "encodeSeconds": 2.4087,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

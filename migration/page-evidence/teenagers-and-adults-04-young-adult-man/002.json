@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  YOUNG ADULT MAN - BASE & COMPONENT DETAILS",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "9b1a18d1aa40f954c5be63c533907fd5097cdf93c655fe1594f096f8a096143f",
+  "inputBytes": 1993171,
+  "rgb8Sha256": "2aadb316e37374bf96c822c1fa0a650eb0c07dd0945dec5cd72e57a81917e2bb",
+  "sha256": "9a6386f9dba2234a3424cd67508e65581e36117f2544e7392eb83eb9aebfc699",
+  "bytes": 2971590,
+  "seconds": 3.3511,
+  "encodeSeconds": 2.9404,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

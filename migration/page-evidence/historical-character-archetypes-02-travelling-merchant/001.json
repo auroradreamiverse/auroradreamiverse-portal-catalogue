@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  TRAVELLING MERCHANT - CHARACTER ASSEMBLY",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "2ddcbd0d248470d5293b0e9d464cd7e3119aad827e2b71aab6f1bb6f8007c310",
+  "inputBytes": 2270502,
+  "rgb8Sha256": "ebfc88eca4a87df9c6026175ec139dbfa55a081ceacacfc3ab9d225c153d3fbb",
+  "sha256": "bf8a9a9be5a9afb289f885c67cb334f60e3b089b696cb1e88ec62a119a9c8284",
+  "bytes": 3582920,
+  "seconds": 4.164,
+  "encodeSeconds": 3.746,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Dark elf / walking cycle",
+  "sourceSha256": "f40071db643db9efc8cd3eebc4182a4a0a38e10c6946ff51ec5b3f65ec124bf1",
+  "inputSha256": "3dbe1d79e81b90ee6586b7b9c63e7b94ba07c719cd50ab5b256c6c678d83156f",
+  "inputBytes": 2435203,
+  "rgb8Sha256": "5ea007771488f97dc0f511c24000551edc122ad9f49ccd7c471b65e485052882",
+  "sha256": "29644a032ce5b2861b4a87002ae2a3269d52135cb4bfd5bb66f6e283c430f5d9",
+  "bytes": 3306683,
+  "seconds": 3.3089,
+  "encodeSeconds": 2.9031,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

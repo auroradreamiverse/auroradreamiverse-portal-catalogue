@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Kingfisher / anatomy and materials",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "37712f199087aec1681d5ecd2f6571c8fe7dc514baaf78b9ad76aaafc61dc382",
+  "inputBytes": 5669373,
+  "rgb8Sha256": "3eed662c089e96c9b491572c9ae09fe44df7574584026c8ed019ed75413043f8",
+  "sha256": "f183a690c2aab2e953893b3502b4ac4a917408177807a548aa675f0cfb7a29ff",
+  "bytes": 6653735,
+  "seconds": 5.5966,
+  "encodeSeconds": 5.0835,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

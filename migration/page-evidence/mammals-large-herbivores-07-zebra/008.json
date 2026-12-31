@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  ZEBRA - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "45719e58ff63b32c03dbdf6e085c18336d54eb55b5a69bcc7d3615a33e348d88",
+  "inputBytes": 463302,
+  "rgb8Sha256": "5d63e653e85289a8988a91b7ec0bde437c2315028c4cfd3c520a28d7baecc4c7",
+  "sha256": "b8415838fac0de78a5b3cff1809de96f1e4c61aac726649d16e5b33506e14edf",
+  "bytes": 886433,
+  "seconds": 1.6618,
+  "encodeSeconds": 1.4486,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

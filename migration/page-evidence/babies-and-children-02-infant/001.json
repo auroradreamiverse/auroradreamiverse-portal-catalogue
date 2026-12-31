@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  INFANT - CHARACTER ASSEMBLY",
+  "sourceSha256": "0060cce5ee16e2e246865613fa92ffaa8d16904028f7ea67097e2b18868e2ca8",
+  "inputSha256": "d8c046079eb67d5d9700d9745b81b0ff333adcf4525dda7d1e7ae3345797828a",
+  "inputBytes": 4713781,
+  "rgb8Sha256": "d6b5317b22dee660e0f7fa0e482f246e721355742bd8ac4eed7c6b040684de95",
+  "sha256": "1712a1658925bf144e9b5247b43cb683a162f623c56e833d88deb44fad34a1fa",
+  "bytes": 5447302,
+  "seconds": 3.5207,
+  "encodeSeconds": 3.0154,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

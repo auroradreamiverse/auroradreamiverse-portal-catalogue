@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05 BHARATANATYAM - ARAMANDI AND NATARAJA",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "56ee915e1c57abd8d077a95ca4641a9b7fa998f50990cf625cdfdcb0d7430a35",
+  "inputBytes": 3190551,
+  "rgb8Sha256": "fa819b3de2d46c2994dff553895eb8cc940f46e353e554a2f6deb77ef35c8d64",
+  "sha256": "3b7453352a74191a85fd160c62aa4aafb8d9379764c7b38b8075fc3abfce089a",
+  "bytes": 4231040,
+  "seconds": 4.0803,
+  "encodeSeconds": 3.6457,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

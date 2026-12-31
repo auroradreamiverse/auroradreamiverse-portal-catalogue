@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  ROMAN LEGIONARY - PROP & CONTACT STUDIES",
+  "sourceSha256": "843eda42c5caf9b5657d03d3d9c30a10c4739ceb442e4c671cd0b4f46519da69",
+  "inputSha256": "3c21e57e10646dafb8071ab5793f6b9d4a18a8ef1271273f24d2d0aa00482470",
+  "inputBytes": 2479814,
+  "rgb8Sha256": "db64fd7768268d518b3dde42da573b4180738f1aa44bc49af62a4ec42de7617d",
+  "sha256": "3bce8390461deb34e569975fdfa4a0757edda1547adb62355ae6231b3330febc",
+  "bytes": 3453117,
+  "seconds": 3.9038,
+  "encodeSeconds": 3.5198,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

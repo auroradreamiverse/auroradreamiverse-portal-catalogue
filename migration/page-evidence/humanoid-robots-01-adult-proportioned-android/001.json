@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Adult-proportioned android / chassis identity and turnaround",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "0e268b62c93e01695c54493a92569ec2fe327684c5063e3c0c4cac4a58a8bde0",
+  "inputBytes": 2313567,
+  "rgb8Sha256": "e66ec41be3be2d050d3b0996d35d23329a1ce550e6e2f3861fb67c1a11508f57",
+  "sha256": "39fc065bf9a08dd7a6cbaa6d329d6f6168e2c46b6bf354da858c21e2d4adaddc",
+  "bytes": 3478525,
+  "seconds": 3.4013,
+  "encodeSeconds": 2.8891,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

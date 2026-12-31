@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  PARAMEDIC - VISUAL STYLES 06-10",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "77c05072719b08688da463a3cec34bebddaf99ce88453a213e924b6587441ff1",
+  "inputBytes": 2519369,
+  "rgb8Sha256": "1d0467abd612947f7a231b0b232a52a2697f1fefe9a6f5ba0a53bb298761f164",
+  "sha256": "bafa610a4fef25c69baf7aa5e20028f0a6379a466e9ff14ca8562da044df67cd",
+  "bytes": 3566995,
+  "seconds": 3.2454,
+  "encodeSeconds": 2.8017,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

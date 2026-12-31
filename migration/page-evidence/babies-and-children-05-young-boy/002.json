@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  YOUNG BOY - BASE & COMPONENT DETAILS",
+  "sourceSha256": "200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459",
+  "inputSha256": "ed15339a1ed1f3cee0969aa8a3e3409b4f02173dd26ec6ddcbbf6629cd9d3751",
+  "inputBytes": 2373266,
+  "rgb8Sha256": "79a1cc7c638838f1149d28a9356f0f63ac0ccb11a9c2efe45d6aea9bd41f0341",
+  "sha256": "c8b73109c08358e7cf48effe09f7daa80248ff2492c5bfd525c2264c88aee23f",
+  "bytes": 3049724,
+  "seconds": 2.7491,
+  "encodeSeconds": 2.4398,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

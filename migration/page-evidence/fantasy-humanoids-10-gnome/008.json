@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Gnome / visual styles 01-05",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "7859eada393be69437e45e4842f77ea2c21025c59e994d665e5c6858c6d3152d",
+  "inputBytes": 3877495,
+  "rgb8Sha256": "e809f61a933c8abc762d92126fbc86dabfe497aa642d775ee59243a3d19c01a9",
+  "sha256": "62a645fca86e8971c7a228cbf6d8a387afe246dad7fbe34b5cf2043adc44b358",
+  "bytes": 4683019,
+  "seconds": 3.7923,
+  "encodeSeconds": 3.3664,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

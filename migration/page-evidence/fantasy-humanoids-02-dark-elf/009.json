@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Dark elf / visual styles 06-10",
+  "sourceSha256": "f40071db643db9efc8cd3eebc4182a4a0a38e10c6946ff51ec5b3f65ec124bf1",
+  "inputSha256": "e0d2fa95a49134ded2bcb1f10fe21331bbd94c87641df9d68197f6de41fa83cc",
+  "inputBytes": 3083203,
+  "rgb8Sha256": "37ec2435902d2bd484e622e2e987224a42b8343d326e4784b90262d3773cf781",
+  "sha256": "a398fb8e5f94e6ea84064d541ea83b717208345c1752b52ef25620ceee1f9376",
+  "bytes": 3893067,
+  "seconds": 3.82,
+  "encodeSeconds": 3.2968,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

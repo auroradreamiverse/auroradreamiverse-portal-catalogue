@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  NURSE - FIT, PROPS & CONTROLS",
+  "sourceSha256": "9df6f1f5f019635077234c0ee7d81a68bbaa1091bf67449c485bb4a6af8aae78",
+  "inputSha256": "352551eb73cb5ee99fcc7168ff6c8a7708242979e7c7051735f4a99ca5b953b1",
+  "inputBytes": 1630691,
+  "rgb8Sha256": "57e7870c90ba7ff779c3096586ffdbcccd66729efb812b1b2658219dae071e98",
+  "sha256": "a981bc77a6f48092957c402f8ed13bf9ec8879c9e2f63c81d092ff485ff67382",
+  "bytes": 2314215,
+  "seconds": 3.128,
+  "encodeSeconds": 2.6928,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

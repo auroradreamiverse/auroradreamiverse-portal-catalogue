@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Arctic fox / Standing alert pose",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "e7b67cd470888e5ad24fbfd4ddcb2ba1818a08ebcbb3a5fb8721f5fcf9d5773d",
+  "inputBytes": 3238088,
+  "rgb8Sha256": "045d15c111dfd54122fb66ccbb139469da924f4b60784765df7d2668efe36650",
+  "sha256": "b28fda93ac236fb73c34791e4482d3e103c32b65699bc82eb985c083ed117783",
+  "bytes": 4754529,
+  "seconds": 3.6697,
+  "encodeSeconds": 3.1448,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

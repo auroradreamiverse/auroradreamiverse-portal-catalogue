@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Hedgehog / motion key-pose studies",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "7912d91ace7862c979948ef3b8d5909bad8de202fb19302914635d1a85d5e3ef",
+  "inputBytes": 5546021,
+  "rgb8Sha256": "01ca99133ee77e16a1e457a5603266e5a3c40055dd6b75861b10a144541b3e85",
+  "sha256": "d90c584d07640e6124aef7851ca53ebde844563a3652e0ab7a5112a7d66f8f83",
+  "bytes": 6420056,
+  "seconds": 5.9793,
+  "encodeSeconds": 5.492,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

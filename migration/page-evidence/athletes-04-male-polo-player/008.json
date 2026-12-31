@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 08: 08  Trot  -  reference motion",
+  "sourceSha256": "b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949",
+  "inputSha256": "21c506b8d43ab7d8ae48e9d7cc025f85c2f01b5801bb202670d38b07fd1594f8",
+  "inputBytes": 2121945,
+  "rgb8Sha256": "1e44700cb40d48c37742e187e4998d9459016aad5d148bff9b5da98575ef8579",
+  "sha256": "2542221054e3477378294e39b01e027e1a1f52e2ff6f8f09f0fcdc9cadf70607",
+  "bytes": 2774198,
+  "seconds": 2.8921,
+  "encodeSeconds": 2.5163,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

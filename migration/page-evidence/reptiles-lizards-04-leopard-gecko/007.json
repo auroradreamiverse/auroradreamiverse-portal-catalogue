@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Leopard gecko / rig and production controls",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "f933ea690219d727d28e08de3bcf0813b30c454dbb9409d48f339e87190bddcc",
+  "inputBytes": 593034,
+  "rgb8Sha256": "b84feeca5f9d0b7ae8c91f11b2ddad92d1b69a37456c973cd40773d1d90cfc47",
+  "sha256": "d11b7c45cace6ec24d90f21c19c6cc337022fb56c6d8fd3a5b4ae0e12c487709",
+  "bytes": 1538763,
+  "seconds": 2.599,
+  "encodeSeconds": 2.288,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

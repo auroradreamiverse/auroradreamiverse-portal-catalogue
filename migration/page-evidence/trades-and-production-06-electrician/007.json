@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  ELECTRICIAN - VISUAL STYLES 06-10",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "4b7b299266d0f51af5104aca9b1a115edfdcb8ac8ba0f0d5fd67696340038ef2",
+  "inputBytes": 2187696,
+  "rgb8Sha256": "38185937aab6d9af434df64c9d5f1e1f43c7d591ae587444325ccd8801534d11",
+  "sha256": "113a5cdeeab819246bc9c59cdce2d6179ff786cb701d6aacdedea657a2e32c9b",
+  "bytes": 3065059,
+  "seconds": 2.9508,
+  "encodeSeconds": 2.5086,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

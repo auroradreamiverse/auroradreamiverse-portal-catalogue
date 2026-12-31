@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Leopard gecko / contact and independent props",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "d3034d0a2d4e9c88aa5e2880f01f4740ff1a76e98dfd9ab99768c2b8b409fb08",
+  "inputBytes": 3241010,
+  "rgb8Sha256": "6b815f4bbfb3b710c32230ae1e3d8229ebeabf580f4b0344e673d23b2cf87fea",
+  "sha256": "316a2d5b50ec5e24f98afa4456981de7a843466bcc8cf332c99206209871908c",
+  "bytes": 4363111,
+  "seconds": 4.6794,
+  "encodeSeconds": 4.116,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

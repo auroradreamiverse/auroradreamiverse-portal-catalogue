@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Scorpion / turnaround",
+  "sourceSha256": "ef4e572710b03a68fe75a61b9e92103b0acd8be3dc6c0167ed4d9e285d10246f",
+  "inputSha256": "69e125b15ad0f99a767a0918c6eac15e25ef66d0c92902bb1b3a71e5bef7e857",
+  "inputBytes": 2192549,
+  "rgb8Sha256": "19aee63293b09815ab12e378558f85a2fb2ab624b7b7dfe04ed32fd5b310f5f7",
+  "sha256": "b813cf361f5278a5f24b2d5bf2bd1e41240483d41a053f97bc7c06bc7896ac96",
+  "bytes": 2759552,
+  "seconds": 2.444,
+  "encodeSeconds": 2.0605,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

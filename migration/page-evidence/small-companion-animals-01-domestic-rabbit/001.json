@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Domestic rabbit",
+  "sourceSha256": "3b5c73d88793dd522ff0cad61fb90a1ee04decc1809182cbe500f876cb496a18",
+  "inputSha256": "8d1ad88070754c9bee2ad8352736f52fd220e31ec6e3691ba0d1f1d69c5a748e",
+  "inputBytes": 4073919,
+  "rgb8Sha256": "ff889294286a552abad19cebaa326bf88f8bf3ff4e6625b8126bd5975b7548f9",
+  "sha256": "e919e5648c670e60086d2bfbd2d6df32f6e6a8853eee3418c1bc735151dd47df",
+  "bytes": 5410634,
+  "seconds": 5.0552,
+  "encodeSeconds": 4.3934,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

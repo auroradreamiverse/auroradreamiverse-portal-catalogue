@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Common frog / jumping pose",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "a0be43a2a0d44cb829c0a75ee959de858e4ad6b9c27135521f68666459a87287",
+  "inputBytes": 2172455,
+  "rgb8Sha256": "be502a7a10a9f43541225b35511795ebe07297770a932ce44067ab6302160f3a",
+  "sha256": "269b04a5f3e7203eafaf2f208c13c5aad13d7038f8381abe9ebaa91d690bc7f5",
+  "bytes": 3271622,
+  "seconds": 2.7491,
+  "encodeSeconds": 2.427,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

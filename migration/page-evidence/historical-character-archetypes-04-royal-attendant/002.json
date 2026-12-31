@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  ROYAL ATTENDANT - BASE & COMPONENT DETAILS",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "717574632c56ba47b85a2eafe78f8a7dbf423dafa2ebadd09cffc6c4d5def56d",
+  "inputBytes": 2348023,
+  "rgb8Sha256": "7f6cc7cabd29ca411dab98bf263ad827bf7b54f7c3f39ec87824a780d52f6d80",
+  "sha256": "82ca8921b18be5a53f482241ee5960dc24a2d2f8e810c48062da121f491e1ca6",
+  "bytes": 3493038,
+  "seconds": 3.786,
+  "encodeSeconds": 3.2879,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

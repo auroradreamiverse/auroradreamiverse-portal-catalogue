@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Brown bear / catalogue coverage and acceptance",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "4fb46bd419c028d504e12197b89b1469ba39c8299c13526aaad38e4bcdc2cc4e",
+  "inputBytes": 552263,
+  "rgb8Sha256": "a40698bcc3c098b7d871d746676d4f89e1d4fcb3c11809f39e8d13f8b606801a",
+  "sha256": "21ae2eda9fd6d5964115b77f690c37577e5c0b7713f085354e6b90f8fba61201",
+  "bytes": 1604390,
+  "seconds": 2.5212,
+  "encodeSeconds": 2.1997,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Emu / turnaround",
+  "sourceSha256": "9dfff3bd283841a241f45e2d4ac8caa63c58294623a2cce3a4809b1341f3dad6",
+  "inputSha256": "c548c1f8fe1238dd2b82913d09ff1f1b5d5d6d03bb5180fa3bcfc3ced8e58177",
+  "inputBytes": 3252045,
+  "rgb8Sha256": "a70a6d671ad74bbcb523082117fadbc39b9948d5cd5930c19e5bdc8c96739054",
+  "sha256": "3d59570c8c6b59c4123866cc55e2ef017a64eb1fa5d286ce4616f1545f3fe8f6",
+  "bytes": 3804802,
+  "seconds": 3.3859,
+  "encodeSeconds": 2.878,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

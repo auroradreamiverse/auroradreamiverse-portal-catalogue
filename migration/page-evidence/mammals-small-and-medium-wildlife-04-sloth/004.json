@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Sloth / contact and prop separation",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "8c073d7b1825f0dff9aa074acbb8532755a5535b97a4d332b3f8df1766e00be6",
+  "inputBytes": 3742908,
+  "rgb8Sha256": "36f3190dfa9cb9fe835464ccce664c0f028fb497d9708ae25b5209a42aeacc81",
+  "sha256": "6c458f06510bdf26e682881ed103634965bacef15eb13c4d999a2a13ded0ee6d",
+  "bytes": 4761388,
+  "seconds": 5.2135,
+  "encodeSeconds": 4.7537,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

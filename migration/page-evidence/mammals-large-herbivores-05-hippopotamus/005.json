@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  HIPPOPOTAMUS - CONTACT AND RIG PLAN",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "864431f29b520d05ead3bb394f76f84fa20f30f2b95583e21c8346954cd05c5d",
+  "inputBytes": 1367757,
+  "rgb8Sha256": "efa45ba4f46f16200120d9dd5306fa8fa4a01b2d32295e8defd756c8f66eda72",
+  "sha256": "00f8861ee14be11bb205402db3cfcac5e009a5f6ebcb37bf03fa020bea952bd8",
+  "bytes": 2234624,
+  "seconds": 2.4637,
+  "encodeSeconds": 2.1618,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

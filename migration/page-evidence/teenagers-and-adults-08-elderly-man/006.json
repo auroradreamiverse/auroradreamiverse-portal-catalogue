@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  ELDERLY MAN - VISUAL STYLES 01-05",
+  "sourceSha256": "7fa86a0a65c2f6e4d2915d357684a9d35d8543a7e7cad87fc218cbe6fe837f80",
+  "inputSha256": "e9b36404a6334bbc7a2bb4de6dbb909b8b800360fbc73e6ee497b955232eee19",
+  "inputBytes": 2328832,
+  "rgb8Sha256": "787917d60a440cd261563b45666d062669c1309fa7223af8989bba00a06101fd",
+  "sha256": "1b5146b2fbb08ee75d94fdd71b3b8303162eb3013eaca25bd1fd5dc801b71f90",
+  "bytes": 3206830,
+  "seconds": 3.4581,
+  "encodeSeconds": 3.0651,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

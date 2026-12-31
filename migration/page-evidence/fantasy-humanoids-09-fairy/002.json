@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Fairy / anatomy and materials",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "0f1f902af6d1403091a4a343aa2a7de12c1c45a8e6c8beb2555b7548a0d350fd",
+  "inputBytes": 5367330,
+  "rgb8Sha256": "4d0b1fba35fefca8a53968407ac4ed3614c9767ac5ed9423b3b58867930f018e",
+  "sha256": "2f0657372c41cc721772382ae0adb962e00c7465317e6db0be0ef249ce0274f9",
+  "bytes": 6436711,
+  "seconds": 5.0026,
+  "encodeSeconds": 4.3576,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

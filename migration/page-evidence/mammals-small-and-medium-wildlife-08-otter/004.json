@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Otter / contact and prop separation",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "854327f8bc19e5adb5537fe08184cd75f6629a76124587d4706a671656e2832e",
+  "inputBytes": 4835876,
+  "rgb8Sha256": "4711b94efd59ac0dee6c7a8d910a593cdd06a09782d0ba1f0c80e053e079737f",
+  "sha256": "5882023b4b06030c5e37765a3c52a84a34910446b85fc401ae0b998636a98073",
+  "bytes": 5960146,
+  "seconds": 6.1756,
+  "encodeSeconds": 5.4577,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

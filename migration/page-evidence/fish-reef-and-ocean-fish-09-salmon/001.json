@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Salmon / turnaround",
+  "sourceSha256": "44025225d04ed82eb564bbe13b47e987679dad588275505f9fe853247d962c58",
+  "inputSha256": "16d730d635d58a46919f72ffd4cc04a48e2ca24224291f5af6be290b48927a78",
+  "inputBytes": 2700482,
+  "rgb8Sha256": "49d20e0250728e8e7acf4cc39e412fd8a6a044def27c3157ad4d97452e60025c",
+  "sha256": "371f20c843bd56105be528bcd5fc16e67aa2ef78a37f126db44d76b91200be61",
+  "bytes": 3310355,
+  "seconds": 3.2727,
+  "encodeSeconds": 2.8445,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

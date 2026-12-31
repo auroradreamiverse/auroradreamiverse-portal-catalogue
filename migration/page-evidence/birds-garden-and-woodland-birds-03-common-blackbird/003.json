@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Common blackbird / wings-open flight pose",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "ff9b9dff91cb2fc02e4c060aad6338fcdab404b1bff45a2b4d11b5e5b228c0c4",
+  "inputBytes": 2634541,
+  "rgb8Sha256": "f0dc0193c458c384d67d171710feab46d362922dca7411f98d7504eb6d3b8230",
+  "sha256": "23522d22b175a934b36d38074c440377c6ea8bfe9fc2e4216614681449aa5f0a",
+  "bytes": 3964138,
+  "seconds": 3.0962,
+  "encodeSeconds": 2.7282,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Chameleon / identity and turnaround",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "083df59d82e8c7db2e830a5354223d9db9d94d062179a8f4d827db9131be112b",
+  "inputBytes": 5459076,
+  "rgb8Sha256": "c7c95edf7061b2776b43591e86899adadfadc82faa8c37cb5f0dfb2a7d36dda2",
+  "sha256": "09ca56633c02f3f15cc3cbd8174ef65a2e7bb96c7776f11f6f071e73f42e2b3a",
+  "bytes": 6554539,
+  "seconds": 6.7916,
+  "encodeSeconds": 5.8696,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

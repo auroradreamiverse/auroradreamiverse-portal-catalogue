@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Support, contact and clearance",
+  "sourceSha256": "b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565",
+  "inputSha256": "05a0c52315755625bf3f5c7911488d55aa013310caa3fb061863fed44e3147d6",
+  "inputBytes": 2383578,
+  "rgb8Sha256": "18d387fe9b2e48533646cff3ad46bd9e0777e43bb6c3869e44e0db99949fdf06",
+  "sha256": "de3fb33f242a0889542f6a0c3bddc55e7ecb435ecde0287ec67055b4a477f473",
+  "bytes": 2917959,
+  "seconds": 3.1965,
+  "encodeSeconds": 2.7938,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

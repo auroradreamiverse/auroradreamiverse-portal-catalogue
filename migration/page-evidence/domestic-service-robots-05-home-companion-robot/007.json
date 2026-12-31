@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Home companion robot / rig and production controls",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "64a5b1ecb97180f619d30823f6b07cde7ab86d279dec2808338cb7340931e876",
+  "inputBytes": 561297,
+  "rgb8Sha256": "2d66a8a2ba307ebd9b387f82a10cebc6ee943d1d4f9ac0fda5a1c0917f1dbd7b",
+  "sha256": "aace8d3c39a30bd73d65a3a682ae6244dc49795ffff6f309819155cd699f649e",
+  "bytes": 1462694,
+  "seconds": 2.0847,
+  "encodeSeconds": 1.764,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

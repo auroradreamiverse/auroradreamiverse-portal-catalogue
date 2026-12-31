@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: African wild dog / Rig and contact design",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "d9a5300a36a845c68b45ece00aad795d4bd71edb51f2405c3b886f2d1a728f9d",
+  "inputBytes": 667294,
+  "rgb8Sha256": "2542920d5eb21487b8fe91f045f5c88898c264e569cc5210b158828ae7d29c6a",
+  "sha256": "aa3cb940c37871a041a5bdd124bfa2af581f61ac939ddc469169302c725ef9e5",
+  "bytes": 1427332,
+  "seconds": 2.607,
+  "encodeSeconds": 2.2275,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

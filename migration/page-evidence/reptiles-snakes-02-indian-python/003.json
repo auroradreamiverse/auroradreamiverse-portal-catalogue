@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Branch-draped pose",
+  "sourceSha256": "6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95",
+  "inputSha256": "7ed466fee04a34be6e02cc6d1719782d8828ad12eee85bcd712b6ff6127f23d8",
+  "inputBytes": 2551476,
+  "rgb8Sha256": "bf1db8eed698916b0ecd225cd6e0000a1143e51abb2b9ba23e3b2ef7f6a7615b",
+  "sha256": "d43040ac3a179791151e0fd802b8af3b88a547969566092831df8cbbc597d93f",
+  "bytes": 2978926,
+  "seconds": 3.5497,
+  "encodeSeconds": 3.1815,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Woodpecker / catalogue coverage and acceptance",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "952970277a4af0452061932f8c552c61b02469208d95f0922541400344cab286",
+  "inputBytes": 561636,
+  "rgb8Sha256": "1dc1384bb91907e7fff75e900f642cd6eb5d9ed5951faeaed1bc3c8ecd465817",
+  "sha256": "f60697fd5cc7bdb438bd5317b51b7bdb388bd7749cf2491e3f3514d7c53c0a67",
+  "bytes": 1473551,
+  "seconds": 2.203,
+  "encodeSeconds": 1.8444,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

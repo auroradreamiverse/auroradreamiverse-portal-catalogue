@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Flying fox / catalogue coverage and acceptance",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "54cf473d2a45c9ce6182211cad9a5174072da3889e4ae79ab2517ad1bfdfc27b",
+  "inputBytes": 563845,
+  "rgb8Sha256": "0724a1c424b0d7af512453e7206b536c31147aa98ecd4bee9c666593240fcc7e",
+  "sha256": "e0077b2dd119306f3c2dc6044f77848ffe2b40b2c256b2ff43ece58807dad663",
+  "bytes": 1476867,
+  "seconds": 2.7722,
+  "encodeSeconds": 2.4101,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

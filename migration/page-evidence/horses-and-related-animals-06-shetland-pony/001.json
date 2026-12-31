@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Neutral, breed-specific model references; front, profile and rear.",
+  "sourceSha256": "70297d4f17819ab0f7e0406e77b7f96450c8d9502204907e8976de8f5fe8d0f2",
+  "inputSha256": "d6f553fd4e170c3173c7559c390e807e52427936cedf61bafdfe8bb2632b2611",
+  "inputBytes": 3549902,
+  "rgb8Sha256": "65251c9e61d40ea43906829172f63b13050483ef4e1c35eef75e3b9bd1bf7d9a",
+  "sha256": "52a82a7da35c96864399c97ad0dd1a9c0aa4c7e02803214cc59861e37dcb4d51",
+  "bytes": 5005233,
+  "seconds": 4.4336,
+  "encodeSeconds": 3.928,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

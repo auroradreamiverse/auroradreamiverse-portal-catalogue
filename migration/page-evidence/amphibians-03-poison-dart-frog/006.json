@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Poison dart frog / motion timing and mechanics",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "c47037470c875c12614143b2860056bdee65d90d280001398123c4c1a1d77858",
+  "inputBytes": 628114,
+  "rgb8Sha256": "66644f4f2f89d8e0b9f2a26d21eb7f25f9a0470949e745406afc25e8c2493951",
+  "sha256": "509c6ef0906b7c104ec76ebca46b055ca0ceeaf1948251d51963dc8811c3385e",
+  "bytes": 1212620,
+  "seconds": 1.9491,
+  "encodeSeconds": 1.693,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

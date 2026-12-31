@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Sea dragon / rig and production controls",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "7978f2eadd88c9f17e09caf06c230cab879922c569f793c168c45f5e694e1084",
+  "inputBytes": 541967,
+  "rgb8Sha256": "f57908789786543e88e437a1efc8182ca8c418da2d94a0d9389bc161858e6b2a",
+  "sha256": "bc475006570128abd6f2031d2c1835310e642623d6107ef794002dd6861e128f",
+  "bytes": 1569425,
+  "seconds": 1.9172,
+  "encodeSeconds": 1.6346,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

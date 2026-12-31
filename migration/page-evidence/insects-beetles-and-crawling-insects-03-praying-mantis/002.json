@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Praying mantis / anatomy and materials",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "1917d523e7c0f4ca31e091733c5ab13f5bb877597729bfccce359d29444eb2d3",
+  "inputBytes": 3493724,
+  "rgb8Sha256": "c359937fc2f50006868a7b46cce0fafefba668c0543473c1448a64c001efa3fd",
+  "sha256": "4a676d46ed35611a84453bcbc36ef3752eea5879b57b4a7a09fa17dfff44b0ae",
+  "bytes": 4484074,
+  "seconds": 4.1909,
+  "encodeSeconds": 3.7124,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

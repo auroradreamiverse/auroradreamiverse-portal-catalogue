@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: House sparrow / preening pose",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "cb3df5200282d3827393fcd217804b8b3398c90cbf4a6dfe2c09622b6e9a96e6",
+  "inputBytes": 4383480,
+  "rgb8Sha256": "b371e29347690b78a77a33ee2d57d01c68e3367a224dfdf7939cb2b90312ba6b",
+  "sha256": "23233d199c9659f32538d7c9b00d6112412784908287d5acebda8a51fd9a89c4",
+  "bytes": 5216877,
+  "seconds": 4.8009,
+  "encodeSeconds": 4.2631,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Wasp / flying wingbeat loop",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "93d662a30f78d7b346f75528db86e793bcdfbda75cc91cc55ab39a5716ae7e07",
+  "inputBytes": 2174357,
+  "rgb8Sha256": "87d74fe83dd442444ce2ea93b0f7afd8053d870e2afbce34de1ff2aa621173a9",
+  "sha256": "8009304992be40dea2953f1abbdea05f950497763b192da182e7be69175fc796",
+  "bytes": 2815918,
+  "seconds": 3.7845,
+  "encodeSeconds": 3.394,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Red-eyed tree frog / catalogue coverage and acceptance",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "83031ca0bc9b1529a92cd3dc7b7c32173edceca2ffe12f77d6cf75c5c79890fe",
+  "inputBytes": 611735,
+  "rgb8Sha256": "b6c3e4536a086b9bba5a529406237e2c02302f9a5bc2a6f2be75675548dbf971",
+  "sha256": "092cbe72dba35ff42c4ea99e13a293c1d5aeeb17a0526d473d1011798687a9ab",
+  "bytes": 1543495,
+  "seconds": 1.8699,
+  "encodeSeconds": 1.5876,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  CHEF - STATIC POSE STUDIES",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "5abc21a82957b429e61b477312b3de9412cdcdee831051eaa0b4c798d66d5d25",
+  "inputBytes": 2336805,
+  "rgb8Sha256": "e0554f4dd77050ce71a25dc737f2b95d1319e30f35bcc2512262f8cc0ae0833c",
+  "sha256": "99bdbf87ede15d443670236ab12a6471f70ec47d5b8d7a4c388b4852f916f653",
+  "bytes": 3364395,
+  "seconds": 3.5555,
+  "encodeSeconds": 3.0772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

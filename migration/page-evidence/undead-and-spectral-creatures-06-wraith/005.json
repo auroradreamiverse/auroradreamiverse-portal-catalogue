@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Trailing-mist form",
+  "sourceSha256": "4b85a306bf5cd08196f038f9c31f3059faafc89e58912e087c435705d9af491c",
+  "inputSha256": "115c19898f4a8e16d1013a3b8540b3b13b20423e5646634ec0aacabc7a338c12",
+  "inputBytes": 1751286,
+  "rgb8Sha256": "8fee22bf1ff79bb81e1e2a421f73699d2404668d2d15ec687db8e94f20283890",
+  "sha256": "c18ed4750c26081f272c9fc5088fc131392081ec0c6502c31a4f39563341f538",
+  "bytes": 2509480,
+  "seconds": 1.618,
+  "encodeSeconds": 1.3933,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

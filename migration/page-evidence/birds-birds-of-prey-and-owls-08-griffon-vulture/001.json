@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Griffon vulture / turnaround",
+  "sourceSha256": "08aa658f87387e673fa571d91b00abf1fb9f7cf4444afcd199361150e4fe5fea",
+  "inputSha256": "5ad1726b1e0cae8224ff32481239c4d782131a175b2eccaa60f40674c5d076a7",
+  "inputBytes": 3090940,
+  "rgb8Sha256": "75113bd8de50360cb2dc547a47fbfac6570dbe26d6eef263eabe3d1f2aeb251e",
+  "sha256": "ac1a92331c76ee1c529ae1b4ae6c63ab071a6c79cde26a0569cdfa86b4348477",
+  "bytes": 3568313,
+  "seconds": 2.6626,
+  "encodeSeconds": 2.2914,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Sloth bear / visual styles 01-05",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "3b903d0429a00819edeabde16b6d6310c35a17b692faf26bbf9e27a59ad9857f",
+  "inputBytes": 5064575,
+  "rgb8Sha256": "76c7261a8cd5feaca6570d14f578132cb9406f4d80f640e810d3e5ff7d797e5e",
+  "sha256": "dbdd57304b649ae6bbfd07b33ee57b7edb5c74dc668873af52151aa003bd4050",
+  "bytes": 6133669,
+  "seconds": 4.0648,
+  "encodeSeconds": 3.573,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

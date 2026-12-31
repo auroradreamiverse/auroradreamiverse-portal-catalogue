@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Dark elf / arms-raised display pose",
+  "sourceSha256": "f40071db643db9efc8cd3eebc4182a4a0a38e10c6946ff51ec5b3f65ec124bf1",
+  "inputSha256": "606840135fc49d55510471e1573b996eeee65a2acb3c93c6edec0d1b17814401",
+  "inputBytes": 2229643,
+  "rgb8Sha256": "a88f9d6369da9b2d07467bf9b4536300cb07b373362f45439801ca2692195475",
+  "sha256": "c1048165b366673569bb83b46f179a3852496df81d079aaf5633f340c5bb977a",
+  "bytes": 3269583,
+  "seconds": 3.3777,
+  "encodeSeconds": 2.8902,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

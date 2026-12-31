@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 03: Required static poses",
+  "sourceSha256": "729a9ff0ab67f6e36f12cb27fb3f1779db6847ea83cdba5ddcac8d54bf596bf9",
+  "inputSha256": "4f2832891595dd1c1f2046b2a6491bc88bbb032cfc0a1c142bd03ca5ecc1359c",
+  "inputBytes": 2172849,
+  "rgb8Sha256": "40f0fe06a5512ebbb9d0d88d49c61c99e9664409abea60113345776db392b572",
+  "sha256": "c91f3c27320afa1c8767d2d07e00cb1956f438f7f3d92817929d5eb42ccb7a4f",
+  "bytes": 3534175,
+  "seconds": 2.9737,
+  "encodeSeconds": 2.5873,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Red squirrel / contact and prop separation",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "b892ed31671703f76527e6badffeea026959417bb5087cbae808dd6f80913acf",
+  "inputBytes": 3681455,
+  "rgb8Sha256": "1ddd01d157c1c3119c486190e4028840338ee8eec524ef94cb2e31f8393c5551",
+  "sha256": "4bb353a36ff8836da8916607b48b1f4392d87f76eb31186fa49b849db44b322f",
+  "bytes": 4854099,
+  "seconds": 4.5537,
+  "encodeSeconds": 4.0558,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

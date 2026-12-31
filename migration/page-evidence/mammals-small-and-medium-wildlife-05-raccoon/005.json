@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Raccoon / motion key-pose studies",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "b95be6a59d07688b0a22a799b666794330e3b46c657a34fe5f6a0848d4e705a7",
+  "inputBytes": 5499920,
+  "rgb8Sha256": "3efc3aaef02961e45585c5f46d8cc1930402d8ef70a1952f5479195f54d02ab4",
+  "sha256": "36d4feea2df44df6f8ece5ca152ff0daf50a75dcef239593de9ba5b3c4d78231",
+  "bytes": 6339705,
+  "seconds": 5.6133,
+  "encodeSeconds": 5.0949,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

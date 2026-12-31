@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Swallow / rig and production controls",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "61833c8b62ba84da75cf429e2a068f6cd49ca0523e727c662b6d55f3d34a4a38",
+  "inputBytes": 608797,
+  "rgb8Sha256": "a0f215141a08e590ec72e1e5b2bd298d03ef0325f93d74f93cf6f5d74f4ef32e",
+  "sha256": "ae222a367e9d0d8f03f9197d83c81aa4bcddce7fc3956c8d1eebbf9e690b688e",
+  "bytes": 1657525,
+  "seconds": 1.866,
+  "encodeSeconds": 1.5826,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

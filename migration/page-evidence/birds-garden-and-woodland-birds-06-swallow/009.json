@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Swallow / visual styles 06-10",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "ff8b1d16d1dfb4e2729cb616918b42688da6934eaeb26cf8fe459d0ad5337146",
+  "inputBytes": 2833094,
+  "rgb8Sha256": "627029b06789ce470ab53876ef86a4dfa1501890e9e983f578ed74073251b7ff",
+  "sha256": "ea5ac3893e6acfb14d13fb8fb3007f6ad60d06efc8a31585c195fe71be69a2ea",
+  "bytes": 3712344,
+  "seconds": 3.1902,
+  "encodeSeconds": 2.7512,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

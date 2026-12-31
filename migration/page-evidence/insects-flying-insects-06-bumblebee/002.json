@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Bumblebee / anatomy and materials",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "871feed6112de3f4479e1a3c86189a0509a6b474a9fe799eddc0f9802c8258e1",
+  "inputBytes": 4973545,
+  "rgb8Sha256": "c464ce9b7c962d3222d21b1cfd9dce6606647a47d96039ee7b7d7034abf7be5d",
+  "sha256": "97140765145032771e12d65d82aefe3ffb8573681567530238beafdb002acd1b",
+  "bytes": 5928604,
+  "seconds": 6.2773,
+  "encodeSeconds": 5.6843,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

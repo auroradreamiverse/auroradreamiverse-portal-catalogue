@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Loaded-tray travel loop",
+  "sourceSha256": "49eb4f51bf35ee3750bd8ec6e8dad5a78345b6962d35169558088184ba299f18",
+  "inputSha256": "8935e206482b971f1d735563aa04b4ab77d76fd3f3fa6d6774dd26ab9daaadc9",
+  "inputBytes": 1605937,
+  "rgb8Sha256": "7cec56eea9ca2959997a547eea90e95c8a1eda1f8df77dd69b199c0f4f74d568",
+  "sha256": "16928a5a8bbfa90a9fb5c9801fb65f2b28df0bb36ba350800d55cd60e280d927",
+  "bytes": 2144620,
+  "seconds": 2.1034,
+  "encodeSeconds": 1.7463,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

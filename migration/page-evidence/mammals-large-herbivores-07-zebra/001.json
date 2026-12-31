@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  ZEBRA - STANDING ALERT POSE",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "8c7d8167dab18fb1f7a15349bc69c99052b8e5be37737a2cf80c7565f49b469b",
+  "inputBytes": 1651508,
+  "rgb8Sha256": "a1930afa8c6bd7718f4d1c997a4d1b567b0a3a4890088518ef772d8feb4bee58",
+  "sha256": "356c8ebf897f12ddd22ff579d6b9c02ee5b7c4e776351039ce2fbb4f4e1bd8bf",
+  "bytes": 2363329,
+  "seconds": 2.5839,
+  "encodeSeconds": 2.2143,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

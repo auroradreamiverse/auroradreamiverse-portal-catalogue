@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Swallow / turnaround",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "f72676ad174ff52928d5b356f978c7fa5cdd75b035840c5c6da6334f54ac0658",
+  "inputBytes": 2900240,
+  "rgb8Sha256": "56d1848d8fc0b967fe83eaa41ef2c415ab0d54d6c5c4767d7c8ef73c45134d58",
+  "sha256": "be2988f01c3b9142ea3c197af9c8c22a78b9f8daeec7db14c61f6eb30fc05f60",
+  "bytes": 4458175,
+  "seconds": 3.6008,
+  "encodeSeconds": 3.1205,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

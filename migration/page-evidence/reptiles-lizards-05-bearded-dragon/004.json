@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Bearded dragon / walking cycle",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "8ba3194d6f3c0c51117e334442f0e43d5da3dede164fb2d18eb3cf99805a99e1",
+  "inputBytes": 4494707,
+  "rgb8Sha256": "b08af1fef73d44657e4b7e8cefe236024f6c2f31db5dd1b2a557e9eb76b8d599",
+  "sha256": "69a71c9d1a11e7b7881498851bacfc98e63cefd56016eed56e33f37708d9e54a",
+  "bytes": 5705016,
+  "seconds": 5.0859,
+  "encodeSeconds": 4.4729,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

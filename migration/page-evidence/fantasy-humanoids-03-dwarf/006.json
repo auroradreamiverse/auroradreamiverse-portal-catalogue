@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Dwarf / motion timing and mechanics",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "ca30c01110d1df749f8903520881f72976e91944c35c36ae1a1537a44cb66f4d",
+  "inputBytes": 586168,
+  "rgb8Sha256": "587038eb7a3c5a839ee791290fcb5f23b28b10d4cf22c9b968d397b15214afaf",
+  "sha256": "8400c048cfc55e53bd89c051d3195f86e42eeccfe6a4702838c3b7ad85910e38",
+  "bytes": 1439850,
+  "seconds": 2.4793,
+  "encodeSeconds": 2.1338,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Kraken / rig and production controls",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "d52736c45660d1fe01e3136754737b217908186ee3c9634f8e0aeae05453a1fb",
+  "inputBytes": 618213,
+  "rgb8Sha256": "34d6759e3487620ea042e5ee422c10f8e0fbd225e8d5d1e0aabc76941bf2b67a",
+  "sha256": "d21094c753d32ab741455c4ebef2a6f3bffc8617a7b331f40cb67af65c70bb40",
+  "bytes": 1731813,
+  "seconds": 2.8241,
+  "encodeSeconds": 2.482,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

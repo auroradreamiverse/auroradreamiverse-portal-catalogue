@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  YOUNG GIRL - BASE & COMPONENT DETAILS",
+  "sourceSha256": "df49db184e7ee26eaaef8c658c46088a75140577bf15bb28d0e3750a3525a87e",
+  "inputSha256": "845fb294d8765169da1170dc698eca8fec9f608f66f22243db5fda88854dfb02",
+  "inputBytes": 2225269,
+  "rgb8Sha256": "28fe10296d0b739953d97836459f152ba8268a8a200eb756393ab8c626f07ed0",
+  "sha256": "e4895ca74bce60d555bbe1e733ac4b85417db403435859e8e1defc8d15e9649b",
+  "bytes": 2892780,
+  "seconds": 2.6834,
+  "encodeSeconds": 2.345,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

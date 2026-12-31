@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Monarch butterfly / fluttering flight loop",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "a4b11aee7813c67e7abe37ca25d6c60a6932933df29c3844d7a5967d0c55ca2f",
+  "inputBytes": 2532841,
+  "rgb8Sha256": "3c7ad0c9ab6e8fa0d9ba972636a6aad2c4c82754c9a3bdeba3a436a723da8db3",
+  "sha256": "5bff8ff83b94ce6b2c738541cc8d30759c3d620d737bd98ddbd19bf8f617e210",
+  "bytes": 3195564,
+  "seconds": 3.3474,
+  "encodeSeconds": 2.9017,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

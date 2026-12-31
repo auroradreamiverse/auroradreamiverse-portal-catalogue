@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  YOUNG GIRL - STATIC POSE STUDIES",
+  "sourceSha256": "df49db184e7ee26eaaef8c658c46088a75140577bf15bb28d0e3750a3525a87e",
+  "inputSha256": "4032d18c1a5978da2760a3822eec35ddf24a7e14652c91ddee8cb1e50f34c331",
+  "inputBytes": 2375945,
+  "rgb8Sha256": "803e07e7e746e7682544d11fe2c9fd42bb1bb060107be826c23d749a5cf52afb",
+  "sha256": "ca310b85db570266c4b1b5e7d7f4b2b83df23d627d771b6d6f204af0e8f75993",
+  "bytes": 3569158,
+  "seconds": 2.8038,
+  "encodeSeconds": 2.445,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

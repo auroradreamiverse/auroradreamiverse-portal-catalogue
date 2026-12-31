@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  ASIAN ELEPHANT - CONTACT AND RIG PLAN",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "06df997f99fc1552796066d76e22d7d5b7f44f4249a7b3a51f15fa1f2334be8d",
+  "inputBytes": 915451,
+  "rgb8Sha256": "7ab5c795ff2d31efeb878282302e25c6f8114a053febbcd1614276dbc0696ad5",
+  "sha256": "262b15946956b06c18a7baef7fb0c688e26cba4472ddc0f479f52bd173ab7295",
+  "bytes": 1724505,
+  "seconds": 2.2442,
+  "encodeSeconds": 1.948,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

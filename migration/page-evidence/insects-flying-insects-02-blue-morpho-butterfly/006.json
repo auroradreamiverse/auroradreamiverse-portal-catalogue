@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Blue morpho butterfly / motion timing and mechanics",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "e20ab79601affeed415d8eeda4e276ec13436563af6d89294ea7f1f2787e5ef4",
+  "inputBytes": 609095,
+  "rgb8Sha256": "ae700e02ce1f912d7320e4d029fcf637dd1a7b90b52866276f913872d45216f4",
+  "sha256": "1b128cbb2946bcf380bb6375e5dfd92c4353a82e193b834d9c17c6e93f2d6a1c",
+  "bytes": 1337515,
+  "seconds": 2.8021,
+  "encodeSeconds": 2.3959,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

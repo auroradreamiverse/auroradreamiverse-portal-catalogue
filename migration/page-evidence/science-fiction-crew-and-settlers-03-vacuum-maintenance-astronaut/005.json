@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  VACUUM MAINTENANCE ASTRONAUT - PROPS & FIT",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "e49080b0e1963faf690dab4886a45728dffd33dbd2f8c9a020094f8782d78261",
+  "inputBytes": 2139006,
+  "rgb8Sha256": "65ecfea06138fc424af1d0c414bee55a4aaf6d7553807079fb1ec47808c2cbe3",
+  "sha256": "f3f17a403dc8830cbb927040ac6fbbe6d696e98cf035b39acfe9ef5b15f9c1b6",
+  "bytes": 3078520,
+  "seconds": 3.8438,
+  "encodeSeconds": 3.4166,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

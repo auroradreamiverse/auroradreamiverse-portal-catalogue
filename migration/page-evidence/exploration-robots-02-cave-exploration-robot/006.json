@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Motion control & phase closure",
+  "sourceSha256": "ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c",
+  "inputSha256": "798d023c275ed6d05a23e245925b0d66303b4ebb92f24a7e411d465f3ed9c742",
+  "inputBytes": 448084,
+  "rgb8Sha256": "4deb1a29b3a36cc99fc22c962028b01117c4c2b55deb6e555b4654d49dc13b35",
+  "sha256": "da81aecf3d6ec1ed920212844c89f48a50179c33a15a73ed695412a0fd5371b4",
+  "bytes": 768954,
+  "seconds": 1.5769,
+  "encodeSeconds": 1.3759,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

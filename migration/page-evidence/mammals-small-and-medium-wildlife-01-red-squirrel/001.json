@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Red squirrel / turnaround",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "4581c1f4f1ed0c3459fa26051c12f0cca3cb8b630fa25142ec9c79ad0512ee1e",
+  "inputBytes": 3829620,
+  "rgb8Sha256": "48cc476c79adf9a9ba9959a0d339f9a45bb4fd7b57e35f36d5d43fe18635231c",
+  "sha256": "66995801704f2cf6c2a87dafc412d0181a268f9699ef92a01db53a929a69164b",
+  "bytes": 5297634,
+  "seconds": 3.9403,
+  "encodeSeconds": 3.4053,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

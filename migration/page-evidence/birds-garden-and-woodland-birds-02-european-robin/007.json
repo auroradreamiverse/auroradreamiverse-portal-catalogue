@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: European robin / rig and production controls",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "b743ba5cf5c9f1452f9187bb290c047ac72412f81647c2ad335291cfed4ffcc8",
+  "inputBytes": 602472,
+  "rgb8Sha256": "ee221eac084a8bb4afd13914d6f52ba36e7829faaac7989948b4f5a2f82ec25e",
+  "sha256": "a2b8fdba2960f0c1e6606bd292924b242bc0c114f272672a804110583ccb3e94",
+  "bytes": 1656914,
+  "seconds": 2.2916,
+  "encodeSeconds": 1.9353,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

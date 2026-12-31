@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  BENGAL CAT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "4b2b16668682a304f829d7e133763db14d0501969d3ce684c91f3184855666ba",
+  "inputBytes": 3058031,
+  "rgb8Sha256": "c06fd66bac174b2f47517430d0d89b169697b2230fef3de71b60cb29224277d8",
+  "sha256": "40ffb2f6705b63d2685d62e8837806c473bae4db50627ac46c1e257b491d9057",
+  "bytes": 3798929,
+  "seconds": 3.821,
+  "encodeSeconds": 3.2693,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

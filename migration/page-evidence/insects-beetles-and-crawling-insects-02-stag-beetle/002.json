@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Stag beetle / anatomy and materials",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "a9dec0b9182d3bb5aceb28e058d96d33189a5c51bb65b20d50baa179ed093dcf",
+  "inputBytes": 4169076,
+  "rgb8Sha256": "35c4b5aa542e9485323776a76f3271589ba4365cf416a88e816b280247eb2715",
+  "sha256": "31ddbc607121176f3be43651ed510ded66bf68a9afbb5c4823bf0677342e4abf",
+  "bytes": 5126184,
+  "seconds": 4.5879,
+  "encodeSeconds": 4.0506,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Sea dragon / visual styles 01-05",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "67b17b4c570f3b835d67c124df1bb29a734559c8d2cafb053f00f05c05ffa931",
+  "inputBytes": 3842800,
+  "rgb8Sha256": "2ddedf00c1193cbafe69e1ccec8a41154ae3f79c270b55aab2982546c69fa03f",
+  "sha256": "1b8a1322690a025a7e485def691af17892cc0ca6e3d01d8ebcee7fbf212c10bd",
+  "bytes": 4682096,
+  "seconds": 3.8243,
+  "encodeSeconds": 3.4011,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

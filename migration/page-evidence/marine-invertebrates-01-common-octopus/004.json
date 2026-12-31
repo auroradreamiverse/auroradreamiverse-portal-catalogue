@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Support, clearance & component relationships",
+  "sourceSha256": "c787417c40ebc24ebffce96626b9d377ccee94d7c02d4da3c2bdcb0b1d0e0b80",
+  "inputSha256": "394a534768c3e4ea5a6671541634ef8714ce19c022dc2dee7e69dcc83d58ef32",
+  "inputBytes": 6671850,
+  "rgb8Sha256": "8f02c1a7b0f03f8399099862df8df3712c0f832df43d5d1a061f1e7219fdb991",
+  "sha256": "d38f26451e59391983769adf523e0c93060b801118d4f1f782c34240ea00b322",
+  "bytes": 7861231,
+  "seconds": 6.5616,
+  "encodeSeconds": 5.7275,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

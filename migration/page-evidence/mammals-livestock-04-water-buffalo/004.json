@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  WATER BUFFALO - WALKING CYCLE",
+  "sourceSha256": "0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc",
+  "inputSha256": "d7ac5276af082ec650a7e621e5464a274d02e4506e8665e5c1cf19416e23b8a8",
+  "inputBytes": 2266312,
+  "rgb8Sha256": "433ba2acb51f8374e4ff412e870cec7274587d105e85e62044591ca4df115736",
+  "sha256": "19df3a2d988f82dc31a9bc3f3100579d584e15d58523b852cb49a0c76fc0efff",
+  "bytes": 2902948,
+  "seconds": 2.3817,
+  "encodeSeconds": 2.0194,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

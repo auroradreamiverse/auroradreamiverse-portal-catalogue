@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Sloth bear / walking key-pose studies",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "6baed3e08d80af49b5c6c3d5536658b67057b3989f167f4a5314e190944b8b6a",
+  "inputBytes": 3786524,
+  "rgb8Sha256": "7e25f161502ccf8a6e6e53357487e5d2ee7c61ab71f44c1f27ddd069dd01d324",
+  "sha256": "92e022883e438897e18e6eaf9668ea5e347bfc7427a3ae06612b8ceef43f8d97",
+  "bytes": 4741170,
+  "seconds": 3.7508,
+  "encodeSeconds": 3.1894,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

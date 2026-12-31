@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Distinct static subvariants — grounded anatomy and a readable silhouette.",
+  "sourceSha256": "716e79170361427cf4050845a31d11bf798e330c123b100b146cf08f5170094d",
+  "inputSha256": "25183e79b9a43647159bc72a473094796f3c2f47347f9a6d89c23039a7350d3b",
+  "inputBytes": 2843526,
+  "rgb8Sha256": "dce8fb1389b7a9bf43df02b1bf0410fc513d4f4ac73792ce3e35ba7ccbc99ae5",
+  "sha256": "cf0dedd114f822bb26f45591d68b9544c15d678ac6c30ef48312fc572b121b01",
+  "bytes": 4201629,
+  "seconds": 3.7841,
+  "encodeSeconds": 3.3007,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

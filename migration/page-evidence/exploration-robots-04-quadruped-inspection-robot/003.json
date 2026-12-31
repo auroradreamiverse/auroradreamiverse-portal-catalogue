@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Required static state studies",
+  "sourceSha256": "95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8",
+  "inputSha256": "6bc199fb0eb69b8eb8d95956dffde94739c9b9b932adb9948c98c2aaffc2fbd0",
+  "inputBytes": 1649597,
+  "rgb8Sha256": "86fbfb9898a0741aa686a4b31275ec211bb166da66974767f701e5733b5cec78",
+  "sha256": "8f99c807002538ae1a81213b75e224a4a06239964efc6c7753cd9bdebc54b1bb",
+  "bytes": 2294231,
+  "seconds": 2.551,
+  "encodeSeconds": 2.2041,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

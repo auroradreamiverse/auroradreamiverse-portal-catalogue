@@ -1,0 +1,31 @@
+# Local builds, IDEs and Python caches
+.gradle/
+build/
+.idea/
+.vscode/
+*.iml
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+
+# Portable ImageMagick distribution (keep the verified policy and profile)
+/runtime/*
+!/runtime/imagemagick-7.1.2-36/
+/runtime/imagemagick-7.1.2-36/*
+!/runtime/imagemagick-7.1.2-36/sarga-profile.json
+!/runtime/imagemagick-7.1.2-36/policy.xml
+
+# Local conversion state and machine-specific inventories
+*.log
+/CONVERSION-TRACKER.md
+/migration/work/
+/migration/run-*.json
+/migration/progress.json
+/migration/board-progress.csv
+/migration/backup-inventory.json
+/migration/speed4-inventory.json

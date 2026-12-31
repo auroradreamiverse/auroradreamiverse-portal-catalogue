@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Emperor penguin / waddling cycle",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "070c8db307bdd0ad9e6c2ad602ca64a530571086890fcdf48329d0225553342b",
+  "inputBytes": 3326909,
+  "rgb8Sha256": "58133db1c0e18c471f8e680013e05a969f0df06da877ccf9ffb69cbf45ef179d",
+  "sha256": "841eef20d78caf31d307336adbc5f85fb59c812d5b2065c592e20441428a8d4e",
+  "bytes": 4346549,
+  "seconds": 3.0887,
+  "encodeSeconds": 2.7023,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

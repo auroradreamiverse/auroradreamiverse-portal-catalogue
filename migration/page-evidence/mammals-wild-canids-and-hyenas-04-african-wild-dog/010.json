@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: African wild dog / Catalogue scope and acceptance",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "0f6c2225c8bb3709ad808325bc7de4757d2b2421ddd1a0048ba9b1581d0cb961",
+  "inputBytes": 597519,
+  "rgb8Sha256": "e463bb086fec4b92a27d4fe6e5b743eae29bf25ab826752df77a856b15536ab0",
+  "sha256": "bdc6ffc501ce65ddc938fd686d5f3e9863e83773c6c89cd25f7554f7f576c744",
+  "bytes": 1611761,
+  "seconds": 2.5568,
+  "encodeSeconds": 2.2733,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

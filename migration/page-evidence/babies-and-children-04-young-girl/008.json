@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  YOUNG GIRL - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "df49db184e7ee26eaaef8c658c46088a75140577bf15bb28d0e3750a3525a87e",
+  "inputSha256": "e3a2e20438f1950ae1238041b844fddc2ccd613644415ea8f681f159671aa8ba",
+  "inputBytes": 491287,
+  "rgb8Sha256": "9492497bd8e838a6e671133dce61b60558348d8a9e580cb9338094e071c77c65",
+  "sha256": "0f52ab4b1d9c5e146bfa41cef9c9569169e65412e5c93e1ed18b95c069803619",
+  "bytes": 1184028,
+  "seconds": 2.0178,
+  "encodeSeconds": 1.7441,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  TEENAGE GIRL - HAND-WAVE MOTION",
+  "sourceSha256": "f44208aac4cbcb86c6f800b70f419cc07acdc4574e49b386d79ff702d512c35b",
+  "inputSha256": "085f5358dd5a559c50cb557d74c5495a89ece44f4b6b5400c6807431d07ccab3",
+  "inputBytes": 2705993,
+  "rgb8Sha256": "2c439c5477ab387bf33240726b23e22a1505152375f928c13d5a6450b5440eba",
+  "sha256": "127624da4ac17599cf57c747e0ad30dcbd56557b9c6fdb45d9d28275e03ccb6a",
+  "bytes": 3893070,
+  "seconds": 3.576,
+  "encodeSeconds": 3.0054,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

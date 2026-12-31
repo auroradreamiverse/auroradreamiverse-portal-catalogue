@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Sloth / rig and production controls",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "ade83b6457cb7db441c295cac45cc46cca27fed9fff5da67630f6debcbed10d9",
+  "inputBytes": 483648,
+  "rgb8Sha256": "cf5a2b946a52b036d1c2d5d8ddc2d58d11b27cea8af2a950d5e813198058a4ee",
+  "sha256": "2028770383b84829b422c2d29dc7d3ef5d395a32488648e85a4600773ae5fad6",
+  "bytes": 1488394,
+  "seconds": 2.4629,
+  "encodeSeconds": 2.1483,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

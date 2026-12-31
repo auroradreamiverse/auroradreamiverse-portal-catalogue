@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Adult-proportioned android / mechanical details and materials",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "05c4935e32a4b45708b51f6bbb8462e6b1b90b65ac8e8aac2368533bbb991fdb",
+  "inputBytes": 4148949,
+  "rgb8Sha256": "e1c9d3491891f8309d9b93cd76237034247ca0e849efc4bab87f41e76815cc0e",
+  "sha256": "bc59070900e35c50bb75a60f992446768d3c4741739cf17578b0e12fdb9c2036",
+  "bytes": 5336930,
+  "seconds": 4.8747,
+  "encodeSeconds": 4.1487,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Baby dragon / small wings-spread pose",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "3487149bdf27feb5b0bb6f3c8796386b46ba837a94a62db1bbe25b11c5db7421",
+  "inputBytes": 3132826,
+  "rgb8Sha256": "7a0aabe5961465007c588e054873d48d66765106c9b5af406851fae4762b6004",
+  "sha256": "72c179887c0569b339406e284c9f3b6667874a47cd8c8fb896e3b5f4373becad",
+  "bytes": 4355579,
+  "seconds": 3.6837,
+  "encodeSeconds": 3.2009,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

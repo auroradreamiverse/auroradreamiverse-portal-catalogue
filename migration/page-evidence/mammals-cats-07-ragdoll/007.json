@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  RAGDOLL - VISUAL STYLES 06-10",
+  "sourceSha256": "82a3a305c768fbe926dffb932081425727e176a6635b3892f34ec5e828e75e55",
+  "inputSha256": "68e8b1b8d5f065462b1c3735a2f2a9bf1843f2dd89256b7b60f8502fa0c6af6e",
+  "inputBytes": 1678969,
+  "rgb8Sha256": "4c17833277f88512eea63408a3809411474c6fc50e79510c69f73ed7d7c03da2",
+  "sha256": "5179476981dbb16a3a388fd0428b90e6edaffb32650f500d559e8ca06cd9ab11",
+  "bytes": 2222999,
+  "seconds": 2.2235,
+  "encodeSeconds": 1.887,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

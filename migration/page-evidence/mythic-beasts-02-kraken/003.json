@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Kraken / tentacles-spread surface pose",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "b956364a208a5dca8e8439b543a2148ef274e8c9b120d07268bdfb9a840372de",
+  "inputBytes": 3403320,
+  "rgb8Sha256": "d15f42a759e63129306a9a70d79c9b9e2faf1c180e24a01530283233f1749684",
+  "sha256": "5852fd2f58925a3b25c665cc17d46cd884c7d25eadb99db7030a6b5be5241d14",
+  "bytes": 4580757,
+  "seconds": 4.3797,
+  "encodeSeconds": 3.8179,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

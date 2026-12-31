@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: African wild dog / Standing alert pose",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "fea16001db3602c0cd730ad77b10568142a3fe17f2000fefc1f8f31969bfa0d5",
+  "inputBytes": 3188617,
+  "rgb8Sha256": "b0240c451ed9e8d7212f87cdcc06501bc3fb215c4ffa6c102724f347b7937216",
+  "sha256": "11e57989fa006545d6aaced03c3df067c61edb8410bd956a16e68b0c29d52f79",
+  "bytes": 4555466,
+  "seconds": 4.1751,
+  "encodeSeconds": 3.6487,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

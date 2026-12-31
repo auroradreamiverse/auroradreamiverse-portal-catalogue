@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Elk / turnaround",
+  "sourceSha256": "a67a64813b403c120298f79224dc6f907a857598e78dab26355390c9a29d7148",
+  "inputSha256": "a8530830bad5ad397b1259d0bc87a2793e643e836cb7e1970e50981b6ada44ea",
+  "inputBytes": 2173759,
+  "rgb8Sha256": "af104e0e89945a52249e08ad82dd94ace48a3c36ee5209106738f3a8081ba8a8",
+  "sha256": "d16b7d699b0e4e0c21540aa2001f71bad943611e165379a01ad8d0321341acaf",
+  "bytes": 3307975,
+  "seconds": 2.8349,
+  "encodeSeconds": 2.4424,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Multi-headed hydra / anatomy and materials",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "e63e0e02c158bc7d9d93f8439bacd39af3d6dc60ee0eb0e7f63f9cccf5dd3aa6",
+  "inputBytes": 4761019,
+  "rgb8Sha256": "d556b7efacadb0101a65b6add9869506c93ada3ad7341d11221064189f57d2a9",
+  "sha256": "15c6047480b993f730f318a1eaf2f9d887ea3d82805ffd87a9c5f7153a19bfc0",
+  "bytes": 5855046,
+  "seconds": 4.9012,
+  "encodeSeconds": 4.3567,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

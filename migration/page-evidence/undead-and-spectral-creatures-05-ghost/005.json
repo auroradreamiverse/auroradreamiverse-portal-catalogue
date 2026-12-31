@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Lower-body dissipating form",
+  "sourceSha256": "5dc18fa3ebef8b4b10cb7130b5d860e75388ebab935efb855aa8ae766ddc7c07",
+  "inputSha256": "d2223817d4be72fc941135b1b22cb8b3530f586cd1e9817e72789e9558ef5e31",
+  "inputBytes": 1737231,
+  "rgb8Sha256": "0c35b976c8ed8e7a576832834c00db3fac2930d002d9ab6b667c86f553b8025b",
+  "sha256": "f9a92f9c42b03e7173ae8d3a16beee244e29fe4eeba28437f8c7437d9a49245e",
+  "bytes": 2521698,
+  "seconds": 2.1935,
+  "encodeSeconds": 1.8773,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

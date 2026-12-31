@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Wandering albatross / preening pose",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "1946744ff3ab2f1410e6204caceb952af7cd49e8d2a8706bfdb4f78728392e78",
+  "inputBytes": 4045654,
+  "rgb8Sha256": "19a2a2204a1356c4642c6f435e81c7e397a6506cecf7cd2f5fd1408856027b36",
+  "sha256": "cd1a9a9d0e68c6f6f92bdd7c21da634998c8ab537406a774437b24ce1e659c3a",
+  "bytes": 4968894,
+  "seconds": 3.7564,
+  "encodeSeconds": 3.3511,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

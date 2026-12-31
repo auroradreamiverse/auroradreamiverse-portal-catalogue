@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  SIAMESE CAT - VISUAL STYLES 01-05",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "f21ff5823ebbc3f47082bd096db34075fda02f0e8fc5d7af50e57ba8e3fb1a5e",
+  "inputBytes": 1651475,
+  "rgb8Sha256": "ba2170329e1474498be1039817155ef57e00cb85766aa01703f379796202bc0d",
+  "sha256": "501de241683f65a5451a337bcf2ca550aeb4c6ed5bfc4374ec33c205df0a42ab",
+  "bytes": 2128291,
+  "seconds": 2.6659,
+  "encodeSeconds": 2.2778,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

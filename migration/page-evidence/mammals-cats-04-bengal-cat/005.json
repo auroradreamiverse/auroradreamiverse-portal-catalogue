@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  BENGAL CAT - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "05a97d2c52c1e9d2582411fbedf38eef89a3b3b9231da4c664cd1a4315cfc838",
+  "inputBytes": 1434890,
+  "rgb8Sha256": "f6f7c323dfd4a49cf9994bda9f90f68a92caef24b89e34eda91250a041899ff8",
+  "sha256": "230ea8ca5ddc13b02d1182fdc176115c7fc53e2d9e120c1c9411ba490b97f0d5",
+  "bytes": 2214503,
+  "seconds": 2.6435,
+  "encodeSeconds": 2.3081,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

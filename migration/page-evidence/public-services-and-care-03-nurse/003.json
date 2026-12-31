@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  NURSE - STATIC POSE STUDIES",
+  "sourceSha256": "9df6f1f5f019635077234c0ee7d81a68bbaa1091bf67449c485bb4a6af8aae78",
+  "inputSha256": "837255bf0852207ca86d884fe149c71595b03b18c112e01c8b0b946f1a595bec",
+  "inputBytes": 2916563,
+  "rgb8Sha256": "28c5aeb5b17a4475b15fd68046639919de2f07a3ddd75225f7cab608c7984e85",
+  "sha256": "c2524ab7e1e9e8dd464e9f5a508be93c1136e9e3ce3b7af28870be85155725a7",
+  "bytes": 3889812,
+  "seconds": 3.6247,
+  "encodeSeconds": 3.1624,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

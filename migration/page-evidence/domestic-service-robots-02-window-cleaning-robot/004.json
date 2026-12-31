@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Window-cleaning robot / corner-turn cleaning pose",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "c18b081ee7867dcc341c0219b1b63cf76c00a15c0aa8d970388c4ce81bd2a8dd",
+  "inputBytes": 2195820,
+  "rgb8Sha256": "092a379b8694040a881c6143601bb0490292341d83ade27321f7995e5b371320",
+  "sha256": "b43e3022127a132cb4bf3706a863f921a6fc7dd3a1a6e29f713aff78ddd731c6",
+  "bytes": 3270017,
+  "seconds": 3.2117,
+  "encodeSeconds": 2.8426,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

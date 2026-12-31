@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Everyday story protagonist — fitted assembly",
+  "sourceSha256": "5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7",
+  "inputSha256": "a6c03ce4cd7ae9190e8cebf6a8ff659c985e1ad1bc1da1f66ee802373930fb6f",
+  "inputBytes": 3905969,
+  "rgb8Sha256": "4cf5765faea932095e237ebda1d4d2f1281b369e527eeecb278e06ffce314077",
+  "sha256": "150e0b2cd1816dcaeb2ed2dbcd31465b2a499f0c773bcbed2f61858d611f950e",
+  "bytes": 4969060,
+  "seconds": 3.7223,
+  "encodeSeconds": 3.2211,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

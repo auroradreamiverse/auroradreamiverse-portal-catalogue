@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Armoured humanoid robot / mechanical details and materials",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "a5d18f7c7a55c78e8e055924e1ae13c43a34d5f4ea2d44bc2d46d32369a19559",
+  "inputBytes": 5019531,
+  "rgb8Sha256": "353a23d8d8c5635d3a1942a011ad0e8c29c002bdd0ea8ed8e45eca1c7ded6aaa",
+  "sha256": "6fe97d6e2a2090aab0b201d4b21781e9e1a7617e9b54de7be474fda7739a1e08",
+  "bytes": 6231629,
+  "seconds": 5.1107,
+  "encodeSeconds": 4.492,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

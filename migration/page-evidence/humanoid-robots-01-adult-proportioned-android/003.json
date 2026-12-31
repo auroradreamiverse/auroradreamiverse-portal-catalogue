@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Adult-proportioned android / humanlike walking cycle",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "2851c62bb9027a408856e1ffe2ae006b12ec0a13ca339ab8bf0a2c365efa1d71",
+  "inputBytes": 2113054,
+  "rgb8Sha256": "acc9642eace4d18daa69b138211186bc324e509ca7537e3fea7d5709fd189d54",
+  "sha256": "43afa5dcb051d9cabd51a595ae1fb5144f023eb7d6cb81ee05b5fc4dacf64bb2",
+  "bytes": 3036164,
+  "seconds": 3.2576,
+  "encodeSeconds": 2.8312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Red squirrel / static pose library",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "0fcf89773e89ccecaf39ebf91cbcdf5a1c255b6d886654b0302990ff233eda1d",
+  "inputBytes": 4302496,
+  "rgb8Sha256": "259fd49d5a90583ebf0c5500b36c7e3fcac0aa935c494573c513ee24bfd92d87",
+  "sha256": "cba1d0ec13a0d7551785e9467204851fd5eabf6c1adbb119a2d56e7a3484e53a",
+  "bytes": 5276547,
+  "seconds": 4.6147,
+  "encodeSeconds": 4.0378,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

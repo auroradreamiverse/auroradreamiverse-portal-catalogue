@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  OLDER BOY - BASE & COMPONENT DETAILS",
+  "sourceSha256": "23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0",
+  "inputSha256": "5d3a3d37379406e56d5bb6f11ca9684721847a63b11d7354b6bf4acfd1eb181d",
+  "inputBytes": 2101205,
+  "rgb8Sha256": "c19068a1f2427dedda94dcd360ddc3f6a63b4b482f8d4b44233e9e1f86ee6012",
+  "sha256": "b791ef565d8829b5dbca631e8af6cbd3662eb71773accb2b92e02044b37b0b03",
+  "bytes": 2763763,
+  "seconds": 2.2918,
+  "encodeSeconds": 1.9733,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

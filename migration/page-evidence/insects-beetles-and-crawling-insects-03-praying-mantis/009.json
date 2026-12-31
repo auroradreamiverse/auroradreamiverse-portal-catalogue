@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Praying mantis / visual styles 06-10",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "d8f58c3f73dc7d9f979476df6c25ef31a29dc27e1516dbe07781393845598537",
+  "inputBytes": 4835747,
+  "rgb8Sha256": "7bb002d3c26504403d32f7673d055d9c98b791854c80846110b00e4b76ea8cd6",
+  "sha256": "2a1874f890f3d4260a636405f9616b132b73fb3e0da0e71e9f5016fbea17cde7",
+  "bytes": 6066510,
+  "seconds": 4.6363,
+  "encodeSeconds": 3.9953,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Expressive display-face robot / walking greeting cycle",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "d52c88fa4f57550a98f2b31099c6100bb66170d8777b6bea887ac9a2edd20175",
+  "inputBytes": 2329914,
+  "rgb8Sha256": "84ce45935004a04903d3b5c63eb7ee82f12e20c9ef8d13a6c6af5816d192f343",
+  "sha256": "b16b3844b990fe9c9635acc2c2cc2b38d3281543d6cb3198c3349a924ec5e2f4",
+  "bytes": 3256243,
+  "seconds": 3.2961,
+  "encodeSeconds": 2.9041,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  DOCTOR - FIT, PROPS & CONTROLS",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "c70eddbf19230757be54d6d7af6060be6768400eddbf5af0216abb07871cae94",
+  "inputBytes": 1631036,
+  "rgb8Sha256": "c7619c9d37baff2bf0d1cc6cea39e58780744b135d2bb640a037807288ed92fb",
+  "sha256": "f7a4fa50f4f2701fbf85530c748a48ebf7c5db768cab87e43d5e8e4570c5c17b",
+  "bytes": 2479762,
+  "seconds": 3.1818,
+  "encodeSeconds": 2.7348,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

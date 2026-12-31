@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  DOMESTIC SHEEP - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "1c92b23f9a05e1442dcff0935e103a440a2215048f4668e8b3e51a55ed1f1e28",
+  "inputSha256": "46ab44859c2a5d00343e6606498c6c12268e2005dffe29bd5aed6de250ee3a87",
+  "inputBytes": 463250,
+  "rgb8Sha256": "8fc37b60ce50bfa0247d2fe103a7d9ca2d2921419c363ff5c6dd36be255e16a7",
+  "sha256": "8c9a4f0042c152f2032e277b48da5bf363e2cc3bbb93d38f5e689395f4f35247",
+  "bytes": 998868,
+  "seconds": 1.628,
+  "encodeSeconds": 1.4004,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

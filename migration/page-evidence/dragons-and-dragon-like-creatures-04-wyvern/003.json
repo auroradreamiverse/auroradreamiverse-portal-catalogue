@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Wyvern / wing-supported crouch",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "a93ffe05abc5a6aa91148f52ff66efc1caf9de76a549addf779882d03b27af12",
+  "inputBytes": 2990509,
+  "rgb8Sha256": "7908f2eab09d3c00e3e4cdba628cbb7d8bfd1d24c66f7e7e0f43badda9a4a877",
+  "sha256": "5ba9ed632524ad685335307a3933482bd9d775e7adc18fcc08e94dc8ac8e2100",
+  "bytes": 4122538,
+  "seconds": 3.803,
+  "encodeSeconds": 3.3622,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

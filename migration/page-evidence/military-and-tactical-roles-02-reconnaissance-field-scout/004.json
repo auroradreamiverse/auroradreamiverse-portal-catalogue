@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04 RECONNAISSANCE FIELD SCOUT - RAISE AND LOWER BINOCULARS",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "e315cced353c6f90b13e520edaf235757bf0c5960cbb8aa2122c669cd9eede54",
+  "inputBytes": 1552235,
+  "rgb8Sha256": "f01f0830157cb693d5cbb86f33855b0d78864e1f2df7291b761f2c921198b083",
+  "sha256": "da58d09767febf63cff1570006fc903248ccd8301aa0a965a832c64f17887d44",
+  "bytes": 2047960,
+  "seconds": 2.5808,
+  "encodeSeconds": 2.1501,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

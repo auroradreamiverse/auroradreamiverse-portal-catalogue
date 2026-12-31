@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Swimming loop",
+  "sourceSha256": "38d3ad89fcfa684e2ca87500c7cc753508ae4cbe64e03e6ac16feb64296954fa",
+  "inputSha256": "588dedc2563c5717e75bdbaaf422c0f79d3ba394adc91ab8ee83f753fde0e958",
+  "inputBytes": 3616075,
+  "rgb8Sha256": "e83e99ef64e43555a903efd914ef6d137a679ed381ca0d2b7c007d08272a73eb",
+  "sha256": "6ed640705ecddb84d2372fccc6706214ed802e2522157447b55a4692c5131233",
+  "bytes": 4354735,
+  "seconds": 4.4619,
+  "encodeSeconds": 4.0233,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

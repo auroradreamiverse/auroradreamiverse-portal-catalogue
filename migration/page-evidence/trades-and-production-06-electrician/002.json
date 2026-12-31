@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  ELECTRICIAN - BASE & COMPONENT DETAILS",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "9e07a675db2b08c2044ad10075d9c90d1d9615cdb4766eb556ade3b10fd9bbf4",
+  "inputBytes": 2131326,
+  "rgb8Sha256": "4da08f5d969257787bbc3c3ae8087f3d40961639678b697a0bd11c6b942a75a6",
+  "sha256": "19b3501a25cc6f2cb5b8c025620b6b81c7791d58d143186472144d198665348c",
+  "bytes": 3177847,
+  "seconds": 3.4392,
+  "encodeSeconds": 2.9996,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

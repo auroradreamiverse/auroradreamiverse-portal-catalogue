@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  ALPACA - STANDING ALERT POSE",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "72686011cc7a634fd0381c82f559cb1d7e69f4db953a400277f94555cd70d592",
+  "inputBytes": 1416650,
+  "rgb8Sha256": "520fa9bfdfe777de4964b7851347b108d7ca3531dcef36d08e22d0dc7d8ec424",
+  "sha256": "29ad569a9682f80d8b601abf3e02e3042ef521da9107d6c904618318f2e19a9b",
+  "bytes": 2018188,
+  "seconds": 2.1915,
+  "encodeSeconds": 1.8647,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

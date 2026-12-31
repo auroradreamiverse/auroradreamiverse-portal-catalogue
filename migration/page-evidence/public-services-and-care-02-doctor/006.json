@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  DOCTOR - VISUAL STYLES 01-05",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "c3dd203328b27964e2e0511b81d8b3c267d61063e066f42c3d9d108d226530c4",
+  "inputBytes": 2386822,
+  "rgb8Sha256": "5c629f1259c1ca5aa2e30a7960827bf09eadacc7ac805e227ead9e5a8acbd911",
+  "sha256": "525caf63ab69d5a1f528c0da51e9802a2518a10f1ee8d04bd99ef171fd8390e7",
+  "bytes": 3446449,
+  "seconds": 3.4824,
+  "encodeSeconds": 3.0723,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

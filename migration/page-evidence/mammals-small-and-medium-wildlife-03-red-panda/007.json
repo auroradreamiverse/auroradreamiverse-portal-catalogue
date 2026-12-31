@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Red panda / rig and production controls",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "1c02d7332d379c6a71e922494bf16c56309de3dad506b166460f9b6a9787cabd",
+  "inputBytes": 523382,
+  "rgb8Sha256": "8217bfc3a363ce118de09ff693e04f64ec9f2f6849f28b444df018c0d22a86d0",
+  "sha256": "e2552274940f6620cb4483dafdf41349edb4281dccdeef0ffbc00f26cc3db64c",
+  "bytes": 1549627,
+  "seconds": 2.9837,
+  "encodeSeconds": 2.6025,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Sea dragon / anatomy and materials",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "27eed034de86212aa6a36283ee087ac5b8f4ae77abed4873d39784d2d0dcc5e9",
+  "inputBytes": 5531832,
+  "rgb8Sha256": "5ea0645673bf05e0e875e2d47868fd6f6e7feafd14d681b02d0df4b8096fbc93",
+  "sha256": "0db63bce6b7903ff9ef1abb34681888872fa6fc7aab0177473335c46dc8fe7a5",
+  "bytes": 6666426,
+  "seconds": 5.2878,
+  "encodeSeconds": 4.6618,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

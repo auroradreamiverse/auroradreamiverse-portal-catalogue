@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  HIPPOPOTAMUS - VISUAL STYLES 06-10",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "54ab05298eebeea3a086a67ec70e12d2560a5c550673555154aed36921118a74",
+  "inputBytes": 1922887,
+  "rgb8Sha256": "e1bee8ae231e7b97092046fcea7d053eeb9dcacb9f75fa096fce5d891f6f7c34",
+  "sha256": "1492d894cb581076f397f3f5e43ef814271fb69ce14b3554b6929515f1266330",
+  "bytes": 2447635,
+  "seconds": 2.3065,
+  "encodeSeconds": 1.9517,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

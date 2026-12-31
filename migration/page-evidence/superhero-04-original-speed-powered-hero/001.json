@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Original speed-powered hero - fitted assembly",
+  "sourceSha256": "f0299c39e88736aba3c0b03f8a1f1dca3ab7d392fd55de802a3e994da90aecb6",
+  "inputSha256": "140b2050bf9250bf016a1a20225bd7c312e278f0e42b1dbd5bf5314f0120fdf6",
+  "inputBytes": 3128785,
+  "rgb8Sha256": "de976ced3a0f7d02578d2609d9d2df7fc55466de278a9b63e413e9728587e7f4",
+  "sha256": "f1ad902df4f810970774c96b8397fce944ddb4b4518a6ab3beb2123d6615465b",
+  "bytes": 4029262,
+  "seconds": 3.6573,
+  "encodeSeconds": 3.0426,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

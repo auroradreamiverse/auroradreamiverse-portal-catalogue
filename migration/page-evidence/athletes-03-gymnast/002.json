@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 02: 02  Character, costume and contact details",
+  "sourceSha256": "2c32de6888ce2849c5c95ba510ab523e7faaa8f0f766ecb6c186327d42345b6d",
+  "inputSha256": "ae13e01e4ed76e430fcfa62cd75ff8191b98834eebf53fe3554772829f68aab7",
+  "inputBytes": 2581832,
+  "rgb8Sha256": "3915a0e5cc897f28baf27753380427eebc73da6db64b4744ca3fc79ef034882e",
+  "sha256": "f9aad125683f4724fd5468e5d31af4ad9900ea6cbd80f86e86fcb6d66be03772",
+  "bytes": 3342204,
+  "seconds": 2.9038,
+  "encodeSeconds": 2.5232,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

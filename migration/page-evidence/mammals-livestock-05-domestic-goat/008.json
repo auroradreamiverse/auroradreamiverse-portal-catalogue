@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  DOMESTIC GOAT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "e480e5288c6afd4d7d434853d3f4f0247d4fd88b51a3ac140bb5605f0d694977",
+  "inputBytes": 477299,
+  "rgb8Sha256": "bae806c0edf23fb01c8ad5ff1af976355b57275a1be1ebe4373de843f19ebc50",
+  "sha256": "6df52b0b043b90f065a70593e5a4fda8a9098f1b76a7839f5354d41397ded05e",
+  "bytes": 1020914,
+  "seconds": 1.6993,
+  "encodeSeconds": 1.4702,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

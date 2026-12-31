@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: African grey parrot / turnaround",
+  "sourceSha256": "42d5dade3c1f9b80e5342b86bafb8b7b7fc9aa95011e90ead4950c108513c6e8",
+  "inputSha256": "55e31c9cc3fe54d7b508aadd95d283c24a9afaa5aa2ef6f3d6cafcde525e3cdf",
+  "inputBytes": 3371307,
+  "rgb8Sha256": "92e26573da5afc7d725b3618062c072783c846c792ce67d17590be20a09c25b4",
+  "sha256": "2caa435156ef9f9d6b9e6585c5031062a16abd5fd3159fc4726547814fab9407",
+  "bytes": 3948729,
+  "seconds": 3.3739,
+  "encodeSeconds": 2.9483,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

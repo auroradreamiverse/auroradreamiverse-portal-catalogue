@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  MIDDLE-AGED WOMAN - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "64b147d34003ed055f13592419a20349afdf0af9f29eca368a83922844dd81b3",
+  "inputBytes": 575626,
+  "rgb8Sha256": "4f403bd10679c906cef767ab2f919ce3e020aec57bb760188ddf487185fe37b7",
+  "sha256": "9bb9b57d30a339ddc4c92e6e68b4890d58b69a7318e336ef617b5927472e637a",
+  "bytes": 1397605,
+  "seconds": 2.7563,
+  "encodeSeconds": 2.3976,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

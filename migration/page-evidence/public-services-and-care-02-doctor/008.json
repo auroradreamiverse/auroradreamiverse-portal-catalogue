@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  DOCTOR - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "9c6c8c4d2fe9deff6f19055eccd16dc933f261465a131d73fecbe1e3b6d5a0bb",
+  "inputBytes": 512871,
+  "rgb8Sha256": "a52f53a0525706d75fd27b9f5a7f9c106842d5771bc6801ec0e1231b4ddb19c3",
+  "sha256": "5cad2b3f09d8537f0b419ce8105a08688193f3adbee5863dece8e69393aab61d",
+  "bytes": 1252420,
+  "seconds": 2.2922,
+  "encodeSeconds": 1.9086,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

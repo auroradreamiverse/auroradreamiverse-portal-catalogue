@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Bearded dragon / identity and turnaround",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "727907cdfe752482a7185d523a0107f16c5e754042fe6aa8bfd5ad2fa0a51c44",
+  "inputBytes": 4274847,
+  "rgb8Sha256": "c58469b6dd56eb48810d542216d552873134d64c6aec8b6fba223f05f65e18a2",
+  "sha256": "71609b4280bacd9e6164db59aef7da70a10b18c31d42b270700ba7618de95b30",
+  "bytes": 5671793,
+  "seconds": 5.4535,
+  "encodeSeconds": 4.7839,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

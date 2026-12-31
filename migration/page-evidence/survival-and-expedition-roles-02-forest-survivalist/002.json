@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: 02  FOREST SURVIVALIST - BASE & COMPONENT DETAILS",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "7d5bb70efe456baeae5493d552e6cc098e72915fe4d2e73339e8ad459661caf1",
+  "inputBytes": 2471447,
+  "rgb8Sha256": "4982d6bd736c4ec8b9ebbc599189bb13b540cc8969f87fdbe6dfd48d15029dff",
+  "sha256": "868de5a3c2fa4deedd041e862484be5705027d300244707111aa1cb63b16e941",
+  "bytes": 3766842,
+  "seconds": 3.8836,
+  "encodeSeconds": 3.3824,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

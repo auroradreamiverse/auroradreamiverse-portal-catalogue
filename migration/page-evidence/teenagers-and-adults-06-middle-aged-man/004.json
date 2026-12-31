@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  MIDDLE-AGED MAN - WALKING CYCLE",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "2a254b7dd16a0f4fcc3b4823a15c790f10f3311fddbbbc44b54e299fbe89345e",
+  "inputBytes": 2526321,
+  "rgb8Sha256": "0e43265ece32a75cb72ddfc91f18afa19aba51c71277171896e50519aae0b1f6",
+  "sha256": "ac9f6102d9ec2161f14d48a309480e1dd64d26dd2202cca3850b6381d6704e40",
+  "bytes": 3732067,
+  "seconds": 3.6903,
+  "encodeSeconds": 3.2159,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

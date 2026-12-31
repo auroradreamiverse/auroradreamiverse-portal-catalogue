@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Bullfrog / catalogue coverage and acceptance",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "a8d029954c0b54e79e03b22d65638e950f99f1bdbf05578f7986a2f31a7a8e66",
+  "inputBytes": 594390,
+  "rgb8Sha256": "fa0d51896dc8d855e75170f50af72863e29f76984749b74195fe6ff96d36639b",
+  "sha256": "736d41f455248e0cdbaf09fb2879cb2dc758ec99107be06e42cbd17fa84f3b90",
+  "bytes": 1479634,
+  "seconds": 2.0674,
+  "encodeSeconds": 1.7981,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

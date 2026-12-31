@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Blue jay / visual styles 01-05",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "bf064f7a0a6e6950be02f7e28844c6e4f5dc0982ffa38a0788942cc693d81d58",
+  "inputBytes": 3484229,
+  "rgb8Sha256": "4378d08c483b13949b1ae73d22fa8802a6b164aa2ca8f7eff8fe93c0ec538cd5",
+  "sha256": "6d8145d208a9a3a3741f2dc4e8acd4443cdcd7aa46b1500eca8aa7c4ccdf47af",
+  "bytes": 4344352,
+  "seconds": 3.7854,
+  "encodeSeconds": 3.4221,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Troll / rig and production controls",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "98e8036e6b81825e8deb9ac8477977291498918df8781e53e61975d818baa320",
+  "inputBytes": 504501,
+  "rgb8Sha256": "ee6f990741af8ac7ff6b346b70a573c9e28e5053f2a391847e97d2149c1b417d",
+  "sha256": "a7f170b96e88f736f1f81ae96b31037812d0a2a1c910b4b90256105182172249",
+  "bytes": 1551098,
+  "seconds": 2.4108,
+  "encodeSeconds": 2.0911,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  TRAVELLING MERCHANT - STATIC POSE STUDIES",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "9cecf7860e4eda659c67b8cabed54d072dc32b7079c75532469109acc9d71e7a",
+  "inputBytes": 2938314,
+  "rgb8Sha256": "cb413b4107c44a448db28c7dc910b63163cbf651d5da1191b6044a6ae363b9e4",
+  "sha256": "d4b4593d6c13716b2dd7f28a8201bec5c2640780573f9d114b0e75c4d64533b7",
+  "bytes": 3834995,
+  "seconds": 4.7378,
+  "encodeSeconds": 4.1844,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  HOLSTEIN COW - FEEDING AND RESTING POSES",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "de71c423277e830ca8cccbdd307a72527bd3a70a8dfa59519a0aa0c9b34f2f9d",
+  "inputBytes": 2173203,
+  "rgb8Sha256": "930f1cf23f0e62ba123dd0b98b96ec9be8161d8e93ac37bccc0b09a7dbc5e411",
+  "sha256": "f496e43e91193c620358f0e0648ada795d98c365802f9d6c5b7f93c190398f7e",
+  "bytes": 2828171,
+  "seconds": 2.5022,
+  "encodeSeconds": 2.1052,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

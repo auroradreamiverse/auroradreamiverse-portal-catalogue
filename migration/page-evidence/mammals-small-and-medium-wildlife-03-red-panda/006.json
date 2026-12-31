@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Red panda / timing and motion controls",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "4b5c883c3efc6c4f5f5212b6aac078a6616765e78056e33e63013ca184a19de7",
+  "inputBytes": 455235,
+  "rgb8Sha256": "cd1bbcedeef9e402fef0fe476f2ce25c9ca5574f688a3f7338f8ef822953e111",
+  "sha256": "2bbab15f7b5697f09c604a43a35a4ff032e767c38615084e8df4b1ec1ae5ef4c",
+  "bytes": 937332,
+  "seconds": 2.2046,
+  "encodeSeconds": 1.8029,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  ORBITAL STATION ENGINEER - TABLET OPERATION LOOP",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "b37d1c45d9acbc35290c83cb3b8876bbae2169964a2ca350abdcab47ac9a748a",
+  "inputBytes": 1773456,
+  "rgb8Sha256": "01e942b474fd42fdfc45df4d86cdf691c228de0dafa9a405392dbf895d31a3b7",
+  "sha256": "04a19d9176fc5cfc6e7d15dd5b082916f86122cbaf71a79c0e281cad5959501e",
+  "bytes": 2627552,
+  "seconds": 3.3589,
+  "encodeSeconds": 2.9558,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

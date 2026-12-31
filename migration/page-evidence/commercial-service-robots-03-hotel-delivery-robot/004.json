@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Charging-station form",
+  "sourceSha256": "46eaae42f5b603fa16f3c0df238adbea4360c1506a56a0a52104fa6bf7d78c85",
+  "inputSha256": "66c12e132d343d046330a83890ee0b8a080d327cdb39641c1dacc9bc917df704",
+  "inputBytes": 1181552,
+  "rgb8Sha256": "7731c72db505eae393b05d98158083bb8f7a946796e4835bf468b4f8f83374e1",
+  "sha256": "4299a8cdd0534f1a59000e1b5d7832f62c7ffb71adabdabfda854ed3af5af4ae",
+  "bytes": 1724206,
+  "seconds": 1.777,
+  "encodeSeconds": 1.5449,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

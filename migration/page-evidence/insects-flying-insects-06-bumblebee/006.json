@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Bumblebee / motion timing and mechanics",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "c61c85aafa5351ed25168bbb0b9d18b717b264fc20f74ae86d721a46bde04257",
+  "inputBytes": 763919,
+  "rgb8Sha256": "2805760e19ec69220baa663eea4e29275ce0374c606228a3e2bd8b871a34b1ea",
+  "sha256": "73313a8b4b3b28446639613b74c076a7a7c71713bf159b19032ef39fd7868905",
+  "bytes": 1443257,
+  "seconds": 2.9954,
+  "encodeSeconds": 2.5995,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

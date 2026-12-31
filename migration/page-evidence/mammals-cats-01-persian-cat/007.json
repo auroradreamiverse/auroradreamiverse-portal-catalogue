@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  PERSIAN CAT - VISUAL STYLES 06-10",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "5e2fc7b4c34dce5bffbd35605455e49d0192721e4d2b848d940be38570875d8d",
+  "inputBytes": 1612438,
+  "rgb8Sha256": "7f66b37091d6a2dfa91cca97d575c0b79700198a6bb29df93e5ce7ef062caa10",
+  "sha256": "3cae30374b6e3b94c543bd0e5fab4dfa1551669e3558af4e11c848b1d0ffcd18",
+  "bytes": 2124994,
+  "seconds": 2.2976,
+  "encodeSeconds": 1.9522,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

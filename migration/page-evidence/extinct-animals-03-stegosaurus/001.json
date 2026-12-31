@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Stegosaurus / turnaround",
+  "sourceSha256": "46253f61b034b244d59a6d9de75efafb14a144a871dc955a027859a8c1f7b1cc",
+  "inputSha256": "86f4c0630eaa951a95928c0c526513cf3d385dce123b5067c6554857f7068286",
+  "inputBytes": 1917861,
+  "rgb8Sha256": "218dcc9e83693660a47f714d23b9838a12bdacc03ec85caccbc4e759f16db074",
+  "sha256": "65413cae6dbe758bffbb8c91df3719cb2555aa61bed09f4431d3d7766630e2cd",
+  "bytes": 2565087,
+  "seconds": 2.7425,
+  "encodeSeconds": 2.3277,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

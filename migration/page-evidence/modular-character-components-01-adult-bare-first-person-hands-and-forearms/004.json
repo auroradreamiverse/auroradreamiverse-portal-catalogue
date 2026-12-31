@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Grip demonstration pose",
+  "sourceSha256": "1938cbc0417e5363973ed0255b37523dd13786f00c3d81a31eff82b8ea8074cb",
+  "inputSha256": "24a67161d680dfd2d55a523145f4f4538828b27d02c6d847172a481dcb6b1dfb",
+  "inputBytes": 2680188,
+  "rgb8Sha256": "7b1fde9c1bca55db9eb400c6f7e7839a5bcb4d1cca07aa196d6e464d025568ce",
+  "sha256": "42a1ecec88e30660903a570884b90b5909717e825bc6abe4fa7475cbfb90e123",
+  "bytes": 3542216,
+  "seconds": 3.0827,
+  "encodeSeconds": 2.7445,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

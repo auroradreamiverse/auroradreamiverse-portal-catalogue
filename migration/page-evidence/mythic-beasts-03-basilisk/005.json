@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Basilisk / curled resting pose",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "2587fab5ab320c16fecb9a3179a810d04b1599a2cb8ab3f33258328e0f66ef4c",
+  "inputBytes": 3113253,
+  "rgb8Sha256": "4d06772944aad19db1d00ecf17c9d69d483f824e6397c8e81f2d75ec25bfbc7b",
+  "sha256": "8fb0d87866759ad6ef74feee47de84cae404c863daa6172419b377af82a20681",
+  "bytes": 4217627,
+  "seconds": 4.4209,
+  "encodeSeconds": 3.8464,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

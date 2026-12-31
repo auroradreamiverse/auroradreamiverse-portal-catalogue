@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: Component anatomy and materials",
+  "sourceSha256": "48c262891a207415bc0de0c929ccd366b5e7c81d12694ada98c0800523960bfb",
+  "inputSha256": "e66dc34998cf14c363b1ef1ce3558cb70da5c6fee8c6e3475689de4bc23c58e8",
+  "inputBytes": 2916593,
+  "rgb8Sha256": "e0cf99554b0ca3cee761b09d2dcde7ff62cd9cc62653c2d635f8c5fba7d169a8",
+  "sha256": "c61491ad2ac100b5020073111537165572af57581198d35581f0770a00ae7ad6",
+  "bytes": 3755759,
+  "seconds": 3.0802,
+  "encodeSeconds": 2.6882,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Red fox / Standing alert pose",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "f6632c66fbbe8ae0fde583a9b06d560ecf8e1b71243522c41cd942f9cc640ac9",
+  "inputBytes": 3272953,
+  "rgb8Sha256": "43816347bd3988f7fd0d6125e20f368e4538595ccd54ad6271c792c9a63a42d8",
+  "sha256": "6b90ccb87d4af38eddd3021bbfc334e63e97866f7a82f33b596bf73f1f494f2f",
+  "bytes": 4631556,
+  "seconds": 4.3776,
+  "encodeSeconds": 3.872,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

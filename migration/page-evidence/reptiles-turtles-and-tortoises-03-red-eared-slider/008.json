@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 08: Ground walking contact and loop",
+  "sourceSha256": "d6eda8e43fc9f804dcc4f3923478b9f3f814792b555f64205d24bad572faf954",
+  "inputSha256": "fc68520e3fad261a5b4b6a1c22322e92d581a4919139ac927db1a05012afebb8",
+  "inputBytes": 666014,
+  "rgb8Sha256": "4e4db602a2826b3666081cfe0f5e6026ff0fc0b16a74dcf677a9d87196d02913",
+  "sha256": "80869c07a32d8be8bf3331c5814e7783a3818ad05b3fb6cba03883f89acedd13",
+  "bytes": 1258219,
+  "seconds": 2.3254,
+  "encodeSeconds": 1.9981,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

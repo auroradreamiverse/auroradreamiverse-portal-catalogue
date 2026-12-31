@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Sideways walking cycle",
+  "sourceSha256": "85b6601f4c3cc5f59d0abceb4c45669c5a44e3356178b8ffee15883bbacc90f8",
+  "inputSha256": "59771cc0d361217f3c787eabd404df4a4fc9e668a9aac10b7073937164df264e",
+  "inputBytes": 5762246,
+  "rgb8Sha256": "e74042147ca0a635b2fea247d624f1310f39a54ac2aa1f1d1c70feeccad1e982",
+  "sha256": "044a927b69f5b8ae1dff03b9f6f9e0daa8a138501ab9c8e4484745ff14e50a86",
+  "bytes": 6391843,
+  "seconds": 5.0008,
+  "encodeSeconds": 4.5017,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

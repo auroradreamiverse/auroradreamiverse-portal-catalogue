@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  CONSTRUCTION WORKER - STATIC POSE STUDIES",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "367167e04ab603d407cf2577c5353eccce684b1d3351acfad6d75aba1bf1212a",
+  "inputBytes": 1684319,
+  "rgb8Sha256": "8bd913b9a4c7d6b9a04bf993b8096cb182abf4e59d2946169d66b5f46c9793e9",
+  "sha256": "d04c22da47cf82a63d88165f2f2840d82797231e835c7cbb00514681bf8b48e1",
+  "bytes": 2609609,
+  "seconds": 3.1889,
+  "encodeSeconds": 2.7536,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

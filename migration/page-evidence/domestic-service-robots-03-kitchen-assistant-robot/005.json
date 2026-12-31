@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Kitchen assistant robot / tool-gripper-open form",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "ab9db6b8c713dd3c86ba403cab8634fc5251d3a25ff89ef1a7a57b66422b5d89",
+  "inputBytes": 2205257,
+  "rgb8Sha256": "3ab57bceb604c86993ba9e35eabd62a4bb5e3123d6d11b8a4f04747fb33454f6",
+  "sha256": "13c95e6e63edbfe545d477b0d4858ffa7e50c39c2a1cebd2134790db0e2def8b",
+  "bytes": 3291767,
+  "seconds": 3.1184,
+  "encodeSeconds": 2.6774,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

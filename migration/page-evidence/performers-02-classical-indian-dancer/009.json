@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 09: 09 BHARATANATYAM - VISUAL STYLES 06-10",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "22ddefbfd18a7f7058bcb51a821bd447e6a752a032f042989b0234a42a68fbf6",
+  "inputBytes": 3624552,
+  "rgb8Sha256": "a267dd91c2a2118e86e7fce058ba7ce1c0e81e0c2d48cf7ad19e6ee5c8af26c6",
+  "sha256": "cae0309347328d00f68195d76896f333e247051f18dfa228256a246540514d45",
+  "bytes": 4578695,
+  "seconds": 4.1632,
+  "encodeSeconds": 3.6972,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

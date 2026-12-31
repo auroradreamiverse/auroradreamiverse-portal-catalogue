@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  NEWBORN BABY - VISUAL STYLES 01-05",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "d03b739039a8e46e2123b1b9b9578b26995202af7a90a2ba1dc229528759b392",
+  "inputBytes": 3173572,
+  "rgb8Sha256": "84333f1d234b4e7eca989ff9fc3149e8533610eff1e78c41a31a8388d602634e",
+  "sha256": "9e0945ff5a6d4a9d548169b92536b0bedf0d2a9f72fb39e4c34a705fb75964cc",
+  "bytes": 4226566,
+  "seconds": 3.1125,
+  "encodeSeconds": 2.6017,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

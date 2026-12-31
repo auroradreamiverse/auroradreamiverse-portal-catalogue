@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Common frog / anatomy and materials",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "64075d63b9f76873aefa91acbeb1aa32ff456deb48b107981a8fbb222f9659f0",
+  "inputBytes": 4582059,
+  "rgb8Sha256": "03cf6ade2b2905b652e664d150466de91834a5fffdcdbfb6d7adf0c3fcdbb9d1",
+  "sha256": "e259a28dcb9a75769c02884b1453a954a89f1759f82dc90bce01a15633c84dfe",
+  "bytes": 5387224,
+  "seconds": 3.7896,
+  "encodeSeconds": 3.3471,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

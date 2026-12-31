@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  LLAMA - VISUAL STYLES 06-10",
+  "sourceSha256": "15d7100688e7b5faf9ac85fe209c0fc073d875f84c6f1f873558da7432ad0adb",
+  "inputSha256": "7f622392501b5ec970658de4911c454cedac06a49a021efbc25f7184220734d8",
+  "inputBytes": 1225899,
+  "rgb8Sha256": "233b6e57f4c9e22c11a4f070c8056a1a2819d134dbf3b14624051e099fb53985",
+  "sha256": "51157c56f9983a47bb1aa3cb605946cc236cdc8eebf453714d63825a4d296c2f",
+  "bytes": 1625288,
+  "seconds": 1.8445,
+  "encodeSeconds": 1.5576,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

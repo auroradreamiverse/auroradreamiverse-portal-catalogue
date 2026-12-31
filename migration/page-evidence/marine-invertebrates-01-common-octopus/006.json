@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Arm anchoring / pull and loop closure",
+  "sourceSha256": "c787417c40ebc24ebffce96626b9d377ccee94d7c02d4da3c2bdcb0b1d0e0b80",
+  "inputSha256": "29a5f59812686afc9192f00215f12e8c5d016334c28121f9e753fb5ffbc85573",
+  "inputBytes": 705159,
+  "rgb8Sha256": "ae34a976b3903edbc3c8ffadffdfc9f901dbd43f3d41866aa88756ad4e90e5bc",
+  "sha256": "cc663ad52ac617bc8c264738ef27945504e75ae0e3106b12aa971acb033e5aa9",
+  "bytes": 1271240,
+  "seconds": 2.5094,
+  "encodeSeconds": 2.2113,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Troll / arms-raised display pose",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "d147b8cb27c065b792d85d80aa7f2539298b95010317ff173ab45d9fc719b4cc",
+  "inputBytes": 2502851,
+  "rgb8Sha256": "bb28902908c952e2069760b4eddcd06ef7539cec84b6b2efa86e161e4c4b7baa",
+  "sha256": "e4676e23b48e101f780efb05c415579f4cf4a9552eb1424a0577f4b44ba7efdd",
+  "bytes": 3567212,
+  "seconds": 3.8044,
+  "encodeSeconds": 3.3955,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

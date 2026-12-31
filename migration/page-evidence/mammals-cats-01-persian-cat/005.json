@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  PERSIAN CAT - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "bbbab69dc3fe79a6750ccb2c79073e14051fc2a1faae424fffd8aaf81349cf3b",
+  "inputBytes": 1106017,
+  "rgb8Sha256": "b14983d1fd50f1efbe6ecda6669cc8abf8904ef55d0dc8e24f77c0fe51591350",
+  "sha256": "7a5947c5af812a3973977cec2be8f487ca10b927e791d1e089c63dbd492d5242",
+  "bytes": 1946845,
+  "seconds": 1.9746,
+  "encodeSeconds": 1.6287,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

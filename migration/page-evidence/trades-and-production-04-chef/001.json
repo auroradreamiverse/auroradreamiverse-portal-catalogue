@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  CHEF - CHARACTER ASSEMBLY",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "91a8fc5cb79126431cddf8d9a36da723bd4dc32bc1d7c8fb24ec11651e1bccec",
+  "inputBytes": 1787699,
+  "rgb8Sha256": "290929e16f8fa5b5a6eec5061e0859e41a0f1fe283ea92dfb75f3f8b7acb97ec",
+  "sha256": "0a2487a133c6eb89f8b64c7c473c0de4564effcfaeae0e05885a9d6d62cc96ea",
+  "bytes": 2919245,
+  "seconds": 3.291,
+  "encodeSeconds": 2.8857,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

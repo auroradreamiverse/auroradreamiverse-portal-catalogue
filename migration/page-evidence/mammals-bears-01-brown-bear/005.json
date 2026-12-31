@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Brown bear / walking key-pose studies",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "ded5f39ed8990fd5091090e86db41ffcb88b19a4e6b3a2ed6139c0375325c370",
+  "inputBytes": 3829888,
+  "rgb8Sha256": "c89f0c68d088668b80effe7ffa654a4dc6297dff9b83958890bba50a48a0a1d4",
+  "sha256": "f75190c93ed8ecee44ff4fbc6539b40378e848f0fdadfcf5ee12bcaef5b9a64b",
+  "bytes": 4709100,
+  "seconds": 4.1412,
+  "encodeSeconds": 3.6327,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

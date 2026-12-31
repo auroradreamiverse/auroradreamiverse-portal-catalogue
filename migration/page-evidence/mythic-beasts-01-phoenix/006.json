@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Phoenix / motion timing and mechanics",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "fb228a117c9761ec8aae19435c16f55519f65f4eea9e5bcf8793c45e38384787",
+  "inputBytes": 696582,
+  "rgb8Sha256": "a74a98c0de41798ff3ff483a9f5230687bb6738a7a04567ea4f231562e40c8cb",
+  "sha256": "a2cb34236d75d301b671cf3ead78239b4fa42fd84ef748723c0f8cb67087d00e",
+  "bytes": 1097706,
+  "seconds": 2.4832,
+  "encodeSeconds": 2.0594,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

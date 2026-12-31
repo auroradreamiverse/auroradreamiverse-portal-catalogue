@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Hummingbird / contact and prop separation",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "7b280e825e4e44083b7a3b5df013ec437f432be779073e63d7a416007a192816",
+  "inputBytes": 3015231,
+  "rgb8Sha256": "2741a90bb6958cd787e13d39c59231dcaea7d0a186a52e7ce626aa8a0ae6b115",
+  "sha256": "307983e7e93d0ff4f0d4d58fa6ef0f04d4162f93ab2e59824001b928fe01101f",
+  "bytes": 4122586,
+  "seconds": 3.8702,
+  "encodeSeconds": 3.3641,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

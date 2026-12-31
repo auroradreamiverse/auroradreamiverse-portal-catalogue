@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Product-pointing pose",
+  "sourceSha256": "f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c",
+  "inputSha256": "dd7b26f0d1df8435f5dbd75ee52347fc25a673835568d81b94313b0ba99e3c4e",
+  "inputBytes": 857891,
+  "rgb8Sha256": "09156f3e88c676419b19b737ab077a24f87c800e5f8c5d35d2fcc1bca3385cd5",
+  "sha256": "cc5fdf21952bbb460028b7c7c474a5850844806cd06d528ecfa0b83a974e46ac",
+  "bytes": 1300865,
+  "seconds": 1.6176,
+  "encodeSeconds": 1.4112,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

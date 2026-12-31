@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Hedgehog / static pose library",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "dc49e3f813425add64ba65ec09693e353e1947baade6b3e4719afc015e01d59e",
+  "inputBytes": 6052906,
+  "rgb8Sha256": "32b76ac163df6e5565a7d919c8dd9cedd189e6760e80a43308c8a34026ca2eea",
+  "sha256": "de5f2561502130f37df9e0ff4be76f81f5a45a17fea0406d931ca0d80ff4c421",
+  "bytes": 6857838,
+  "seconds": 6.2534,
+  "encodeSeconds": 5.6516,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Male polo player - fitted assembly",
+  "sourceSha256": "b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949",
+  "inputSha256": "eb7b7df91558ead2699f50f3fece79ced89c23a0f243311adfdbc13f4df82168",
+  "inputBytes": 3090936,
+  "rgb8Sha256": "54fc0b7965c96c2568dc57df413d563ecfaedbd3d026ec2ca724fc3cb59b0b73",
+  "sha256": "1f781a2f716b9d47db110c16a12b5abad4f0f7358fc6528259b70ffbe22fa00a",
+  "bytes": 4064180,
+  "seconds": 3.0557,
+  "encodeSeconds": 2.6614,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

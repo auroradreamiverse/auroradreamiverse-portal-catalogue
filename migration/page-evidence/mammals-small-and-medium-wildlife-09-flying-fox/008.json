@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Flying fox / visual styles 01-05",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "8f09b6d799eb364d601195fac0e5d95ab31522bf430c15f40015ac487fc149b6",
+  "inputBytes": 2955134,
+  "rgb8Sha256": "8ba213f0f8a038d4985659a8dc520c06e01600df4774635272a1069299423a25",
+  "sha256": "c06fa7e9704152eafd5ce5b6b774bdcf76e9c5e8e2aaf3b4aefce3f51a8c997d",
+  "bytes": 3887796,
+  "seconds": 3.7212,
+  "encodeSeconds": 3.2905,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

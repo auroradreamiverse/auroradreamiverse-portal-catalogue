@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Winged imp / perch-to-flight transition",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "9ea11da91db64f45234fe112f388fbcb515579c73c91cbc9d6a81f8ca3570510",
+  "inputBytes": 3209066,
+  "rgb8Sha256": "59389fccce2bc05b12d6acbb81713ff4f79c7ab42e922cfc6510f9dad0bf669a",
+  "sha256": "ed336f15780263b7d2bb65ca1d073945fffe041f1b655da42924ff26f5384ebe",
+  "bytes": 3978229,
+  "seconds": 3.7928,
+  "encodeSeconds": 3.454,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

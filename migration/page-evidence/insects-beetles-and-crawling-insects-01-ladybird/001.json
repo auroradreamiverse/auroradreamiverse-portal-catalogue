@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Ladybird / identity and turnaround",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "e979d77eb38448a5dfcfe9c3f9a64c2e9282df9ccddc95db5df2f315d83cbfa4",
+  "inputBytes": 3700769,
+  "rgb8Sha256": "fedaf0f3574b18dbbea6b79bd5f7f8a894419e103578ec30ad902bea31b10547",
+  "sha256": "f02b0d928cb0c67f706906f2db9b541701b3a2f7c3544cbf350d5601ec3ca79a",
+  "bytes": 5118967,
+  "seconds": 3.8565,
+  "encodeSeconds": 3.3535,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

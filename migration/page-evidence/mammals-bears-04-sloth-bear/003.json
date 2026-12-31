@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Sloth bear / static body and resting poses",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "2160b369da8c22792ebf4a00d207862e0441729795c7e212d7d76d744a191e87",
+  "inputBytes": 4318941,
+  "rgb8Sha256": "012aadf04440183e40356d7241c0a997b2b01a4c5e6553e5a5f6ada0f53c56cf",
+  "sha256": "8959682af2df74b5efa76ea60738d1405fbb6e4fc818ebf927c292611e8e289a",
+  "bytes": 5507941,
+  "seconds": 4.3049,
+  "encodeSeconds": 3.7082,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

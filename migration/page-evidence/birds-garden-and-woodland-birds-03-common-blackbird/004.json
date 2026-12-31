@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Common blackbird / preening pose",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "64f6f156d0c2d5397bd6d383a54ec015c1870faeb7a6d103d4d24351e11cd484",
+  "inputBytes": 3516956,
+  "rgb8Sha256": "1d726999baef9583b8405fdb40cbc8d704627c41744b47aefcca250cc37d1b59",
+  "sha256": "4a2f378ee1b1a55f7fc1602bbb3ed675d81e1b2bed35b924c4ba563e916ef36b",
+  "bytes": 4444133,
+  "seconds": 3.6121,
+  "encodeSeconds": 3.1646,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

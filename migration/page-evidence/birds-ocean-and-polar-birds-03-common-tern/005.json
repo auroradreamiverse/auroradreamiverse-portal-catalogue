@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Common tern / motion key-pose studies",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "c4bfc05d82d912585657a4e6c10aaaaf8f663e2088c02cd60004b01fbc63e180",
+  "inputBytes": 2404504,
+  "rgb8Sha256": "33748a100c52f2d255f3d0ad8bee8e998dfa9544497a9150350a554ce73a313c",
+  "sha256": "e6062c65f3bfa90c8f077c8e65cf1adb8f495390d405409889d44d87ac8fa26d",
+  "bytes": 3490651,
+  "seconds": 2.8772,
+  "encodeSeconds": 2.4931,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

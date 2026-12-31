@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  BENGAL CAT - QUADRUPED ASSEMBLY",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "4e24295144232fbd3f037c320b62f208c59ab2921161b29a061cafc7e34bba2c",
+  "inputBytes": 1605191,
+  "rgb8Sha256": "c6d1fdab982fb1d00b2571f4b58c9c5301c821a953edc2fb938669def5a67cd3",
+  "sha256": "e3d7b99e892f8687903af5cf6dc823cdfe257c447f5a900eabc627a28f8408f6",
+  "bytes": 2167481,
+  "seconds": 2.5654,
+  "encodeSeconds": 2.1808,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

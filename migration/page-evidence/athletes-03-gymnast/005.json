@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Palms, feet and beam contacts",
+  "sourceSha256": "2c32de6888ce2849c5c95ba510ab523e7faaa8f0f766ecb6c186327d42345b6d",
+  "inputSha256": "308a1a71419c14c2089890027f4bcc066e69fd68800f366d261be9cfcf80f410",
+  "inputBytes": 1406231,
+  "rgb8Sha256": "d83f68f526c6c4e616e1ec7848b5dcfe4faec6b5171faf8f51d164ac3ed623a7",
+  "sha256": "8d3e60c55a4f47a897ec79b718c284fe0d90d7beb7af7d8bce57b4d34827f958",
+  "bytes": 2043750,
+  "seconds": 2.4637,
+  "encodeSeconds": 2.1592,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

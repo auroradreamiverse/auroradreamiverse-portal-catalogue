@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Football player - fitted assembly",
+  "sourceSha256": "ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6",
+  "inputSha256": "866d97206273b480cb1342d5ebd7dbac93709f242fc9c8336908286ffe0dbf77",
+  "inputBytes": 3114653,
+  "rgb8Sha256": "54e8324b22a94b6727561753afbbb3aa3e8399d65fbd90f3a996977e27cf016a",
+  "sha256": "04ee789816d82b385f934e2257482c96c46cbc68cc8b6ae6d3851aafacfc5c1d",
+  "bytes": 4037845,
+  "seconds": 3.1998,
+  "encodeSeconds": 2.7399,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

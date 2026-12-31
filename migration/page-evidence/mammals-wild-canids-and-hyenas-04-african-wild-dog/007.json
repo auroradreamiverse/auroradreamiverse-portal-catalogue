@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: African wild dog / Surface and technical checks",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "fcc2dda146cb557e95784ea04eb124c5c38bc6b5746a94cd5db33eba6b68cc72",
+  "inputBytes": 2873992,
+  "rgb8Sha256": "e92341a9fec4e1d58312f5f00a507d3abf64743db57b329ee9c4fb3f8a62c837",
+  "sha256": "001f6c483bb7734c5f29d6233a75ccea377f2e8815e944a4acd6b7c3184a9121",
+  "bytes": 4171142,
+  "seconds": 4.287,
+  "encodeSeconds": 3.7402,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

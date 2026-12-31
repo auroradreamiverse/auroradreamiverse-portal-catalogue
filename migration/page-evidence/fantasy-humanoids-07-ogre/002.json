@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Ogre / anatomy and materials",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "ed10021fb8de637a0f1d4fa94cf9df31054a6abbf00f57d429fd90dcaf681c1f",
+  "inputBytes": 5334395,
+  "rgb8Sha256": "426af7428219eca0939a4f590b0a64cd2f3f2cd2c3204796a3d75c384749afb0",
+  "sha256": "be4a657f4d62f6a50c37fc0525a6ddbe78b680267ef2f4a39c55541eb75c15df",
+  "bytes": 6371662,
+  "seconds": 4.7105,
+  "encodeSeconds": 4.1251,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

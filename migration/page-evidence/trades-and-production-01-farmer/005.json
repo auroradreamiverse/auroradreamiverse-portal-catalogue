@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  FARMER - PROP & CONTACT STUDIES",
+  "sourceSha256": "b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56",
+  "inputSha256": "4f7c8be8171f4b6c25a6761562e4362831b5e20ea46b96d2c443cfb09ece1b3b",
+  "inputBytes": 3417001,
+  "rgb8Sha256": "64b05dad096cc7c3fdce66509197e5ea61f7f61233b1882526fabc7f244804c3",
+  "sha256": "3971734b13c52d75ac95eb2ba197eafb9a7462a599f1106459be146fd89991b3",
+  "bytes": 4309234,
+  "seconds": 4.3499,
+  "encodeSeconds": 3.8813,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

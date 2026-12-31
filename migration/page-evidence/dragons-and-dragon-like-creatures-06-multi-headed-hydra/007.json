@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Multi-headed hydra / rig and production controls",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "c8b8672ec57785cde575fa43cf6dbbda222c4109f364a26b20594d020ce62d00",
+  "inputBytes": 601797,
+  "rgb8Sha256": "7f1d77a1523f15c3b4f8ee6231710c12ebc0200ab293086440b47700bf36e66e",
+  "sha256": "198f2060f6c94f42adaf99fd97937c563edc959b9a8ec149c3c7d9b90a51c14d",
+  "bytes": 1662889,
+  "seconds": 2.2866,
+  "encodeSeconds": 2.0102,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

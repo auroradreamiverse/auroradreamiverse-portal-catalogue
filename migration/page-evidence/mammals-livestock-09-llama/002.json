@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  LLAMA - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "15d7100688e7b5faf9ac85fe209c0fc073d875f84c6f1f873558da7432ad0adb",
+  "inputSha256": "bf760160b5bb2914c9ebf689bc1b3eb5cd2f930a1a10be8a2fb3ba18338ce9e7",
+  "inputBytes": 2364340,
+  "rgb8Sha256": "e640286c0abfc3bf82c845b19514ac9248d0e9007f349c631eb194337d750ae9",
+  "sha256": "d191b7d41bf2e2f5fb12b12fde81a9745838b4d03341cf4aacdd630f3d25480c",
+  "bytes": 3045580,
+  "seconds": 3.1876,
+  "encodeSeconds": 2.7989,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

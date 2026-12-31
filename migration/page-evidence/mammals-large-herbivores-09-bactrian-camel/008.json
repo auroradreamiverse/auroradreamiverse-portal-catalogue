@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  BACTRIAN CAMEL - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "8ce65a2f1284f5bde456474deda4f12de53e3ab372bafb9ce9ded7c2cf65f6a2",
+  "inputBytes": 464985,
+  "rgb8Sha256": "472dd9afa5ab49d3a33d2e85e7d4d3cf4ed2519da61da90e9f03585ad41e84af",
+  "sha256": "f9d1eccac4da41a66a8fe1cc318748a0ff08e46a9f2a622d8db2ccf7d13f0049",
+  "bytes": 903043,
+  "seconds": 1.5255,
+  "encodeSeconds": 1.2943,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 SHOPKEEPER - STATIC ROLE POSES",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "e7898e9442208b42811a10fe62de64097193e43719583fa62a78a9ac96ff5c60",
+  "inputBytes": 2990357,
+  "rgb8Sha256": "185cd97559f53e271495cf05c1399accc800b1c9d59f586cfadc58dfef70f71a",
+  "sha256": "dc6b59a7982cf04f12517c469169e82d9a1a9b6a6e38704ccce2c39fceecf455",
+  "bytes": 4089593,
+  "seconds": 3.7869,
+  "encodeSeconds": 3.4081,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

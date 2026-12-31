@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Ogre / rig and production controls",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "661b6f44bd67f573bc4afb7c3cece8f788c9bfeccdb0934f3f0ade5f2df28c78",
+  "inputBytes": 520661,
+  "rgb8Sha256": "f30aa96b09522692343892c99212484914538d5ad349ba555689a14db708359f",
+  "sha256": "4ca5e3fc63ba6f11f0819ad4aabe8096243d403c4b8f45e5a37ebce0cb457f33",
+  "bytes": 1531559,
+  "seconds": 2.3503,
+  "encodeSeconds": 2.0561,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

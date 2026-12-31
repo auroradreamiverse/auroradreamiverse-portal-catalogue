@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  TEENAGE BOY - CHARACTER ASSEMBLY",
+  "sourceSha256": "8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8",
+  "inputSha256": "d9db81e984fee11617149f2d0c06e61e342911f6dd173c5afbe71651e5d32fd2",
+  "inputBytes": 1845336,
+  "rgb8Sha256": "2ffb510030ef7ab68a0b8abe59ded64c191cbc85540ca2c52960183fdfe2338e",
+  "sha256": "43235c714965afd362773d445fa8381219a9efe6732a0659f3c666f3cbb53458",
+  "bytes": 2923365,
+  "seconds": 3.2508,
+  "encodeSeconds": 2.815,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

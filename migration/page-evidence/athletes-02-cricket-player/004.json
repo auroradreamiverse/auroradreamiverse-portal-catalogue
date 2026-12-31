@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Forward defensive stroke",
+  "sourceSha256": "c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2",
+  "inputSha256": "614f25b5cd95565a5da570184a62e1459d2c4be7fbe7792649b5ea2dbb57dd6f",
+  "inputBytes": 3332529,
+  "rgb8Sha256": "ba85e0bbc18ffdbc40fc5f1b106dac1f523101b665e935c1b56721eb0692d277",
+  "sha256": "46d85201ee672e25f9d68e82390eac4cb3cde02b38654e93f1ee95477eec5d99",
+  "bytes": 4187890,
+  "seconds": 3.218,
+  "encodeSeconds": 2.7508,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

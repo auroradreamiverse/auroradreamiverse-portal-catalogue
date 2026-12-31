@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Leopard gecko / catalogue coverage and acceptance",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "d27e1666ae441d36ea6d1981210e12478620a87db5e55637e8125acfc1f5fec6",
+  "inputBytes": 548136,
+  "rgb8Sha256": "18fc66521f56cfb0a70ef4ad002c18bdab4a0d6ab755821cc437b67c24a0ec29",
+  "sha256": "2ab9774f30136c760b388d4950d77f321dd018b7f5964823816ae17063ca54f0",
+  "bytes": 1505176,
+  "seconds": 2.4981,
+  "encodeSeconds": 2.1175,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

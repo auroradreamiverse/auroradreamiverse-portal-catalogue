@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Monarch butterfly / identity and turnaround",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "08ae92ada16b002484808332fcb527195132a37dfc27fd0fedc11d196517ac5a",
+  "inputBytes": 3258600,
+  "rgb8Sha256": "74a96e6fd369f37b6d7be14699b72df44596936e82255cf4e4960ccd06fa78b8",
+  "sha256": "632bae65d8cbc4980fd1ce24aad82b3c0863522f4a3f7c6830a03bb9a6ae7d55",
+  "bytes": 4100559,
+  "seconds": 4.4593,
+  "encodeSeconds": 3.9104,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

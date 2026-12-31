@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  AFRICAN ELEPHANT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "inputSha256": "0ed074609ac0ab2789a30b235713f2f9741b2dd83db5d5e78159a3bb48f572ac",
+  "inputBytes": 459077,
+  "rgb8Sha256": "692a71f0bfb800bd05d62b52922eb1384592b515dcaa492500905b2dd91ab51a",
+  "sha256": "65ddb782b6aafe57ceb9b128122b0720a91b4ddc954dd1151556913eb5c1a43b",
+  "bytes": 862939,
+  "seconds": 1.6133,
+  "encodeSeconds": 1.4135,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

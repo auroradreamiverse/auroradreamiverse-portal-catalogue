@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Gnome / catalogue coverage and acceptance",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "8b761c4e959bf305fb72fb6bc5e82442ef80abd480576e79fe935ecd00876347",
+  "inputBytes": 611760,
+  "rgb8Sha256": "b8d26adb540c7f48d279850205b2a1cbcca617372bfb391449a19e23a07f0835",
+  "sha256": "ada0e3847181f8abebc47411dd9d6e72b9fad7214e8f56f7daf6948ce9391561",
+  "bytes": 1886932,
+  "seconds": 2.3789,
+  "encodeSeconds": 2.0854,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

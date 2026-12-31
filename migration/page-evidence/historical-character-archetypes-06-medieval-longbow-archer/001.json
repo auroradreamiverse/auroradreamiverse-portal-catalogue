@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  MEDIEVAL LONGBOW ARCHER - CHARACTER ASSEMBLY",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "c69828bdb7c8dd2b23e134aa2fd2b1af1abfe3f8d99917965e21fd0b45d29f5a",
+  "inputBytes": 2039952,
+  "rgb8Sha256": "e5244c253aea9ae3e2bdfc81eaa23a7f293d4a1dacb907395409ca16922ed718",
+  "sha256": "da8f348bd797074fb71ce82418154f0ff81bafb20588d4badbffa8e60bad2f38",
+  "bytes": 3274430,
+  "seconds": 3.7562,
+  "encodeSeconds": 3.3258,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

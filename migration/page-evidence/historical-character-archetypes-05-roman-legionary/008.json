@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  ROMAN LEGIONARY - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "843eda42c5caf9b5657d03d3d9c30a10c4739ceb442e4c671cd0b4f46519da69",
+  "inputSha256": "70a2ee9ce6022eaef8ca4ce6280a17f99daa70d12a1db7ea6d051c5638e90c2e",
+  "inputBytes": 635389,
+  "rgb8Sha256": "17317b5ca56a9b2f14da8c7554412af1166b52e7df39cd0f609304087b556d1f",
+  "sha256": "9eb8912e55b897f868b738d4cc2b127f1ee8cd90af9f54518aa7f5105ebbbd30",
+  "bytes": 1532115,
+  "seconds": 2.655,
+  "encodeSeconds": 2.3394,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02 ARMOURED VEHICLE CREWPERSON - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "d4ae1b4d68c0b7f55e99e8e2a41d976994da1cfac6d34eca039a870d124bcb47",
+  "inputSha256": "3891a41222afa0a9275e7366d43432377cc5ccbc17f5aab3ac7a5e736662027c",
+  "inputBytes": 1688290,
+  "rgb8Sha256": "389e17a5d697eec3e29ea7e481b1724dc1d43978a87095d18f6865a593c4c795",
+  "sha256": "c72c733033fa3293d52623b0976539a3fa836ad8c03721e83d63d92fa07c227d",
+  "bytes": 2469516,
+  "seconds": 2.8606,
+  "encodeSeconds": 2.3733,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

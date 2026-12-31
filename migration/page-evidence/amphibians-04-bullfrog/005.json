@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Bullfrog / shallow-water swimming loop",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "d86880b2c23e4f11719ec0f6df853742ae75671763b6b47e88160340003cb715",
+  "inputBytes": 4268452,
+  "rgb8Sha256": "fc45c8c5a204625295f2c54a3f13547d82a336f71180d64dc2259fe3ea2d09dd",
+  "sha256": "3eecbc975014ca8795496ed09e6a9b2dddbfb39a106d4c544c14379bfaa51e9d",
+  "bytes": 4837501,
+  "seconds": 3.4287,
+  "encodeSeconds": 3.0345,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

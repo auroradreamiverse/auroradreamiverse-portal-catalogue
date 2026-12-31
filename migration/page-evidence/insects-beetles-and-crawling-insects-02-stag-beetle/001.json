@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Stag beetle / identity and turnaround",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "15b29d59d43b15dda308b3115954c6f8c7fae4ab6af2c117a9c0f6d362acff63",
+  "inputBytes": 4519564,
+  "rgb8Sha256": "50a1e71a838638b5d670e23f3f45192b0aff52280ae928a962d2cddeafdca77e",
+  "sha256": "d8fb8b5b5e90cd8f4cc39f98f0ef91566ca6701dbbeb115ddd0031c753011431",
+  "bytes": 6097658,
+  "seconds": 4.9277,
+  "encodeSeconds": 4.2719,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

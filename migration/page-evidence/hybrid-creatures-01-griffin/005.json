@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Perched crouch",
+  "sourceSha256": "675069534ecf51da7de68a590356d2b72cecde79b519d15a5e1246cba4c26fb5",
+  "inputSha256": "b16d02afec433f99b7a054015c29b13904ac00e93b8b71393833702ec07946aa",
+  "inputBytes": 2658423,
+  "rgb8Sha256": "4425dff06f9e01be3295209d602421ef504e17f2e5e5054107a025c8bde914b9",
+  "sha256": "cb5449a12d9b352df6e6696f75f1dbc9892f03714928dc37e9fbaf3d05df7f0a",
+  "bytes": 3293513,
+  "seconds": 3.6789,
+  "encodeSeconds": 3.135,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

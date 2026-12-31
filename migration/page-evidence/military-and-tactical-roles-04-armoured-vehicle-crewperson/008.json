@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08 ARMOURED VEHICLE CREWPERSON - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "d4ae1b4d68c0b7f55e99e8e2a41d976994da1cfac6d34eca039a870d124bcb47",
+  "inputSha256": "5e2b76bb344abf0a322783d50ffeef6b511fe9b9cde270dd4ca5f37c44b8056f",
+  "inputBytes": 469597,
+  "rgb8Sha256": "3e06f54827089a4b641ce839ad045e33c961622ec9284acd12eb36d7cbd6e830",
+  "sha256": "01e312e036fab32b0a2b87144d23c4304cb3385c3e6dddbf633106b55c25ea16",
+  "bytes": 1410498,
+  "seconds": 2.4594,
+  "encodeSeconds": 2.1767,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Ladybird / contact and independent surfaces",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "a11242de23b066abea57d78a43dbfd115b00ee5c4311d21622093ec9681e5d5d",
+  "inputBytes": 2764694,
+  "rgb8Sha256": "0b204295ee4c86b7e5a4deefd75d57ee5a8bad9bb122255a1621c3faffe6627d",
+  "sha256": "e3d89bd5e31d579c6330ba98af69e0c10b6d6a381b91ee0769ad73b52e1a3e64",
+  "bytes": 4102678,
+  "seconds": 3.547,
+  "encodeSeconds": 3.0312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

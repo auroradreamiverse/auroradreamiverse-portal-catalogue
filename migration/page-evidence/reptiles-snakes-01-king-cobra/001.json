@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: King cobra / turnaround",
+  "sourceSha256": "810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74",
+  "inputSha256": "99fcc050e60f8f57400f842ee94a886843bd6fab0d5496d3080cf67717200930",
+  "inputBytes": 1620697,
+  "rgb8Sha256": "df5307a8f786c6fd431d6a8c9ca4f3d2fa8ad2409c3e15775c8328f2ff64962c",
+  "sha256": "edee50fb8e3ee1379a2a0ac018f06cab7dec16595eefd313a2df11ab2e1f8c07",
+  "bytes": 2021388,
+  "seconds": 3.1193,
+  "encodeSeconds": 2.7692,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

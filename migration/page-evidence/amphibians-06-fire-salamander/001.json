@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Fire salamander / identity and turnaround",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "686bf39778068984692fa6ef0e9350d70cf4b5096c0cb2ed0e8ef52388a92199",
+  "inputBytes": 3415056,
+  "rgb8Sha256": "57730f71d6c6086005077579f160916e2a24b2d2524efff8bf1c323b4dbca257",
+  "sha256": "c257465ee1bc4985eef0d01414bfabaa03636a79f773347f8f47eb35717fda5a",
+  "bytes": 4749785,
+  "seconds": 3.8361,
+  "encodeSeconds": 3.3962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

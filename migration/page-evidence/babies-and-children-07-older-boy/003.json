@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  OLDER BOY - STATIC POSE STUDIES",
+  "sourceSha256": "23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0",
+  "inputSha256": "0c9600391c1170574e20a61ef71d6ea018e48c560c581ae92a76d33278edec11",
+  "inputBytes": 2481778,
+  "rgb8Sha256": "a25a0dfe46971d1c5f77f33a75e8d1d8abf897a5a6e280e6fec6ce2f90236afe",
+  "sha256": "0440d108ad468174d2508d5e75c7e1af4bc3c7566f957e90763c5a222d90d6f9",
+  "bytes": 3715351,
+  "seconds": 2.6894,
+  "encodeSeconds": 2.2953,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

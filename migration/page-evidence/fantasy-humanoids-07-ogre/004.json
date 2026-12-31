@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Ogre / walking cycle",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "c9193f36e8251480372fd369f06a105f5168560a460ac602bf364ebbf4e6de05",
+  "inputBytes": 2527748,
+  "rgb8Sha256": "6e5cf46b3f7b2481c18e770329161922e3b2f02f654e167dce263db2f1b25271",
+  "sha256": "d3bee59d0163d1b6d8cfe160001f380726ab3b6e1a594f87edf4b6987ec79984",
+  "bytes": 3279461,
+  "seconds": 3.443,
+  "encodeSeconds": 3.0774,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 TOURIST - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "14682c47a380b6d2e9c17b8bec22143024ed3dc80d94ed6079251681419b7d8e",
+  "inputSha256": "28a0b47c8fa4263c84261a4c5b633b5fb10de7e734e84038ad031b6d8ce462df",
+  "inputBytes": 518710,
+  "rgb8Sha256": "651a89f39434980df30d21215d56830a8b6fdfecbdb2e67c5f64d49a31ee8950",
+  "sha256": "395e9fe8f2e10fd20857fe3c7e2cd2a944f668c5de763cf47fddce23f763dfdb",
+  "bytes": 1789761,
+  "seconds": 2.5049,
+  "encodeSeconds": 2.1674,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

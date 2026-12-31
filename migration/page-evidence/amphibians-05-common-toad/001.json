@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Common toad / identity and turnaround",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "9238e089a10a91b8c369d452d715333fa3fc1d1ca8f0b4d077d1d4d39710372f",
+  "inputBytes": 3545746,
+  "rgb8Sha256": "42302feed848ce67840d647fa195ec24cc9d4d0b8a199047d6c2cd53dce176b3",
+  "sha256": "b79dad92add30d13ea757b2df50aff38486a65b5820be9c9af18c3da4db6bd82",
+  "bytes": 4536489,
+  "seconds": 4.1661,
+  "encodeSeconds": 3.7187,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

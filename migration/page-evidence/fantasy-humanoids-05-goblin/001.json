@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Goblin / identity and turnaround",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "8a8e3a1a1347cdb9513b274dd4740f9c4c9d03c5fa7704dcec4e11f0bf218d64",
+  "inputBytes": 2909662,
+  "rgb8Sha256": "3f904127950f8cdef72a081feea96e637f0cb661a3e494479cdf59034ecb8eb0",
+  "sha256": "c0329af445c5f703f7d5bded4b629c7b8d391016d700258117e6ab94f077c20f",
+  "bytes": 4212356,
+  "seconds": 3.8759,
+  "encodeSeconds": 3.3801,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

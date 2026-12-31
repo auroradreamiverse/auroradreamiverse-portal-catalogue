@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Compact companion android / rig and production controls",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "c8d9f05a6d29186f91126533430b3aaadf7f1671a3671f3009336140234af569",
+  "inputBytes": 579325,
+  "rgb8Sha256": "f0c14b615802d324c7559ee2faa8dd5a12cb8f81c8786562121547bff6036dc4",
+  "sha256": "c4144e9e3c3a8cdd41e48560de7966146e3b01129e1db648c9e8ad455e4a1a5d",
+  "bytes": 1525546,
+  "seconds": 2.2261,
+  "encodeSeconds": 1.8213,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

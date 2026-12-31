@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  HOLSTEIN COW - VISUAL STYLES 01-05",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "353bdf708764d44c3e03d09cee7139339b29d67c002d9214561690d9203803c9",
+  "inputBytes": 1687245,
+  "rgb8Sha256": "ff773aefb70ebd2154da93e250c3230e067e67b3172ac43ac5287915222c8775",
+  "sha256": "50ba8f8178f8dfb0eb08f29f83a29b8e6d6e3a5f7a4719c89b0d26a77513f8cd",
+  "bytes": 2113318,
+  "seconds": 2.2267,
+  "encodeSeconds": 1.9246,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

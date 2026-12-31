@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 09: 09  Forehand swing motion",
+  "sourceSha256": "b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949",
+  "inputSha256": "64dc18f40259d06cf859f85967571d8d0bce96240779b8879abc742e82d5657e",
+  "inputBytes": 2161393,
+  "rgb8Sha256": "5cb68e09388a5ed3f553847f5a2c71fbab5e2029b1c2dc2c5b55d13607de89d5",
+  "sha256": "5e83012a5b859d3dc2caa9c85e48f5ee5be736e7056c09f703982407022b96bb",
+  "bytes": 2739177,
+  "seconds": 2.6242,
+  "encodeSeconds": 2.3099,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

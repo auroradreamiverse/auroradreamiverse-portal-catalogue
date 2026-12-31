@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Beaver / anatomy and materials",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "11eda396481e19ca6abbce2b4f825896311b16d502a97b554a99460bf9decbce",
+  "inputBytes": 6808586,
+  "rgb8Sha256": "bd0677a5875a09a5723a74dd949667f30c52c668bba53fc88137ea8c216d7c25",
+  "sha256": "46f15c9a5e17e3d30584eb59f58438d97a56712e4f67e74b34d251f97cd37358",
+  "bytes": 7782920,
+  "seconds": 6.9973,
+  "encodeSeconds": 6.2532,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

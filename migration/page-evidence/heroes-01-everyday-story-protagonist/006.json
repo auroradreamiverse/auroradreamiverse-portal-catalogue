@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Pick up and set down mug",
+  "sourceSha256": "5e30df7c00235c5021c313e5dac7166d8c0fa1661b510b0994c8339444ac7fa7",
+  "inputSha256": "934057c2f110dcd43632e4f1b45217f81a1bc8be291a38de202f71d828c9abdf",
+  "inputBytes": 2735309,
+  "rgb8Sha256": "67e50c100c1d10076e29c9dc6af5c4379fc5bb8a57721ffdd47fbeedd009a2c3",
+  "sha256": "75b6c09862220e09b27748f94b9c6e7d8aa18bd5ae9ae5f954cb4fa5b9d00915",
+  "bytes": 3795282,
+  "seconds": 3.5922,
+  "encodeSeconds": 3.0024,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

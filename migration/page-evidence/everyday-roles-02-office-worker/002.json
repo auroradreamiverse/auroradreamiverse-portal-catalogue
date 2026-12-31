@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 OFFICE WORKER - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "1c29a9a60a5537cf064b96b3faee7ac925581d5811220158d09b3ab34c34122e",
+  "inputBytes": 2252474,
+  "rgb8Sha256": "582d4d68aaf2ea634c746472fcbca6557730fce0d72ee5071d3f050ea2836a2f",
+  "sha256": "4bd17889656dfa42f188307ce345a35a1d69e2eb0fce78c2bb5ec17134eb4f99",
+  "bytes": 3658836,
+  "seconds": 3.536,
+  "encodeSeconds": 3.0319,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

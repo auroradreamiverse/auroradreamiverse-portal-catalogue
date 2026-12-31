@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Emperor penguin / visual styles 01-05",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "f21668c157c5943c25539d67c1d8dbd9f7b63e12956aa9a772dfd5ca1333815d",
+  "inputBytes": 3488505,
+  "rgb8Sha256": "2ea0cdbc3ef5c1a02116e48245237058e1db16878078c1f3315353eaa7c4a65d",
+  "sha256": "5b99ec2c6397f555eb982e5b455f483aba05f7d7d01fbe93ab582e37d702cd84",
+  "bytes": 4467295,
+  "seconds": 3.0698,
+  "encodeSeconds": 2.7028,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

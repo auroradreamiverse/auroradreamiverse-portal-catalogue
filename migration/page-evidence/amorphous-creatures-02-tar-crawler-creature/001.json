@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Tar crawler creature / turnaround",
+  "sourceSha256": "cc1376a940e5a4585869f0449caa2524f25bd724489086e7df6372812db91d43",
+  "inputSha256": "8595a8211bd2857b44f9eca26dba00489c87ce59cbcbd1a51c48a4babf3591ed",
+  "inputBytes": 2253425,
+  "rgb8Sha256": "141ae15cc0b58151f96d0adf9edcf086596a8558e57c8fc3ed0d4ae150f2117e",
+  "sha256": "413463bbcdfd9c126cb2fc13ca09e4d9a078ff56f7f2ce6bce96ac700f68ac0f",
+  "bytes": 2955037,
+  "seconds": 2.4993,
+  "encodeSeconds": 2.1806,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

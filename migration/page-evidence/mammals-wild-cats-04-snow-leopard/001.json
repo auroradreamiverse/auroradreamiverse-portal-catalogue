@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Snow leopard",
+  "sourceSha256": "415991e7e0a9b5557d0e02ad727724ab437d1b0aa4558b7694b32c50493991d8",
+  "inputSha256": "34c2fd4fc457f785996be9417b444ec75c6d81e4a537829d13174c280e3ee1fc",
+  "inputBytes": 3386701,
+  "rgb8Sha256": "f5623f34810dadf492b2cf96d45cc0c0f5ff7afcdcb1f907b1afda51288585f8",
+  "sha256": "92a7d5722e28d66b0b316b7db88f0bfb3439ad65dfe76b89dba9da43803d074d",
+  "bytes": 4651605,
+  "seconds": 4.5394,
+  "encodeSeconds": 4.0607,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

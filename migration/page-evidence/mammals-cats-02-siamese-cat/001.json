@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  SIAMESE CAT - QUADRUPED ASSEMBLY",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "9e1119b6c5e9b572e2783dd7be482e917952234cec7141738d4d77db1a041e48",
+  "inputBytes": 1212239,
+  "rgb8Sha256": "832e008d3dd44eeab973639a8e098a306879c9bd8a0639cad345f4b2218ad296",
+  "sha256": "a1612d79285570f8c0a2db0f35f1d5c547cae916a48e8cf7be3b2f8a69112ccf",
+  "bytes": 1773367,
+  "seconds": 2.2641,
+  "encodeSeconds": 1.9004,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

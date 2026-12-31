@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  TEENAGE BOY - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8",
+  "inputSha256": "a5eca8d1c7220550426d405f350aad1e52052726a4c153446110d6577b78b7ac",
+  "inputBytes": 542630,
+  "rgb8Sha256": "4d558f41524fa09cc791fe552b9d07f0812f81df7e8de4e7ae93c473b6d43552",
+  "sha256": "079d08fba1b22a27ecf6543a101deb078d17cd179266bd400be15c7517dd3121",
+  "bytes": 1381230,
+  "seconds": 2.6275,
+  "encodeSeconds": 2.2525,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Otter / visual styles 01-05",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "252a143e8a51f6f83209acf578ad1e9bc6e74cec37b0e0a4a588d699cf587663",
+  "inputBytes": 2898824,
+  "rgb8Sha256": "a58232e3be6492772a7ae728294a2597d4ae012b5f2c9b5bb850be9ce0b83b47",
+  "sha256": "bc40b3409cce9995becd0c0d5833c0432083046f9ea2062d6443d9fb4a8a68f8",
+  "bytes": 3796748,
+  "seconds": 3.6892,
+  "encodeSeconds": 3.1933,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

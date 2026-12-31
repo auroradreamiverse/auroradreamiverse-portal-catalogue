@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Basilisk / identity and turnaround",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "cb2a77b45d3b26d5b060c746ce9479673929f43084234c2a169d9c06c41d9245",
+  "inputBytes": 2521772,
+  "rgb8Sha256": "305b02cd494aaae6d4283cf1b536015e1e5d78c73c611e2224555561c7dfea87",
+  "sha256": "60db3ad54ace6cc381b2eab61283af669e798d25a2b6bbeac06454c2f59d0d75",
+  "bytes": 3345326,
+  "seconds": 3.8204,
+  "encodeSeconds": 3.3705,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

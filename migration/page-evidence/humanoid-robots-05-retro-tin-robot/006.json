@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Retro tin robot / motion timing and mechanics",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "a466ddc9820e65f54dbc3d36c8ec26a737f75c99a14f4de15d81d12ec8a77e43",
+  "inputBytes": 603510,
+  "rgb8Sha256": "81cfa6cbc74a4866c6a5895952f31f8d643a88af890658a173e29161e716464b",
+  "sha256": "090150c58e094de0f204deba89a999547463974ab576ebdcbf4e44d9cd6ec750",
+  "bytes": 1339380,
+  "seconds": 2.6462,
+  "encodeSeconds": 2.2808,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

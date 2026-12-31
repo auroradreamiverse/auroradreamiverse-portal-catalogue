@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Robotic vacuum cleaner / chassis identity and turnaround",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "eae66c010f6838095fd3b391377721a74d726a1b899f83b699b5e60a60a3d6ab",
+  "inputBytes": 3433451,
+  "rgb8Sha256": "9ed5abd8ea6298988b08bc4b68d685c9f8e7549e210dfb9170e6be8fd5b0ed3d",
+  "sha256": "bc5ff0f54313401dfb02608ddb9291b8192218291fca39ed5217a868a65826e7",
+  "bytes": 4531119,
+  "seconds": 3.2458,
+  "encodeSeconds": 2.7724,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

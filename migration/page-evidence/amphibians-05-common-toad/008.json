@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Common toad / visual styles 01-05",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "23d3fbce81ad1ec7bb884bb9e61d73d10e8b5396e5e7b0441ca89bea6027d951",
+  "inputBytes": 5363536,
+  "rgb8Sha256": "448364c3ef47c07aa391ef31bc06e616ae2851c4c4993179ec3d0dda12f85ce4",
+  "sha256": "2a84802e50f1aa111ccae58e1b4ba227e31664e17a97786e93db966f59bf9a94",
+  "bytes": 6564831,
+  "seconds": 4.585,
+  "encodeSeconds": 4.1335,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Wingbeat flight cycle",
+  "sourceSha256": "e58546d2043ea7734b0c902d2cbaf711f84e6b98f24436380a2dfad91dfc8d96",
+  "inputSha256": "a384ef72d10ff9e271615e1d585329d886c7f1a90564b1610a82a43b6234da49",
+  "inputBytes": 2794613,
+  "rgb8Sha256": "530ff6d6bf0d39bcf428e0d102e410523aca507bd349860c059c1225c517e094",
+  "sha256": "04a81207db673651dd71bc1afb99eb0fe2cccf98f1c487c9197ecf464ae8cec5",
+  "bytes": 3571700,
+  "seconds": 3.042,
+  "encodeSeconds": 2.6627,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

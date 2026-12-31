@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Cheetah",
+  "sourceSha256": "474bfd3267fe69bc97a5ee437b47633b3ff604ff90f100d284fcbc1ade96762e",
+  "inputSha256": "1090f8fe1849e7666d67ac12b7107e3c576d0b991a57f43d6b2a69843c0fea5e",
+  "inputBytes": 2713448,
+  "rgb8Sha256": "11656e9b5d4a7dfa1d81609653ffc374f1bddd0574f8ed7e82dcc3d39eb10541",
+  "sha256": "0140f41f5c62bf9a02713ceebe07c70240702b3caaa5dc968bfd3b24e6376451",
+  "bytes": 3961673,
+  "seconds": 4.078,
+  "encodeSeconds": 3.6115,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

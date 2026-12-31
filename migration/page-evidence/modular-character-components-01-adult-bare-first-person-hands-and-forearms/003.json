@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: Open-hand neutral configuration",
+  "sourceSha256": "1938cbc0417e5363973ed0255b37523dd13786f00c3d81a31eff82b8ea8074cb",
+  "inputSha256": "f1331ff34aa4818e1b0fd5577383f9098eba5223eb95c11241e6dbff92c0d6c4",
+  "inputBytes": 2759265,
+  "rgb8Sha256": "5250f35e73d4a1351ddab3addffe2d8621d89358b7c5441a02173200b421e8d2",
+  "sha256": "7d329bdbd08a5e9518bf455159bbffca058bfbb1f06270691893904af5090615",
+  "bytes": 4040368,
+  "seconds": 3.2683,
+  "encodeSeconds": 2.8313,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  OFF-WORLD COLONIST - VISUAL STYLES 01-05",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "ff899ac2fa56da9a62e7d5145654445cd75c13b6e9d68167306f75d6484a371e",
+  "inputBytes": 2374306,
+  "rgb8Sha256": "e4cfbc34736021cf6855a7de659aa5abd8c7cb34412da83ed6c7c90de1d13c9f",
+  "sha256": "68a992e6466c52809cf66f742ffff3e1dd27844ba88eccb2ae63e5ac3185d837",
+  "bytes": 3439682,
+  "seconds": 3.1923,
+  "encodeSeconds": 2.7083,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

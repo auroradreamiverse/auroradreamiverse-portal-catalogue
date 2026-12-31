@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04 FIELD COMBAT MEDIC - OPEN MEDICAL CASE INTERACTION",
+  "sourceSha256": "31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012",
+  "inputSha256": "7ee3550a9e85ad4d839f15de0f051fdaa99efdf8e571c070617612a462f46fea",
+  "inputBytes": 1289421,
+  "rgb8Sha256": "2a96699738cb8b7edf7a29a65bc94cc5b7329104f9e954ae079fbb44638b8916",
+  "sha256": "ecf52a25de52cb9e03775ed560615e15eb71967dd10386eb92b18a64b78e4c82",
+  "bytes": 1689863,
+  "seconds": 2.0127,
+  "encodeSeconds": 1.7397,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

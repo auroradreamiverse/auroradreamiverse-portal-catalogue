@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: 03  FOREST SURVIVALIST - PACK-LOADED TRAIL CONFIGURATION",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "496c76d351d3ac7f55e497bbef4eb69988a07e836398f1574d2b5a2d9b389a66",
+  "inputBytes": 2262072,
+  "rgb8Sha256": "695c7d8af449fe31325fa2d734c2f540cbd0c46cc7ea136edb463db378ac3441",
+  "sha256": "5de8f39332030bfa217f87ba12e36838307025ecc6ee0c5ed0bef17faf959ca8",
+  "bytes": 3212756,
+  "seconds": 3.6276,
+  "encodeSeconds": 3.1634,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

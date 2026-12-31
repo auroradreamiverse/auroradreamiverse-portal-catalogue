@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Travelling spellcaster — fitted assembly",
+  "sourceSha256": "a32113b545909d92cde3bf7653c5c5a13bbc326c5bfb24392a24ba5eb4d8752a",
+  "inputSha256": "6f107a6bc77e7d4cf45bceb89fd67bcb26c81a28144b1c84e01ab8b665d8fd61",
+  "inputBytes": 4180107,
+  "rgb8Sha256": "be2d551b3f093314ad615b44c3427eaaacccd83a28d83476ba475a1f8c62ecd0",
+  "sha256": "d8ef4b8fe28d4bf71dc29f9f05df7adc5ce27c58ce920e7e9fd4370b502fcff3",
+  "bytes": 5389865,
+  "seconds": 4.0779,
+  "encodeSeconds": 3.5773,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

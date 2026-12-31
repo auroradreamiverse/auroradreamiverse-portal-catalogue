@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  WHITE RHINOCEROS - STATIC POSE STUDIES",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "cebab2df448fd4c2089c63a9870f34157102f7f4147dccec31ede274fb6c0944",
+  "inputBytes": 2649475,
+  "rgb8Sha256": "5b3e67a195a35b76e47d7e515d65c2b8ab4c862a34c2067e3f11ee4d06175275",
+  "sha256": "2026d64739dc8fc1ebaa7cd9186bbe06d607b8c6adac6b7d10648437e9086e84",
+  "bytes": 3266959,
+  "seconds": 3.8034,
+  "encodeSeconds": 3.3375,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

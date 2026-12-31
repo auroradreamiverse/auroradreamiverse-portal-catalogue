@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 02: Identity and material construction",
+  "sourceSha256": "5f89172ec243d2a80c5bb3f7abaa431b019ed16fb16392f3b7713133247359ce",
+  "inputSha256": "d7f7b6e0a38c652c0686ca6e98e32998e003ce9adfff09b47264f1fa792786d2",
+  "inputBytes": 3480738,
+  "rgb8Sha256": "90914b35962f5decfa471df08012c84b243c6e787d3ee637602bf3f3b0b29d93",
+  "sha256": "f9375fbc6a6a504af6b35f44fe22475bbd05362ac7905158a84e0995f65f9ecd",
+  "bytes": 4833191,
+  "seconds": 3.7189,
+  "encodeSeconds": 3.2965,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

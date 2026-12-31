@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  INFANT - BACK-LYING REACHING MOTION",
+  "sourceSha256": "0060cce5ee16e2e246865613fa92ffaa8d16904028f7ea67097e2b18868e2ca8",
+  "inputSha256": "b993765f721424e2e839b941a97133fb2833f4ee57a86387c0a035d34539346d",
+  "inputBytes": 3021221,
+  "rgb8Sha256": "919995f648b824782ae81b9fd2cb774dc4e9aff8ac9db94295000c876ec62414",
+  "sha256": "e7b686e5aeccba53d8d0b925c7ec933bada3148e376ba88757a48975677c5d37",
+  "bytes": 3993564,
+  "seconds": 3.009,
+  "encodeSeconds": 2.5865,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

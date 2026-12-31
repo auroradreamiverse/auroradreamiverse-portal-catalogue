@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  HIGHLAND CATTLE - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "034eda70668c882503cc3e859de042ac7330806b349712ad338c53a8af222d09",
+  "inputBytes": 458365,
+  "rgb8Sha256": "7999e8e095b58dd8856d2acec840ad6e85dcaf699b1ca97023afaf63ba50ff90",
+  "sha256": "59f2a54b70f409959b344a5a5733530dc18633c030daf9f3ba5a635e0f812144",
+  "bytes": 994505,
+  "seconds": 1.5364,
+  "encodeSeconds": 1.2787,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

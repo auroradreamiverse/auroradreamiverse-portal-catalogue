@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Loaded-platform travel loop",
+  "sourceSha256": "4d5089b0fe95b90c1c51ed36356663976106e77eb3629f184f92b069dee3d465",
+  "inputSha256": "262489860965d785a6bb5bf613221ba0a4f09a46e1d445ddc56e5fd778946182",
+  "inputBytes": 1897203,
+  "rgb8Sha256": "d6cda7a624c62ebc44639e6e18635cd3c44c11acca4e6dbdbbf08a4ff6869e78",
+  "sha256": "5e19a6fcfcf362d827f82bb1a0acad63f10457fad7c9e80d831cbe6e1abd771a",
+  "bytes": 2447782,
+  "seconds": 2.2446,
+  "encodeSeconds": 1.9637,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

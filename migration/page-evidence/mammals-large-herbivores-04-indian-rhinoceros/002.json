@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  INDIAN RHINOCEROS - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2",
+  "inputSha256": "b09b6b76fe723cb05178803af30c2bbb9fb80ca3c816403fa9288c095ee5deda",
+  "inputBytes": 2987746,
+  "rgb8Sha256": "2617efb93550e8e89785e7a888058dfcad79829efd512db900274244feef26ca",
+  "sha256": "2bcd8ae1d773dec8b3b0e65b5a3b9c624ecd397d470ff5df5469b329533750a5",
+  "bytes": 3655361,
+  "seconds": 3.6846,
+  "encodeSeconds": 3.188,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

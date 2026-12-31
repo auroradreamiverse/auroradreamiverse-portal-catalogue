@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Praying mantis / identity and turnaround",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "4c6f6d68d230e74d988f88e4dcb61ecd59fb7d3225ab4a5f05795506c3d5b7ad",
+  "inputBytes": 2895290,
+  "rgb8Sha256": "d580d058c3a5f906a73b12c71ab40661e15903e2ce4ee4e19b6c3bd3aa928420",
+  "sha256": "c26e0d5c4222dff26a6f8129793324b78c22007dd5fbcc799be2514473db01d7",
+  "bytes": 4062189,
+  "seconds": 3.8671,
+  "encodeSeconds": 3.3834,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

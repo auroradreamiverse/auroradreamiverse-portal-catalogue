@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Wasp / visual styles 06-10",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "45533ba3c9f1fcfae93ac411acd101afa581389c1826b122b172bdd2e0594cda",
+  "inputBytes": 5331962,
+  "rgb8Sha256": "741b96025fbb85cb10b65bcd849c37f8212a3b45f646b2dc26602356f5bfc61c",
+  "sha256": "4ae57926151a6677cf05c0fa97d63935b78980a509847a92c04820bc89eb0f91",
+  "bytes": 6550457,
+  "seconds": 5.0778,
+  "encodeSeconds": 4.5384,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Diagonal-trot cycle",
+  "sourceSha256": "95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8",
+  "inputSha256": "8dcc6518bbe80b317980197d7e1c743c710a85cc00662886c900c626a60b54e1",
+  "inputBytes": 1443021,
+  "rgb8Sha256": "f39297f7dd552faa42ca2ece22679bc982807938262b4b3d5e42ea42d94c07b2",
+  "sha256": "0d0b6ecaf686e3ad47ac8b97ee622b5b447b60fde2521b0793f2f771abd1dbd8",
+  "bytes": 1799480,
+  "seconds": 2.0749,
+  "encodeSeconds": 1.7668,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

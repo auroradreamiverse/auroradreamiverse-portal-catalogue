@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Wasp / motion timing and mechanics",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "0690280bb40cd1666e02753af9bac36f9471783394c3e8857e4bee6a57146fc8",
+  "inputBytes": 748666,
+  "rgb8Sha256": "16776a2463622f2e4cfbac094cd68fc9ea668ad885e1ab3b3f3feee22523dd71",
+  "sha256": "cc6b2b98270ec21f856d0cb100c7701354512276af7b4eb6b53883e6ac4cec79",
+  "bytes": 1423193,
+  "seconds": 2.3521,
+  "encodeSeconds": 2.0501,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

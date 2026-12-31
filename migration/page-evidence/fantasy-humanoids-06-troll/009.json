@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Troll / visual styles 06-10",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "bef8b32a765129606d49b118acda1833dea8b97b2b3f712b2c68b3dcc338f6b8",
+  "inputBytes": 3672705,
+  "rgb8Sha256": "4d5d45611739cd50b4d4c3953e1ab773969842a9a3a4c51bcc0c6dca9b1c19dc",
+  "sha256": "d342b60d38fcad34b95d638eabd4a7b20cb0cf62feb1c6e0a38cb35b6a1fa0cb",
+  "bytes": 4490438,
+  "seconds": 4.0068,
+  "encodeSeconds": 3.4373,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

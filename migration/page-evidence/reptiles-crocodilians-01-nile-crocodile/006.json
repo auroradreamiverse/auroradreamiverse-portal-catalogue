@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Nile crocodile / motion timing and mechanics",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "8cf7342a17894448dfac1d58030d51c1375137e851e0bef79b5d22c31203f9f1",
+  "inputBytes": 626809,
+  "rgb8Sha256": "d90614f3eaaf574737e279b19b26245db481f4f008e83df448b09542784e8976",
+  "sha256": "f34498aa20c52a9805fefa4185ff57adf580bc3b638d66a56800f75e13be4526",
+  "bytes": 1288789,
+  "seconds": 2.6466,
+  "encodeSeconds": 2.2155,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

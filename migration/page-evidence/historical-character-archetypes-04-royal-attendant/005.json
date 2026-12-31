@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  ROYAL ATTENDANT - PROP & CONTACT STUDIES",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "d651309fcf4447a5ed7a19bda5b4db1356a1310d04acc764a94bd15e960c98ea",
+  "inputBytes": 3580846,
+  "rgb8Sha256": "d9d9a66c946e0a9ece8855fec9420a4cb1bb89c10aafdf4369e40574f9b79cf1",
+  "sha256": "83e6f05468fc964fff45c492271e44366079c8c296e7816ff9c8fac64638aa04",
+  "bytes": 4698703,
+  "seconds": 4.3011,
+  "encodeSeconds": 3.843,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

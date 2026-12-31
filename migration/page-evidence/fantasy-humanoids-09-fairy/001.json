@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Fairy / identity and turnaround",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "fed5f7496e3dac0f25ec22e20b9bdd28c0b6df698974bc2c050b52a9ecebfcda",
+  "inputBytes": 2462570,
+  "rgb8Sha256": "a9b7bd4fa9f0f368ef5841ab6fad6378f79a848386cbcbe1d3032086d471f640",
+  "sha256": "ca7ff58136e8ede6229ed70334344515a6b25ae237747c6b08d16d3aee3f0bf6",
+  "bytes": 3282328,
+  "seconds": 3.8763,
+  "encodeSeconds": 3.3848,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

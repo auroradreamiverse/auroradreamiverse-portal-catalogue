@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Horned infernal brute / identity and turnaround",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "030f20a6373138218225d14a3d11bf84e5e49555e202007ac6906a0688cbdffe",
+  "inputBytes": 3332037,
+  "rgb8Sha256": "ff682721830e642f490cae954d33b23ceecb18dc6259143c9353f67983710462",
+  "sha256": "2ce267e90773b3a0d7509a6f789f13a08dc79db9032aee90db3cbc90e539e629",
+  "bytes": 4760996,
+  "seconds": 3.9476,
+  "encodeSeconds": 3.4607,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

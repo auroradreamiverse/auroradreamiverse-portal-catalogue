@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  MIDDLE-AGED WOMAN - VISUAL STYLES 06-10",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "6aeaa4e5a669954251049e6b71c7964cc111c6ea65a345b0b47163b3aa46ecc4",
+  "inputBytes": 2390638,
+  "rgb8Sha256": "9347f3c91acb14630fdf59748a12329d5398d5b97a8faf3c35a7c33e6dfedaf1",
+  "sha256": "43deb4ced99e2857a12dcd7739f26d6f5fc4c7b2acff56ddbae9d6e2511dda66",
+  "bytes": 3221788,
+  "seconds": 3.2716,
+  "encodeSeconds": 2.915,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

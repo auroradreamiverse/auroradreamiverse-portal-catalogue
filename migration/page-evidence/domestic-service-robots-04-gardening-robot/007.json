@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Gardening robot / rig and production controls",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "424275d0b76e182e4de47ad6e68a292ecda1b9a9acc54c924bbd55c26a8918af",
+  "inputBytes": 541275,
+  "rgb8Sha256": "4baf07c47c71e17a32b42a6a9a8e58e0b25ae9e97b37ae2d37e4b5fa26789a08",
+  "sha256": "1eccd8c58e47ca4c0a2f5f061e766e89701ab01997816d0e8ef0ddb216d29e4a",
+  "bytes": 1499348,
+  "seconds": 1.9353,
+  "encodeSeconds": 1.6375,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  HIGHLAND CATTLE - WALKING CYCLE",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "8ba4cd116d99d7143402b5b50719020b13d1cb4a3aacabc52ae2fea888c75342",
+  "inputBytes": 2379844,
+  "rgb8Sha256": "d0bea600d432138b98e5e7d6cf599baeb6fd23f23c373caa03546ad430e7de00",
+  "sha256": "509135b318cfde03807ea383c29ab439bb859f530e7218d0bb2f69bb1f36cb40",
+  "bytes": 2966064,
+  "seconds": 2.7996,
+  "encodeSeconds": 2.3772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

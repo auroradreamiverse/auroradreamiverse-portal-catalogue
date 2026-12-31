@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  RUSSIAN BLUE - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "58ac5dfaf9c2055f834774155a2ab09b486941d9e05877a8e5dee1db29af9cf0",
+  "inputBytes": 1484314,
+  "rgb8Sha256": "8587bd0eefc18309ef0a7e9f5bfaf2758757778a26e1e97a5d4d44cf3dd15713",
+  "sha256": "52fa3ae51459990c699dd0f5b3ad5f3988adae5a73903b4360d9176d57169a31",
+  "bytes": 2270983,
+  "seconds": 2.6972,
+  "encodeSeconds": 2.2657,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

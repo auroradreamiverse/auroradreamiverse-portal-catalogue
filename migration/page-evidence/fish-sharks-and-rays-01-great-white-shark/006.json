@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Locomotion mechanics and loop closure",
+  "sourceSha256": "297243405154957a2cccca99b48d7575a744c1048cfe3d36314cf19b28cb8fd1",
+  "inputSha256": "4bf7a9c2784b816e7f634909d2d5743be50347a7e1cfe77335edbc98a5ac1b7b",
+  "inputBytes": 657911,
+  "rgb8Sha256": "c4bc862216f4e2218fdf7e277f88eeb2b9243c3a96e8606e6fc9cfebf5bc384a",
+  "sha256": "f3bf21037b107e2a820429e5440cf9c4db0298ca3cd30c4f1d551220988dda05",
+  "bytes": 1157091,
+  "seconds": 1.7487,
+  "encodeSeconds": 1.5165,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

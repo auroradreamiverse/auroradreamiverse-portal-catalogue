@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Arctic fox / Catalogue scope and acceptance",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "f71c304c2ef404446d590384dadb0fc1f1f52d70282c7f03c21c4d2b3bce5cfb",
+  "inputBytes": 589538,
+  "rgb8Sha256": "44364e9c0ce027c0db82f01110191ae8238c86cf168bb883611044921ea6e773",
+  "sha256": "737f45cabd4313a0cc779b2508f126397e5b34ec04c5a71a3aebb3faaf418e9b",
+  "bytes": 1595262,
+  "seconds": 2.8749,
+  "encodeSeconds": 2.5783,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

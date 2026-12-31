@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Motion timing & contact plan",
+  "sourceSha256": "00a710713f5bf1c46d56392c489b90f3d0f500649e5ea1aa1552cbd374d6fdb9",
+  "inputSha256": "6d030f0323331af8f4d965b09f2d91c470de8cde57ead61df4d0a8b6cf5de7b9",
+  "inputBytes": 720370,
+  "rgb8Sha256": "837ed3d392537998d3dae4d4e1d38245485d29cd9b400de7393f0cf08439871c",
+  "sha256": "2505bbb4bcac16e3dae4f36d95147953320f949e927097b6a5e548aa5e977f09",
+  "bytes": 1304893,
+  "seconds": 2.3071,
+  "encodeSeconds": 2.0123,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

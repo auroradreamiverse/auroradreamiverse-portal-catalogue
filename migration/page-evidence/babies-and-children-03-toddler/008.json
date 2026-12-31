@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  TODDLER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "inputSha256": "b52253afc229a1abb1870143a061889c2d367bdccc1f04fb95d89abbf8c212d2",
+  "inputBytes": 470666,
+  "rgb8Sha256": "a6ee49592b6b6950ab604cdfd5298696a41ec5c04682fb920c435c9cd87c02ad",
+  "sha256": "21ca5ad94d1cc953b887b9a5d07244aa88fa0a36edfd217f1f9a0a878cac0074",
+  "bytes": 1106341,
+  "seconds": 2.0322,
+  "encodeSeconds": 1.7347,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

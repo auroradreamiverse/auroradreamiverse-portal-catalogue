@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Camera-head-tilted form",
+  "sourceSha256": "f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421",
+  "inputSha256": "feba9f20c04b09af3979fa4c9b88f5e6c399d1059e6c232b1d00363021487f9b",
+  "inputBytes": 1571933,
+  "rgb8Sha256": "99d2723158612a3f6a5f93e38c479c03ba4be6230b5e29c31149553fb3efefcb",
+  "sha256": "0037e4f744cabea74a29e95820e9fb81b4ad646c6f8f5e6e5b52be4d2758aaae",
+  "bytes": 2340835,
+  "seconds": 2.2816,
+  "encodeSeconds": 1.927,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

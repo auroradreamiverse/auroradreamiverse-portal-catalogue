@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Home companion robot / visual styles 01-05",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "30924ba60c0f7348bb755c5582d3733656d400a5ec28c25fc0e6429e76092cd2",
+  "inputBytes": 3047134,
+  "rgb8Sha256": "45c888ec665dc938f64897cc84748046aa3514d8e34a82505057974360427116",
+  "sha256": "5efe5d99b97610140eca2969bf4be95991a1b2555819ef95062cb3e3e9e94a96",
+  "bytes": 3848120,
+  "seconds": 3.4904,
+  "encodeSeconds": 3.0541,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

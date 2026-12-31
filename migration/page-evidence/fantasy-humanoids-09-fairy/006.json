@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Fairy / motion timing and mechanics",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "7ba47f0e7d16bef1fb8bcb4711e8c14fcc0926fd1376e211807a0a8197d60720",
+  "inputBytes": 701148,
+  "rgb8Sha256": "d05c39974ea4a8df2ed26f8397d6b2faa30686e228f55737dd6379d635dea033",
+  "sha256": "a0fafb59c237ebdfeafcb7786efe0b8278d7e1552182ff5adb77bc39aff633b0",
+  "bytes": 1561638,
+  "seconds": 2.5956,
+  "encodeSeconds": 2.2678,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

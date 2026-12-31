@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  VACUUM MAINTENANCE ASTRONAUT - HANDRAIL TRAVERSAL MOTION",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "5bbc6875aa83bbeefc3230b2d0b1df420a501edbfd2de1db84bb791e06493edd",
+  "inputBytes": 2468319,
+  "rgb8Sha256": "f3e6cbc1dbcaf2faa2c638f47e157225d2323ea046124c84be90915bc340b70c",
+  "sha256": "76f54c9c812f960a8a27121b8803311d8c41b85b3e02714420614c701c889f78",
+  "bytes": 3527695,
+  "seconds": 3.8047,
+  "encodeSeconds": 3.3312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

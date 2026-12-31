@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  INFANT - BASE & COMPONENT DETAILS",
+  "sourceSha256": "0060cce5ee16e2e246865613fa92ffaa8d16904028f7ea67097e2b18868e2ca8",
+  "inputSha256": "a4e90b3682144fec7636685eb3a4dd5c7883f8b08c4009cd1e8afd7a71a1e804",
+  "inputBytes": 3547699,
+  "rgb8Sha256": "c62a20195a4311fb203ea004452170db7428df7e8d6823b838f082a9756c0951",
+  "sha256": "2ed44f14357f7818b387f005f8baacb5761f40c830f324f97454952c5213339e",
+  "bytes": 4182771,
+  "seconds": 2.9501,
+  "encodeSeconds": 2.5837,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

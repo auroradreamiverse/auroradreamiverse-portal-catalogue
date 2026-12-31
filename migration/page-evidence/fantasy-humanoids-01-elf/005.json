@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Elf / arms-raised display pose",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "415b06152d8b2a6f913ba4844a92762286d23629c84ee5de83569ff8d3a9f703",
+  "inputBytes": 2584641,
+  "rgb8Sha256": "b1dfc0d4ca2e880bd22c97ddba539d7af2242280c3e4a05ae7272e65f4d6e950",
+  "sha256": "220b912dac146241b2fdcc09d581034b80a2192bfdfe467180972b8df965ed22",
+  "bytes": 3678328,
+  "seconds": 3.5305,
+  "encodeSeconds": 3.1403,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

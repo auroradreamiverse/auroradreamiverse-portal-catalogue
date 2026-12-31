@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Vampire / turnaround",
+  "sourceSha256": "e23acd18e76cf91b9a6a7801f2bcb08bbc3d674a8832fc4736bd77089238ca27",
+  "inputSha256": "f984f439c76651291d771b01b15bd25f0ef7560b87de4ba40f386942fe3f4f7c",
+  "inputBytes": 990641,
+  "rgb8Sha256": "339dbc246d6ef500949efdf881055aa7000d063261bb5eee9d09420aa1b47a89",
+  "sha256": "9abca8aa607d237e58779f6a837731b6b88f0c4dccebcb2b2f9676737f6195eb",
+  "bytes": 1519094,
+  "seconds": 2.21,
+  "encodeSeconds": 1.9316,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

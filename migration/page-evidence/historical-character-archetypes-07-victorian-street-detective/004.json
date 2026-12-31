@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  VICTORIAN STREET DETECTIVE - NOTEBOOK WRITING LOOP",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "a1b15bcf6818a4c9cd1d0e8b3b1f00e3669a06eba4f659786ac893d4b8f5b561",
+  "inputBytes": 2523514,
+  "rgb8Sha256": "7208074d41398f6b160259d44918cded99b9e00f2c7642ae0812121f63529555",
+  "sha256": "46265da6695663f1ec0d84c97ff227b0c1cb476755a3e5cb8e4318dfdfb5bfa8",
+  "bytes": 3951845,
+  "seconds": 3.6026,
+  "encodeSeconds": 3.1861,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

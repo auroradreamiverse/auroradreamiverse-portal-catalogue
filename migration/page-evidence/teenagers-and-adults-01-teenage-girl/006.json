@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  TEENAGE GIRL - VISUAL STYLES 01-05",
+  "sourceSha256": "f44208aac4cbcb86c6f800b70f419cc07acdc4574e49b386d79ff702d512c35b",
+  "inputSha256": "9835863a68a7660fd7d4c2715136361814134a9f774a749f95666687df045c08",
+  "inputBytes": 2090252,
+  "rgb8Sha256": "91c8e19c5218ccd97d1f6540b7d37a7d866fe46cd4cd8e944d9c0e33ff8bfe25",
+  "sha256": "fde1dc8cc4cb074f17671f2791daf3106001cc2b1eed48fa08d19309a79267fa",
+  "bytes": 2983497,
+  "seconds": 3.2046,
+  "encodeSeconds": 2.7131,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

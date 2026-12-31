@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Supply-locker-open form",
+  "sourceSha256": "0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b",
+  "inputSha256": "55244c8fc1e8cfedccd2b05bd2fd11bc0d8e3cda2dd6001c9d4ef7600f547de2",
+  "inputBytes": 1089616,
+  "rgb8Sha256": "4e9d5067077e5c83101d4fc6fb7fed2f1afe1c772f26b86c1433b7dfe66ee86f",
+  "sha256": "76ad5f924f0a94e0b4fae35c026ebc4c0476773ede7f6f94e07c0e46a069639b",
+  "bytes": 1650281,
+  "seconds": 1.7618,
+  "encodeSeconds": 1.5028,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

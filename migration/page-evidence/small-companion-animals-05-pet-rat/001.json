@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Pet rat",
+  "sourceSha256": "0200725c0f7f33f2ad56a1752df65839513ec5ead0493d76e8b227fc84afa2e7",
+  "inputSha256": "0a0a9e22d3091af57d3d3a8877d9e53add0d005054b8e1e0957817764db4a4fe",
+  "inputBytes": 3209665,
+  "rgb8Sha256": "3a1062f086284f4d134a81bb27421f906a56cf000f03de0e293fa7c7bbbb4dfe",
+  "sha256": "b8cdadb8b0938a41c3c5abeebc0816efc345e3f28e369b4a84465b52d5ed7700",
+  "bytes": 4634283,
+  "seconds": 3.9971,
+  "encodeSeconds": 3.541,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

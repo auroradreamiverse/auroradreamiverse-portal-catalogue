@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  OLDER GIRL - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7",
+  "inputSha256": "bd66456ee4f00123344483775b0e78f7b18ae0c5fafb255b874d1a576251f95c",
+  "inputBytes": 485525,
+  "rgb8Sha256": "b4f85044d87201fd3b1b1554a2653b8b84aa1b536f699fd73546514fa922f131",
+  "sha256": "6d457b2054595a283715b43c8742b221bea6c68979974ad358ce48a9b4dbc868",
+  "bytes": 1179074,
+  "seconds": 1.9696,
+  "encodeSeconds": 1.7011,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

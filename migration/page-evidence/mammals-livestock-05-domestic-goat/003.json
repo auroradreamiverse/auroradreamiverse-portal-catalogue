@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  DOMESTIC GOAT - FEEDING AND RESTING POSES",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "9e1b239e723d8fd5490180fe94df570fbd3827b14b4132709ccae0403cf93d77",
+  "inputBytes": 2161726,
+  "rgb8Sha256": "ddcc698675ab9094c94d3d6cbd6a4679d8592a45af32d8515a2565e55b40af79",
+  "sha256": "cdb5dc946e76b757fd5eca6ad362dd6e40db4b3aa3212788b2328b4796f4c03a",
+  "bytes": 3015295,
+  "seconds": 2.6031,
+  "encodeSeconds": 2.2251,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

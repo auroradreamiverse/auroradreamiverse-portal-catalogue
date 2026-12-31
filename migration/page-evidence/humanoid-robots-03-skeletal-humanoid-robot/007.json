@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Skeletal humanoid robot / rig and production controls",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "a7630ba87d7f45888aca930c20bb027d1b14d847d3b33be754bb5b2f0e79819c",
+  "inputBytes": 580436,
+  "rgb8Sha256": "fffbcf150cf015845fe082b0b1a83de28f01b0b6a60edd0e7ea7f499e26a479e",
+  "sha256": "45add310d28512827f8b118a77bf0c6990c51d4c9789ac73d8cbc6c62a68fd91",
+  "bytes": 1544847,
+  "seconds": 2.4917,
+  "encodeSeconds": 2.1673,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

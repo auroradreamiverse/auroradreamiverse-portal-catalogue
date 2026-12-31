@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Walk, run and ground contacts",
+  "sourceSha256": "f92bbf1c007683f43816900351190f8ced115276f7c6626333758ae154d9b174",
+  "inputSha256": "3acc883c448d71ea8aeb83ac0aa8b2f82363f492cd341c6626e9e15909fb9d71",
+  "inputBytes": 2180777,
+  "rgb8Sha256": "f02ba0759cc5412f42bb7b58d12caa296680d1c99019be247628984e24b84d91",
+  "sha256": "a581dee3e929263e4ad72985992b3d3c610ffc9eaa17c3325bf5e40e69ed5f1e",
+  "bytes": 2917478,
+  "seconds": 3.1768,
+  "encodeSeconds": 2.8553,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

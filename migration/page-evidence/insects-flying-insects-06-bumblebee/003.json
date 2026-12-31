@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Bumblebee / perched wings-visible pose",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "27d370956e91b9dec9926815fc5b1c82f1c08f5450a7f1ab02410d66e735a67a",
+  "inputBytes": 2527470,
+  "rgb8Sha256": "9c210e97285dcabc22a1831340bdd0a48890f225b058ad36f86e78f571794c8e",
+  "sha256": "712486c4f33069817d0be8ef0019952c4ecc5db9c2b0b5f7fbc5ab2d008621f8",
+  "bytes": 3324347,
+  "seconds": 4.048,
+  "encodeSeconds": 3.5307,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

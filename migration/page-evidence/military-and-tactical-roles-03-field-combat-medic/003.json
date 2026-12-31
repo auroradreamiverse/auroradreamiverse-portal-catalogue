@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03 FIELD COMBAT MEDIC - STATIC CONFIGURATIONS",
+  "sourceSha256": "31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012",
+  "inputSha256": "c05503c9cb2b86ae6c0eec6ee10150ce7be58ac667950ef7c0c44768e6758056",
+  "inputBytes": 1590555,
+  "rgb8Sha256": "12ff9268259adbb66e3059c55114fed456a58cfa5f4b107b476e75d0bbb3d96a",
+  "sha256": "c78f801ed9098f90b9caf02ea25605ad04f7e59b66133429f21125122ad8fba1",
+  "bytes": 2254167,
+  "seconds": 2.8728,
+  "encodeSeconds": 2.4596,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

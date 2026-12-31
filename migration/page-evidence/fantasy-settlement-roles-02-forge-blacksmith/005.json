@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  FORGE BLACKSMITH — PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "7685c95e91e924411d29fcabe262417204dba62e43f802ec3b794a4b4411c83b",
+  "inputBytes": 1283002,
+  "rgb8Sha256": "1f2d0ad9162c163cc00b22073adb89245c13e44c3ba57880914b3dbc5cf53755",
+  "sha256": "b02bdab76fe522e52160eb209a28276f4370d28b4ed9c45b1cd3a3af75bd6901",
+  "bytes": 1891239,
+  "seconds": 2.3401,
+  "encodeSeconds": 2.0428,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

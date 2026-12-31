@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Elf / identity and turnaround",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "a23dd1b18df3a440d37db805dc538caf68cd6e96f4877a0cdde8e5e1ff654c18",
+  "inputBytes": 2624173,
+  "rgb8Sha256": "fc0f4939d62acd98af538e4130cb2153f4c432669fe63915fa98b5a31e27ea19",
+  "sha256": "cd264030f18d6a4a92f0b9d727842b3aab67bee609f446dd5cd8090cf5279ef7",
+  "bytes": 3939654,
+  "seconds": 3.2386,
+  "encodeSeconds": 2.8067,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

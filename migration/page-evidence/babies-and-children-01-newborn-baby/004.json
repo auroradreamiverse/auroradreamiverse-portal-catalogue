@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  NEWBORN BABY - GENTLE BREATHING LOOP",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "433c76f096156ee3013657dfa446a781e98e736711e135ee1e17ee3f194b4fcc",
+  "inputBytes": 2773180,
+  "rgb8Sha256": "d8f020580071d3f5534aceab8611fa3664b369181344aeb200b80601410e80cc",
+  "sha256": "f59cfb7e7efec021690804eeae48cfa023aa80720f0802f2a7f7dfe7d2157e06",
+  "bytes": 3794857,
+  "seconds": 2.8985,
+  "encodeSeconds": 2.4813,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

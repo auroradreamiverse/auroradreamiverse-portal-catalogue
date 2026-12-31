@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  ORBITAL STATION ENGINEER - VISUAL STYLES 06-10",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "013781bcda6db1f1d3e2f18d28cf503bb47ed237d626e5f29af277610fa8b983",
+  "inputBytes": 2213895,
+  "rgb8Sha256": "d6bd3302e9007bb841408ecc1f36df8f0df2aed2b07d6f6b09715800a8ee21c4",
+  "sha256": "4e90b5acb27ba29d07b6154bb5e052c6b21cbf1638fa80979cc1af229d34be64",
+  "bytes": 3200701,
+  "seconds": 3.425,
+  "encodeSeconds": 3.0439,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

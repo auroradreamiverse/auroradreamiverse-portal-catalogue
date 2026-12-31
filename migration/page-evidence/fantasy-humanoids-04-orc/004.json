@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Orc / walking cycle",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "1ed5d961fd4252948bc75b37a5ec8f98cedb506b64f545ccee8072f3cdafafa1",
+  "inputBytes": 2064302,
+  "rgb8Sha256": "d6f207f71f7e908156c6e28985b88fa6f3e858f0f5abbf4cb53ecc9bea77e379",
+  "sha256": "8379ef6df47af5c251eb895247914f52a14f5065c27e2c2ac7ba76fd1587d092",
+  "bytes": 2779912,
+  "seconds": 3.3667,
+  "encodeSeconds": 2.9657,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

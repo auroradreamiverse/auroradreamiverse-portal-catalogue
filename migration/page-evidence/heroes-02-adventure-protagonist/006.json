@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Unfold and inspect map",
+  "sourceSha256": "ae48df437ee2396eb5420369525828146a586fad03fad3e2ca5c2d1570cddd41",
+  "inputSha256": "ae08db44daa8e06552dd1d7d035dea01513539a3fdaa7c873c6a91044fb628c4",
+  "inputBytes": 2277900,
+  "rgb8Sha256": "f45f3566cf9793ad09373b122d0839cd1ca1de069affb0bb3c0a9ade7358a5c9",
+  "sha256": "66951e797aed3b86c017349cf71763000d8c3373c67dd6c8dce6d72fcb0b13c4",
+  "bytes": 2982903,
+  "seconds": 3.5641,
+  "encodeSeconds": 3.0768,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

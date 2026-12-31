@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Hedgehog / rig and production controls",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "628de9a981c9ba62f7adfcdcf0ca076c21851e7e154061d5a18acbb5046d7a97",
+  "inputBytes": 531313,
+  "rgb8Sha256": "4518948e15dc321695fb1d8762ea89c62c92f8e75c8772605905413d9c5f5fd3",
+  "sha256": "2a83f885727af27af73b32ac03dc19b38cc2696f5876273b0025946d1effbcbd",
+  "bytes": 1585597,
+  "seconds": 2.2765,
+  "encodeSeconds": 1.9608,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

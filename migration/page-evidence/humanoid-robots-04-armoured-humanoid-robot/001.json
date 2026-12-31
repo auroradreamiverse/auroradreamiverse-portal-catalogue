@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Armoured humanoid robot / chassis identity and turnaround",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "61b2979fa274ca5894a114014e66f0fa8d139bd0e11021c8208a748369dd807a",
+  "inputBytes": 3372362,
+  "rgb8Sha256": "ba52fd9834f4bb336fa48cf0d73a79e6f5e746e888cad0da719573d3595e69fa",
+  "sha256": "94301c42311f00e8ee101c63a4126cb0e1a2103ab74e6fa0b3c112cf0794b6eb",
+  "bytes": 4593078,
+  "seconds": 4.485,
+  "encodeSeconds": 3.9527,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Damselfly / flying wingbeat loop",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "558fa07218873fe39110c583e243dcc28e3e073608f572bc986f27a3b74e8160",
+  "inputBytes": 2052812,
+  "rgb8Sha256": "a771bb9cafc44cdf2760158cf2de0be7accca002e3e901e30cd3f92b1068eb65",
+  "sha256": "3d07ca84d7fc823dc10f880ba776e5b88c82ccc00d641c64e8ea56d9dd47707e",
+  "bytes": 2710037,
+  "seconds": 3.8157,
+  "encodeSeconds": 3.371,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

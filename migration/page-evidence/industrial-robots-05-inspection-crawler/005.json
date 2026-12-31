@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Forward crawler travel loop",
+  "sourceSha256": "f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421",
+  "inputSha256": "d841d28d36d577b3cd32cabd3b52a5021ce8a9086de3734e8ce7f4d2b1cc73de",
+  "inputBytes": 2277453,
+  "rgb8Sha256": "a3812e3b4e9f5e4feef3f430f700e4ae48046a94bf9f4c0ebc1ce51b25dfe816",
+  "sha256": "3ceab6f0064a171d325a77d40362bb9e0916fb2aa139e099a95fce966eafaa72",
+  "bytes": 2774817,
+  "seconds": 2.7697,
+  "encodeSeconds": 2.4125,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

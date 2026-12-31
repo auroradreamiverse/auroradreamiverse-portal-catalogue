@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Axolotl / catalogue coverage and acceptance",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "1093c8be46a87c41455c0f8528b440264ccd82295c4f5da9cf66b6164ac105db",
+  "inputBytes": 653138,
+  "rgb8Sha256": "424f2a1c66822a9fcfce638f377571d7bbdd81b716832dfd6116281851c85f90",
+  "sha256": "97abc9cf63e9731f7ba313e4a7914963297d6a8f2b6fe4fdf4481b7a03694cea",
+  "bytes": 1462721,
+  "seconds": 2.162,
+  "encodeSeconds": 1.8749,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

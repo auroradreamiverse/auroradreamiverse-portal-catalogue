@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Reclining rest pose",
+  "sourceSha256": "d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870",
+  "inputSha256": "e5401395fd62a34bc7ba7578624d0755dac6b0cb0b32f4d0a20a0127915aeed2",
+  "inputBytes": 2502064,
+  "rgb8Sha256": "aa351ce7894378782890bd56872c023f02c856f651724299e9258eaadfd5d713",
+  "sha256": "ee16cbab1c88494f1f20c53c561b0c93594e95d6b4a25c5dc1a761229af46293",
+  "bytes": 3224677,
+  "seconds": 3.319,
+  "encodeSeconds": 2.8686,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

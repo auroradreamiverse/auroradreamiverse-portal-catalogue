@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Giant panda / gait timing and contact",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "887c9f958aab40491c5887ba7c9a2502993dbc24f7f6bcad681bd40893e03e50",
+  "inputBytes": 467213,
+  "rgb8Sha256": "2244e9ce53655567a5cdc8837b6f185f90b181e873f6e84ec228f48ffe92192c",
+  "sha256": "fa1c73fd51db5d415726cb280517e232e5aa36a1ae9f98df82de6f955f79c635",
+  "bytes": 993013,
+  "seconds": 2.2102,
+  "encodeSeconds": 1.9074,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

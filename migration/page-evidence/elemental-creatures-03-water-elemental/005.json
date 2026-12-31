@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Flowing torso loop",
+  "sourceSha256": "db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b",
+  "inputSha256": "e847260353c544335da290da76c722b5be620d1d58dd08fe9b1cb90cf2491593",
+  "inputBytes": 1808131,
+  "rgb8Sha256": "1bd355152a144dfba67729912a152a65ee13834f693080070aad37bcfff285d4",
+  "sha256": "159c524ab8bc93283c24ad8f49de1c80f689754b7959f8054d91e28c50d6fc85",
+  "bytes": 2147039,
+  "seconds": 2.3793,
+  "encodeSeconds": 2.0657,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

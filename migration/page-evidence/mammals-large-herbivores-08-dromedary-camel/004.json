@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  DROMEDARY CAMEL - WALKING CYCLE",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "1aee84f032bd4a964712733db06f767b44fe9556b3422996510685da9d1774c4",
+  "inputBytes": 2244609,
+  "rgb8Sha256": "4cbaabb6b911ebb6dc3e698555f3c8c0d9e7254dfa848ac59cee59e201b36c15",
+  "sha256": "8aea3d70b0e7049ff838e1058e6ddd923e128dcc564d0509092c43731ff5e9fd",
+  "bytes": 2730319,
+  "seconds": 2.4733,
+  "encodeSeconds": 2.1,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

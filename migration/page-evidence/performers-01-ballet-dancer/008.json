@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 08: 08 BALLET - EXACT CATALOGUE BRIEFS AND COVERAGE",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "2037f138394e2cf31fcb0ab70e1d0af17b6e1fd31a5fe935056cd012fd616aac",
+  "inputBytes": 604948,
+  "rgb8Sha256": "04e1f5f557d9c6ce6b7b3509a49890291538cba6a6e061c3a530e31f56f2e5e6",
+  "sha256": "5d5c3de6935f2d889c2aa1cbe2be4622ab6ecea652fe9e17af86d79b19aeaef7",
+  "bytes": 1135513,
+  "seconds": 2.5005,
+  "encodeSeconds": 2.2079,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

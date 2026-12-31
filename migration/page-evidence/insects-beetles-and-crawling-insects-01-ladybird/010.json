@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Ladybird / catalogue coverage and acceptance",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "47d6b8316318287db62d8ce12647f86377766668ec0256e2f02e167686515405",
+  "inputBytes": 524224,
+  "rgb8Sha256": "83db2cf2ad818fad6c1ef1f5b09a2e58cbca46009e7f50c2a8ef4980083cfab1",
+  "sha256": "c522f4d75ad0be8f4f1c5b0a83e63254d9ba137785d166fa0efa8113227f1b67",
+  "bytes": 1313816,
+  "seconds": 2.0889,
+  "encodeSeconds": 1.7768,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

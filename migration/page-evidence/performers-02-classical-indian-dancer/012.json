@@ -1,0 +1,18 @@
+{
+  "page": 12,
+  "media": "media/page-012.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 12: 12 CLASSICAL INDIAN DANCER - EXACT BRIEFS AND COVERAGE",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "48fb798329d924241bc29ee229aad60988fe8f7ae69ab28cf70e97cc3ade0e88",
+  "inputBytes": 630980,
+  "rgb8Sha256": "ba45c3d579cb4b38e2eea3158763a5f76ef46f53f7869c222168a97f135e523d",
+  "sha256": "abd8cd29252dc9f20776062e7eed789fee7492e34370c4aac029019cfb42ef2f",
+  "bytes": 1286804,
+  "seconds": 2.5926,
+  "encodeSeconds": 2.3076,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Kingfisher / preening pose",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "4ac6134890791964fa7526ffee20ebc5b50db0a692bc5f190c8b42339f926f84",
+  "inputBytes": 4054723,
+  "rgb8Sha256": "b45a405dbd76598375a8d93aa2bfedf9316ba525fc7ea2e63a296a4be481e748",
+  "sha256": "487bdbec7499d7e388487e8a4b00ab70d7f58e9fa1fce400422cd8cffc9da0c5",
+  "bytes": 4875038,
+  "seconds": 4.6162,
+  "encodeSeconds": 4.1239,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

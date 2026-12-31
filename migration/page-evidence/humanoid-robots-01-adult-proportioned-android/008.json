@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Adult-proportioned android / visual styles 01-05",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "1a5d09ddf3d74a84a93188ef6423e19993916210dfdac96c4ba8a0c97eaa87e1",
+  "inputBytes": 2970241,
+  "rgb8Sha256": "577a51cb248cb4df104d9b6b1b064f624265c54a2006ba6ed16111f10ee646d8",
+  "sha256": "9584df6b4c8654a75b2a82557e88058159131276a19132a9fd6d5c4af344e302",
+  "bytes": 3809269,
+  "seconds": 3.7435,
+  "encodeSeconds": 3.3136,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

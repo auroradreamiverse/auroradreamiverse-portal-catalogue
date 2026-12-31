@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Dragonfly / surface walking cycle",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "a452b0f20b9698b16e538f4766254a4d992c9db1f6017b78a8061a109c68569a",
+  "inputBytes": 3123593,
+  "rgb8Sha256": "f3d7340789419a239f628b8c180eea2d45ab3b4e1133b46b9ab7b57e96f88167",
+  "sha256": "333139311fef6b361b1eb70bc444f1bdc6f7772f4b67a195b1d6c96de3be4829",
+  "bytes": 3774155,
+  "seconds": 3.6674,
+  "encodeSeconds": 3.2857,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

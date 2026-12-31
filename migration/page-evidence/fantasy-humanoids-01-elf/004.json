@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Elf / walking cycle",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "d1cc71bae2be4c3245d1a2304c3ece836cd4732b86650ffc66e4dc74326cf3c7",
+  "inputBytes": 2063513,
+  "rgb8Sha256": "7766c03838b3c30588d8758b348a0ad901a19768729e97743b7b6035290d3f7c",
+  "sha256": "d0e1cd46e6d9158e0209e5d5af70a50b02ea37a2351f47fa16348965c656dfe4",
+  "bytes": 2796470,
+  "seconds": 2.8408,
+  "encodeSeconds": 2.4594,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

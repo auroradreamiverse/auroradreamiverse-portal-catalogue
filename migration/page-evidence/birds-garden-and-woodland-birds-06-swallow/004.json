@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Swallow / preening pose",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "5b3ba7673ebb348c6b880f9f9d2381346b48c31e7c1c4fa3673c7a1efd5489c1",
+  "inputBytes": 3301133,
+  "rgb8Sha256": "0fe077db4e5d9b8e91e66713e4291bd3780261bc2b0a3eb1cef90a837d918865",
+  "sha256": "ef4f78a4f9299848efc8e915f46f45b9d2117a793af092ab19bead4f03a4d4e2",
+  "bytes": 4201293,
+  "seconds": 3.8817,
+  "encodeSeconds": 3.4368,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

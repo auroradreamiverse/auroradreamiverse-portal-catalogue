@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Dragonfly / flying wingbeat loop",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "8baba87ff3ec6bb448dfeb1000d180089b6cf5ceee346e45ef7e1580e57e2aa5",
+  "inputBytes": 2489299,
+  "rgb8Sha256": "b4ccaa8b482bb8519b5c9678d15e83368a7d1cf48a4e28f1071e3bbb496dae59",
+  "sha256": "23b74579cd24924b362977502fd607aecfc8747abcb424c6320a84ec1ce1b259",
+  "bytes": 3144220,
+  "seconds": 3.7764,
+  "encodeSeconds": 3.3847,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

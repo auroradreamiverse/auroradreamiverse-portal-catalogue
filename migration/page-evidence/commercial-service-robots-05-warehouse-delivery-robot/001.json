@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Warehouse delivery robot / turnaround",
+  "sourceSha256": "4d5089b0fe95b90c1c51ed36356663976106e77eb3629f184f92b069dee3d465",
+  "inputSha256": "1b3da2e051d94d811acb54a0561616151ec3319be1b15d4d084ad8dc505b9a56",
+  "inputBytes": 1904750,
+  "rgb8Sha256": "e630f1164fdd363d96e0183da537d2e01595fbdb5d1191ecf04dda931dc95f1d",
+  "sha256": "be4b22171c3be5cd3420eb9c45c10871d9e9258854e37e7b8449ae47d207f239",
+  "bytes": 2583345,
+  "seconds": 2.2578,
+  "encodeSeconds": 1.8968,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

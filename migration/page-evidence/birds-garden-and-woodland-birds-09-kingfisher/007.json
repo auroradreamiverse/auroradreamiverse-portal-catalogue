@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Kingfisher / rig and production controls",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "befd50ebe967519ebf8ab4366324d6e81027154338edf6e57be0ce19cfd1b02c",
+  "inputBytes": 606873,
+  "rgb8Sha256": "a69ba324344e0af36ca6d1d47cf199ab7bdb3b0c10a4a2f73a74ce48ef038132",
+  "sha256": "c9e5dcfe7c0b2e46670e04566da0972cf1b5bcce763b1d580699cdff14a2ac91",
+  "bytes": 1669149,
+  "seconds": 2.2717,
+  "encodeSeconds": 1.9326,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

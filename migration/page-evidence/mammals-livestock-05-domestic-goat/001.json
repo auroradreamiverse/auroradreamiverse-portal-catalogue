@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  DOMESTIC GOAT - STANDING ALERT POSE",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "ca093a60958bdee3aa122b89743420ba82969bf987eb213de90885f7b2a82c50",
+  "inputBytes": 1244217,
+  "rgb8Sha256": "244f71f809174a4f01272e299d9ec8e6f92703defd3ccbc985844df2aaec52b1",
+  "sha256": "79f72bd39b3e95a4d6f4adb73e61f608f0a37f9e3c0862999bf4ee79fac6d6af",
+  "bytes": 1850176,
+  "seconds": 1.953,
+  "encodeSeconds": 1.5868,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

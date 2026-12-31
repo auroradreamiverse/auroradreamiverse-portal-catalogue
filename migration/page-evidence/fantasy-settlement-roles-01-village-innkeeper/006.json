@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  VILLAGE INNKEEPER — VISUAL STYLES 01–05",
+  "sourceSha256": "6a3d6efbac1ccb49adb5d631e78badf41c157dd6f55d0e2db051e45f7ed60123",
+  "inputSha256": "5682669b6727aea009f2095ee4101191fb5c35df958e54fe7432f2d4ac891b99",
+  "inputBytes": 2996709,
+  "rgb8Sha256": "c4adaafa2c2e8b8e66f8984120a32dde933386d059755d233715bb2718692c15",
+  "sha256": "736a1802c12241d231a64e65e22213a521674552706a875345372fb2c2130cbc",
+  "bytes": 3570557,
+  "seconds": 3.445,
+  "encodeSeconds": 2.9341,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

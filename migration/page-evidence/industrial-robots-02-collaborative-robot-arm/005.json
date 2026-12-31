@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Gentle pick-and-place motion",
+  "sourceSha256": "ef5f907b4e19fad2bf8e0267ddefbcb3488817f9b5c8ee2b9f0c276f7a0735c3",
+  "inputSha256": "2ec1d7e7919969f090f47814f031b7e39241b935fa83d57abfd132b46c96aba0",
+  "inputBytes": 1056209,
+  "rgb8Sha256": "5248fad73e2495dac28073561341d098ca8577f453ea283679ee2cf2a9a08e39",
+  "sha256": "a559d8fada234a95825f0f36dc32a7b8b4411140462402d50fe22cdfef04984c",
+  "bytes": 1652931,
+  "seconds": 1.9531,
+  "encodeSeconds": 1.6718,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

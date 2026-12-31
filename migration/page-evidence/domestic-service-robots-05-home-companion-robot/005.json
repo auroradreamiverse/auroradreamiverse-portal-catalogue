@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Home companion robot / docked charging pose",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "bbac492c64994e28ebbd2facb5b3b31017f0c146898cc68161b4b9a42ea28b34",
+  "inputBytes": 1957787,
+  "rgb8Sha256": "5be03198030feab13b76b4cd93428bcc1b9e10f0ccbb6caa87e93e982522d0f9",
+  "sha256": "ac5d4c57cdf8ab5e10b5103a9f130ba4dfbdd5ebb8fbfb63c8c47f24bcf9135f",
+  "bytes": 3084211,
+  "seconds": 2.8294,
+  "encodeSeconds": 2.4194,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Brachiosaurus / turnaround",
+  "sourceSha256": "fea3e25ff61365f94a6d5cf9ddf9e5f19f242dced2b233b9bb2547ad718a79ac",
+  "inputSha256": "5305d30827bbeced293d19c69b827074c4f69bb996f4656bc8763aa4f0595d9a",
+  "inputBytes": 1103636,
+  "rgb8Sha256": "b94cc7e654ff0bd07407fff7eb1746fe4912f1d4cef5808daad1c08e514ef295",
+  "sha256": "1c59eea51216c613dfb6955e540809a2a7a76163e0ecbb1ab1e860935deb5087",
+  "bytes": 1527720,
+  "seconds": 2.0173,
+  "encodeSeconds": 1.6725,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

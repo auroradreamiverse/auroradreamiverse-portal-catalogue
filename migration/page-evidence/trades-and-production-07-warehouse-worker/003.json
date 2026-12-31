@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  WAREHOUSE WORKER - STATIC POSE STUDIES",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "b8d5dfb257037393b12a09267a0b90ddbceeef6e12419e440e62d7bd25654797",
+  "inputBytes": 2042634,
+  "rgb8Sha256": "cc84e02a91752f85d9c19f74f11bf62203a933302b71a88120a1de70fccb14e3",
+  "sha256": "42365d1ac18aa3ef8f51e5295d05421d5441f502c4d2a5f375e9285d385bfb37",
+  "bytes": 3106310,
+  "seconds": 3.0218,
+  "encodeSeconds": 2.6641,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

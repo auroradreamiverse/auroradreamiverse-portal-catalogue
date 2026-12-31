@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: 01  URBAN SCAVENGER - CHARACTER ASSEMBLY",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "99bbdc45204836e2aa144780f64f2268d1edf6dbc85a0da5f8609449afe822bd",
+  "inputBytes": 2118357,
+  "rgb8Sha256": "62d9644098a8d18b2ac46817cdb57beab3f09f9263eb4f516a8107e47ec80454",
+  "sha256": "1e211d8344fd548f819fbe1496dbbcf5ef84e496634be00ceef43cedec15d606",
+  "bytes": 3477429,
+  "seconds": 3.6874,
+  "encodeSeconds": 3.1821,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

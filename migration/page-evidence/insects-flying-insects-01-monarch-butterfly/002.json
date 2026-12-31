@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Monarch butterfly / anatomy and materials",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "be069a96b9d3dd343f994e681c6b6a8637cc8a1a2cd8fbce12e4bfe3532ba034",
+  "inputBytes": 5350815,
+  "rgb8Sha256": "25947c88fa868bea0566579477f8a91c722a6f6efc6bac6eaa9340824af15ec3",
+  "sha256": "9ce7112c546998e4f6568201eec694ccc25d44df2e0292bdf92dd2dc0babf6aa",
+  "bytes": 6221694,
+  "seconds": 5.7798,
+  "encodeSeconds": 5.0871,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  BENGAL CAT - SLOW WALK CYCLE",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "61445714148b43838c8f8516bfa8d98e356e8ddfe411887375e9078416e792e7",
+  "inputBytes": 2618365,
+  "rgb8Sha256": "3b4479b351999b4b9b2c7b6582ac9a72832d00e605a9e8b0e87952fb9ff14e3a",
+  "sha256": "e5514600e02bc9816dc75fc33a2e4fdcd1d0cd0a9a412cef006ebd971bfbb52f",
+  "bytes": 3259764,
+  "seconds": 3.127,
+  "encodeSeconds": 2.6972,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

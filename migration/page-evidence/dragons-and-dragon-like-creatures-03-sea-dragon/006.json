@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Sea dragon / motion timing and mechanics",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "8bf1d5236203f6cf99f0ab89b8ba9ceaaf74e7a33234221103319f4839b64af3",
+  "inputBytes": 614678,
+  "rgb8Sha256": "94c4fbb6052e505c62889c521e67a9af94e420fbb2ae59a164602b4bbf670735",
+  "sha256": "0e27aa9d463d90449ae3652712570692aa539d102560239f4919c0f460b15c4a",
+  "bytes": 1589540,
+  "seconds": 2.7156,
+  "encodeSeconds": 2.3949,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

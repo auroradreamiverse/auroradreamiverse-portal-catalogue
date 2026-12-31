@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Kitchen assistant robot / serving-tray carrying pose",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "85d74e50b1ba70b7d5318dcdfcd22570c2fdb7c151c5ab32f54c808feb9ea2a0",
+  "inputBytes": 2264142,
+  "rgb8Sha256": "e6517848f1a5699b381266033c3b6d4b1e9639e11933d82d964f486c08e5d1a1",
+  "sha256": "b1a342c3faf92142c2affbc85ef6585079c764151aa2a0c3e6288eb4f09e0004",
+  "bytes": 3349708,
+  "seconds": 3.4475,
+  "encodeSeconds": 2.987,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

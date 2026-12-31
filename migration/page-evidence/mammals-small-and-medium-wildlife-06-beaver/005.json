@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Beaver / motion key-pose studies",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "f13bf961f5b110302c1b136d07b5d3b4426e7a741dc8c61b986df6a538efc1e5",
+  "inputBytes": 4490309,
+  "rgb8Sha256": "9e60e7fa98a511859424221458f6fc67c9ff8191a80fcfcc04e1732afc52b95a",
+  "sha256": "d59ca344c8fd113f8ef44205b8ed563068e04e10faec94d84b5ca96675b88857",
+  "bytes": 5333862,
+  "seconds": 5.0922,
+  "encodeSeconds": 4.5885,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

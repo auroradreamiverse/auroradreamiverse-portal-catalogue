@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Boa constrictor / turnaround",
+  "sourceSha256": "7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341",
+  "inputSha256": "074defa70fae4942cf4f3a7cfe1b9a7113288ed2b78681d3257cbf0841cb29c7",
+  "inputBytes": 2242593,
+  "rgb8Sha256": "dd9933fa58a7871cfc31a21c3e2f754f910b83094fe9a87022902d1adfd735e0",
+  "sha256": "e54a78c6924e25ed27b87ecb3453623ec45268bca5f67a37c3e566782b3abee6",
+  "bytes": 2638049,
+  "seconds": 3.2667,
+  "encodeSeconds": 2.8094,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

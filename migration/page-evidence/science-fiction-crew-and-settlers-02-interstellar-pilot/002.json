@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  INTERSTELLAR PILOT - COMPONENT DETAILS",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "150a1ca5b36e467b8d5b0d5829daa9ef4a757f832478bf2b66af5441ffbc82c2",
+  "inputBytes": 2235362,
+  "rgb8Sha256": "86621017e38958dae9abda9d5c4ced870e1d84b6c6557f7e9a6be30b2aa01601",
+  "sha256": "a44ebd229b10ada560d78b43a070a43286e202171f8de3074a6ac2334ea32d05",
+  "bytes": 2995133,
+  "seconds": 3.1861,
+  "encodeSeconds": 2.7161,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

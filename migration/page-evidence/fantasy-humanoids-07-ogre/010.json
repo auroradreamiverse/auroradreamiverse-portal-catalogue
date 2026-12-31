@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Ogre / catalogue coverage and acceptance",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "b57f9bca39cfefeab2fa4c2d4085aa13b084468e0286075d963dbfda2dcf9c68",
+  "inputBytes": 601893,
+  "rgb8Sha256": "c6d869a2f9a541a9f8c11e4899040fd4966fd7bf1deae8a7cc5380c777df70cd",
+  "sha256": "58591ecce75ee20d88bd10677bd58535039dbde75e60d771db2b7fc741386e4e",
+  "bytes": 1878008,
+  "seconds": 2.4755,
+  "encodeSeconds": 2.1179,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

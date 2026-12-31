@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Banked turning pose",
+  "sourceSha256": "7c28764d9909576ecf6566423ec08e1bb4602149a729e765a75ab57120fe2eb1",
+  "inputSha256": "b7d04534db4308555059ece887ea7379e69fe24f65333a4a155ded73b031b53d",
+  "inputBytes": 985441,
+  "rgb8Sha256": "a378e29707ec7c3d1aa45692444a978457d59f89923f3eb12c0109dc1617c688",
+  "sha256": "d98fba942236c284f1e57452192cc7231ea9319d29aa8dee2c2991693519c6e8",
+  "bytes": 1234199,
+  "seconds": 1.9639,
+  "encodeSeconds": 1.6833,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

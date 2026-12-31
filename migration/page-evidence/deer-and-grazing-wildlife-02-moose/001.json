@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Moose / turnaround",
+  "sourceSha256": "cd8340f10240d310875ed10d07af2b57cf0a64cf8f773d6a1543bff94fcfc30d",
+  "inputSha256": "df90a32b1b8530db06ee496012fe0bba6b01af8b98b176b46c55cea420bed06e",
+  "inputBytes": 2566402,
+  "rgb8Sha256": "876c5e180bc42ced379a80c54bfae494c9fcf54d1a423262ddffa332de17c7a3",
+  "sha256": "6e8d8d8b7b52db6fce3064c26a97a86bb9afc64049b441829bff3f1c8057607b",
+  "bytes": 3778492,
+  "seconds": 2.9585,
+  "encodeSeconds": 2.5623,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

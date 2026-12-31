@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Adult-proportioned android / rig and production controls",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "1a879dbb675a2de3375df1382312a1d2934e65c50866fbf51671f76158d872d7",
+  "inputBytes": 580473,
+  "rgb8Sha256": "38ae43e9a3be4fdf8f1b2e2363e40de9d98e3599f032a9877317c0a3f67a3312",
+  "sha256": "0769ce6911e084f7cf69a900b302d243c64918d69d23acfecf7d0765cc24f1bc",
+  "bytes": 1553903,
+  "seconds": 2.4403,
+  "encodeSeconds": 2.161,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

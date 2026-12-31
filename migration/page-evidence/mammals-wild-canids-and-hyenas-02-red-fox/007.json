@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Red fox / Surface and technical checks",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "f0eb59be65e336a6f2ead15fad995d73c1150ec3c9c21666e4bd3a85feb90bb6",
+  "inputBytes": 2936015,
+  "rgb8Sha256": "ffa08d2d7ecbf59c71fe27ba6b2e5b158dab8d22ebf8aa8cfd312f23f1a1857b",
+  "sha256": "11a5258e19d095bf1d1f294c63ea5db06f69b67fa42bb68035925c3556884fb9",
+  "bytes": 4228944,
+  "seconds": 4.4297,
+  "encodeSeconds": 3.9106,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  TODDLER - SQUAT-TO-STAND MOTION",
+  "sourceSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "inputSha256": "11806657fe9afe547cf55b93fafdd0036f3b48e9459ab013752b3e1e406080d0",
+  "inputBytes": 2463183,
+  "rgb8Sha256": "f186971c135660e1eb45751ab9a8fec8eaf23f0cb4f33cc839e86cc5d66e5ef7",
+  "sha256": "235d6705b5e9dafa5756a89472bbed941b5bf5487585d816832d95cd05a11fad",
+  "bytes": 3693365,
+  "seconds": 2.9353,
+  "encodeSeconds": 2.5601,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

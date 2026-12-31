@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Ogre / visual styles 06-10",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "5d7d2aee379dc5b6beded544f75d20df07a7ca35238327f9f4084a9d889a3ebb",
+  "inputBytes": 3634631,
+  "rgb8Sha256": "64745ba4565f1f25c76c2f4b0d98900704ed46da7b794a244cf7c5e9a7b0594d",
+  "sha256": "fbdb0f9ec2032c8bb769a5641ab4418234edb839045a1e5c716058249982af01",
+  "bytes": 4484975,
+  "seconds": 3.8886,
+  "encodeSeconds": 3.3638,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

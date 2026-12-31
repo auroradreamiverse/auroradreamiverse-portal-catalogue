@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Robotic vacuum cleaner / motion timing and mechanics",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "508d14f643650e3a5af01d3d0d99a8dc1ce2bef76bd173f340599be9b96c435b",
+  "inputBytes": 569574,
+  "rgb8Sha256": "99ac4ece0a6abdf8e18b5d02c6eb64c41b4fb0b2e286e67976fdcb477305833d",
+  "sha256": "9d0e6dc38c14ced115390d72c7222c874f3a3e494d2a5a4d0fcb598b483aa7bd",
+  "bytes": 1430722,
+  "seconds": 2.4022,
+  "encodeSeconds": 2.0401,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

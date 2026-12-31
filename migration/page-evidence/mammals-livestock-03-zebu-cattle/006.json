@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  ZEBU CATTLE - VISUAL STYLES 01-05",
+  "sourceSha256": "192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36",
+  "inputSha256": "4fd3e9bd2d1c780365fdd95a75dc505add0d57f7a5551a5d3cc41a0fca1dac42",
+  "inputBytes": 1613769,
+  "rgb8Sha256": "663b89869795444e8d0fe20b9f2f69a59ab8f1043f7abe39db73c25e732d5d36",
+  "sha256": "512632ffc5499e59f833f3c0b16cd82c210e9f2b7f61fa870cf31335c490a068",
+  "bytes": 2061115,
+  "seconds": 2.0954,
+  "encodeSeconds": 1.7819,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

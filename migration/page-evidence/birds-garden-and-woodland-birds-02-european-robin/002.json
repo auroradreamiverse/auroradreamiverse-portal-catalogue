@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: European robin / anatomy and materials",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "75330e48a762a8ccc9006b3654917f59e0696b858ff0c1aaa2cbeee311148e9f",
+  "inputBytes": 5391542,
+  "rgb8Sha256": "26b1671ea7cca2e110d9a7c465ee623a64f4fd32dffaf4e1b0de00dd0604253f",
+  "sha256": "97a646fb6629cc7d7dfe07258cc3238c7e241940b2aa287d42602b3a3681d71b",
+  "bytes": 6441597,
+  "seconds": 5.4005,
+  "encodeSeconds": 4.8499,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

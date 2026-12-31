@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Spotted hyena / Surface and technical checks",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "e550733ab53913ba73ddfb62d9949a1cf474edddb2902bb47c048db1d773e9d7",
+  "inputBytes": 3206781,
+  "rgb8Sha256": "f0c7ff7b286c5c1668717f552f2ae49976e35c0eee01fd01a848b9b5ec2aecf6",
+  "sha256": "27f40e1d9e740c35574a53cb0b1db30864067a1fa5697ab7e2a47e0e419b7fef",
+  "bytes": 4489093,
+  "seconds": 4.4558,
+  "encodeSeconds": 3.8581,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  HIGHLAND CATTLE - CONTACT AND RIG PLAN",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "aece3600707004f643142cb1aade0012e2042f0c2efb7f1f20ba8dd2f72ff1d1",
+  "inputBytes": 1325782,
+  "rgb8Sha256": "4a0aa6237d08369bb1a89b4f6d2c527085ce551b6b00713872205e8a43ec7b06",
+  "sha256": "3e0bbe6cf2e7ca9e2feabd1b24dbcd3a103bfe6a580204dd17b7189c63079443",
+  "bytes": 2209437,
+  "seconds": 2.5774,
+  "encodeSeconds": 2.2335,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

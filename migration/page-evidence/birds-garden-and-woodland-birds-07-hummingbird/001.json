@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Hummingbird / turnaround",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "504a778033d4eb079b865d3ef63801aa4136fb16f1a52d79f7ef3241cb10da09",
+  "inputBytes": 3267092,
+  "rgb8Sha256": "ce7a187f21e4babc0823a4ad3fa73f7e33cf0fdf5a833f76b686a20e1ecf4ce8",
+  "sha256": "358eea7520c5d307110221a772109c0f69fe0db2f93cfdbe3ad53054aff9411f",
+  "bytes": 4637576,
+  "seconds": 3.9067,
+  "encodeSeconds": 3.4316,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

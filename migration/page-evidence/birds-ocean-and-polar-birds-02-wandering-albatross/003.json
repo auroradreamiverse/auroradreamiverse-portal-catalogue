@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Wandering albatross / wings-open flight pose",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "af0d9ddfbf60fd470eddfbf4faeddebac92a54f2e4506d6a6ba4ea54ec5f93b3",
+  "inputBytes": 1757532,
+  "rgb8Sha256": "65cda7b17a1c8112ab8f505894926ec115fc27904ed64b1f77d495740a95b070",
+  "sha256": "bc913b3476fa884f4fe8a8db043e699e7384dce10487458fe7b63f0adac5ce56",
+  "bytes": 3007523,
+  "seconds": 2.9108,
+  "encodeSeconds": 2.5252,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

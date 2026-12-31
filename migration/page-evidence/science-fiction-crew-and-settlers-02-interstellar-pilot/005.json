@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  INTERSTELLAR PILOT - PROPS & FIT",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "69c5dc72e742f81118b43d4bffc03e0618daab64ff46002301a52f96e9066d42",
+  "inputBytes": 1771704,
+  "rgb8Sha256": "6571564bf939271f97c9aaebe0363a7cadc4502414895a4c2f5fe7589f998a3b",
+  "sha256": "dffcf339689e073237a9f2a59cd1ff7486126d25deea327c8fff5317d2de3dd7",
+  "bytes": 2789455,
+  "seconds": 3.248,
+  "encodeSeconds": 2.8057,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

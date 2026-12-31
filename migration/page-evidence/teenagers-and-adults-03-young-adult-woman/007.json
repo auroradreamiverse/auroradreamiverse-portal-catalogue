@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  YOUNG ADULT WOMAN - VISUAL STYLES 06-10",
+  "sourceSha256": "a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94",
+  "inputSha256": "6f7496d98249e6c8b26b9023c4fb9a3a8e7677a052271bf761c3fe135e384b1f",
+  "inputBytes": 2082201,
+  "rgb8Sha256": "4fbf4714b4f1eff02c4c74b27f48b2afed2313524351a9b77d63c7e41db4dea8",
+  "sha256": "99588a1160a4cacf8b7e23f40f6ddf726abca34c95d950991ab86ec3089fbe08",
+  "bytes": 2918418,
+  "seconds": 3.3875,
+  "encodeSeconds": 2.9806,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

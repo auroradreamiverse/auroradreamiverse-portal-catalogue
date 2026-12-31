@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Tail-lowered resting pose",
+  "sourceSha256": "ef4e572710b03a68fe75a61b9e92103b0acd8be3dc6c0167ed4d9e285d10246f",
+  "inputSha256": "30261d746a0e7a93cde710720c2c514d1fa1e65b655050b0767d44b05c396f1d",
+  "inputBytes": 1912838,
+  "rgb8Sha256": "837db27eba021ae6390845e701496ab77c72cca0ec3156284ff99b8a094687bb",
+  "sha256": "4f2712ec8fb9c96ec29a8313250eb034f09676785023dcc7e45b458fe2c79337",
+  "bytes": 2437279,
+  "seconds": 2.4787,
+  "encodeSeconds": 2.1374,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

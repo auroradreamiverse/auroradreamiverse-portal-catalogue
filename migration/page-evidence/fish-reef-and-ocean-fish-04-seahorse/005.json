@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Dorsal-fin hovering loop",
+  "sourceSha256": "caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a",
+  "inputSha256": "eca343a42b1dbb258720111ac5b22e2b3d71b71877d539323345aacb4455469c",
+  "inputBytes": 1628004,
+  "rgb8Sha256": "d21bf20a1bddcd07f9d8ced002fbe983d3759b0095faf55d5614156f34ff0889",
+  "sha256": "fbb1859a8829fcf3c519f4340de5ac5f2d6186573a20d6dc78fcc471c80d8893",
+  "bytes": 1993534,
+  "seconds": 2.2568,
+  "encodeSeconds": 1.9525,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  PERSIAN CAT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "d0b6aca913786b15ce722b954d3f82449e5a14a7e1181cb044f522b178d422e0",
+  "inputBytes": 428164,
+  "rgb8Sha256": "a92e2391ada53c11143310537511287ce3a10fb1d427d807bbdb2d8411c96469",
+  "sha256": "c634db4d57bb890c16d732388f0b756124397cbf99e68cd6f61a9310420cd544",
+  "bytes": 970100,
+  "seconds": 1.9352,
+  "encodeSeconds": 1.6982,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

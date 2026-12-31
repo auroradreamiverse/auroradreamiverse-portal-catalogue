@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  TEACHER - WRITING ON BOARD MOTION",
+  "sourceSha256": "3debeb4b38791c9ad4b4d4ad132366977f3bb14105c5027b37cad0c0f2c450f4",
+  "inputSha256": "7f7243cee1619c1f45f9d88295eca8c20e7eeb3fede0c13db3c9300d068abc14",
+  "inputBytes": 2933554,
+  "rgb8Sha256": "f7bf8ef0739719f9e84966fa2d99572af64454d83cd2624af2f2a2d04b827d75",
+  "sha256": "c0bc61136209353f54746a7a22a55afd79d0466fe9c137b9e63687a8e699167b",
+  "bytes": 3790303,
+  "seconds": 3.4759,
+  "encodeSeconds": 2.9698,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

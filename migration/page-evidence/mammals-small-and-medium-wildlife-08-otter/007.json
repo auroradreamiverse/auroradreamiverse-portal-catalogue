@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Otter / rig and production controls",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "e20604363c7c04271351e3567f8e7a03394e8ffb1bb0a906fb767b223ce02b47",
+  "inputBytes": 521119,
+  "rgb8Sha256": "6c05af6760c2ff06539a540218023b9009c11598d3814039f0b347a165c82256",
+  "sha256": "365f6edb501cd6de9090f2f552a6208c2febe03593f1f0c9ed0f89ea7647ba12",
+  "bytes": 1555979,
+  "seconds": 2.4136,
+  "encodeSeconds": 2.0475,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

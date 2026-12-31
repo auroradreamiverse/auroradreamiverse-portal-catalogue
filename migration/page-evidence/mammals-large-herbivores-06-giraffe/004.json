@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  GIRAFFE - WALKING CYCLE",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "1d2ee89212e324c8b996bce792466d1b65a40d77c26f1f18bc51fb1680deb99e",
+  "inputBytes": 1326150,
+  "rgb8Sha256": "3f491df6612ec4b5ad6b64f487f503a4f2ef07bcf985cf8811f25c8971bb3b12",
+  "sha256": "f51478c2de44484f292904c8a269533ad85ea73998e10850273f8a7a85c46b90",
+  "bytes": 1674500,
+  "seconds": 2.1924,
+  "encodeSeconds": 1.9284,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

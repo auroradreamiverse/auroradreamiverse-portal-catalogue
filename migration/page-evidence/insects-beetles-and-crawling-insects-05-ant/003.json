@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Ant / head-raised pose",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "8c57d994ce480044b55f1c5a67e44dcd1a5347931a860d748f7b6b8c7b0a626b",
+  "inputBytes": 2929845,
+  "rgb8Sha256": "23258494c11272aa3c743cf17058055485c06746cc31b548c41f1a8f69da0ad8",
+  "sha256": "9090b3d1b6992d9e20585c5c2457aa87806a50d5ae4153dcea909763a46176e4",
+  "bytes": 3978708,
+  "seconds": 3.607,
+  "encodeSeconds": 3.1965,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Adult-proportioned android / seated service pose",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "c5417ac10065b6cb2fd82bf0f625ac1c8205c67edf91f3d56f3b98f394ffde78",
+  "inputBytes": 2059095,
+  "rgb8Sha256": "38932d18d87e4886d95a2dbe94ef45582f616d324a904b948509144dcf3fe891",
+  "sha256": "773186f461ca495238298e5970d552e968eef4604486d2293a072ed4fa72e10f",
+  "bytes": 3075471,
+  "seconds": 3.9268,
+  "encodeSeconds": 3.4996,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Gardening robot / chassis identity and turnaround",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "3e28bdb9f9407983a015d757a950abf31be2b2308fd3b8e824580079b7ca677e",
+  "inputBytes": 3455766,
+  "rgb8Sha256": "d8b82e1dffcbe22c3b18d98845d2ee489604f63432fcea3c8fc2f940192bb65d",
+  "sha256": "581c33759039aaf72b0338928925b2997a2ba6347a98a9051b800eaabc9747c9",
+  "bytes": 4740276,
+  "seconds": 4.0387,
+  "encodeSeconds": 3.4462,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

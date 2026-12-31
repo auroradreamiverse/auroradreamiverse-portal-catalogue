@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Home companion robot / motion timing and mechanics",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "f32be542154214ca1ae36740b554d9fd0709123c55e8a02d46f441b8d1587983",
+  "inputBytes": 543963,
+  "rgb8Sha256": "471b928bf5a30ca3ce459cdd8cfb0a7b4b66add2fdbfb9b90e7fdce730f6fb3a",
+  "sha256": "766eb50cd787521893162b507c982757e4e82cbddb90adb5547a93fbde74e69b",
+  "bytes": 997567,
+  "seconds": 2.2127,
+  "encodeSeconds": 1.947,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

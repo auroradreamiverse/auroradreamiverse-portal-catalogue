@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Phoenix / rig and production controls",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "dfbf5d8787301965e715b3da8850cf638d8dcf7e5e6e5c8812f94c8d18621b4e",
+  "inputBytes": 679142,
+  "rgb8Sha256": "882b5865cd0fc15eee9ec845ee5a47d9f3bdd47717df754003a8fa29bb4b4453",
+  "sha256": "6bb26ee09738ba6f89970f989349237949f7b0d39fca38d091572c80ca67826d",
+  "bytes": 1818858,
+  "seconds": 2.397,
+  "encodeSeconds": 2.0954,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

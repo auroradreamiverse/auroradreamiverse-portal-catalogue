@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Original winged guardian - fitted assembly",
+  "sourceSha256": "455703744d9ddf6d72e495c1be4376a356c65c628f4bf6d82ef91c7f649c92c3",
+  "inputSha256": "733b480514d0728b8f0ae78273ff368e0acacc73c7f58039c23c5ce4012a11bd",
+  "inputBytes": 3791374,
+  "rgb8Sha256": "9ad34a60a7366597366298b5816109698d1dbfe5a954311d1abdf2041c769d82",
+  "sha256": "e8041052fa807988f15678df514a71d44a9c215745612b9d2b8b0c8a586e6708",
+  "bytes": 4845303,
+  "seconds": 4.1833,
+  "encodeSeconds": 3.6942,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

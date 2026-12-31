@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Axolotl / anatomy and materials",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "01ed162002bb0d1cc0de2308d5d7b4ecba93c135bb530c2b19d28cd99691653d",
+  "inputBytes": 3916008,
+  "rgb8Sha256": "c5c5ff035cf8491d5482da20d0d5730113c2b279105572a0b8e82200ad0a219d",
+  "sha256": "7cd7f27b8187197c27be25b98433b16db3953c9b7d8d0f442ed83599ac08e698",
+  "bytes": 4837868,
+  "seconds": 3.9421,
+  "encodeSeconds": 3.4708,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

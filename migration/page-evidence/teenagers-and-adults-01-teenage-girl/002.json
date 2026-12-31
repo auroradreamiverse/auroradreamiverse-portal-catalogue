@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  TEENAGE GIRL - BASE & COMPONENT DETAILS",
+  "sourceSha256": "f44208aac4cbcb86c6f800b70f419cc07acdc4574e49b386d79ff702d512c35b",
+  "inputSha256": "5e987d310423fbe14eb47d36c13caa59c5723a2a61cced36db5721fb1363ee9d",
+  "inputBytes": 1969692,
+  "rgb8Sha256": "cc99601107bb981da24ddbf65b3b6df68b1f16f12f8825757f5eb16a74292837",
+  "sha256": "6b5d062fc7a65799d2b8c142597bd126e8f70fb537f0b782b706ffcfa8f4c1fb",
+  "bytes": 2980339,
+  "seconds": 3.2885,
+  "encodeSeconds": 2.8319,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

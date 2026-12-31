@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Hummingbird / anatomy and materials",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "40969ae22cd1c7c6fc36a0e946175222d9af75fdc3b5c27f09b43d7578801e95",
+  "inputBytes": 5426767,
+  "rgb8Sha256": "874c45efb2129322549b5599793a36759819761703697d64c7acf1fac7137d5b",
+  "sha256": "108aa7a9c0a32a90b16c35e79b066c204ff19f42d08fe630cf77ac5eef4a5b68",
+  "bytes": 6409257,
+  "seconds": 5.3429,
+  "encodeSeconds": 4.7216,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

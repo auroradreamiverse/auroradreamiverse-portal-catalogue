@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Winged imp / motion timing and mechanics",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "da60714e4b84323c59ed77289a4ca3bbaecbdc7e65cd93ad8f7ae7fe648a310b",
+  "inputBytes": 718093,
+  "rgb8Sha256": "7ea98ee7b16d08eff8230854628c97299fea27a035a0adbe810997e38252d831",
+  "sha256": "b428835120902850441566b76ba844972e6c60ff7ec917591d368769d0f48484",
+  "bytes": 1145378,
+  "seconds": 2.2722,
+  "encodeSeconds": 1.9168,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

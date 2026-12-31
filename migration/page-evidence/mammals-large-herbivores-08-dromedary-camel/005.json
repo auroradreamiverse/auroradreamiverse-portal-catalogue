@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  DROMEDARY CAMEL - CONTACT AND RIG PLAN",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "e08610c7a7596de6d305439bb6ef115c8f3a6caf430b9cb7936eef44aa274504",
+  "inputBytes": 1050771,
+  "rgb8Sha256": "364a2ca55552440c0f4b319ca69b2866121fa4f926d40326a76852f414ef8c4d",
+  "sha256": "5bcc8b9cdadd0156cee58e583dad8628817ce00d606b435b19888844954e6ffa",
+  "bytes": 1813375,
+  "seconds": 2.2372,
+  "encodeSeconds": 1.9109,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

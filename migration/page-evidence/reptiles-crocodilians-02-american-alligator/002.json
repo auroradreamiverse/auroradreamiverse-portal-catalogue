@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: American alligator / anatomy and materials",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "716b1e31df3275aa2e9243d12bff87459dbe043d14ca62927985b09e0c83f6fe",
+  "inputBytes": 4564540,
+  "rgb8Sha256": "0fbda8c2ba600419bf45e8c0b3a199d5252cc0487fa7d5b7ed63c232d0b30f35",
+  "sha256": "5559bd69e87b779b63fb1e00e5683631d4e8771c846519800349c34fbd2666d7",
+  "bytes": 5440720,
+  "seconds": 5.6745,
+  "encodeSeconds": 5.0149,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

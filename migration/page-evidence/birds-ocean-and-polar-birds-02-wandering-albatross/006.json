@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Wandering albatross / timing and motion controls",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "a7becd6ce5f2996629d24250392d52112b2b6438e1c79bdd2f86a7dd412178b6",
+  "inputBytes": 896778,
+  "rgb8Sha256": "6da59b4a7bd13f7ba2f9198db5041cc14abbc62183dd17e796e30c39bd5dd268",
+  "sha256": "f3dfb862ffbe8c4afb7e938ced80171301e8615bc6927a8bb28ac1b335235148",
+  "bytes": 1892385,
+  "seconds": 2.3501,
+  "encodeSeconds": 2.04,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

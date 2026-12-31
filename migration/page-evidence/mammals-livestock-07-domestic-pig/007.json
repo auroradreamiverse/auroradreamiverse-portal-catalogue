@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  DOMESTIC PIG - VISUAL STYLES 06-10",
+  "sourceSha256": "deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064",
+  "inputSha256": "a3b0424f66a538a44d3be02c49d64dbaa39ce3526180e94d1510d696768a0f05",
+  "inputBytes": 1663041,
+  "rgb8Sha256": "f8cf3487852616a41bb3c5e3a7dd2de3681cebe49a1330819aa1d05daff699e9",
+  "sha256": "cbcceda9446dbb739404a24c08cfe60b813694722bad919d304d4ca63b3a0e11",
+  "bytes": 2134683,
+  "seconds": 2.0929,
+  "encodeSeconds": 1.7911,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

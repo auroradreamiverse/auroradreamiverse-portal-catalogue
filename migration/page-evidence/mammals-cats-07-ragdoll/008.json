@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  RAGDOLL - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "82a3a305c768fbe926dffb932081425727e176a6635b3892f34ec5e828e75e55",
+  "inputSha256": "5bd4706492952d01ed101160acb18ed4fc20110381e14ab51888cbcf63c27617",
+  "inputBytes": 427459,
+  "rgb8Sha256": "4a0ab47b5f2c4b852127678a1a2c39270a08277d162700523d745791f01d9b90",
+  "sha256": "7d98eefddc0eebcd17e6ae81f6dd366005a02e0c71491f94936e4b56db385986",
+  "bytes": 963395,
+  "seconds": 1.5993,
+  "encodeSeconds": 1.3799,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Atlantic puffin / rig and production controls",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "efa0040eb06d6381495aa4328aee0e07b9a1b22d11d11c0a7b2fdb31fb686722",
+  "inputBytes": 600622,
+  "rgb8Sha256": "b7e0c59d02de15ef2f4ffad8ff2bdcc4d3c6399659c707448398fab891996bd0",
+  "sha256": "1c9ed52ecff1b979c66f80087fe7c6dbd085db29de590e73156530cb8a1d0606",
+  "bytes": 1701925,
+  "seconds": 2.2499,
+  "encodeSeconds": 1.9212,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

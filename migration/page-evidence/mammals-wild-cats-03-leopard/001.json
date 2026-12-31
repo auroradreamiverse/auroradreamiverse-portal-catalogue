@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Leopard",
+  "sourceSha256": "f8c58b2dbf3e73bbcf71effadcedb6e354b44266a75a0bc7b4c6a72ff681a8fe",
+  "inputSha256": "024379ee5c48a1c5d112c070d2000971f73bb9b7202bcdb955a95f2d0c54cb2b",
+  "inputBytes": 3401179,
+  "rgb8Sha256": "5aeb5f1120fcec7edc9b4b8b833d18456fe065d02596024f06489424157b90f2",
+  "sha256": "b4d0e826168248941dd8eda20f1cc8aae068eaaccf7b46e50ceee2c3fc57a690",
+  "bytes": 4542301,
+  "seconds": 4.5418,
+  "encodeSeconds": 4.0671,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

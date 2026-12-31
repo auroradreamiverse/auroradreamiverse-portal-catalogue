@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Sea dragon / identity and turnaround",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "898eb5a7a9ca17305283732a198cf626f37151795cce1550ef69062833b1a39b",
+  "inputBytes": 3762039,
+  "rgb8Sha256": "52fe9533359eb29f1288310757e322a13a43054a7f04ed9dd53ab29bea2a25cb",
+  "sha256": "492a81b22c25873d3944812e8abd47af9778a9f0568721e55d577008280c627a",
+  "bytes": 5235214,
+  "seconds": 4.5252,
+  "encodeSeconds": 4.0377,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

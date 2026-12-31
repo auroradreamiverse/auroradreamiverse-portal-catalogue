@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  INDIAN RHINOCEROS - WALKING CYCLE",
+  "sourceSha256": "445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2",
+  "inputSha256": "dc6936178d16ff60ed5a96fa49c9297f6b9fca38114a92d4d21cf7ac1988a6b4",
+  "inputBytes": 2930964,
+  "rgb8Sha256": "9df6466b3803e6b58b6acf384e7620cc9e86f7cb227203a2d10fa33b5e9d8ee6",
+  "sha256": "108301e296112d0b77199cc449c2edf88900e244b078c25007c9f089dbc917bd",
+  "bytes": 3402808,
+  "seconds": 3.1512,
+  "encodeSeconds": 2.7046,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

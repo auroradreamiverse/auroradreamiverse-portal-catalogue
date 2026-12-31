@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  SPHYNX CAT - SLOW WALK CYCLE",
+  "sourceSha256": "004302ab0526d8d86c0135b77cd5eda7319764df5ec909248338e82c95f8b6fb",
+  "inputSha256": "f1745f0d4d271f52a6d5baf8a77ccd9e5c731b629966aba8ecc455ffd4671b10",
+  "inputBytes": 1916530,
+  "rgb8Sha256": "72a0f2bfb5baf1652a2291f0ba88c6a3cbd1a6b397e1bd84b1874fb26c017b10",
+  "sha256": "1c77f806dcfb7dce25db452ed739525e9c2b30ee889f65344e9bd6e62194afff",
+  "bytes": 2470408,
+  "seconds": 2.1683,
+  "encodeSeconds": 1.7929,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

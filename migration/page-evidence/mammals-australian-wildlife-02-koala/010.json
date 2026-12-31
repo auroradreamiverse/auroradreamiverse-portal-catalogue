@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 10: Catalogue coverage & production notes",
+  "sourceSha256": "f42fcc301da8120965b71ad233b371612bde32a50c3591f19d3668548433a4bf",
+  "inputSha256": "582a5a0568bb45a8b7d0462aa31f36b8f5e1beaec3f1a4a70a6a7cec3a76ed83",
+  "inputBytes": 553125,
+  "rgb8Sha256": "04ca7755ed17b925a9f72b160bc02378e1a4bd7ea5de2d3984489d9954bf4f5e",
+  "sha256": "5cb65e59516f1a667e8b78147a7d18732523511d9b12fcbd2d40407e4d3dee2d",
+  "bytes": 1314715,
+  "seconds": 2.5971,
+  "encodeSeconds": 2.2652,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

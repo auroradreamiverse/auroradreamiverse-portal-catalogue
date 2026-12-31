@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  SPHYNX CAT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "004302ab0526d8d86c0135b77cd5eda7319764df5ec909248338e82c95f8b6fb",
+  "inputSha256": "5a74ca2c7388b27064b47759446d3014feaff637d96b56f7f779ddf0bfc6821c",
+  "inputBytes": 2542026,
+  "rgb8Sha256": "e3493b9ecbac5e0f7143f3f098fa39fe9c8a3e79b3c9713867f8b2ae4286c50f",
+  "sha256": "82e61d7723c156d22b22583df1d28633ce36b08b45f688b17eb4d71e24e73074",
+  "bytes": 3379933,
+  "seconds": 2.8586,
+  "encodeSeconds": 2.4031,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

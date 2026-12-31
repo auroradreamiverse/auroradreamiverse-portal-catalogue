@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  ZEBRA - WALKING CYCLE",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "34889332169a7c581d8f9201945344d039117be688ffc58e750e67039e880d3d",
+  "inputBytes": 2233925,
+  "rgb8Sha256": "5f47bd851811d44cffc28c4254f6549a86a4016fcdf97ede73f11d2486219327",
+  "sha256": "cb04b2795faf4ded81a5b3c7a60d584c71adeb848ff8111da4629a8d7b6c32f3",
+  "bytes": 2710769,
+  "seconds": 2.7129,
+  "encodeSeconds": 2.3512,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

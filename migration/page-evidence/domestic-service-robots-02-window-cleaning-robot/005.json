@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Window-cleaning robot / cleaning-pad-removed form",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "837289e2ed467d9fa7726f50e535df9495835da32d838aa9b41ba5d747d0b225",
+  "inputBytes": 3987804,
+  "rgb8Sha256": "346660e575311c228cbd8afd90bbc4d127abdd3f2ce338800c95e1fc5f65e49b",
+  "sha256": "d21f2c9b20b3736d08692ab9799becd0a63dab0bc4bed62d5e345b5af1f87e79",
+  "bytes": 5079059,
+  "seconds": 4.1819,
+  "encodeSeconds": 3.7791,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

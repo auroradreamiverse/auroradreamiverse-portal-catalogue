@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Wandering albatross / visual styles 01-05",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "f08e538fda346af7701148c183a776e20d1920f4daef676811895490f6739ac6",
+  "inputBytes": 4166451,
+  "rgb8Sha256": "1437a2971ca95dd901e545d2234b2f779845adf8bd6d3a8eff1440dae1deb9bb",
+  "sha256": "b0cc273bdf1360259cd6079d4a0d9030dce5f868bdf9a2f462e8c2bd0f9fdc90",
+  "bytes": 5044472,
+  "seconds": 3.8353,
+  "encodeSeconds": 3.4401,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

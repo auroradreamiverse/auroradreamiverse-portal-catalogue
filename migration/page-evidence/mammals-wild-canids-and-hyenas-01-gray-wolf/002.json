@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Gray wolf / Identity and anatomy",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "8c2caebdd6cab009e072c98569db356629cc87819123afda089b3630f9a7fe94",
+  "inputBytes": 4533767,
+  "rgb8Sha256": "add73cabd0e43bb329ac565c926ac022465ab8444d31f18d58561c9ba72202ef",
+  "sha256": "6f9a5ad752a2a2f26192497bb5b06cc92f1b213e2431a42852f05fb6f9ebbfb6",
+  "bytes": 5594536,
+  "seconds": 5.6225,
+  "encodeSeconds": 4.999,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

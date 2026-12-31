@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  AFRICAN ELEPHANT - STANDING EARS-SPREAD POSE",
+  "sourceSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "inputSha256": "5f0bc3779747d0edada3c5dbc50c9c820d67f16d50e309a79a056674e13f43bd",
+  "inputBytes": 2711703,
+  "rgb8Sha256": "7d72b4c4989882642c49e8bdae7d140c83bc7839085425d23e169397b9bf55de",
+  "sha256": "6ca2c49455512e72da0c63d28e35cf72c78c63f4cf23501ccf5b74b77968e698",
+  "bytes": 3483771,
+  "seconds": 3.6442,
+  "encodeSeconds": 3.138,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

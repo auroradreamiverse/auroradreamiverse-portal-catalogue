@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  NEWBORN BABY - BASE & COMPONENT DETAILS",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "04fac2e78b607f6adb16fb815411692f477fc561704143e3981141c2b75587bb",
+  "inputBytes": 3734389,
+  "rgb8Sha256": "6c1d6ace82e475f987e65c07e759ae1691f45c55fdab415e4eea44a44f1bb7f7",
+  "sha256": "02e58e5fe88bea864fb162b725d6491f22f38a7751ef849896aa22f18a238758",
+  "bytes": 4432737,
+  "seconds": 3.0755,
+  "encodeSeconds": 2.6187,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

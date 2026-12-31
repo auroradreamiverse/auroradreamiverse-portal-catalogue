@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Grazing pose",
+  "sourceSha256": "4f73b9da825f4be45efc5bcfe9c0e82d5832adaec3c49cc02c7454b31ac97ea4",
+  "inputSha256": "0da1b54b013503f9af91995df8c80f4870e67e4178a69b8ac2dbb8ab9f045eb8",
+  "inputBytes": 2091073,
+  "rgb8Sha256": "355ba3135d9824e030e30b56da0135e1c81b982fa8e052c45afff8b552f90d55",
+  "sha256": "7a276b99a7eaea709633da50a86632b181b7becef44e3395d841e7d2887a2351",
+  "bytes": 2775254,
+  "seconds": 2.8757,
+  "encodeSeconds": 2.4729,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

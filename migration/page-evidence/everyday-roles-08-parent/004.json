@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 PARENT - HAND-HOLDING WALKING CYCLE",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "6dd4a947e80d225db0797ed71bf94455120519d4b82b28145047c47543785cd0",
+  "inputBytes": 3593501,
+  "rgb8Sha256": "91b9f6745a7b13ca655fe0f54a744d89e7b1419fa7ce13b173be087c06eae5dc",
+  "sha256": "6d5cb5e817f09051b93ae332ccdb6480a9f0643b6ad00c906c6613b7be47ed47",
+  "bytes": 4801280,
+  "seconds": 3.9336,
+  "encodeSeconds": 3.4619,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

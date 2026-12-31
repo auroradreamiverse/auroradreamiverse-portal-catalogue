@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  MIDDLE-AGED MAN - STATIC POSE STUDIES",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "85f8abfafad6182145514894a1e5a702ecc2322dd079e173b59b095aff477193",
+  "inputBytes": 2383204,
+  "rgb8Sha256": "cf05eaf184c0eb679f46f705fb0328d9ce4afa0a67c61a65d07769ec4da3ad3f",
+  "sha256": "dfdf255ce0fdfd1beb92b8116ea39fe4c4a4b63012feffaecc50d0c59dbce60c",
+  "bytes": 3519464,
+  "seconds": 3.3308,
+  "encodeSeconds": 2.8727,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

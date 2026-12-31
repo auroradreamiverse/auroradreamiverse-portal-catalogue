@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  VICTORIAN STREET DETECTIVE - STATIC POSE STUDIES",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "23d3e1008a16702ca2641bed88112c45b5886d4c6f7b080b772729c0a3ad1512",
+  "inputBytes": 1913078,
+  "rgb8Sha256": "50f35fc59223215e4896a58ce42a6d66a50f4e6607a9a2382dedf8138e9b462e",
+  "sha256": "6efcd35873e57261f1d97fc24104c9e3d9fdf97681408f4ff3267fcafe833510",
+  "bytes": 2997248,
+  "seconds": 3.2341,
+  "encodeSeconds": 2.8871,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

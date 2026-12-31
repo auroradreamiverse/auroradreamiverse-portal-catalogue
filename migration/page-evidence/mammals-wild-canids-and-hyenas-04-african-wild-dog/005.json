@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: African wild dog / Walking cycle",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "d401522d6b563a310f06d0c6af333f8b4bc2d1f6042213d932df83494838bfec",
+  "inputBytes": 3431732,
+  "rgb8Sha256": "0ebd874a4eb79b85b41eb59af8573fbbc25e65638bfbdd6d09f7d4c53e44f04c",
+  "sha256": "61cafbb3c12cb22be7b3659ed3e1bef731b32659774dc9b63e390e30662741ac",
+  "bytes": 4499084,
+  "seconds": 4.3083,
+  "encodeSeconds": 3.7591,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

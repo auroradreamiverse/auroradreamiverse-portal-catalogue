@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  BAKER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "98ef36050285c7c42bff29b9c10a00f1bf9c0567c33baf5ad9bac7691c7dd76d",
+  "inputBytes": 550112,
+  "rgb8Sha256": "6c0d7addea925c6a5e364cd6914b0432a579468e6f62724447bf49ad6b180022",
+  "sha256": "bea36abc3d443434706f5632219ae364a7fba5540a64da87d79c976dddb9abcb",
+  "bytes": 1468616,
+  "seconds": 2.2726,
+  "encodeSeconds": 1.9869,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

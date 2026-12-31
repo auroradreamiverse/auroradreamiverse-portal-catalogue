@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Rising flame loop",
+  "sourceSha256": "41636e8bc23168481b8f809b93e8be4ae21de233a98c4d29ba12ee9b4e2cbc03",
+  "inputSha256": "3b08add3776b0d1bae7c6abfcaef99c35b88be19d450d8a3af1a72aab7a03def",
+  "inputBytes": 1453654,
+  "rgb8Sha256": "2ed914a6f288e1290f28108a0285c2046cab60bb21fc7636394844f2c1ad7e7a",
+  "sha256": "b2cc74a64d49c7671b895c504dc24815e1294f3d9d792be5b4ed398610271efd",
+  "bytes": 1788405,
+  "seconds": 2.0025,
+  "encodeSeconds": 1.7287,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

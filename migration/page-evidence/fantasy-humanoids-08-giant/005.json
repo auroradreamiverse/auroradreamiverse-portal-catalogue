@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Giant / arms-raised display pose",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "18506d03df605b37e35dd70650e3276b58f98af2a152b1e3b54163c7d68e787f",
+  "inputBytes": 2236721,
+  "rgb8Sha256": "4045828d251324a400c47d04af092130aa8c17d8111dcd150f2488bc16a78865",
+  "sha256": "c2fcd17fb5000ceb2ccca60ecbfa9ee5828dff40f09ab70b5016a553a66d294b",
+  "bytes": 3035021,
+  "seconds": 3.4582,
+  "encodeSeconds": 3.0347,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

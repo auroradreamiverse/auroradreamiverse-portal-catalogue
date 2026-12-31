@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  INTERSTELLAR PILOT - COCKPIT CONTROL INTERACTION",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "333b38c1c563e708b6b1b6be87070f207773b114abea7d7a137621866b14963a",
+  "inputBytes": 2368002,
+  "rgb8Sha256": "f469d194fa2e6297345748f1423eb1eaada551cfaf3d4b4c5dc9f0d6b6527c00",
+  "sha256": "023500f47ec6344b62aa643cb2873f69d4b0b2bf0bf5604865e8f81b1cddbe3a",
+  "bytes": 3364644,
+  "seconds": 3.2647,
+  "encodeSeconds": 2.8639,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

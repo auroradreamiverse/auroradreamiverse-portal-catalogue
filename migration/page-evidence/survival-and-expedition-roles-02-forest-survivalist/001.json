@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: 01  FOREST SURVIVALIST - CHARACTER ASSEMBLY",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "6c52dedefc2d33c438a1a20c4181d0426dc3ef3857f241b9b6429ff1ad8745e1",
+  "inputBytes": 2006677,
+  "rgb8Sha256": "63499a63fb3ddef133eaf86d651e0ccd02dfa8fcafeab04db4a6d486c41f9323",
+  "sha256": "c5f3ee4d318f0ed9ac0b293603cb3ca31b0507b9a4e3c7d642f2718b8196ee15",
+  "bytes": 3239662,
+  "seconds": 3.6154,
+  "encodeSeconds": 3.1453,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

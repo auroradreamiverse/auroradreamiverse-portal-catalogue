@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Retro tin robot / both-arms-raised pose",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "24272275c13d3c5565759df4edcfce92b43c3524b600b1c7e39610ee5be8a93d",
+  "inputBytes": 2306694,
+  "rgb8Sha256": "c22aec2f09ea0938d78fd83afde8d96dd7c341a83b414bce83f140df20db95b1",
+  "sha256": "6c535b4e74ee3bb9865784c85ace6bb82246442fcbed2190e3c3c85ce8c2d376",
+  "bytes": 3358951,
+  "seconds": 3.6317,
+  "encodeSeconds": 3.2334,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

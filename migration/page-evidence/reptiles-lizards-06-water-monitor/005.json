@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Water monitor / contact and independent props",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "5eec0a0541e589877096d023a33fd12e75494c9fe92fd65dabaa0b324d1a6175",
+  "inputBytes": 3384378,
+  "rgb8Sha256": "c0c3b5cba4b11641deb82f52336f1f615c531cf89342464f39597ce6835a4118",
+  "sha256": "bfbe7cf9c11852af917192ed4e4ce5d8e99c3d25f7abddc48ce0fa471a455111",
+  "bytes": 4582424,
+  "seconds": 4.5825,
+  "encodeSeconds": 4.0064,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

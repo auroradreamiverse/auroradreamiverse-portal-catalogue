@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: European robin / turnaround",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "7a3ce70fa4821af84f0aeb13dce3d0a6f812f86f2ee3ed095d8d1181816479e0",
+  "inputBytes": 3660844,
+  "rgb8Sha256": "6bfa37d4670f56a85ec9f84855672576fd9293b2683d1a787197675f39e65d8f",
+  "sha256": "983f1a0c14b46a81e664631a119a596d0f4f70d1976d506ebddfd41fa5380684",
+  "bytes": 5056065,
+  "seconds": 4.093,
+  "encodeSeconds": 3.6322,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

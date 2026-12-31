@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Movement control & sequence mechanics",
+  "sourceSha256": "91ccf5608905391705c1e42b94fea203ac8e33a53ba96c3030ce1d2d95d5788c",
+  "inputSha256": "9a5c97e0f3263eb43f724cca73dbcc8bd682ba41dcd5e9c1dc51e7a151a7d33b",
+  "inputBytes": 442705,
+  "rgb8Sha256": "244b1d33e0bb1e9e1fd19130ce01455ac2a2f963f4d02138cd77bf031404b859",
+  "sha256": "3447337f09047d670b7cfa4feab90a36b8a5cfda3c4788423b1048b99216977e",
+  "bytes": 938821,
+  "seconds": 1.5829,
+  "encodeSeconds": 1.3859,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

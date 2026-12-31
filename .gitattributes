@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+# Preserve byte hashes of catalogue attachments, evidence and runtime policy.
+*.json -text whitespace=cr-at-eol
+*.xml -text whitespace=cr-at-eol
+*.avif binary -delta

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  FORGE BLACKSMITH — STATIC CONFIGURATIONS",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "1d41630736073a82468da8e602ddbfd83b3bb6c06d5437e35d2b70f4e8c9778d",
+  "inputBytes": 1832873,
+  "rgb8Sha256": "711827969124c9bdb65c96c7b98dd6ad085a42586ab64a6c3a93eef00e744c90",
+  "sha256": "bcaad9358a1d91f795a7f277ae74391156201fce3ab4ea5b86e6b0b2dec5d1e8",
+  "bytes": 2510054,
+  "seconds": 2.7756,
+  "encodeSeconds": 2.4119,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

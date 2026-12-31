@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Robotic vacuum cleaner / catalogue coverage and acceptance",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "fd6b544c819ccafb17101c185341263889a0a3797c205448bc2c947c0ec68cd7",
+  "inputBytes": 658556,
+  "rgb8Sha256": "84a73e92e08e3bf23cf68cc397e6415d5929532a31d61ac06f2c15159cd3e057",
+  "sha256": "a66793620b764ffaac60b28e44bbe3f82f0bbe280c5c66e1fc72287d0fd6e3c7",
+  "bytes": 1947932,
+  "seconds": 2.5956,
+  "encodeSeconds": 2.1887,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

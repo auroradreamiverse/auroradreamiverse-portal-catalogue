@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  ROYAL ATTENDANT - VISUAL STYLES 06-10",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "e7e3002b5d4cdba4b79388ecd9437971e97dd5f0a5f77200a6f036ffdf303822",
+  "inputBytes": 1956088,
+  "rgb8Sha256": "fb925818cdaeed620d351f01081568ba57b30e081aaecc6c65c07abe0c2f80fc",
+  "sha256": "1082e26bc758db6239cd2ab0192f122c27165f809479a0254ca49c4d6b6f43b6",
+  "bytes": 2920912,
+  "seconds": 3.4031,
+  "encodeSeconds": 2.9679,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

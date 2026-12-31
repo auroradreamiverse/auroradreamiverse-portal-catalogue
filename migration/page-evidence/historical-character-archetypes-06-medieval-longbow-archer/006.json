@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  MEDIEVAL LONGBOW ARCHER - VISUAL STYLES 01-05",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "ce014ae227ca94da66cc1709906d991ed01f939ec7cc08b9f375485a178841ce",
+  "inputBytes": 2293365,
+  "rgb8Sha256": "bdfc7bcb0acceea4eddd62828b22bde78d7257d010f4416b73c6b6ff0cf18ae4",
+  "sha256": "516f814092b3d0104d1409369dc3fea4d7396a0e4c4b6e62cc71d6a30e782c39",
+  "bytes": 3360749,
+  "seconds": 3.5287,
+  "encodeSeconds": 3.1244,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

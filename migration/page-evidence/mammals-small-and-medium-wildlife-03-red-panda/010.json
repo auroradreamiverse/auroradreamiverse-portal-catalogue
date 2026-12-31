@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Red panda / catalogue coverage and acceptance",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "9534ddb9baff8e1a3ab06e0f6ba9a724bda601b51c5e188678cb27fe20b23dd6",
+  "inputBytes": 548052,
+  "rgb8Sha256": "21479e6a6c25141e8fe35f579ea8deb0de18218bcb97b09d0e5d7b1a22b6013c",
+  "sha256": "4f77feae6a1c7465c11f8eef5fd7f7814f9d6a0282c6f4fc2304e457d2b1bfad",
+  "bytes": 1627924,
+  "seconds": 2.8213,
+  "encodeSeconds": 2.4595,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

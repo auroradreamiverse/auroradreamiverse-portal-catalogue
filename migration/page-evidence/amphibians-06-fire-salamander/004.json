@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Fire salamander / walking cycle",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "4880448f45deb108f712b52279f9620b2bd630188f67a56dcc9b5bf1021a6fb1",
+  "inputBytes": 3774344,
+  "rgb8Sha256": "46f3d1792d42898e938b9b93d1da58793a17cad65584024554fd118d1326678a",
+  "sha256": "fc1053ef0ab95f4c79411939e24f8ccd14615ebbdd50002a71755a845f9908eb",
+  "bytes": 4610508,
+  "seconds": 3.323,
+  "encodeSeconds": 2.944,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

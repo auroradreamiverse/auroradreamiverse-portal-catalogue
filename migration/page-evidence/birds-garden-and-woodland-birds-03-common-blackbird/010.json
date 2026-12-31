@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Common blackbird / catalogue coverage and acceptance",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "50a6660fe49496b590d5fbe1a149ebaaa2a61509d7081932b6721ca0adee662f",
+  "inputBytes": 567867,
+  "rgb8Sha256": "281e9e99716a3dc3bc4da976547e649c2f91e3077f8d78b306f176899d5d1182",
+  "sha256": "c5aadbe0c942c2922a651e7c53bf78f8aa3e8ff674855f9553121ea401e59191",
+  "bytes": 1605597,
+  "seconds": 2.734,
+  "encodeSeconds": 2.34,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

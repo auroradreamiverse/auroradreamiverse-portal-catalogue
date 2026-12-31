@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  MAINE COON - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "a05f39d6085e7ca022abb377ef1fd5305efb03696ef668dab27ff48125fc1b48",
+  "inputBytes": 1299933,
+  "rgb8Sha256": "f8cac64ba2e8149a3723094addeac0936473cf9d85268774aec9fb57dbe6ff11",
+  "sha256": "bf683b0632450749a0b7649586e9452b56e87b61ca1c1978c9e3c62764ead884",
+  "bytes": 2111275,
+  "seconds": 2.4084,
+  "encodeSeconds": 2.0976,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

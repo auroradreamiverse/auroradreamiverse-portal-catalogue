@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Base component mesh",
+  "sourceSha256": "74fb563eb22604c42fd60d539d23bb8efcb44e5c700ee8a202ecc0ebfa55f829",
+  "inputSha256": "540ffc3ff24c7375741b8c46ab841f6d744e0344c837e6a8369efc936ef691ee",
+  "inputBytes": 2864804,
+  "rgb8Sha256": "5ecc73b071319eec79423e5e0fe570fd03c5e2e0716e53e859c2cc9b9eaa0e43",
+  "sha256": "8f2195a35313f1e58b13a372692114a15717ec4f7d8df2632d7859cfb00c1bfd",
+  "bytes": 4311240,
+  "seconds": 3.5007,
+  "encodeSeconds": 3.0098,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

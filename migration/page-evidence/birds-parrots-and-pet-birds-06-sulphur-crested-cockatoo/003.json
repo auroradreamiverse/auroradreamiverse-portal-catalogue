@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Wings-open flight pose",
+  "sourceSha256": "ed5ca392ad56130985b840728bad820daad38f57571048271e38b7ea43f868a0",
+  "inputSha256": "b3d7f217231152586e8013b2d232f8b762bb1c4b1f875fbcb0739654c591051d",
+  "inputBytes": 1709665,
+  "rgb8Sha256": "2078ee8d746f3e5bf53fae4394cb7b31ea06708bbb60acc7ee029ece630e6af0",
+  "sha256": "d84f03f3838bfb658b481f3e8b8ea1d97533bb6ce0cbd5789345c01e1229add2",
+  "bytes": 2220767,
+  "seconds": 1.9687,
+  "encodeSeconds": 1.6846,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

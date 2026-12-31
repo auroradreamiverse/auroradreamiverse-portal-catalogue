@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  BAKER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "daa163ed33496d6080d45b057d35461e6f116085610592b6b7b3b7d651a32bb5",
+  "inputBytes": 2191937,
+  "rgb8Sha256": "7272cbc9c57d2e00cf8581a894f9a9aa698f380f22d198123f4ce85d80ebc4e6",
+  "sha256": "bd8d3c24d7aded9f0e6fca061a470ae91db3730307ee5af7cb134896bba87ce4",
+  "bytes": 3253144,
+  "seconds": 3.2911,
+  "encodeSeconds": 2.7947,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

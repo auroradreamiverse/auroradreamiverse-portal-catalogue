@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Raise and lower shield",
+  "sourceSha256": "6350fe84b7515249a032870c7ab55977caef274c32f2959e693578c97d6eb069",
+  "inputSha256": "ebbd755fef20b67727fc414f1d478ea109d2687048670f56241d38d37e686826",
+  "inputBytes": 2597698,
+  "rgb8Sha256": "f70e0ebad7caf4ccedfb744405a9cb2241532191a74143dec64f9346a094432b",
+  "sha256": "d3a20bdfa07b3c53b9f7e5a68bbfaba6e28c0572d9197e341446a50b7d6bd637",
+  "bytes": 3306162,
+  "seconds": 3.5689,
+  "encodeSeconds": 3.1268,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

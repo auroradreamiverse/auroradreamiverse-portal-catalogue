@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Kraken / coiled-tentacle seabed pose",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "99c21f4f77db25dce925f4f80bf136afc4b098febe7304e8a522e40177416db0",
+  "inputBytes": 3859546,
+  "rgb8Sha256": "89c43d8096d876d2f42b260b9c4e76136c0e12d9dd269085d52a7cf6698c54b2",
+  "sha256": "1f315f15bd89b8f1b28447ee0fd2b899bca5ce1b6b4a8815a16e0627cafeabcd",
+  "bytes": 5075395,
+  "seconds": 4.7726,
+  "encodeSeconds": 4.2099,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

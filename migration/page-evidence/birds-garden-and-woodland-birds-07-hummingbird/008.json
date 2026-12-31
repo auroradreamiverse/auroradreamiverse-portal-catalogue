@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Hummingbird / visual styles 01-05",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "a060c4b69a5366b39de1a7960b53ce9421c3d76e64c809dc48f62ffc38d23755",
+  "inputBytes": 3626121,
+  "rgb8Sha256": "34e713187d5bba6d7e4c42ecfe0691d3d903e4ee9032be0b59ffd51925a120c2",
+  "sha256": "012cff3fbf6a011760dcf4ea143110869fed02b6f28c8196d36b4a0a5500aa55",
+  "bytes": 4552251,
+  "seconds": 3.6013,
+  "encodeSeconds": 3.2117,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

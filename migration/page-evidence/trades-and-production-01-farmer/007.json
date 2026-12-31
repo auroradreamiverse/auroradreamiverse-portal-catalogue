@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  FARMER - VISUAL STYLES 06-10",
+  "sourceSha256": "b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56",
+  "inputSha256": "ce997e8e3b851c545adaf5f8fca97d5388554425a3b466a2f155a2858ca7e410",
+  "inputBytes": 2265733,
+  "rgb8Sha256": "6f0ea4b2d5cd7ea3d832ed87d699b001b0b30a0950b38904560af2450e4776e6",
+  "sha256": "4ad57db5d590e6bdcecad157ce0a7ebb13b39f0110c6aa70e5e918d83aa29f74",
+  "bytes": 3030680,
+  "seconds": 3.3702,
+  "encodeSeconds": 2.9764,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

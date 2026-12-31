@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: African wild dog / Visual styles 06-10",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "39d035ff8256986732f85701e251280d299362152f9d386dc5a553775d213a1f",
+  "inputBytes": 3066016,
+  "rgb8Sha256": "da020b9e82f63e8e78329314d1725c8d08a6915efd90d55d7ad288edefc11a59",
+  "sha256": "99f38010e581dcbb26663761b8bf4b0bf26b2796ce6f79826fce8eb288587a10",
+  "bytes": 3735827,
+  "seconds": 3.6955,
+  "encodeSeconds": 3.233,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

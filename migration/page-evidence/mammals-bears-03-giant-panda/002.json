@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Giant panda / anatomy and materials",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "66e3b74e1b92775ccc2d42af58de81f4c7ee1775bb418c6851d5145d7ccbb715",
+  "inputBytes": 4385598,
+  "rgb8Sha256": "5525d29137b186ebf763b21250bdec90f00e3ef2437fbb341cb195551288e78c",
+  "sha256": "566428048755416ef716db0aa9820f8363dee2b467a21400d01e8096257fb285",
+  "bytes": 5517148,
+  "seconds": 4.7736,
+  "encodeSeconds": 4.1737,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

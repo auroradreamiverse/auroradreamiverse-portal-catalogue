@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Red panda / anatomy and materials",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "f56c567900aa6615d2009aadbc2e617944cca6321acfdc9cb0e59df74a4617c0",
+  "inputBytes": 5331217,
+  "rgb8Sha256": "14e60fb322290caab85723e517acabf822c13d8dd3beb4cd2301f6859ff6f52c",
+  "sha256": "12e6c6dfffb34d0d6ea07c3e2e4bec62daea4879c6cea882ab60354ec74a0336",
+  "bytes": 6315142,
+  "seconds": 5.3298,
+  "encodeSeconds": 4.6965,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

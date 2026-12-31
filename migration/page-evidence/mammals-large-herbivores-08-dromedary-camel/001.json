@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  DROMEDARY CAMEL - STANDING ALERT POSE",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "68f12b0cedbacdbbadef70f5cf415e7b3bce5fa6f12dd01e76a95a432719402d",
+  "inputBytes": 1470466,
+  "rgb8Sha256": "a630a77ce2848ce102a644603595f24b7815483a11d82612d3a29ed205f63d61",
+  "sha256": "669ee547e5ba52af29c2ea743284dab3caceb5d3c0ef6c06c5b50657296e560c",
+  "bytes": 2220019,
+  "seconds": 2.4149,
+  "encodeSeconds": 2.1059,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

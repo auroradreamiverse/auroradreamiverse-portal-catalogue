@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  AFRICAN ELEPHANT - STATIC POSE STUDIES",
+  "sourceSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "inputSha256": "27a252912085ee472f6073feadf11a28d8eae29e2ae6b979a9bd12f82084d6ce",
+  "inputBytes": 2588617,
+  "rgb8Sha256": "7fdac1657217fad95b30c8c0012299cf22ab530f33cde134267ab29b42dee657",
+  "sha256": "441cf9c0634da4c0e3e3ff13c4619b9177b39295f7f58fbb6624e7853da9af7a",
+  "bytes": 3112147,
+  "seconds": 3.3603,
+  "encodeSeconds": 2.88,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

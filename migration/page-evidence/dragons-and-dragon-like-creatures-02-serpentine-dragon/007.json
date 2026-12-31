@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Serpentine dragon / rig and production controls",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "05a8ada80757cd06096aba093645f5df3151201740ee09109aa5d6b06e3a07f0",
+  "inputBytes": 559091,
+  "rgb8Sha256": "6b11e2847418bbfa6d7545fa7a87a47b3a2616e82c51488ce6722daaaa4c6ec0",
+  "sha256": "216475b39fd43f1b7acc07c8d9b3c3e4c92a45a0fa75efed4a13ac7bee2d6459",
+  "bytes": 1646599,
+  "seconds": 2.0,
+  "encodeSeconds": 1.7014,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

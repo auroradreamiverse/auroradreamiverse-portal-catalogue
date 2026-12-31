@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Turning swimming pose",
+  "sourceSha256": "d2c8358a5f5f41232c1be427e77367261338693c859bccaf2b324626b2baa38e",
+  "inputSha256": "1559fbc4bb0c06c71a80aaf5b171b9ab7ac9612c430d54604327d4e0646b674d",
+  "inputBytes": 1807855,
+  "rgb8Sha256": "8d9cdbd7d3b4c0baa841b5bd807e7d9e44b7e8c87b3ea06b58f338d98753a4e5",
+  "sha256": "c87f3f7097d89d0484eb80f993c481eb81dff4e97096cefec2fde4a008e9cb1b",
+  "bytes": 2432718,
+  "seconds": 2.3791,
+  "encodeSeconds": 2.0053,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

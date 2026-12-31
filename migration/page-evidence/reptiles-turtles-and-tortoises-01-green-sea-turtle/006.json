@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Foreflipper stroke and pitch",
+  "sourceSha256": "e326f0c486d53db703cf54f014396897a794a1c32c7f878e6462abeb9db6df2e",
+  "inputSha256": "83f506517d504e6c0661bda595e7615ce069bc8a7b49a4a77c309745d372cc3c",
+  "inputBytes": 759692,
+  "rgb8Sha256": "79e7f563815baef9606baf5e29f35f98b45fde199a1b172c47c5bea08c416c82",
+  "sha256": "e42d1c51073d0ee7ee6f4d283b28c86d6680b7126a97d2a7f9cfd69ca27b8bcb",
+  "bytes": 1288487,
+  "seconds": 2.5297,
+  "encodeSeconds": 2.2448,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Atlantic puffin / turnaround",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "bbcf258e58c798fd0b89465d9cf4a45d1a3e6ff2ca7767dc93ae06409fd1dcfb",
+  "inputBytes": 3387528,
+  "rgb8Sha256": "303c6b051982d1c4e4da9d768ad5899ecf15241e300c6f0fa6ecf613765c1088",
+  "sha256": "1bbabcd8e0edc371ea19670ec32163d41c5cb0cc5b214e185cfa77fed21707be",
+  "bytes": 5037041,
+  "seconds": 4.0837,
+  "encodeSeconds": 3.6695,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

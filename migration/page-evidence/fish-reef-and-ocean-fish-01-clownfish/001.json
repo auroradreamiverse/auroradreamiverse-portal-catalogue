@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Clownfish / turnaround",
+  "sourceSha256": "18a7c8a7eafca1edafa70d74df2fb3fbbb9d413beb4df08ed09205dba9806f8c",
+  "inputSha256": "b7ca0824f060d1eb892048815f1d236bf349f6501dd36b2ae1b2c859ba418902",
+  "inputBytes": 1717456,
+  "rgb8Sha256": "47e58c53b756bedef96baac9f028683b6cf21316bd6a7ff9d49f1cc03c743173",
+  "sha256": "b990e4dfdc4bc1472d0e8ecf520014c803eff965179247b0de04e9a7009e6723",
+  "bytes": 2256584,
+  "seconds": 2.2985,
+  "encodeSeconds": 1.8946,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

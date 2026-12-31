@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Green iguana / gait timing and contact mechanics",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "8a8460bdf72b01ff805742075b2a3e8e13a08b5e78da124047944f1eea4cae92",
+  "inputBytes": 862543,
+  "rgb8Sha256": "852ebd965c8098d8dd41a62532d41b5e3ad12b1a9dbfcb11308467e2f4f8d9ec",
+  "sha256": "5395d5f5eec4d685bda503ecfd9558aa6895914ee1ca075effb94460bf7c3104",
+  "bytes": 1874699,
+  "seconds": 2.8227,
+  "encodeSeconds": 2.4583,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

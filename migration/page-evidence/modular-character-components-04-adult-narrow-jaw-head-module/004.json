@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Dialogue deformation pose set",
+  "sourceSha256": "d701cbb27443ddff1f813afa0415a338abf872cf75c54aa53b5e00543e987b06",
+  "inputSha256": "e159dda6a25ab8bdb5028e64e1779f1486581abed7449d2f50dc041f138fd828",
+  "inputBytes": 2720109,
+  "rgb8Sha256": "2538721696b092e7698ed92be1217b89437e8a919beae37f82df0272d5af5af1",
+  "sha256": "2c45217b1f33011fcef64a76bec9832f0d4a6e6dbb4b8e76bcac4eaf87ad328e",
+  "bytes": 3359129,
+  "seconds": 2.9334,
+  "encodeSeconds": 2.6015,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

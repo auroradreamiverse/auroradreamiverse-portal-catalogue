@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 OFFICE WORKER - STATIC ROLE POSES",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "5f6912a319e46b89d62488d788947171e8bf72bdf1551ceee6510bcc673b0da5",
+  "inputBytes": 2167577,
+  "rgb8Sha256": "b5a3b40cb4e007d546ed333dfca6768d85d6ee2db4aad6e6c70619aab20b8e12",
+  "sha256": "603f934fcef404fc9e78defd187355c25e6f8c518c72cfb8f4300e471c81a817",
+  "bytes": 3304126,
+  "seconds": 3.0249,
+  "encodeSeconds": 2.5868,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Fire salamander / catalogue coverage and acceptance",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "7aec2d7d226fcbd4e90a780ff749fcaa29460c3902d18920c785d717107d16b6",
+  "inputBytes": 679147,
+  "rgb8Sha256": "7371ad8e41b3d02e9c23632daf368e5377079108fd987eef7fed04e88f22405f",
+  "sha256": "8de3c28b205ea02f6d5df7f22f42569fd73c7e7ca3e5c7cd1d505677b5acfd2f",
+  "bytes": 1466013,
+  "seconds": 2.1915,
+  "encodeSeconds": 1.8945,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Wingless drake / low stalking pose",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "6cc24a84f9f4d366b9429ba1b72129de41af96c4369d2dfdabd0d85e2313ce9c",
+  "inputBytes": 3913310,
+  "rgb8Sha256": "99e8df93a8958d1f0f323c80b0668a4acf524d5a3e5ff478d027d682806deab1",
+  "sha256": "3d1a1af590e086a74afbb78a594dfe4a86df6e6b8bc7d29a18caaa45ea61ed57",
+  "bytes": 5072106,
+  "seconds": 4.2617,
+  "encodeSeconds": 3.8545,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

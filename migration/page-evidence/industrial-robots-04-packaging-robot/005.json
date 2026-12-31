@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Carton transfer motion",
+  "sourceSha256": "d21276e8fd50bf8dd30ded296de3268a653e0f51f50626cfad4220766515809b",
+  "inputSha256": "954e1af6279281b1bd7705602b2a30f5b6b9bd7aa9caca4534574e474861130a",
+  "inputBytes": 971453,
+  "rgb8Sha256": "8945fe3c553a3cfaeaea5e2e7f6f4b2b2e6db0b1ccb531bab03c74240f81e688",
+  "sha256": "e4b478074d1ccde21648f6791965a43887468a40f9d6464e5b1d00e23aa5dfa7",
+  "bytes": 1420022,
+  "seconds": 1.9568,
+  "encodeSeconds": 1.7104,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

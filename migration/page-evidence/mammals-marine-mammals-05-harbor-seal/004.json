@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Hauled-out rest pose / contact",
+  "sourceSha256": "5b9f1b4321758d8d099b96bd25386f01a9477acabf3b0c9d40ed21b88cf04342",
+  "inputSha256": "845d70eda52eba8f8015c2169b55c70f782a9ee55fd7572b63b745ab1fe13aad",
+  "inputBytes": 2192925,
+  "rgb8Sha256": "28a7d046f3197e9537fae55a57e29618d8191f4545646eb0f094fc78594f17ef",
+  "sha256": "1d7cda90433fc5473089137c7c171ab95f443263ff594b8de77b7391d02a481d",
+  "bytes": 2855370,
+  "seconds": 2.5726,
+  "encodeSeconds": 2.1976,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

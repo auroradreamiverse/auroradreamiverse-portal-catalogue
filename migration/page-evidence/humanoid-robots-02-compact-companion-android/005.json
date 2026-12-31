@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Compact companion android / seated charging pose",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "ae32a3f071a7e001120f7dec697f6fe1524afa1bfe1c684103858bdcbe1087ca",
+  "inputBytes": 2402614,
+  "rgb8Sha256": "6eed66941f69e8082ba58f3bb4f6ce59e83d79039d09133fa3c1c152c15195e6",
+  "sha256": "bc6e11733a63ace2bbee0882e568a1a4db931f56bd10248cc678cb31504c4738",
+  "bytes": 3499174,
+  "seconds": 3.9911,
+  "encodeSeconds": 3.5264,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  DOMESTIC SHEEP - VISUAL STYLES 06-10",
+  "sourceSha256": "1c92b23f9a05e1442dcff0935e103a440a2215048f4668e8b3e51a55ed1f1e28",
+  "inputSha256": "12915f453a0cb9c056fda167e7b395df0aa80380460b477b9ba388479b07babd",
+  "inputBytes": 1527405,
+  "rgb8Sha256": "47117f203684ff1b099cd0822b6fe955944282153b500df7be78dc018aab8fcb",
+  "sha256": "919cb82252a49a0343faf1aa44fde1be476d6d4d44258722287df8df4755257a",
+  "bytes": 1976196,
+  "seconds": 2.1365,
+  "encodeSeconds": 1.8592,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

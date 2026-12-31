@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Common frog / identity and turnaround",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "adc6cc7cdb0a4ab37c929a2bc0a8f01e39378e550248761f629b0341fb1f34a5",
+  "inputBytes": 3468915,
+  "rgb8Sha256": "bd5c59cd28cdab05293e24b6f58c0d7e2d95b5efe2aaab34f14b9818a3a76bf6",
+  "sha256": "bf93869c01555de9db494df1dffed5d165fe8d365aad9dd42faf298439ea9f7c",
+  "bytes": 4516045,
+  "seconds": 3.8061,
+  "encodeSeconds": 3.3832,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

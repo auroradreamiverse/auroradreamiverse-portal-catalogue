@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  FORGE BLACKSMITH — EXACT CATALOGUE BRIEF",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "32fd2f1af95721ba9ecab53a62a749595411a3a75338b79fe9d4b95dd161d654",
+  "inputBytes": 430373,
+  "rgb8Sha256": "116f27308d8021be8568db563e0c3b5c7b917c1f2229ef1927fc2e075c3ff647",
+  "sha256": "f99b58816ab6aa9e4dea8db4e9d3167ecf18d41d14a80daa2bd34467062b1729",
+  "bytes": 1208123,
+  "seconds": 1.7218,
+  "encodeSeconds": 1.479,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

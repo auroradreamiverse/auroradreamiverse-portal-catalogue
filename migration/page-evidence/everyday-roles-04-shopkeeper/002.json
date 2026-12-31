@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 SHOPKEEPER - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "40e367a4c3d5068b805813151a1e49fb8b7fd38f81ffbb7f544b33a43df62711",
+  "inputBytes": 2285864,
+  "rgb8Sha256": "6ce69ee6f6c2b6b42dd6aa5dea502dd05f327fb0d584d3a47f48b165b570aef6",
+  "sha256": "e4b9dbf510aaa195064929b18e1bcecc0e7e49ff81b8b74f242c4a66ccf2dabe",
+  "bytes": 3822599,
+  "seconds": 3.2831,
+  "encodeSeconds": 2.8378,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

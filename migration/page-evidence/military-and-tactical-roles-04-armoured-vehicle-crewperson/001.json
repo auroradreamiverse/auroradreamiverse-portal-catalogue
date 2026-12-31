@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01 ARMOURED VEHICLE CREWPERSON - CHARACTER ASSEMBLY",
+  "sourceSha256": "d4ae1b4d68c0b7f55e99e8e2a41d976994da1cfac6d34eca039a870d124bcb47",
+  "inputSha256": "31100f718df2e8080fa52c534ab8e78ae96a255a48aad190cbe75a20a2eba7c9",
+  "inputBytes": 2100987,
+  "rgb8Sha256": "33194eb442d132041611be1c6c9375d5f336f1fb7730112d726909a9fb0627c6",
+  "sha256": "a1bc7bb6171133712cef4bc4f5f3aa7d64d11fc5fb2805fae05f4d2ca3ba3052",
+  "bytes": 2832331,
+  "seconds": 2.7488,
+  "encodeSeconds": 2.312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

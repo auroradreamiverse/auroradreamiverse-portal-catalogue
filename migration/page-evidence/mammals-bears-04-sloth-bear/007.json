@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Sloth bear / rig and production controls",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "f81ae54a15a9a210640477e197940e980dfee10859e0a1775c6aea8322465193",
+  "inputBytes": 514812,
+  "rgb8Sha256": "998608e61952327066ceb756ae1306a9e80c4719994bfdc55a747ed3c0c4d90b",
+  "sha256": "e367668c886ddde8b2beed64fa3545565ceae338e3adb3fd42173dcad88aecb0",
+  "bytes": 1502406,
+  "seconds": 2.4973,
+  "encodeSeconds": 2.1775,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

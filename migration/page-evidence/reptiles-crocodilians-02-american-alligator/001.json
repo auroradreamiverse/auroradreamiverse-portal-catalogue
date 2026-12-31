@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: American alligator / identity and turnaround",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "99f2141cca1559fbe1a87258ee442f1eca056bfcd73714b38d50d9cebb10cd74",
+  "inputBytes": 3708435,
+  "rgb8Sha256": "11a47fa3ed554a2645fb0c50944167d14a181a0bd5fe4a1a01aa65d766923eb4",
+  "sha256": "3e0d97557eac263d21fe193d075e6951b946df0099ac871ea5210f082ced315f",
+  "bytes": 4849466,
+  "seconds": 4.9814,
+  "encodeSeconds": 4.3084,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Raccoon / contact and prop separation",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "063440f830056244f03243422693853385b001e82bf6e6c3b073d969a01d66aa",
+  "inputBytes": 4717909,
+  "rgb8Sha256": "bf4cdd44eae1328123ef238fd9bb889d620e25ba4bf7eab62c04987c416a5c67",
+  "sha256": "32a89447d5e3e7c89433244b2acb7f3a8914b114b01ec1d1f988e6be4744bd6d",
+  "bytes": 5781345,
+  "seconds": 5.7376,
+  "encodeSeconds": 5.2345,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

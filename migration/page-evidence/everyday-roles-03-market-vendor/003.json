@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 MARKET VENDOR - STATIC ROLE POSES",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "ef15c96c94a9330b2e10f1a744a43ca96673b629bf2e2f1d999a06b8cec9657b",
+  "inputBytes": 3234602,
+  "rgb8Sha256": "a4a952db2a1d4459f820b50113d29ab97b2e745e04feb47ca4775d1a06660b09",
+  "sha256": "ce9ebfc07767be9ad11d055474deb6f8048107d028a1dc3d37b2c94bc7727d33",
+  "bytes": 4313062,
+  "seconds": 3.7799,
+  "encodeSeconds": 3.342,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

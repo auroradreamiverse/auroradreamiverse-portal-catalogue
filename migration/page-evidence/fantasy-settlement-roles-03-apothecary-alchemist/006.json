@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  APOTHECARY ALCHEMIST — VISUAL STYLES 01–05",
+  "sourceSha256": "89d6cc62acc81b81c1d77718fb419009aaa5087117a2ef6095e27b7bfeef3341",
+  "inputSha256": "fb1a8248cbdf8148773159c5074b1dea209b239b8ec12f17450fb69baabf62c0",
+  "inputBytes": 3071094,
+  "rgb8Sha256": "5543544e1302a32507798d956335d88f840ac921a96a018bcfce05adbd31f5d9",
+  "sha256": "8ced71bcc55b813618e3ccee987e9b760addb04c5bd743a9ed7202d0af60159a",
+  "bytes": 3740674,
+  "seconds": 3.32,
+  "encodeSeconds": 2.8286,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  MECHANIC - PROP & CONTACT STUDIES",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "d1db417839a1bd329ef85ab6a65b59db4c5a5bd34502ba8e61ef323bdccf6f19",
+  "inputBytes": 2956616,
+  "rgb8Sha256": "ce11f17fdd7d1ee0fd9b195a9f690a021ab9429b38ad45636e61fc652890a1b1",
+  "sha256": "2ebffd186891d40b9956cacf5c3c52fe270824e6cf2297315bfff969a7cbdb95",
+  "bytes": 3993896,
+  "seconds": 4.3373,
+  "encodeSeconds": 3.8383,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

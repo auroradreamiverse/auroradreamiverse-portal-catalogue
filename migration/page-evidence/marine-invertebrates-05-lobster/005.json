@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Bottom walking cycle",
+  "sourceSha256": "01dfe7d509fc48a72fc6646af38198b1369b388e300a7e81f0b33cbf8ad4c33a",
+  "inputSha256": "104147e0c39d5e34ee7302d2718907ebb4c6a467ff4f2906d2b415b718688de2",
+  "inputBytes": 6960344,
+  "rgb8Sha256": "2cd1b07fe5b07c61aeac47292d328d9b114878f8aa55cadce6515a9e249b83e0",
+  "sha256": "db5afd3c327ae0ec1fde49b028c2ff08f6fd4d69742c97aea2a35e771f53009a",
+  "bytes": 7607990,
+  "seconds": 5.5045,
+  "encodeSeconds": 4.9438,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

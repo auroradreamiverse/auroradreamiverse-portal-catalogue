@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Ring-tailed lemur / turnaround",
+  "sourceSha256": "e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb",
+  "inputSha256": "58dc06e93ed199c99a5c5229b82f61ba405d046c882e828781fc789227637700",
+  "inputBytes": 2114700,
+  "rgb8Sha256": "5743651d812f5aa8ec2c7739ef01622cd55ad9a90ffb00997c00604726845615",
+  "sha256": "578120a8b659021bd4d73b29e11463985d87fae89a36bdb882612730940571ab",
+  "bytes": 2569808,
+  "seconds": 2.5268,
+  "encodeSeconds": 2.1754,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

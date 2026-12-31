@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  POLICE OFFICER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "dfd36a751205559a1b81b82eea2a87860ee62464c922ae4928e99a103d88a308",
+  "inputBytes": 529690,
+  "rgb8Sha256": "8632b0aefce2b083d6cada334ea7b18baca847dab0d4abd903ddca528505a10b",
+  "sha256": "66d454dd6d617421a1df05b9f4db03d3b78ffc0af757873d34d3d72f31d8b7af",
+  "bytes": 1229063,
+  "seconds": 2.4727,
+  "encodeSeconds": 2.1393,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

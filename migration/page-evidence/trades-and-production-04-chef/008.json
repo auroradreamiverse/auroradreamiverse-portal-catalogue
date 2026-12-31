@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  CHEF - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "4cf4d685ddb03d7ca64e9d5ac621ae3d68e949751a5a4987ef1d838edd6305ef",
+  "inputBytes": 545256,
+  "rgb8Sha256": "87bf0ba73ea68355d85b56a6b096435968062045a353354eb54685ec19da6265",
+  "sha256": "12db59d28d1283b436bce339a1ee350d5ccf0e6e6098d2d991efcc6fbc0f172d",
+  "bytes": 1494239,
+  "seconds": 2.5076,
+  "encodeSeconds": 2.1799,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

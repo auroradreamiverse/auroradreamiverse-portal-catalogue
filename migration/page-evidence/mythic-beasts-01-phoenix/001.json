@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Phoenix / identity and turnaround",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "fc020a68b751040b8a9fc12e7d50481d4fce9a3c69b34224530034ddc5f5629d",
+  "inputBytes": 2470090,
+  "rgb8Sha256": "5663c87bbebca4642518fc92d5cb047c34638fba8e0e01af6e89fa292ff2504b",
+  "sha256": "d8af4b5738ce02e1fc50ee1241e70f0f053dde326edbd982cf252e532102f152",
+  "bytes": 3318059,
+  "seconds": 3.9295,
+  "encodeSeconds": 3.5107,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

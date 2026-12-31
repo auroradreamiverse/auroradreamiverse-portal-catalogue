@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Flying fish / turnaround",
+  "sourceSha256": "043ee4e063b6021ba2dd6c6852f017da9b0fc3511accce5c6801d763a3ebeecc",
+  "inputSha256": "d66911a9052a31b4e47a2d97877afbc84fd87789af3d56cad5d9f82593f93b43",
+  "inputBytes": 1539631,
+  "rgb8Sha256": "d5f6a870848bec7d61cd740079f0710d50fc3129cff86126501ab57b5f113d1d",
+  "sha256": "ca36286b9633ac12611d3aeb4f6f80a298294497d8e478bc17a299d24a7a2988",
+  "bytes": 2103791,
+  "seconds": 2.4734,
+  "encodeSeconds": 2.1299,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

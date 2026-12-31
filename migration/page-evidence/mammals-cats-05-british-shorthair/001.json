@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  BRITISH SHORTHAIR - QUADRUPED ASSEMBLY",
+  "sourceSha256": "e6adb194dd899e5780a775ffa2216711a396988ab0070cc57d3b173b1a4fd2b1",
+  "inputSha256": "161d4ee8d512aa267d56b042cbd882bb98b3cf3fe0223a24c874a0c72ef88242",
+  "inputBytes": 2165653,
+  "rgb8Sha256": "51bc60778265219c0ff4b8ef501d47890d304806a564cf0885f79efe5d0afe3e",
+  "sha256": "2c8e7828ebc3601bdfe61497cbf48111ac65c6f49cb8246e9cd1bdefcb0af36c",
+  "bytes": 2784733,
+  "seconds": 2.9627,
+  "encodeSeconds": 2.5502,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

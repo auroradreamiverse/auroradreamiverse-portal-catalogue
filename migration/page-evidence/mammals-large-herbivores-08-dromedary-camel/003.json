@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  DROMEDARY CAMEL - STATIC POSE STUDIES",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "48ed5b03ab40f0b4096cab07e2e0da6ba9eb2c0359c14c773ef239b48921ab2d",
+  "inputBytes": 2436796,
+  "rgb8Sha256": "30a6532545db76d202fe64e42fd26d3abee99a5f94a9e6ac0cda798d82f0738d",
+  "sha256": "424ecbf90496c533fb61fb74bd3ee7a5eb937e52ad2f18be19ca9b4e0da2a6d4",
+  "bytes": 3078435,
+  "seconds": 3.2271,
+  "encodeSeconds": 2.7884,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

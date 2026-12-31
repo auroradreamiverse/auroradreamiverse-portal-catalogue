@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Dark elf / rig and production controls",
+  "sourceSha256": "f40071db643db9efc8cd3eebc4182a4a0a38e10c6946ff51ec5b3f65ec124bf1",
+  "inputSha256": "d0e8dd046de434d523cc2152b70d5d1c1456bd87484b1849d8cbbe221a90164f",
+  "inputBytes": 530117,
+  "rgb8Sha256": "29cfda743182c3bab3d307567ee274b0d4a1bf4022e3ed08b18a49327dc33ddc",
+  "sha256": "3a05c57567cb45919972f2df1f73f70ab1bd6ded3fb1f377f28c583015517ebf",
+  "bytes": 1541923,
+  "seconds": 2.6988,
+  "encodeSeconds": 2.3315,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

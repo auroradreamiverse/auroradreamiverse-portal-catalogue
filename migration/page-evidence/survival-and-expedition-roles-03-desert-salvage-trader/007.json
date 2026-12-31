@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: 07  DESERT SALVAGE TRADER - VISUAL STYLES 01-05",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "900ad43f2569eebf4916a01e04190e2408eebccd116680e0d7611a5d3557cfb5",
+  "inputBytes": 2494519,
+  "rgb8Sha256": "0c314c56568f92f6fe1ad162a805d6f4dbc1ac32c7b3852e1b7bb048273f03b0",
+  "sha256": "b87660441b65f65b18f52ff0499ead23d1207aee8669ad21cca2f6779e364570",
+  "bytes": 3384971,
+  "seconds": 3.8903,
+  "encodeSeconds": 3.4358,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Red fox / Resting pose",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "7cc588a6ddf250d0da22d384701ab02afae9bc4980019071b64118b4200d0cfe",
+  "inputBytes": 4370770,
+  "rgb8Sha256": "cf833f48e62edff516a34bae81f84c2494ebb1d5692eeff2cc66cb826689da71",
+  "sha256": "5af3ff82830eb86e80d589fc2643070cdd4b13082264af6e96d494ef9649bee7",
+  "bytes": 5780486,
+  "seconds": 4.895,
+  "encodeSeconds": 4.3908,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

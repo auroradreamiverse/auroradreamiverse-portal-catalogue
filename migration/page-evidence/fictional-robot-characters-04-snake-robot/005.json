@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Lateral slithering loop",
+  "sourceSha256": "49ba620c2acd660205108896c27c32be620120fee8dcaf1db8faae1bdf1bdffc",
+  "inputSha256": "abec37e41f80844eecbe03cf77959dde385e4d2c519a759a64befe0175d57f77",
+  "inputBytes": 983146,
+  "rgb8Sha256": "ab4df31dc7b2d40e23faca18f1a391d72679d1e4543efc990c1b67e3e53ab663",
+  "sha256": "308a9447bfb01a0421218b4973307e1a7e9abf2733fbc0ed685f03f7f58d626e",
+  "bytes": 1497289,
+  "seconds": 1.8167,
+  "encodeSeconds": 1.5571,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

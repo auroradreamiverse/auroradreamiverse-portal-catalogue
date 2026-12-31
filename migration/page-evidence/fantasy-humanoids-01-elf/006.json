@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Elf / motion timing and mechanics",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "42a60ee91c3e78b27ad0ec77c11aeb511db0c79d8401578ece137818c57cfa92",
+  "inputBytes": 598817,
+  "rgb8Sha256": "ec9f32fc6d68f858d41df66ad27b7860e627e8490f2c7726d3fc13e4f84ec984",
+  "sha256": "38914e34cadb21da53376da756109fe10a3f5b061a169cdeabf10445f37760b5",
+  "bytes": 1469440,
+  "seconds": 2.5035,
+  "encodeSeconds": 2.1695,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

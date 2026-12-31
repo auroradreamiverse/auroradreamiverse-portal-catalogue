@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Common tern / rig and production controls",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "8c96aaf340d57d7b05d1166360db28889745a6411db2d7ae6a1d41e9d94e2f26",
+  "inputBytes": 592590,
+  "rgb8Sha256": "488e28e3b58b6e0c3a180955047e6e2f85394a90db09adb31c09cade385469a7",
+  "sha256": "dd500e2ba9c238db70568eab11386bfa211d539d9603deaabf028292abadeed2",
+  "bytes": 1679748,
+  "seconds": 2.1746,
+  "encodeSeconds": 1.8812,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  SIAMESE CAT - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "bd7c299ac0aa32d5eff562af4f1a93d42822370630ddd70cd54cfc2af7f54aa4",
+  "inputBytes": 1198689,
+  "rgb8Sha256": "b97c441cb85b811d368251311fa43451850e614e75631f1fd05d5ec35e4296a3",
+  "sha256": "0fae47fa754c7a9cefa459fade9a1cd113a32a2a0f7772ba1e72c85078d58245",
+  "bytes": 2026288,
+  "seconds": 2.3593,
+  "encodeSeconds": 2.0213,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

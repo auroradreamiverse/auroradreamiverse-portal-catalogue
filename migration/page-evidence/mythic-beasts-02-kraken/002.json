@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Kraken / anatomy and materials",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "f4ebf65e79376cac3cc58a88d1f389218e1fa3677966aafa949ae33a10e4c55d",
+  "inputBytes": 5773339,
+  "rgb8Sha256": "d03c1065dff4c0fd78f6e6001022957b1946a0e6876aa1a8d47ebd910d7e50ea",
+  "sha256": "1d99307e3946903f43f1c877bf3c64505fb0afb520e035e970b03d47183f7396",
+  "bytes": 6999768,
+  "seconds": 5.7999,
+  "encodeSeconds": 5.0182,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

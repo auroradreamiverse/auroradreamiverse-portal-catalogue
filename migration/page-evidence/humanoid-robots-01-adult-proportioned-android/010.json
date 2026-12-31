@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Adult-proportioned android / catalogue coverage and acceptance",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "feb56d1be5a91f5784707476549ad1a1c8e7ea1c844fd8041d7b2cfab06d02d5",
+  "inputBytes": 655566,
+  "rgb8Sha256": "a5b595d4ed72676812fb35055e6c7d816fb2dfd08cb985e20505bc35383bdea5",
+  "sha256": "a2f5a179a1d0ef1373ebc40c09ca91e8037a4cf5fd64add212090d666b2d3032",
+  "bytes": 1964177,
+  "seconds": 2.7971,
+  "encodeSeconds": 2.459,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

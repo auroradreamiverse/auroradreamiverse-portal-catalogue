@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  TEACHER - FIT, PROPS & CONTROLS",
+  "sourceSha256": "3debeb4b38791c9ad4b4d4ad132366977f3bb14105c5027b37cad0c0f2c450f4",
+  "inputSha256": "4c683c1e244c305fe5a3b06d6447ce2abd7a920e419f70a89bd12599a67aa1e3",
+  "inputBytes": 1535653,
+  "rgb8Sha256": "dddd506a2dea467d022a39fd5508186c9a0a6f4d8ad7ac2e22c00fac2ea6ddcf",
+  "sha256": "88c312c963fcd95a70eafa9be57effb7e23fd353fa53834b02d2111cad1287b0",
+  "bytes": 2348907,
+  "seconds": 2.8436,
+  "encodeSeconds": 2.3873,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

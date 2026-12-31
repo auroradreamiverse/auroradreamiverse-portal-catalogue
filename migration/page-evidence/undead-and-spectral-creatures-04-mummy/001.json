@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Mummy / turnaround",
+  "sourceSha256": "59dfb11a94cd3af1a532a54ac54e859b711d84c13051ceec325f6ab5945b9f95",
+  "inputSha256": "ef4b7a0360af3eefdd5fce0999aa4d53aeecc9477b62096ff2dadb7f2070868b",
+  "inputBytes": 1034379,
+  "rgb8Sha256": "a736f86dbd53c75fd4cf929126d0a075a6ba44b544d545515b8d9c2ee2552d52",
+  "sha256": "7cbf37b66b10328d2324d903d8641cd9fd13c12550360c1ebc42ad594cc50013",
+  "bytes": 1539223,
+  "seconds": 2.0696,
+  "encodeSeconds": 1.7033,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

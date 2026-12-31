@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Raccoon / turnaround",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "0da16eae83d90752dbef28c185fcf2bff3a4c2d828adf9559d57ba99a4ee13e9",
+  "inputBytes": 3928702,
+  "rgb8Sha256": "b87030cf6a8244ebd775ca8a73399c1bbb9099228ce701c7a828113258e236a2",
+  "sha256": "195c45c083c878a5bd93e6a2d9d87c4112403bca35b2c753f2a9da39c36ce47d",
+  "bytes": 5010389,
+  "seconds": 4.4796,
+  "encodeSeconds": 3.9476,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

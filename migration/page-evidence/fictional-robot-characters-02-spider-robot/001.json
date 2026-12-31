@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Spider robot / turnaround",
+  "sourceSha256": "6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b",
+  "inputSha256": "5ccbb559a246633a10d68488415c8832b3501cd50c1443157ef161fcc45dc068",
+  "inputBytes": 1421036,
+  "rgb8Sha256": "a36f8f1c3a902557cf81b2177b90711c2622cb875621bbac784ac707d6b61232",
+  "sha256": "0e5e7bf998657754151ae6481ba942734fbe00a8b2a9af8e44e94423de617099",
+  "bytes": 1856276,
+  "seconds": 2.2779,
+  "encodeSeconds": 1.9551,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

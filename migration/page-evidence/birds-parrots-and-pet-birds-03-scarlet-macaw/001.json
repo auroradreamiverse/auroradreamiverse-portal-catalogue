@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Scarlet macaw / turnaround",
+  "sourceSha256": "acccae0681cc2cb5e21c9bf4e324f1528f7bd5cf1c7323a0ec7a632c12cd8f39",
+  "inputSha256": "01a5bc8295608009f8562a9f22ea6651abe34343a2a7613e10a61000b5ae0ebf",
+  "inputBytes": 1817804,
+  "rgb8Sha256": "9535640f49a620d10d9a02604ae72432b94ee9658b6867afcc865387078b548d",
+  "sha256": "617c24e80146f7355a5feeb340f2f4aa1da865ee9df6c9442627e1c119c4784e",
+  "bytes": 2265068,
+  "seconds": 2.0498,
+  "encodeSeconds": 1.7256,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

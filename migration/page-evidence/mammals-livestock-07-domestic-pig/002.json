@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  DOMESTIC PIG - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064",
+  "inputSha256": "ac840451f56673a3101bf887ea58522aa88a7deb17c643e1bde7251d49e3a4b4",
+  "inputBytes": 2795691,
+  "rgb8Sha256": "eab122cdfe634818c3e702b3d628770aa476d071bc9c0b352f1971a279185faa",
+  "sha256": "92ddf174edc1ebdde00753864e99ce0cc84b5daf4801fffed6b17d6bf59e8c10",
+  "bytes": 3517552,
+  "seconds": 2.8831,
+  "encodeSeconds": 2.4403,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

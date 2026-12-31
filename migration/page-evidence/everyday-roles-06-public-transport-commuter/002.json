@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 PUBLIC-TRANSPORT COMMUTER - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "ced4be94a6a1838520ce474772b1a415373da1148524acf5caf94a38724f6ae5",
+  "inputBytes": 2197174,
+  "rgb8Sha256": "a59f3987490ce3f8b200d21f3daa8e15715ee81d8d8d5c80cc4a58a8f9267637",
+  "sha256": "eb14e78c15e3d9e8e30e3784522e3e647768a4c0f923524730f400a541255d61",
+  "bytes": 3617338,
+  "seconds": 3.4868,
+  "encodeSeconds": 3.0084,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

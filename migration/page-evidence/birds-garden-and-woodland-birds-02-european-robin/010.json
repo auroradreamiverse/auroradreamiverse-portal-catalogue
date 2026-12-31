@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: European robin / catalogue coverage and acceptance",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "385c7dc572fdf4ca02ff655515eec7195489a3f83a5f39817475426d0cace0b8",
+  "inputBytes": 549096,
+  "rgb8Sha256": "975b84e284a4af1b89ed89d57e13168dd73094930ad6fe49be48d5a4073b9d9e",
+  "sha256": "9fdc96299fcd45751edac905f866998205f0e3732ea315fc2ddced972c2f69fc",
+  "bytes": 1618994,
+  "seconds": 2.4081,
+  "encodeSeconds": 2.0215,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

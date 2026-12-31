@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Kitchen assistant robot / visual styles 06-10",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "1ab5b8984a3efd216b6c38fa51c339704b512261b453162f4cbf7c570e813e36",
+  "inputBytes": 3509015,
+  "rgb8Sha256": "0ced187757e6cc850d8ef2dbb9f13a92714dd2eafa89387e2e493ca379fcc19e",
+  "sha256": "c509233b0b5f9ab91e3ea460c055fad523116c1fe0bf9abd85ec63dcf4c3ee87",
+  "bytes": 4332840,
+  "seconds": 3.4984,
+  "encodeSeconds": 2.9998,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  YOUNG BOY - STATIC POSE STUDIES",
+  "sourceSha256": "200cbaf0ad9382c526ea012311b54b6948ea97eb8d921d7d7f62eb5de7186459",
+  "inputSha256": "6464df9a01ee52946a6ac39ac985027da1669b3fd065f80a5d9617d33c858bd0",
+  "inputBytes": 2426088,
+  "rgb8Sha256": "655b9f7d9464d59c2aeddb3eb4004010b689cbafbe6941f829add57fb1ae2529",
+  "sha256": "63d7aa4bc514b7e7205611ab76884ffa2bad41611f28c9648b9abc603c31e360",
+  "bytes": 3596438,
+  "seconds": 2.7993,
+  "encodeSeconds": 2.4346,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

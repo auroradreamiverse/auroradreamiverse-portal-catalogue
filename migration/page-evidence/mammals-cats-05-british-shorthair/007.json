@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  BRITISH SHORTHAIR - VISUAL STYLES 06-10",
+  "sourceSha256": "e6adb194dd899e5780a775ffa2216711a396988ab0070cc57d3b173b1a4fd2b1",
+  "inputSha256": "27711aaed980110a12db7cee2ae11797e9fdb92c229072563905ba5238ed429a",
+  "inputBytes": 1864603,
+  "rgb8Sha256": "286641d346bee52cd8ba09b21e029fd385c1ddb175ac778ce9fcac1d3556f1ca",
+  "sha256": "f4db4110808c9945949ddfe9bde9a192d5b9ec8858f190dd846eee6d3d17ea68",
+  "bytes": 2373701,
+  "seconds": 2.4398,
+  "encodeSeconds": 2.0956,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

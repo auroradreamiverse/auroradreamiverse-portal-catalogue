@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Common blackbird / timing and motion controls",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "422c9941918b3a94c7006fe289458646c08babdd30822ba4575b3f2731c68ce6",
+  "inputBytes": 865244,
+  "rgb8Sha256": "7711fb210b8530f004493d788eb733a32ac8e72cd3d19835a1df50c54fd1b610",
+  "sha256": "6739cc1f1120874bd909b9101c821539b3d758ec4fa5c6ca2e8b7e57b19731ec",
+  "bytes": 1756176,
+  "seconds": 2.1809,
+  "encodeSeconds": 1.8834,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

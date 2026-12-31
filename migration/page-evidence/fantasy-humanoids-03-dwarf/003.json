@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Dwarf / seated resting pose",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "0542731fa353b460bfc9791acfc4c8fba6d364f1a9ae05ae7d02623efb8d58cb",
+  "inputBytes": 2564328,
+  "rgb8Sha256": "9f618ed5c15a6cfe8d8da82ff6b123228cbccd78e252f2cd19036da9454f448c",
+  "sha256": "026b009e963a6c2c3ee9754e20c73fa2883bcbf335596e186d2b17ed7365b595",
+  "bytes": 3582779,
+  "seconds": 3.7488,
+  "encodeSeconds": 3.2449,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Heavy stride cycle",
+  "sourceSha256": "f9f9813ee64b3f2eac3e1f2216b827f4bb7cbdd879743300e18aefd8c6a12e4d",
+  "inputSha256": "3087450a47c48affd88ffe92dcbfc76e548330b3668ff08c742331d545191457",
+  "inputBytes": 1596840,
+  "rgb8Sha256": "391c84f07aebe05c93362445f72f86531b11bf9c69302d1c7c3fe38b5a125b42",
+  "sha256": "eb7b72cf44d5cc22cb5bb7fd94cac86315a9b748af50ffc0e41bd2f631c0c389",
+  "bytes": 1992877,
+  "seconds": 2.4541,
+  "encodeSeconds": 2.1521,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

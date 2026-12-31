@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Emperor penguin / timing and motion controls",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "cdd2f67a40d3c8102377fca390b9ae660593ff021bee4586b2182ad0af76f6e2",
+  "inputBytes": 930165,
+  "rgb8Sha256": "959ef773ec1398b4bb3f4b59b4f395f982a19a258896b5dd26e15b24575471b9",
+  "sha256": "fc90d15ddd9443ede5433f59958877dba3cbd44a58240dcff00300087e352248",
+  "bytes": 1938431,
+  "seconds": 2.4687,
+  "encodeSeconds": 2.1557,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

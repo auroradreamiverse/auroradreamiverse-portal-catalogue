@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Hummingbird / motion key-pose studies",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "6754531fa47d1f69785d1134fdae5eab5f2f198b40680bebd4186cc445f6880a",
+  "inputBytes": 3242977,
+  "rgb8Sha256": "23772c1c1ef1ae6783c8d69434fe57c8ed96ca7dd49eb32db557d8e1deff00e5",
+  "sha256": "0c133583163cade5dd69bf4362d061507f716ad5210c50cc13053bbed22d4dd1",
+  "bytes": 4259899,
+  "seconds": 3.3804,
+  "encodeSeconds": 2.8882,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

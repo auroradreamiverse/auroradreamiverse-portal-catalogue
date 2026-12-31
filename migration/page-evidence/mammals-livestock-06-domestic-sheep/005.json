@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  DOMESTIC SHEEP - CONTACT AND RIG PLAN",
+  "sourceSha256": "1c92b23f9a05e1442dcff0935e103a440a2215048f4668e8b3e51a55ed1f1e28",
+  "inputSha256": "8829cb74144cce9baf9c293cff05135740bb7fa328750caf795b5631d2bb6611",
+  "inputBytes": 1107682,
+  "rgb8Sha256": "79469d3654527e0060fd0f4b99d244efc8e135fa13f1cc2393610f39683f22a5",
+  "sha256": "02dfb89e393d01cba115c2e1f06a81fb25063d5c789295b41dc5ff121274af1b",
+  "bytes": 1937393,
+  "seconds": 2.4482,
+  "encodeSeconds": 2.1446,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

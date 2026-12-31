@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Black kite / turnaround",
+  "sourceSha256": "6c7f7fc1bdeedc07c9877568b454e1f36303fd3f36d89a905fde7e690bf772c9",
+  "inputSha256": "49b3038ae270539544bfb4535561a28a1f4b2b67426797c880be0e95502a19e3",
+  "inputBytes": 2715470,
+  "rgb8Sha256": "0640e5fbb2fc2aab07213093ead84bae34282acedc528c443eef34a194d75238",
+  "sha256": "1ea9095340c44a5139f1c0f81bc77249cc479723f8d0495ef14da63774088aa7",
+  "bytes": 3245853,
+  "seconds": 2.6772,
+  "encodeSeconds": 2.2762,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

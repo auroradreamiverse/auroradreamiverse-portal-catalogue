@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Gymnast - fitted assembly",
+  "sourceSha256": "2c32de6888ce2849c5c95ba510ab523e7faaa8f0f766ecb6c186327d42345b6d",
+  "inputSha256": "95ccad0875d5d2f27b4efef2c186d6ed1042407a896877bb27140124fd2abcf6",
+  "inputBytes": 2728637,
+  "rgb8Sha256": "ee708eef2249f9d485810a2ae97469a5bfbc3c098da8c3893f43b9744a05669c",
+  "sha256": "639eef0ec7b7355ec59ac064fc5600ae5ec963cb866170ccbea13b21ed245783",
+  "bytes": 3707799,
+  "seconds": 2.7863,
+  "encodeSeconds": 2.3986,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

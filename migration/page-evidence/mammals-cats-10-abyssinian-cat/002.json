@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  ABYSSINIAN CAT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "e9cc4f665ffaeac65703e40beacab92468c697a98dcc3f049d0a52f82f5c60a0",
+  "inputBytes": 2764235,
+  "rgb8Sha256": "2a0fed5fea5a3912cb29d5e83e5541a223e2d5baa172aeb89a3ccd0f795a676b",
+  "sha256": "1d130f9e944f466291b47455a3ebdd5a7153b3623a973ff91ae4b004a7da6002",
+  "bytes": 3395493,
+  "seconds": 3.5953,
+  "encodeSeconds": 3.1419,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

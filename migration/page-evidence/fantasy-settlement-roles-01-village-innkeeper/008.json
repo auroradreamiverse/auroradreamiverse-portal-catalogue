@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  VILLAGE INNKEEPER — EXACT CATALOGUE BRIEF",
+  "sourceSha256": "6a3d6efbac1ccb49adb5d631e78badf41c157dd6f55d0e2db051e45f7ed60123",
+  "inputSha256": "29d5bee0a7ecf48c8e8b12a419a57d808177395880c6dd70d7f2f986a1ba5c16",
+  "inputBytes": 407419,
+  "rgb8Sha256": "4d65732b5e20f54fbdd13f14dcad17a6ab94967a7d495c9436123e1b4962ece9",
+  "sha256": "f48822a458faff3abb0166ec2d5f6940751d393987c413fa45f6c4c234d8f3fb",
+  "bytes": 1171179,
+  "seconds": 1.5842,
+  "encodeSeconds": 1.327,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  OLDER BOY - CHARACTER ASSEMBLY",
+  "sourceSha256": "23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0",
+  "inputSha256": "8da49a4864139ea258b569750511c3c11cef0ec50da922cc8072f2a02ed4a780",
+  "inputBytes": 2723497,
+  "rgb8Sha256": "d5057118311e8d8047d6bb8e5eb3d76ea73052738dae3ad1b1bf1bc9280bcad6",
+  "sha256": "45d82c218d4fd9c6e5e7523e994ab0673c22f41e4e57da3c6a39bfac5a7008d4",
+  "bytes": 3520168,
+  "seconds": 3.0263,
+  "encodeSeconds": 2.609,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

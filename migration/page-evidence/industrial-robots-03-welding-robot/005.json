@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Weld-seam travel motion",
+  "sourceSha256": "2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d",
+  "inputSha256": "265acbe54e2100542e197e94da8ca293ff26862d0ecbbaf0f2f7448dcf6ee08a",
+  "inputBytes": 1229716,
+  "rgb8Sha256": "b9e1d31464fb5439cce35ba9b0d426b75b6dbcb8849984c32d65c1bad2421ca6",
+  "sha256": "4ae49b8670b43cb29cbecc4c660010cfa4cc8a521af9a1096caaa273ef2ddabd",
+  "bytes": 1711386,
+  "seconds": 2.2063,
+  "encodeSeconds": 1.9083,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

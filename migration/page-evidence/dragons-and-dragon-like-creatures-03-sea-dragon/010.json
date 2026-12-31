@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Sea dragon / catalogue coverage and acceptance",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "c26625eb62f17a58233d276a31f0def55b8eb490519daf18b7dfeeda3449bced",
+  "inputBytes": 603257,
+  "rgb8Sha256": "282f5d579551e9afd46cf8eac51d917618813e2e2aaba71e3381be8f143452bc",
+  "sha256": "4ed506dbcc35703bb3d3c0af0a809feccc3ff30f6b17cad461f1e5613afd7039",
+  "bytes": 1938139,
+  "seconds": 2.4696,
+  "encodeSeconds": 2.166,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

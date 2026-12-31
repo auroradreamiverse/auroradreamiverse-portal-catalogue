@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  TEENAGE BOY - VISUAL STYLES 06-10",
+  "sourceSha256": "8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8",
+  "inputSha256": "7fe6e165b9245bd365d549faa95a78494d958185a5ce5b75a4e131405e3c9efa",
+  "inputBytes": 2200349,
+  "rgb8Sha256": "cd88bccf3a54bb51a9a42e89550ff79af5bcecd8317bf7b67654530cbfe8b704",
+  "sha256": "42f17eb5c9f16b9c62f8ef066eb6a168fbdf49bc650727fb7fcd84cf99901a9a",
+  "bytes": 3079621,
+  "seconds": 3.2827,
+  "encodeSeconds": 2.904,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

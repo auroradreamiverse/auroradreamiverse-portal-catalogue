@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Blue jay / catalogue coverage and acceptance",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "520e839d6ea643edfad73b7891e4a0f70bdb21a7ed670a884eb905b81ab4f530",
+  "inputBytes": 553184,
+  "rgb8Sha256": "c044d79bba7cd780141470c2cb44751dfbe9d90cc609e36e2af47f8389320aa0",
+  "sha256": "4ee91814f41cfea65b3dc3bdaef86ea40c126b9e3f6fb38841abd73f31b79596",
+  "bytes": 1611959,
+  "seconds": 2.1799,
+  "encodeSeconds": 1.88,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

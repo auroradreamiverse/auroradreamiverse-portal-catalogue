@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Komodo dragon / gait timing and contact mechanics",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "1cd6eeadbba5e4b1243c12d63cbc6eb985d01c5d5d5842a955f2f7b29eea50a7",
+  "inputBytes": 860317,
+  "rgb8Sha256": "dc8afce07d54d253739a85010fc37417995d0f8ab39e1ac6af5d8582bd581384",
+  "sha256": "7c9ad9ce65262611192e2c3a13b9460983bdd177b2d8db1037a7394fb71a3865",
+  "bytes": 1893146,
+  "seconds": 3.1491,
+  "encodeSeconds": 2.8548,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

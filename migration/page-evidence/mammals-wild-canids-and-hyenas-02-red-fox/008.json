@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Red fox / Visual styles 01-05",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "765d5815ff9f4e32338d1faa7ae9bf4dd057f078d0e52736110ed7233988355c",
+  "inputBytes": 2977227,
+  "rgb8Sha256": "e7d59e6fccefbb96ad7e511e8c80a86ec527448e303c702290f2b7ac584e448c",
+  "sha256": "3af0f0c1196130510d59a532e72061f1c4d44136cef036fcd6d9f948bcc563ff",
+  "bytes": 3670931,
+  "seconds": 3.6121,
+  "encodeSeconds": 3.0046,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

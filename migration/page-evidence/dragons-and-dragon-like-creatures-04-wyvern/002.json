@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Wyvern / anatomy and materials",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "5be0ded5aaf8e8e3649d854f5958d98ea05ed2f73b4053296aa9a54affaddda7",
+  "inputBytes": 5433753,
+  "rgb8Sha256": "819b647a0f99d3fd3405a84fe3ff987d87efbad97c862e755de4c9c19fa2a1f7",
+  "sha256": "7a08f75c9f1b5b70dd48cce08bea7d091ce7ad3115d0866ed5abba51ff417cf3",
+  "bytes": 6504553,
+  "seconds": 5.3243,
+  "encodeSeconds": 4.7281,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

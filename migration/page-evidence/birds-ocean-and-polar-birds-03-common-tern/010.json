@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Common tern / catalogue coverage and acceptance",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "16da744604d2aee1b9c059b560585d74afd065bd86da561eaee4ccbdf6496ca5",
+  "inputBytes": 523336,
+  "rgb8Sha256": "9ddcce53cee31de23c4392b82c98e2be3737f2ede0f8123c218602ad312bf2ac",
+  "sha256": "4252b555ad5b4464af0447688140a2984bfe2ca92bceebb0cab551a29b267cd2",
+  "bytes": 1568567,
+  "seconds": 1.9042,
+  "encodeSeconds": 1.5567,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Honey bee / perched wings-visible pose",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "e45307b3de82e52ff9aa78dd27f8ad16995f5643bd8a023df7b78a90fe93ccd3",
+  "inputBytes": 2540753,
+  "rgb8Sha256": "5a4c291e695b8101fd065d2baba4f14aa44cea171c86637c9e931b721d82a202",
+  "sha256": "265f82162585d0c54d892ef41333b55fc64faa6f555692b19d725d18c543c43e",
+  "bytes": 3356994,
+  "seconds": 3.9132,
+  "encodeSeconds": 3.3297,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

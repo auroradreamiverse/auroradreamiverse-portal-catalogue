@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: American alligator / surface swimming loop",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "16c644dfaed080a1eca21a84b905f0576d0ee8c44abf631aa8c14c8b4ea7d654",
+  "inputBytes": 6536446,
+  "rgb8Sha256": "91aa2cc55c2cb61ee6bd368a7241bd078078fec2066ec4e82388126658f0dde0",
+  "sha256": "08e38f60998cadef1e372de84f68bf5e31669e8d224d749243df50fa556ab4ac",
+  "bytes": 7436237,
+  "seconds": 5.54,
+  "encodeSeconds": 4.9667,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

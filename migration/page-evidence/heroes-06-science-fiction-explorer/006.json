@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Inspect with scanner",
+  "sourceSha256": "b0e05cabfb24cddd7d508783b45da16289b03354467a79d2cc4e619dcccbb9a0",
+  "inputSha256": "2e54e96ef02de12bb99d0a98127eccbdd3bcaa1da9fd46001904ea27c65a156b",
+  "inputBytes": 2724205,
+  "rgb8Sha256": "9c4209b24e99221e586c4afc8fb452b4883cd54da43af3f9f3bffc39e5e3a1a4",
+  "sha256": "ec2e68e776b2863a158f33262455bd41f64b8fa58513ad16752a5646535f3de4",
+  "bytes": 3176143,
+  "seconds": 3.678,
+  "encodeSeconds": 3.3009,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

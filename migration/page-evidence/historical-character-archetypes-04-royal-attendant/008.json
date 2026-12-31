@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  ROYAL ATTENDANT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "834a96705b710af31f7cc56e5dbf6ac1a964e1cfdc51156186a551a77236de33",
+  "inputBytes": 551870,
+  "rgb8Sha256": "0dd87cd6a88168cc3fd0d64ca952b3b753c435a0444e29e369a05dc9e99ef069",
+  "sha256": "d7c5bbc7b3e10c2d4b6ceabd7f1a68f0aeceba56474b4c0897eefd93acd480d0",
+  "bytes": 1323137,
+  "seconds": 2.0974,
+  "encodeSeconds": 1.7793,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

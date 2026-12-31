@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Retro tin robot / visual styles 01-05",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "d6b11f95fe9c38c8c43d10c2dd96e70bd7a3a8a3fc8b35f38d4b94ddca39f97a",
+  "inputBytes": 3572459,
+  "rgb8Sha256": "bf031abc928943088752b38dc8c8535b6a91df6054828638ff714ea2d4fea83d",
+  "sha256": "311e87f99d02cee06b132dc744d00d4295c0f63afdc1bfa9e5c91801919680f7",
+  "bytes": 4321607,
+  "seconds": 4.0817,
+  "encodeSeconds": 3.654,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

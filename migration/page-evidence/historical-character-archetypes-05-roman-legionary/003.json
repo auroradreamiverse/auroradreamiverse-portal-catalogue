@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  ROMAN LEGIONARY - STATIC POSE STUDIES",
+  "sourceSha256": "843eda42c5caf9b5657d03d3d9c30a10c4739ceb442e4c671cd0b4f46519da69",
+  "inputSha256": "cfa7180cbb0c768f9d1d6bf376b0e458c20de55a838e46fff802eb3ff72ecac6",
+  "inputBytes": 2488585,
+  "rgb8Sha256": "c523ad3e2a9f885a3f0412befbccc0ac72fdf8c3c282d75f51eee1f484042330",
+  "sha256": "f681408d6b9003233a452aefa754b36d7ae328584192b2aa345fe85fccb4089e",
+  "bytes": 3468709,
+  "seconds": 3.8794,
+  "encodeSeconds": 3.4764,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  ROYAL ATTENDANT - CHARACTER ASSEMBLY",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "4872ab016d72d48b40372715bc5d8d23534ca0bc072616dfbf31a0e6bf78c4e8",
+  "inputBytes": 2062358,
+  "rgb8Sha256": "232a6c903dbdba9670957d7ca94b27e0c86a9f27b6bfd178e1d91c6cb396ce8a",
+  "sha256": "113a632e282756cd61e3a46bfd1b5dab40dfb82b06b3d4b247e905d909c61373",
+  "bytes": 3326195,
+  "seconds": 3.6707,
+  "encodeSeconds": 3.1415,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

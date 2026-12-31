@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Common blackbird / turnaround",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "59e4f6ab3d74cc71953f2eadb572179e5d2f892061d90bf88e8fbb4de8dfeefb",
+  "inputBytes": 2938959,
+  "rgb8Sha256": "cd6e5f019c3f20f7544dcfe2c08b65e5ab76121d9fd7543fa9c003820eefcd3f",
+  "sha256": "bdc65bedc7a9296e7dcb213e89badb7e896a5a711772d20d1116258b9a8e591b",
+  "bytes": 4450057,
+  "seconds": 3.4009,
+  "encodeSeconds": 2.8971,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

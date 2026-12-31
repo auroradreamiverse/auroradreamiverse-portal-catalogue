@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  MIDDLE-AGED WOMAN - STATIC POSE STUDIES",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "fb44156e2718e9e941ad650f592b0b3fccebef2f21606a1f666997188555d6ae",
+  "inputBytes": 2493821,
+  "rgb8Sha256": "c7d621834ade23d3905d2b370244395e4a614c4c394764506820a58e19f0c23c",
+  "sha256": "9f02490233c5ca23f832f101087854462ce7b1bd879486608f6de8337027eb6a",
+  "bytes": 3555848,
+  "seconds": 3.6706,
+  "encodeSeconds": 3.2318,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

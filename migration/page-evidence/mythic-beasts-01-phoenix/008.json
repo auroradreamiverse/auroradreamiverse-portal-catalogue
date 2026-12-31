@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Phoenix / visual styles 01-05",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "231822f618170f658de6b414facea69e91045401318544cd73fa1f9b48c6de62",
+  "inputBytes": 3820261,
+  "rgb8Sha256": "38991243c451cd8c9f430818d2e0ed706bc2388846c87fda5531e7b7e158369f",
+  "sha256": "baa4ae4364889edfcf54e82963b202d094f0dddef8090524a0ed6880f950ef47",
+  "bytes": 4655762,
+  "seconds": 4.4532,
+  "encodeSeconds": 3.892,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

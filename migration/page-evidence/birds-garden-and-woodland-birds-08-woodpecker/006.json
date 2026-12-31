@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Woodpecker / timing and motion controls",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "bf78a94aa180cb360cb4c31172facbd2f1a26d801407961145f34cf3b0357640",
+  "inputBytes": 866178,
+  "rgb8Sha256": "2d52b7538cb28ded310dab7e813b3cca5ee4a469c7a876f5f2831f09ffa48f0c",
+  "sha256": "8cad59e2e1cf25730abba6c1587aec39261bd5730d66a0d33bbd150e760a4b8d",
+  "bytes": 1782130,
+  "seconds": 2.3154,
+  "encodeSeconds": 2.0213,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

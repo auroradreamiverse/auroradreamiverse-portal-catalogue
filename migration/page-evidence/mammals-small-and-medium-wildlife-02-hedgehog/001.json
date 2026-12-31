@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Hedgehog / turnaround",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "b5085e847268f2a5472e1930371e70b43beefe106d8e408b05e2bae1ad73cd12",
+  "inputBytes": 4840518,
+  "rgb8Sha256": "0b6044ef8f4515f46155ac9242915566b567805c682cbe4dcc13728adfc11bc4",
+  "sha256": "95665e8fd38c1826ae5766c94f778b1c4925a5527ad3a1dd9972c88b988aae2e",
+  "bytes": 6061161,
+  "seconds": 4.8525,
+  "encodeSeconds": 4.279,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Dwarf / identity and turnaround",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "f58f6d8eb44cbcb81044e320430e41aa773fb66f8128e406e026f731de1f512f",
+  "inputBytes": 3584541,
+  "rgb8Sha256": "53f90f051a38eb9f137f0c796d7f5fb27c3ba206c832d6424f4b5f0e20ae74cf",
+  "sha256": "24f2664269d624b33d74ca2617e1dbff08fb2da07299748df872b5aef4fa89d5",
+  "bytes": 4908280,
+  "seconds": 3.9445,
+  "encodeSeconds": 3.4429,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

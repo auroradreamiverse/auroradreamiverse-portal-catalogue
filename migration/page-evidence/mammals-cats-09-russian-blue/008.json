@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  RUSSIAN BLUE - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "420c09e73bcd59a8c5dd03244c243cd1010a68fe1c7170e85e2d87f58f749df3",
+  "inputBytes": 437769,
+  "rgb8Sha256": "41f41b61d1c3b9f607641d31e27b9363f9e4e5b2a9665931424355d3116b3c2f",
+  "sha256": "7f7cf89b12a494c3af9f66a672bd0a4b1b8e9dc00af02d4f5d439b19f973af0f",
+  "bytes": 981818,
+  "seconds": 1.5768,
+  "encodeSeconds": 1.3715,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

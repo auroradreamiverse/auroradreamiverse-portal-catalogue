@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 07: Strutting cycle",
+  "sourceSha256": "0d8537b4096773c4e9111943776b28326ecb25cf5efc93c13ebf5892ce3ec981",
+  "inputSha256": "55bea2e382dfe6a29459812cce1c6fea14782cf854ed355889a2f93e8be1afd3",
+  "inputBytes": 3627477,
+  "rgb8Sha256": "9f2d43ed0b4ba5f457ac1671f7dfa0a273cc8ac6e4e1b2c88ca463ca3fd07b13",
+  "sha256": "7b32d9ea58cb355c03198d2fdb3530fbf6b5d371f6c055b5deae82850d06b04b",
+  "bytes": 4445940,
+  "seconds": 3.5055,
+  "encodeSeconds": 3.0932,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Water monitor / catalogue coverage and acceptance",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "a9445a0de4bb6f4d1ef7ecea287838a71af397ecbfd71dc4a2c82063bf927f36",
+  "inputBytes": 554949,
+  "rgb8Sha256": "11edb3f316b53e6b6c8303e2ca623aa1025a6c5bbaf3641edb58a143c789e2dd",
+  "sha256": "aa127d8702be61a1ee46613844380a20356b0f0ba63af18b558e5a5b0e5a4093",
+  "bytes": 1521607,
+  "seconds": 2.3911,
+  "encodeSeconds": 2.1152,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

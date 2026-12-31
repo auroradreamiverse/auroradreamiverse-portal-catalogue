@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Horned infernal brute / visual styles 06-10",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "5cf2269c1e65b9457b1b7c79fc749b33aaf6f4a846e066baf6040d1b99d4034f",
+  "inputBytes": 3921411,
+  "rgb8Sha256": "c2ea425f0a395fed54018d81de1911dbcaa094623123937a25e39681db51b70f",
+  "sha256": "81cb0b9cff91b721186bc525887c33412b7deb976a3d923eeafb8f0b8f53021e",
+  "bytes": 4701933,
+  "seconds": 3.6609,
+  "encodeSeconds": 3.1864,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Chameleon / contact and independent props",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "084e0f2236ecc8cbbfc50ba4152a5a5158eb7b51b611e7857c14fd798a24e1d2",
+  "inputBytes": 3147671,
+  "rgb8Sha256": "ebfb10a0748c52de3aa4907a570157a58cf28ab54f2b566cced5c3ad651861ff",
+  "sha256": "7f3625c0e2f276bc929038101a3ff93750bffde128f956aa75966692f4a65dcd",
+  "bytes": 4317328,
+  "seconds": 4.8778,
+  "encodeSeconds": 4.3572,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

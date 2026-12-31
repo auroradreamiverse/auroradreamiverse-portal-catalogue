@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Armoured humanoid robot / kneeling brace pose",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "59a29d1ce17fa5bbb254ea5bab0ce0063928544dfa317f34fbc86c2ad448c959",
+  "inputBytes": 2897129,
+  "rgb8Sha256": "bfad3c9627a74a159e2500a3487b2cb1af3e6e1b1925f329cc1c27a103f8afbe",
+  "sha256": "af47d87ecc50655f918c21ac0ded1d8666014eb961e9c24d80dc12f9a99f8975",
+  "bytes": 3901531,
+  "seconds": 4.0873,
+  "encodeSeconds": 3.5806,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

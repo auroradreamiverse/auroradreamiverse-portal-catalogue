@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: Modular build and rig specification",
+  "sourceSha256": "25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a",
+  "inputSha256": "99598ce64c46f994a3d4fa14d69994e5a23ca0a68e873be80c58dd3579e8a8b1",
+  "inputBytes": 482127,
+  "rgb8Sha256": "35f0340ca201af0c3ae8924c021203f43b1bdb67f4551d5ec9aa4dfb9a77d622",
+  "sha256": "69756cabc340458d83f2829445f07b3eec373a64180608fab7ac08642e3ce6db",
+  "bytes": 957457,
+  "seconds": 1.7094,
+  "encodeSeconds": 1.4748,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

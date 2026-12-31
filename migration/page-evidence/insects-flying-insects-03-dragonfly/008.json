@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Dragonfly / visual styles 01-05",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "3f8a35296ff7fc2e1b30f3b71d43f862644c74a5c2fb121c7a4ee61fe583e484",
+  "inputBytes": 4697919,
+  "rgb8Sha256": "6b4f93495e856bd6c569ee9345137eb732dd5297ac0090148e9e2a41bfac0d84",
+  "sha256": "675b25c427c5c85d98e5b44c3920055c71ce1f7ed8ae0c529db88f6639eaa293",
+  "bytes": 5429241,
+  "seconds": 4.8092,
+  "encodeSeconds": 4.2996,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

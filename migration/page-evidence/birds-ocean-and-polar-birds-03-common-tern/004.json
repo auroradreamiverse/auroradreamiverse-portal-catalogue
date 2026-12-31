@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Common tern / preening pose",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "1d41d9fe94c2082ee150183ae66a64f31b97583762ac0a50917c18257e058062",
+  "inputBytes": 3959144,
+  "rgb8Sha256": "f06653958a81a2496527441831f1d66f371a957918bdf46042018f89b042e240",
+  "sha256": "517ae434972a23c534eb8b13f00a76ea7eb336a79ecc67899c61f0634445bf5d",
+  "bytes": 4877298,
+  "seconds": 3.7561,
+  "encodeSeconds": 3.3162,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

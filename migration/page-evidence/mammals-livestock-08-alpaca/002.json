@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  ALPACA - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "0e716e47ecc9f0eebc113eb13f040eabe7c631748a709f0464095ca45255552d",
+  "inputBytes": 2289309,
+  "rgb8Sha256": "8b7bab2cdd77fc3ea6b42fe9877efb7f7ed2975e071c87bbdafaf7ba4e331d32",
+  "sha256": "5262f849a31cad24d3333d18dc102b4750df9302b27c7a19b5a72a8670f44c71",
+  "bytes": 2990618,
+  "seconds": 2.8104,
+  "encodeSeconds": 2.3923,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

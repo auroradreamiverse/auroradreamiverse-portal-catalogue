@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Common toad / jumping pose",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "9a25c186cc37bdc9783fe32efcc1f9bd1d22b4dc8d79e2033076c8c87141e544",
+  "inputBytes": 2284537,
+  "rgb8Sha256": "f05df68defecc47713e79555b846014b7259f15ee10499e8f817d38fe45b883a",
+  "sha256": "9d0a13a4cda172b1ef822493483adee3e21aa6bbc322cf5bd260f600416d6ce2",
+  "bytes": 3343327,
+  "seconds": 3.1582,
+  "encodeSeconds": 2.7555,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

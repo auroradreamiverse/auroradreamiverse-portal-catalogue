@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Giant / seated resting pose",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "169a82653e2c1657825a642aca97776c90b2093764b4d44549ba38450ab6e21e",
+  "inputBytes": 2004335,
+  "rgb8Sha256": "258a1613cf3fb737bc38a38c43a66704fd710079faaeae72b04f1ea7276454d2",
+  "sha256": "a25cc10a7af2c855fd0570ed798cc408fd5f76161710f3a5fc0ff86d1fa88562",
+  "bytes": 2759281,
+  "seconds": 3.4272,
+  "encodeSeconds": 2.9755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

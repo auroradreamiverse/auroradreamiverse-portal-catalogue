@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Orca / turnaround",
+  "sourceSha256": "b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb",
+  "inputSha256": "8bc71362b6cfde44431ed3747849a71a7124a98444ed70d8f8c6a51b15b4623e",
+  "inputBytes": 1229020,
+  "rgb8Sha256": "cbdeca26d1b921f127fee8ea89d5aded77e3ff11d0aa6d530332d18acce7f396",
+  "sha256": "2725e91b2c7a7277bab51daf1948c9631147d678a85934d0771c27fcc82f8b98",
+  "bytes": 1566739,
+  "seconds": 1.7922,
+  "encodeSeconds": 1.493,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

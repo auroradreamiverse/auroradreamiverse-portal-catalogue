@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: House sparrow / rig and production controls",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "891501cf7efec00298acf04a94290f3cce0aaf5136d295dbd8751fda33d27c34",
+  "inputBytes": 621998,
+  "rgb8Sha256": "77808481623d657230a427ca6050902feced36528e2696097a1068b6e101a2cb",
+  "sha256": "69cbeb2840ec0d81f19463232b4305da67ddd611d63ebe1021f5470601faa5ba",
+  "bytes": 1682040,
+  "seconds": 2.4959,
+  "encodeSeconds": 2.1512,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

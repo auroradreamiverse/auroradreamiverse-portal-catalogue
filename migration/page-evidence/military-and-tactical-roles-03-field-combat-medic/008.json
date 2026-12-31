@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08 FIELD COMBAT MEDIC - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012",
+  "inputSha256": "edc15549b5fa30cecac4587d63bdf4b67cddaa5f28f77d7d5314c6590b54bada",
+  "inputBytes": 440188,
+  "rgb8Sha256": "500812d669cce5714d9b90576163d2418bb332679a7c85e83799670340b1b781",
+  "sha256": "405fc19705823176573718a07676be730be80b57dcab9ee7eee1b4c07b3b4252",
+  "bytes": 1381413,
+  "seconds": 2.0736,
+  "encodeSeconds": 1.7771,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

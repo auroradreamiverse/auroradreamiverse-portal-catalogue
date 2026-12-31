@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 PUBLIC-TRANSPORT COMMUTER - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "ebc5392c9b7bb5fdd26065a0e80718f16573f1bb6d35b0ceb1d74591290dd443",
+  "inputBytes": 1552175,
+  "rgb8Sha256": "d505b48dbf8301c8d2f5cd201ca72265909bc5624e68ef4d37bbed6363b56bca",
+  "sha256": "5a6ab6219d476f4ec2ae6d9d8022356efefe49eb3b8a369ce13cc3a5c58cc51a",
+  "bytes": 2912066,
+  "seconds": 3.0726,
+  "encodeSeconds": 2.6378,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

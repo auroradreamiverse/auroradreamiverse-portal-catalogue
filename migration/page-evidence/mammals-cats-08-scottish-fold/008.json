@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  SCOTTISH FOLD - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "eeb899f9457c3b6ac056bcf294b420bf8c65defcb480853ba7b34ef63e70ba65",
+  "inputBytes": 429375,
+  "rgb8Sha256": "ecb35ecd4c97c9a9027546a58e9f6f3902059e258c16e1d5df0af15588505322",
+  "sha256": "7b6dbca55367daf43184f0140f8c01b267c3fce0bb1dd4553d270faa6afe17c1",
+  "bytes": 983815,
+  "seconds": 2.0864,
+  "encodeSeconds": 1.8063,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

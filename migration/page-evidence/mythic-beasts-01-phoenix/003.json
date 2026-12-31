@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Phoenix / wings-spread flame pose",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "751b016511c2e6878d83d6800565960224551bca533242cd0a0c19069e069c19",
+  "inputBytes": 2846319,
+  "rgb8Sha256": "888f203bc568548b68dbb9433ba4bc0cc5307d13c35f9bfdee6d6cea368c1906",
+  "sha256": "3c9069b45c8cc77c38aaceaa589ec1309fc68b47e5d83c8cc4a32e00abd300b8",
+  "bytes": 3956102,
+  "seconds": 3.9284,
+  "encodeSeconds": 3.4272,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

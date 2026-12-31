@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Wyvern / catalogue coverage and acceptance",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "903e7e2aaead48670418a338b61de7a640445c1a7e3558efd852b838363d34ad",
+  "inputBytes": 612282,
+  "rgb8Sha256": "57b9655178e47b2f60bc0f1dea748bf09433f9f77b72344285e1989415fbac96",
+  "sha256": "60cc6b738d8dada38492de9624839300881a45fe1064c3a852bfe84ffbd9c2e9",
+  "bytes": 1861366,
+  "seconds": 2.377,
+  "encodeSeconds": 2.0465,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

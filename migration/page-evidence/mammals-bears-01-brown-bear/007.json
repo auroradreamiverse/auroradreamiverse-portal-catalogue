@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Brown bear / rig and production controls",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "9a691482e76dc2a3267064c1f23e0dc71baea9d7e711298da097b04710cfe8a7",
+  "inputBytes": 517698,
+  "rgb8Sha256": "e42670779a64498bed64df350b79ee349129d80ce2b1e6cb39206e1dd6d7cf12",
+  "sha256": "234addef402454c40f1213d0b0b0449e67927b2588b1c75d194f8c0da628e547",
+  "bytes": 1515986,
+  "seconds": 2.4044,
+  "encodeSeconds": 2.1131,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

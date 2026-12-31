@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  YOUNG ADULT MAN - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "14509cf9509d171208520a76f380b1d63a7dda9924f47d73baa9642dcc9a73af",
+  "inputBytes": 565580,
+  "rgb8Sha256": "4513d8e910c37b08acc9b15908d8d908536f4bd553f386ee4648208059379de3",
+  "sha256": "437d2cb1f271fc57221c0c8f893ae314c045c731e2292ac77c2a975a4d850ae6",
+  "bytes": 1387257,
+  "seconds": 2.6271,
+  "encodeSeconds": 2.2995,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

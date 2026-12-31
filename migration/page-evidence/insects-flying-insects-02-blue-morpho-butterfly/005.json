@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Blue morpho butterfly / nectar-feeding pose",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "8f31af0971e0644af6296852fe0f4c1ff9c26a414c1055fac648e219a21c715c",
+  "inputBytes": 3031994,
+  "rgb8Sha256": "d462edd322879e6cc9f1b5a289165041f47c89065ed2483d3cd93353c4aabb46",
+  "sha256": "c66027dabb3db7f670c6462ba690ad5e7900023fdf59c56f83446006d7f2c84c",
+  "bytes": 4142749,
+  "seconds": 4.542,
+  "encodeSeconds": 4.0842,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

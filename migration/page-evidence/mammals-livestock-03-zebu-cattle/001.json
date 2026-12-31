@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  ZEBU CATTLE - STANDING ALERT POSE",
+  "sourceSha256": "192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36",
+  "inputSha256": "8591a57353f9e756ba39ba559c0ec824a51e3f86b1a659b9c6eefa5954933ef8",
+  "inputBytes": 1610785,
+  "rgb8Sha256": "6a5a02fe01c302cdad4bb804a15e79d612b2603e2d60b202ca584104235ba872",
+  "sha256": "27a8bfebc9c6410640ef3d478e6771be5ab19214f818ad3806ff921b0659ba4b",
+  "bytes": 2217662,
+  "seconds": 2.2894,
+  "encodeSeconds": 1.944,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

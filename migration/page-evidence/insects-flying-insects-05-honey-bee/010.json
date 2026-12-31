@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Honey bee / catalogue coverage and acceptance",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "9543f489c13a7985f35ab1ab6e8cabb16312f4b67046a30366fb8ac262b93e20",
+  "inputBytes": 506873,
+  "rgb8Sha256": "b4810e2859b4701abc6594ae7f6fa0b33f196e83c38ce6e050bc7cb8f265fe8a",
+  "sha256": "38d765a7afac2deb36d532fb72cc732f718ee6cdb7bb6512b7149614ba5dea72",
+  "bytes": 1254943,
+  "seconds": 2.431,
+  "encodeSeconds": 2.0721,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

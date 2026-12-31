@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Giant piloted mech / turnaround",
+  "sourceSha256": "f9f9813ee64b3f2eac3e1f2216b827f4bb7cbdd879743300e18aefd8c6a12e4d",
+  "inputSha256": "ab77ae18af3426bb3a85ddb7a168e354d4fa117a1eecb5d833e364b76cc0f45f",
+  "inputBytes": 1770805,
+  "rgb8Sha256": "c99eb22c9ce6040e9b47d320254bfbccc7c73dafb2bc746017df26e18ca97da0",
+  "sha256": "d754e9b1f20e37fb81ff10a390381dad9c166ba0b7d0dfffeafe9bcd0cc07099",
+  "bytes": 2206434,
+  "seconds": 2.9312,
+  "encodeSeconds": 2.5353,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

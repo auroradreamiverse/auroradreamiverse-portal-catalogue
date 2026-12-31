@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  VILLAGE CRAFTSPERSON - CHARACTER ASSEMBLY",
+  "sourceSha256": "f3338235c017b0dab9bdd8fa5d52a73a05952a1726c5278ea7174c4f01922ed6",
+  "inputSha256": "45bad85fe6aff5867b98b5f458daf0fe64fbb475b09f1747b1a0fc548ed91e69",
+  "inputBytes": 2230926,
+  "rgb8Sha256": "2ba0c03bb105d778ea5a349a6495d50eea1bef84a845f3923e14bd2ab9404cf6",
+  "sha256": "89ba3e16f092e54a69ab8a6c8111b1a4362c99708c7d99d43637348ebab5cad4",
+  "bytes": 3543569,
+  "seconds": 3.6891,
+  "encodeSeconds": 3.2834,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

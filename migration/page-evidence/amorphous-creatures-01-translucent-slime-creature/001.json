@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Translucent slime creature / turnaround",
+  "sourceSha256": "c95fffbb237f93cd018540538f963225fdaba9f0f83488fcb26d4301bf22d637",
+  "inputSha256": "1cf9da4153fd3a8fc38f1442794e09ee84ac16b40e7b3cb62d85e3731c4368a5",
+  "inputBytes": 1689608,
+  "rgb8Sha256": "f23e4c6fbf62c13b595e6f15406b8c5048a77924444968495a025e1ee24b9129",
+  "sha256": "e94eb771e16d2ee284f26e0da5388b257bc1adcd2bcb3ccd52162bea7ecf1a0f",
+  "bytes": 2374439,
+  "seconds": 2.2668,
+  "encodeSeconds": 1.9811,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

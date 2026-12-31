@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  WAREHOUSE WORKER - PALLET TRUCK PULLING CYCLE",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "1263a47667e952a9a8f961ba94660775abb1823aafd43a9d7702951a42cab08a",
+  "inputBytes": 2021445,
+  "rgb8Sha256": "74790ab863ba051f72dbaa32225d7a7c406a348746cde7edd7bab4852f7521b4",
+  "sha256": "9e7a4ddfad1df9ad31c4c0804e20c0edbc5d94a4e029d9b943b53337b5fe0ae7",
+  "bytes": 3023458,
+  "seconds": 3.2413,
+  "encodeSeconds": 2.8747,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

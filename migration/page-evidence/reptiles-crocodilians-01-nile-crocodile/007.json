@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Nile crocodile / rig and production controls",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "a14b9de86446fcf581a0d9d9a3849e4635e582bc51805fbcea300cf08e244578",
+  "inputBytes": 602975,
+  "rgb8Sha256": "14a1562e3d96ac8a2c56daa8e631ed132b243f0c0f195e3cd33e949579b760cd",
+  "sha256": "9939d8f2a0bb6f666292948e18e6d5b4db7103b88e5da4aed05c1caa3beabad8",
+  "bytes": 1535945,
+  "seconds": 2.7018,
+  "encodeSeconds": 2.3974,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04 ARMOURED VEHICLE CREWPERSON - CLIMB-DOWN LADDER MOTION",
+  "sourceSha256": "d4ae1b4d68c0b7f55e99e8e2a41d976994da1cfac6d34eca039a870d124bcb47",
+  "inputSha256": "a098c7b600c575133426aff6cfb4b119437f26d02844d84059311f51b097848c",
+  "inputBytes": 2244581,
+  "rgb8Sha256": "b2b5d4ffa93818a4bf9defcb2a4b7b67ed7bdd0cc54ed70e4410da93f9908f7a",
+  "sha256": "3a1053b64ba0739eee8b8856886ee6f412a6fb8e229396b26266b9caa89ea636",
+  "bytes": 3092378,
+  "seconds": 2.9793,
+  "encodeSeconds": 2.5545,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

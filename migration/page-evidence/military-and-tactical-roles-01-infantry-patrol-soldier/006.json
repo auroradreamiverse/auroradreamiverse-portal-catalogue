@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06 INFANTRY PATROL SOLDIER - VISUAL STYLES 01 - 05",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "8a2c5d41977665b68ad61b8750066732522bbfe16dcc5c36b5507e0fece20394",
+  "inputBytes": 1975303,
+  "rgb8Sha256": "b323da4f142f3f69a73dfb14d6ba5010d6cac6f8569bae545b8ad25bfbc521be",
+  "sha256": "f7841e6fac8e62239d4a3aada8806fbe96cdd98d2dd09455d8afbfae57f0bfc3",
+  "bytes": 2457518,
+  "seconds": 2.9889,
+  "encodeSeconds": 2.5876,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

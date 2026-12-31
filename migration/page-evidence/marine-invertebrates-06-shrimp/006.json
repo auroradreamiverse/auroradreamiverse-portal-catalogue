@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Swimmeret wave / abdominal and fan timing",
+  "sourceSha256": "38d3ad89fcfa684e2ca87500c7cc753508ae4cbe64e03e6ac16feb64296954fa",
+  "inputSha256": "2826686935c9127c376e6a8edb3fdaee0a9eacc6278009d8bc82467da680ef5f",
+  "inputBytes": 774281,
+  "rgb8Sha256": "de3faea4ed68c2dd036217ff08d17e09ffce40904ad811035a283f0ee66f94d5",
+  "sha256": "5a01d18d805cb7ed44c96502ba04accf99b1a6f7900b8501b83c937f996e966f",
+  "bytes": 1395596,
+  "seconds": 2.5818,
+  "encodeSeconds": 2.2008,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Giant panda / static body and resting poses",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "516aaf5f9e040cacbcd1cbae54bbcd2105327b805cd781c1a874bed369cdb4d4",
+  "inputBytes": 3860288,
+  "rgb8Sha256": "e3f17f128e8bc71430569bbc3976a10a2c6917a360b860863d02b84368976ac8",
+  "sha256": "22a5d03364dfd273dc6f40d3012fee70a3bfff35169441c4a91e43bf34208e1a",
+  "bytes": 4986143,
+  "seconds": 3.9696,
+  "encodeSeconds": 3.4705,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

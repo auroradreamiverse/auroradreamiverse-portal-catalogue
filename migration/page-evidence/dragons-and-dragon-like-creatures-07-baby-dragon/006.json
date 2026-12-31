@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Baby dragon / motion timing and mechanics",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "04dbaef558b69d50f3ab82a880a74c65fb6a05867377c2ed9476b115eceb6fbd",
+  "inputBytes": 708233,
+  "rgb8Sha256": "2f83bdd5aa986cb9bf2798b0fb9878736791a58bafca09cae715b8162ab4c67c",
+  "sha256": "080d259a6d5ba7c585b9cd2d49b1f5a3db8642b2ebf4dd8d76da348588694eda",
+  "bytes": 1548489,
+  "seconds": 2.387,
+  "encodeSeconds": 2.1021,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

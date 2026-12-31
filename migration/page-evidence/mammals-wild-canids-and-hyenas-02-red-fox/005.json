@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Red fox / Walking cycle",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "f8e8946a53704143b6ee5b4cae38c9288e33734ba830bd17f662384012f25bb0",
+  "inputBytes": 3383218,
+  "rgb8Sha256": "c7a5a64d56246e362bda16a2379fafb05765ab0bdd39721ab662b17070eba904",
+  "sha256": "cad2694f8595780ac320990f2cb408c59d4506a6a394bba6e34cebd4475e767d",
+  "bytes": 4467174,
+  "seconds": 4.4338,
+  "encodeSeconds": 3.91,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

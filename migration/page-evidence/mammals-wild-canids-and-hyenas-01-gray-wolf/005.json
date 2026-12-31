@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Gray wolf / Walking cycle",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "b7e0d8b334bbe9d84704ea7ca762ef715e6b28b65403e70ee36236c0ee2a8846",
+  "inputBytes": 3656061,
+  "rgb8Sha256": "f6968e2a08c74dfcd84c8d933b105e820f21e99712d260890a0eab8542f28c92",
+  "sha256": "7e0e1d4bb901028bdc58a3763747956a99f67ec4867958304a12210f58485949",
+  "bytes": 4705908,
+  "seconds": 4.8666,
+  "encodeSeconds": 4.2769,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

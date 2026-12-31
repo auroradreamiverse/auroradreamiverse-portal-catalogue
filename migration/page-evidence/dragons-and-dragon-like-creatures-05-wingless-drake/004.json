@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Wingless drake / heavy walking cycle",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "f0e1eba88cd1fa2d9b574974762ffa11e718179668a3256a428b02c6a27959cd",
+  "inputBytes": 3482331,
+  "rgb8Sha256": "1cc3a1e05fe809bf6d697c868d803ec8522781e83f3468fe494a255cc44234b2",
+  "sha256": "039cf78e4c4b2e2df392be1d81445cc4ce2228ddfbda800d4be2c048aa0b51e8",
+  "bytes": 4657517,
+  "seconds": 4.2204,
+  "encodeSeconds": 3.8293,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

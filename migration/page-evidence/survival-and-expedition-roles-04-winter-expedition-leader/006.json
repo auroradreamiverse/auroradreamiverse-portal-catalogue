@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: 06  WINTER EXPEDITION LEADER - PROP & CONTACT STUDIES",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "adc22209f4e19468d0d4dc6b4cedcd3c7ad8dc0eda6027c1104bb33e0f55be1e",
+  "inputBytes": 2742570,
+  "rgb8Sha256": "69a779e584e785ec52be805e3171753827bedb3c41b60971e1da9b1194d316e4",
+  "sha256": "51a69f5e57a9f0dc1bab6da4ec61e6feafe140839114bde8c280ee7a51acdb32",
+  "bytes": 3996315,
+  "seconds": 3.8855,
+  "encodeSeconds": 3.3676,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06 MARKET VENDOR - VISUAL STYLES 01 - 05",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "bed15044a11702c33d7b6a391b05931116e3725aa4b53aedd70a3d928d258514",
+  "inputBytes": 3186468,
+  "rgb8Sha256": "be6e1eda2bc04c248e9054de8218f7540612e8cf2438b3c463e256e7450574d1",
+  "sha256": "4feb006f7cbfce92e08d75b4cc346d102b3467324eae3d4997d2db8443781aac",
+  "bytes": 4261748,
+  "seconds": 3.9517,
+  "encodeSeconds": 3.5038,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  GIRAFFE - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "3ca867a96d85effd9451bbd4d6386bb07128191560eb076431611bc47c9cc1be",
+  "inputBytes": 2207365,
+  "rgb8Sha256": "c14381759040cb3826b2c31a7cdf2d2886eee83c6ad5291b6d993f565119dea0",
+  "sha256": "18acb509997d29f339496f4d96a57a31b5a06344bcf0f2f1c951206f248da82d",
+  "bytes": 3017936,
+  "seconds": 3.3445,
+  "encodeSeconds": 2.9398,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

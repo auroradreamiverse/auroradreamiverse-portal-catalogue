@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  OFF-WORLD COLONIST - CHARACTER ASSEMBLY",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "be1b5215f1e828e7b94e90756e4bf3e677a8494f77e343b3ca9dbb6e9c4e9627",
+  "inputBytes": 3385086,
+  "rgb8Sha256": "79e8bc66f31dce80aea89a6ba1ede500f2102f8c59759f24c379748b41a121f9",
+  "sha256": "6b0ffca91f3c01fef2f92a3214813330c9a91ac2b53c110aa08971c57a657d76",
+  "bytes": 4429549,
+  "seconds": 3.9565,
+  "encodeSeconds": 3.3729,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

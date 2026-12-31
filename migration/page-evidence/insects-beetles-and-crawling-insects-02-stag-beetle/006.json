@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Stag beetle / motion timing and mechanics",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "7103260150e4a35779fb8ab90dc1b56e228ea87aafd130f1f08237ce62962296",
+  "inputBytes": 783698,
+  "rgb8Sha256": "188d76b963ad7ebebffcdec30ad8160e9eaffd0ba387ef281cf0176cd26b3559",
+  "sha256": "b0a1879f4c06561bae27009ff487997e417a5f730d84310266d6392be6af278e",
+  "bytes": 1492773,
+  "seconds": 2.8832,
+  "encodeSeconds": 2.4939,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Bumblebee / visual styles 01-05",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "45d6330df5835d04cb509fc2da04f1d35f897049a24b757838144438cc67aff5",
+  "inputBytes": 5238371,
+  "rgb8Sha256": "23a6092bc2ee16ea79b0ac9ed471c2b3d623ae0ecac77f8ea620598403351295",
+  "sha256": "46872aae092e020e572ebfccd0928e5a43818e2b6de3d98af156bb8ee9a08fe3",
+  "bytes": 6019048,
+  "seconds": 5.1608,
+  "encodeSeconds": 4.6458,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

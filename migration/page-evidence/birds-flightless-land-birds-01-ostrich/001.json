@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Ostrich / turnaround",
+  "sourceSha256": "98ddf87fe8cba744cd51e5f8a4cf14b246f892780a5b88ca75df2a044c1fa15d",
+  "inputSha256": "03fc6baa325096be28a12222ef43765c6c30d1e824e6967f638cba35003293c7",
+  "inputBytes": 2771002,
+  "rgb8Sha256": "8fb580e8de7d74201ec3a5531b8cf53c65c84ec367da3f95c293199bd8211fdd",
+  "sha256": "e8fecec53f776bc1494933d9c1f7d31a43c1ec82a5e45d17d45a164ab7177c07",
+  "bytes": 3340332,
+  "seconds": 2.5976,
+  "encodeSeconds": 2.2382,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

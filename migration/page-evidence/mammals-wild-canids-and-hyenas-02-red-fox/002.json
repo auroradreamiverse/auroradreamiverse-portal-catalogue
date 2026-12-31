@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Red fox / Identity and anatomy",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "26af46b44e0f4e0e6e7bf11b3947b2ef53c628dac8368ecd870f21db946f6148",
+  "inputBytes": 4098472,
+  "rgb8Sha256": "b9b28aa2c56551da32480b27be30f4a634ddb19062239945ab80a0414d7b51d8",
+  "sha256": "f67396ca39038eb613baa032256f533053e40cb781282ec5ffe0b9740afcd28f",
+  "bytes": 5163330,
+  "seconds": 4.919,
+  "encodeSeconds": 4.3884,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

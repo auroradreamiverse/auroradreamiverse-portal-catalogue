@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  HOLSTEIN COW - STANDING ALERT POSE",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "c6d457e5b92359783c38183b963a09dd29a282448836ccf248c42e652bfc4857",
+  "inputBytes": 1671681,
+  "rgb8Sha256": "50a74c3d0b896e76e464befefcd0e8fe42c67f1588be3ecd48690be3f3e038b3",
+  "sha256": "874ad5e79bce0551a151e468723ecfe726a65902f98d8b6e7054d781dfc713ce",
+  "bytes": 2451277,
+  "seconds": 2.2528,
+  "encodeSeconds": 1.8709,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

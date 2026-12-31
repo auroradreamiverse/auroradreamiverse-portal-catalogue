@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  OFF-WORLD COLONIST - CRATE-CARRY WALK LOOP",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "833eb6c3624f4aa58fa12750f9ed080f0813f0195047dab94c953e78f766c7a1",
+  "inputBytes": 2287459,
+  "rgb8Sha256": "761519e006d475297761902f8f96165a5d7555161ee81b6912835bb531ca701a",
+  "sha256": "78d3eca8dcacbdfd6c64f976567a0ccacce699e29881415e245739b209aa8902",
+  "bytes": 3203879,
+  "seconds": 3.3591,
+  "encodeSeconds": 2.9633,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Dwarf / arms-raised display pose",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "b2638cbe43a0a06e50f4a0e3399159ee84d76f23bdf1a95cfbfbb949fe2c2d12",
+  "inputBytes": 2991042,
+  "rgb8Sha256": "8260e68ea405543efa372ac1d5a238a4f7bceee4681975a19e412b858faf3a0e",
+  "sha256": "f5e6aba8c697bb7aecbf6738479a2e74c88e4d6b00f7ff73300e6d9102db7240",
+  "bytes": 4054971,
+  "seconds": 3.7361,
+  "encodeSeconds": 3.2158,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

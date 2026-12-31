@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 TOURIST - WALKING SIGHTSEEING CYCLE",
+  "sourceSha256": "14682c47a380b6d2e9c17b8bec22143024ed3dc80d94ed6079251681419b7d8e",
+  "inputSha256": "4b841b4f42aa7db7dee8de2ddb27a792eb11214fd1fe97ccdcabac911861e2a5",
+  "inputBytes": 2088881,
+  "rgb8Sha256": "939c1b63e721c27aa68c93577488f255027e6b4f94c2a6453bef25e00b001ab9",
+  "sha256": "171641cdaeec2d32a37f059053c54ed5d136066b446e38794376b5ee35cf425a",
+  "bytes": 3233917,
+  "seconds": 3.0455,
+  "encodeSeconds": 2.6563,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Horned infernal brute / rig and production controls",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "6584afadddc28af136a07add1246d0368d78449897bff0fc4bceab38a836e9f1",
+  "inputBytes": 614906,
+  "rgb8Sha256": "816d0c8ef5e925a330e3c71d24925081fab04fa68bee1532657d37ca503760a8",
+  "sha256": "112b43258a9eda80755f13543b78c8d26663d8ee0d93bf8ce4bdd05e82e1edbd",
+  "bytes": 1880786,
+  "seconds": 2.5998,
+  "encodeSeconds": 2.1811,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

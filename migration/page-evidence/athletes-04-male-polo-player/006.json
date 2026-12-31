@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06  Nearside Shooting  -  reference motion",
+  "sourceSha256": "b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949",
+  "inputSha256": "d1d3f76ba1351a21da72f95079812a794b7d716c62e1895d91af90f53ac7b897",
+  "inputBytes": 2189416,
+  "rgb8Sha256": "e2123ba54821012e650b5470651c74dbaee4db74d6f22f9d976a2b8e29d60935",
+  "sha256": "459737e68de9aeb6859b07c763df030055de50bcfbcf76faed3080a5f5013f71",
+  "bytes": 2851570,
+  "seconds": 2.7736,
+  "encodeSeconds": 2.4453,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

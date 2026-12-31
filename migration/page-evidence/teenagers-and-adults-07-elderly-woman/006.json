@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  ELDERLY WOMAN - VISUAL STYLES 01-05",
+  "sourceSha256": "2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55",
+  "inputSha256": "c9bc750950c2cb24576261342ac2540252b50e561dd7c7ca698ebffe91ecc0eb",
+  "inputBytes": 2340702,
+  "rgb8Sha256": "afba8968eb908278c66a002b93705fb09998c875a5839128dc3dc9673ede8fb7",
+  "sha256": "ebd348985640d7cddfe2aff885f789fe25880c3bc2f112c83deba1927b9407c4",
+  "bytes": 3243118,
+  "seconds": 3.6671,
+  "encodeSeconds": 3.2297,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

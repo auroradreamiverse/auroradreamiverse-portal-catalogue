@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Axolotl / identity and turnaround",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "2fb5a4c42dcf7c59ac3c420fe5993e8f59f9512abfa2ecc87c9d3c2d1570b524",
+  "inputBytes": 4558669,
+  "rgb8Sha256": "6c58671d440c1929589febcf6b2fd4b529b8611eb583edf192c8bea0103ffec9",
+  "sha256": "f5bc30d8952bf64f596d464cdcd0120f1f81c7f5dd2931a0913c37ae6676e97e",
+  "bytes": 5769243,
+  "seconds": 4.045,
+  "encodeSeconds": 3.5343,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

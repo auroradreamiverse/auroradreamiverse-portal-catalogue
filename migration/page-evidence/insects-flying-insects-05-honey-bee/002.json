@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Honey bee / anatomy and materials",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "f8b3fc7cf9087b21ae1ca6418f700c68241ba48a66de4a101987009659e5f7e4",
+  "inputBytes": 4863597,
+  "rgb8Sha256": "5d2bfc787fe6e304fa095f25386fb0ec4b57122d5d572e4069c010e374e21ff8",
+  "sha256": "46e4f7959e3e9b12ea1385349f5c4689498a0e6992388886414ecff994948d12",
+  "bytes": 5848999,
+  "seconds": 6.0546,
+  "encodeSeconds": 5.3884,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

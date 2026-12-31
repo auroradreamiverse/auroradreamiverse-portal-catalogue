@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  MEDIEVAL LONGBOW ARCHER - STATIC POSE STUDIES",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "700e2266570b69634cf184db3e82328e3c7bddc876ffcde99dc3c8aec7be0485",
+  "inputBytes": 1889515,
+  "rgb8Sha256": "9154d33559c76943e6998c288fc1de895e4f2bdfe8db28593db2f8b2f89d8231",
+  "sha256": "f4c4efa6243a7f08613f2bbaaa87480ddbcc74597a263328aa68bec03fc742c7",
+  "bytes": 2794126,
+  "seconds": 3.4395,
+  "encodeSeconds": 3.1006,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

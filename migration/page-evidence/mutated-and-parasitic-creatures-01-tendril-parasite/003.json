@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Coiled resting configuration",
+  "sourceSha256": "214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850",
+  "inputSha256": "d07d8bb8636a896c47a5ce103cc179f3b2da2e98b8c60a106434668db571bf50",
+  "inputBytes": 2702884,
+  "rgb8Sha256": "65947a828c335a9bb48fbc7c7a7301b409109d802c718db85fdb5d1601b94485",
+  "sha256": "c87a115105c65ed0c5482e4a55099d604fdaf9bf99ab15623744cbbd86c4c495",
+  "bytes": 3366483,
+  "seconds": 3.3433,
+  "encodeSeconds": 2.7871,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

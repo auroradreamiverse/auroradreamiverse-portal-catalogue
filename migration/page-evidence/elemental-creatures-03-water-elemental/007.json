@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: Reforming pool motion",
+  "sourceSha256": "db979c809c1c0185b1f10097be947f4e46bea40cbd9af9794f89dc1dc32c488b",
+  "inputSha256": "43a37aec677b2da91a966adefbf31c399c0a8a37820e5fd2d104f1ea4bc9b741",
+  "inputBytes": 1527393,
+  "rgb8Sha256": "110d752e4a09c7917849a26648d1fefbfaea98a081780369d0ce994f0f1578fb",
+  "sha256": "43025d33aeaf04dd326d7e7f7519a36aa133bd1bf5d6b5aebd54902142ece0dc",
+  "bytes": 1910585,
+  "seconds": 2.0972,
+  "encodeSeconds": 1.8058,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

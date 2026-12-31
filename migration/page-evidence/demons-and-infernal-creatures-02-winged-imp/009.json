@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Winged imp / visual styles 06-10",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "1f4d139687a088fee860140821ebbd5fba9b82e2be58ee3e9947e1e30635b8de",
+  "inputBytes": 4556824,
+  "rgb8Sha256": "b85f7f6f6a0af7d623ea7777fbf660923e135caf0979d8afc4775b09993049e5",
+  "sha256": "8a2bc2245c1fb401f839e62b3125074f9dbbd7f2e246c319329af8c8dab76099",
+  "bytes": 5357241,
+  "seconds": 3.7964,
+  "encodeSeconds": 3.3837,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

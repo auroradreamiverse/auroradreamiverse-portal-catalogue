@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Ant / visual styles 06-10",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "78cda6adc7089e80ad98713fe0dc883dc944281ce3cc961f82ae6041c8e7bbf5",
+  "inputBytes": 5292510,
+  "rgb8Sha256": "766de307d40ae3e21d1ed6c0c00b36c64d0f2daa2187f2a115cb85bd790cf5d7",
+  "sha256": "b4e22aa760465c79bcee717ec96a70d241612ae498f329bd0ddfe66c611a783b",
+  "bytes": 6561224,
+  "seconds": 4.7565,
+  "encodeSeconds": 4.2343,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02 RECONNAISSANCE FIELD SCOUT - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "83053c624ab6f28e660d59222442a7ad2467ce7e4368f91f497f3733066a17ec",
+  "inputBytes": 1773789,
+  "rgb8Sha256": "6bded799c67b8d1f8c67506add19667e5a8d26e5cc9320a8f0313d8a84194b82",
+  "sha256": "1dd6f828a629012fe97e2e9c571d3f974a5e4c837cc8f950131b5c22ce6790b5",
+  "bytes": 2544127,
+  "seconds": 2.7585,
+  "encodeSeconds": 2.3688,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

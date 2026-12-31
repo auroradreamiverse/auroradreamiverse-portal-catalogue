@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Green iguana / identity and turnaround",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "69840057ad9babe88e0818682542be4d7bc72f205c499daf599166d576263d44",
+  "inputBytes": 4126965,
+  "rgb8Sha256": "7d3a45ccee112bb5908211fd1cfdd0b645c57e0bfa68d05464013d9b1b5ec1f2",
+  "sha256": "485032c3bf5217a7c838d75d01cfe1a73cab45e7668270a4251a04cf852a805e",
+  "bytes": 5498841,
+  "seconds": 5.1973,
+  "encodeSeconds": 4.657,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

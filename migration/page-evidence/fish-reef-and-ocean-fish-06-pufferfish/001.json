@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Pufferfish / turnaround",
+  "sourceSha256": "52ffea96e7922f7b95f801f2e8629c7cdd25f5277fbcd9ad089507eff5aa7910",
+  "inputSha256": "9bbc7bcff6b314ec99f8e5cad0a4911acedd4cd53e15d69247287af808f1bee5",
+  "inputBytes": 2427185,
+  "rgb8Sha256": "5456fbef8ce2bbc3564523906483052052eb3e743589a8fc3c3bfa3fbb7171bc",
+  "sha256": "ebdd728ed522db16f7b5756acc4d167ad9a6e9aac4be0f4f907738c50daf8d8d",
+  "bytes": 2983325,
+  "seconds": 2.8242,
+  "encodeSeconds": 2.3886,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

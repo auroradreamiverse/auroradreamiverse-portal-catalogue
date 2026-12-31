@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  FARMER - SEED SOWING MOTION",
+  "sourceSha256": "b27725e50f9ce8912ac1bb6597d1469833bb8613b50ffd62353b265c032ade56",
+  "inputSha256": "702ee80fb046c654eb49cf2b12593b66ea86065f755ac25fce26db4b3b12a131",
+  "inputBytes": 3721763,
+  "rgb8Sha256": "4e5661795b93d88b8b0558b6b8e125bdea189ebf52c770550482681cf68f377d",
+  "sha256": "abe4054a1e03949dba70fdca0f64cb48ef5bf4b7a5100fce29862bb433215a0b",
+  "bytes": 4858982,
+  "seconds": 4.9713,
+  "encodeSeconds": 4.5138,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

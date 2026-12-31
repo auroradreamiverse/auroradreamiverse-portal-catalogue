@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Fire salamander / visual styles 01-05",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "b4fdf1002769e0696502ff8fc8ca9ee382e8b7853d7a4f34dabc55ba11b47737",
+  "inputBytes": 3005137,
+  "rgb8Sha256": "4148187f63acf3176c0666e46dea93aaec40aad5efe7b14faa5f515b9d8e1a76",
+  "sha256": "6265e773eb3c6fe936ad06552bbf6161acdb7c8fee76358f75faf403e4e593a0",
+  "bytes": 4077143,
+  "seconds": 3.4798,
+  "encodeSeconds": 3.115,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

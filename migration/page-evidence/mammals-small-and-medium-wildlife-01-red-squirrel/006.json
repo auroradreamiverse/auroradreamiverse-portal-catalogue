@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Red squirrel / timing and motion controls",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "3d71e054b9bbc904541da9585c61f1a4a412279cc433dde91f17801111e9b362",
+  "inputBytes": 1810011,
+  "rgb8Sha256": "715e96deeb237bf8d3be4bd061eab60f15a34eb6a322117d0c8c6df203eb619b",
+  "sha256": "cbe02dbc2e4e585ea919790995cb8b1a266859e5104a1644019485bc2a7c85f8",
+  "bytes": 2447460,
+  "seconds": 3.2855,
+  "encodeSeconds": 2.7965,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

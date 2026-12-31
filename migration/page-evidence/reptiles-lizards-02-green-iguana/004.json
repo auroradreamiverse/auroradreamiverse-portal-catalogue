@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Green iguana / walking cycle",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "ec7de231d374de95b391879d5c09ce4ac054e39993df23bbc6c8196cab87cb88",
+  "inputBytes": 4773967,
+  "rgb8Sha256": "4112453d918fc66fa1c0ecf1f0681c482e2aad061ab7a0ddfb3798e9bf90438d",
+  "sha256": "74825885262141f8a322d62b4f197fdd1137af64cc573e8b21ad8899e16bfd89",
+  "bytes": 5926213,
+  "seconds": 5.4311,
+  "encodeSeconds": 4.9897,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

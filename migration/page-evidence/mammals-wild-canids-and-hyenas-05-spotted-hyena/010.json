@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Spotted hyena / Catalogue scope and acceptance",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "d2008ec9946cde553ce249a5a4ff9e793ff6070fd31bb7db5fed7c348d91b71b",
+  "inputBytes": 587794,
+  "rgb8Sha256": "69425eef357534187a54c32a2eae8fc6604361b726f092c378b7863b14896b32",
+  "sha256": "7365d9d6c56bde59794348c4db63d2f15df6795cea62f9b40bfea8783dc9fec7",
+  "bytes": 1612059,
+  "seconds": 2.4981,
+  "encodeSeconds": 2.1519,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

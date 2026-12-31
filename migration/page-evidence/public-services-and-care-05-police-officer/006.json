@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  POLICE OFFICER - VISUAL STYLES 01-05",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "241f0330febd10288e37027574f080d372697e38a4b84dce537d70e6d3e462eb",
+  "inputBytes": 2652755,
+  "rgb8Sha256": "6a5442397b260b7a70f203598c3de4b89523a7d3fe4e60e37bc81117c1513a73",
+  "sha256": "c83f551512688a0fc364c9f253b9d3042e0944712663f819e9581b7fce3fb502",
+  "bytes": 3635923,
+  "seconds": 3.5301,
+  "encodeSeconds": 3.0685,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  TEACHER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "3debeb4b38791c9ad4b4d4ad132366977f3bb14105c5027b37cad0c0f2c450f4",
+  "inputSha256": "f7a6ce22d0d7a70c3574e83324858d78ad0341de50add5d7d856c6ff0b04bf3f",
+  "inputBytes": 2436986,
+  "rgb8Sha256": "1ef70f6a0b9c9b0ad870b42c440989bbe3f7ad2114d5bf1bde76b93587cf1ed7",
+  "sha256": "45f39f18cce591dd36d835642038edf7c9346db6919b7e452ba2e89406ca1a29",
+  "bytes": 3151567,
+  "seconds": 3.0757,
+  "encodeSeconds": 2.7066,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

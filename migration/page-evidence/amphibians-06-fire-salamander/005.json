@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Fire salamander / contact and independent surfaces",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "d6730eae4e765a04d64a573c708219ae699acb992230d33e964e5c7c94647c74",
+  "inputBytes": 2782325,
+  "rgb8Sha256": "f4544c384c459dfea92cfcd0272e70efe657e4aef0522956a5259f510cf1852a",
+  "sha256": "11eb933f44a664483d06f896471120a52c5020ff68a194b3ff27414c60d36751",
+  "bytes": 3759566,
+  "seconds": 3.3091,
+  "encodeSeconds": 2.9249,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

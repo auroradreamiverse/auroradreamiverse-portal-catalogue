@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  NEWBORN BABY - STATIC POSE STUDIES",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "ae5e7ef23f2653b04bfe589ceae77fefc2a9b07c9c1df4876a4bd170a72ad1c4",
+  "inputBytes": 3114569,
+  "rgb8Sha256": "75ad94f5d5f56be8983d4a4d52a63ef7169f4dd601e752ab105734c19e8f1dbf",
+  "sha256": "daadded18b892923f337ee27caacfb5713d70b450d9813c42993b4a9a00d950f",
+  "bytes": 4143759,
+  "seconds": 3.0656,
+  "encodeSeconds": 2.6312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

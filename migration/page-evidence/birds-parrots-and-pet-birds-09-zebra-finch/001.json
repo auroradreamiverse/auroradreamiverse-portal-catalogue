@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Zebra finch / turnaround",
+  "sourceSha256": "428f1684345cb532f82eb3daf8c1ce9e3a7f6da074cf54e3ed0d65d8cd9ea557",
+  "inputSha256": "96623e9e15d9336b5819288aa26f201cfdbfdb1a6ade2fbe32cc6ff681f69d4c",
+  "inputBytes": 2996666,
+  "rgb8Sha256": "3e574dfcb719816ae22699a58223d2e5a023dbb788c3971e032067b4469efd43",
+  "sha256": "420b08e15a2102573c8f29c4776b56742cab63fca5e102ee97fec73387e9ddc2",
+  "bytes": 3477654,
+  "seconds": 2.7553,
+  "encodeSeconds": 2.4016,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

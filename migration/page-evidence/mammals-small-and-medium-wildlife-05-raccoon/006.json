@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Raccoon / timing and motion controls",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "b175a2c10563bc579f31db8162d1557291b3bef69671ed366060d693d491707e",
+  "inputBytes": 438734,
+  "rgb8Sha256": "98d25c4f48ea89d23adf83f1fa6bf34c66df886c92a617b6edcbbf2b30cce179",
+  "sha256": "2c48a331ed171975bede5fbb2ac6dc0c66458303962bf50233ebca04dc05c54d",
+  "bytes": 928571,
+  "seconds": 2.781,
+  "encodeSeconds": 2.3813,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

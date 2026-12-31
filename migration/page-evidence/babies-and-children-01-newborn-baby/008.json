@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  NEWBORN BABY - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "891a5cd72528c9009c4521f2e68a5ddfee12036f57d794dc5109cfb4daedf841",
+  "inputBytes": 488485,
+  "rgb8Sha256": "aa1f72b11cb0329d18e861c9b76fb30134e54b9aa066f7191cbe476195f6064e",
+  "sha256": "a054f9d1d4a2eb4967b6dcb2060a7d1cb0d94e29a565c60ce92e9cc169a36ab2",
+  "bytes": 1114566,
+  "seconds": 2.1416,
+  "encodeSeconds": 1.8193,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

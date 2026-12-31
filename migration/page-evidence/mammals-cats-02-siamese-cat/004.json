@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  SIAMESE CAT - SLOW WALK CYCLE",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "01db599c0acde619cd514dde1b0b7f0fb5e01375846daad347cd1bf42357fc38",
+  "inputBytes": 1676329,
+  "rgb8Sha256": "f99f2f9364d1c04a7621fd097eee5d87e388294c82ad5654d64a2352fd5c3956",
+  "sha256": "d04b9cb8721ddbe821de0fdff26801e73c6f24650c2e3ec44200f6b4d1d8ddf5",
+  "bytes": 2103529,
+  "seconds": 2.3885,
+  "encodeSeconds": 2.0537,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Upright chest-display pose",
+  "sourceSha256": "af858e871d258ef56e710629223acc2a353ad062932a8fcab657106986531120",
+  "inputSha256": "8fcf1a2e7ccc7705ddef46e0267b41e458d559c8aac38f17d47da7c8045888fc",
+  "inputBytes": 2245896,
+  "rgb8Sha256": "9ebb5fb88c89572242c8a5383b2af5fce8f51ba3d0872dbcc72278f503f59852",
+  "sha256": "6f77ec746797c68d52505cf382e8517a0736030a83c1d17c5764854c4c8bbfff",
+  "bytes": 2876046,
+  "seconds": 2.4126,
+  "encodeSeconds": 2.0325,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

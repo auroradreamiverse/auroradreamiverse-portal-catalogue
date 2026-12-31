@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Blue morpho butterfly / identity and turnaround",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "a7b180b475f1a12085da67224a84579f61f972f2e7b8a2ea798b88445d78892d",
+  "inputBytes": 3341889,
+  "rgb8Sha256": "e60f0fe074773b14180752cc4fe063bfad65b6fd2da1ed05c0548a863120a279",
+  "sha256": "a24f86909ed6d15f31b1a2d0def089530b473a4393ed025bfd977fef79564267",
+  "bytes": 4111396,
+  "seconds": 4.9875,
+  "encodeSeconds": 4.4235,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

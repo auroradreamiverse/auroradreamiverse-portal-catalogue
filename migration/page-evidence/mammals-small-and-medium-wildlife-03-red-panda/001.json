@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Red panda / turnaround",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "1d231349f7a4f3244d8370ae8176962923a3a5778c945bca12e24526b420b021",
+  "inputBytes": 3416535,
+  "rgb8Sha256": "c93a5fe025568861f6fa93c256a74849d38c7c459c28691836a85ceba1c24a79",
+  "sha256": "dec64ca837021b0b0dca689909d05183396bddc21f6fe60cf4eed19155839ae5",
+  "bytes": 4781737,
+  "seconds": 4.0237,
+  "encodeSeconds": 3.5172,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

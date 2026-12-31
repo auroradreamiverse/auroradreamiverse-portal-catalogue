@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Winged imp / rig and production controls",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "bdac38573f101c9826f3eff691c1d49fabcee3ae726084653a372bb147bad28d",
+  "inputBytes": 712615,
+  "rgb8Sha256": "2bbc6f04fbdb9154fc83d55fa021bbb6adefffcb20efd997c09b446efff81e6d",
+  "sha256": "0e5a66bdc72daf52f00988780f7f7a6b63bb477dd15d0ae95183ace52fbbd10b",
+  "bytes": 1906454,
+  "seconds": 2.4514,
+  "encodeSeconds": 2.1342,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

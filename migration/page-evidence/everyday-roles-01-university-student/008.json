@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 UNIVERSITY STUDENT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "c1f703b700b4de30d6c079b3a2da6e4092b06695fd3f1b0370ffb1263cc0dbbf",
+  "inputBytes": 537539,
+  "rgb8Sha256": "1e31de0e310c60e7de820cffb61d30d518314fa80a9c81045580c9075a33a3e6",
+  "sha256": "b628b7559a9b1d56aa1e6c23062abdbef5afb909acb9482571b03928efdbe76f",
+  "bytes": 1794173,
+  "seconds": 2.7196,
+  "encodeSeconds": 2.3427,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

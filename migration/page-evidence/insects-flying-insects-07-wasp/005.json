@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Wasp / surface walking cycle",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "c35d9ceef20b967e7eacf7a40b27cb9b61cdc1fecaa5c9e205e5fae5723aa442",
+  "inputBytes": 2758878,
+  "rgb8Sha256": "f5056945e10819f01cf0d925fb6e00c0eed27ed66a6b6b97bdc5b4f0d8870f08",
+  "sha256": "a89928fe915b6a8d6864cdf8867a3c0de21925c4236ab24309f2918398131d5c",
+  "bytes": 3375523,
+  "seconds": 3.4354,
+  "encodeSeconds": 2.9846,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

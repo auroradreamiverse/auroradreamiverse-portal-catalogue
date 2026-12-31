@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Ghost / turnaround",
+  "sourceSha256": "5dc18fa3ebef8b4b10cb7130b5d860e75388ebab935efb855aa8ae766ddc7c07",
+  "inputSha256": "5bd64f34e014bad21e43615db7863a076688752ab08aede3b38f3990ebf6bd24",
+  "inputBytes": 1084688,
+  "rgb8Sha256": "673ef19250c48f7de1d55547146d911cf50f31e0fe8e17acfdf65e5b6783d33d",
+  "sha256": "f1479bcbfc64c91c83fedfd555d64692fd76652ea59a908c60d4c024b0d7aa0f",
+  "bytes": 1577682,
+  "seconds": 2.1355,
+  "encodeSeconds": 1.7963,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

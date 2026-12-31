@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01 INFANTRY PATROL SOLDIER - CHARACTER ASSEMBLY",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "85e4e92eac0c422774e1c4ea2b91f98020f74d01a3b2c5ee9fffc217250ed2c0",
+  "inputBytes": 2169178,
+  "rgb8Sha256": "aa093cf9de53faf941e998e27d3dcfaabe0102061ac9723d307e78cc13465f45",
+  "sha256": "6ac4f3297a128d7b8829c049ae385dcb8808e06b681cdf9c15d5d0131f1fa6e6",
+  "bytes": 2830794,
+  "seconds": 2.7158,
+  "encodeSeconds": 2.357,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  COURT SCHOLAR - STATIC POSE STUDIES",
+  "sourceSha256": "b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb",
+  "inputSha256": "2ba3f9c9adcd30738999d4b91a9dd893a5a03ecfd9638ab65f638716cc8f6d87",
+  "inputBytes": 2335351,
+  "rgb8Sha256": "e3e00b91eb970c836daa76ff2cd9d41476b083587ea4dd481055819097119561",
+  "sha256": "2944959e22e52dce46d120693c785990c2c437e9a8925a9742fa673c6665bcec",
+  "bytes": 3419366,
+  "seconds": 3.6443,
+  "encodeSeconds": 3.1891,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

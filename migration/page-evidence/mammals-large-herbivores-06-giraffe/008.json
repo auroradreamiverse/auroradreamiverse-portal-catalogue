@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  GIRAFFE - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "6a1948be0d3024f72e5861e952a49595dc63ceba909f827bf6f04a97eb7a97f5",
+  "inputBytes": 471304,
+  "rgb8Sha256": "73bea75135371e63ce5324cd63f8a8d1d9414b1fffa0712f2ce969881df40882",
+  "sha256": "6f8c071af506719538f94f85085f913f9251d77fc2f987d28bd2d6680c28e270",
+  "bytes": 850330,
+  "seconds": 1.5484,
+  "encodeSeconds": 1.3275,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

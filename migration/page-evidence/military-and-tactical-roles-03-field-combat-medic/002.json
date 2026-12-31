@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02 FIELD COMBAT MEDIC - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012",
+  "inputSha256": "19c9138d74ce81c1ae8e76c7f67a37b4c9c640686c4755abef3e04767e6657bd",
+  "inputBytes": 1457865,
+  "rgb8Sha256": "c59edde7ca51f4d446829c8c90d4d1cb08a5afb016d456c9d935ad3c7a98c0c5",
+  "sha256": "296c4a9f94ef13eb30b2f473faa0d825f575ef61b6ebbf718ea3147bb17341a5",
+  "bytes": 2288310,
+  "seconds": 2.5378,
+  "encodeSeconds": 2.1545,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

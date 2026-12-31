@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  YOUNG ADULT MAN - STATIC POSE STUDIES",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "9babc690e92db8c65cb1aae97617bb75845874c817f17e400753cda82ab890a7",
+  "inputBytes": 2254369,
+  "rgb8Sha256": "0d49105540f50b695e0cce4299e26b016013da87a600d0f24178bf0a658f2ac8",
+  "sha256": "1be74b1a795dcd1fe71af507a03c0838f17b19c5a203e53ad66716a0e8ff2a37",
+  "bytes": 3320851,
+  "seconds": 3.5348,
+  "encodeSeconds": 3.1151,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Branch-gripping pose",
+  "sourceSha256": "25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a",
+  "inputSha256": "1d72b8bf0b40ed2f052beaaf2ee56cfc434b2e9fcc3b0312412e7005f59a12a5",
+  "inputBytes": 1601948,
+  "rgb8Sha256": "a0c38812394bf8f3b6a0c191813764857f97fc8908ebdbee9750c1c18b423814",
+  "sha256": "c54cb2dcedc8eb3e5bd09d6e1cccad334eef96dfa851d29957f186b2de3d3dfe",
+  "bytes": 2166299,
+  "seconds": 2.3975,
+  "encodeSeconds": 2.0709,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

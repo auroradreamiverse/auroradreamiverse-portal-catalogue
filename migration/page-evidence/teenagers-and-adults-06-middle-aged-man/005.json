@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  MIDDLE-AGED MAN - GREETING HAND-WAVE",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "eb8deb8a6a89547996c34c75790ff2da26c4f22ea691968e0fa50a93a1ba8d4f",
+  "inputBytes": 2784974,
+  "rgb8Sha256": "417607d29c7e4266ff61214d8b22ff76197e20aa86c1b39986cf924b45166521",
+  "sha256": "632d7df11980096d12d3e41b1092063dcb0d1a20b157e5b5b11341265f8ce032",
+  "bytes": 3996110,
+  "seconds": 3.7217,
+  "encodeSeconds": 3.2289,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

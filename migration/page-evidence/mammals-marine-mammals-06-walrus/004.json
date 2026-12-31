@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Shore resting pose / contact",
+  "sourceSha256": "64aec1bcce1cb7e4e60f34488ec8ab9836c3161f69651b5feccb8bb66ac4b768",
+  "inputSha256": "484f899219d204a4e3bf7b9ba417459c6f5d857e61df4adf829346a2fddaeb3a",
+  "inputBytes": 2382898,
+  "rgb8Sha256": "c247a9f42bd25fe1b388a0fd4b82e81b3ee4feea808979f1a09e028f3c39cf78",
+  "sha256": "1bc014cc3a7cc70e202c86183503665ad873c66359b23224b61587c6f7eaa5a7",
+  "bytes": 3058415,
+  "seconds": 2.7256,
+  "encodeSeconds": 2.2699,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

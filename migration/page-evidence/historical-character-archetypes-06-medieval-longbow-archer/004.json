@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  MEDIEVAL LONGBOW ARCHER - QUIVER-CHECK INTERACTION",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "5bd31da967670574d0f0c4ea2c424f246f2b5f99bf7dd6291ad87b32cba74471",
+  "inputBytes": 2598775,
+  "rgb8Sha256": "3c5651cfbca91ddb9d36aad6db9cc8857baba60ae036d09cb399c206410e3e31",
+  "sha256": "11937c2488d56c3fdad00993c94197d92e5bdf621097a8a0779a6c3d136959d4",
+  "bytes": 3781919,
+  "seconds": 3.8645,
+  "encodeSeconds": 3.4053,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

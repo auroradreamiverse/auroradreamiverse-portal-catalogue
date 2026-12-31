@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Bottom walking / feet and antenna phase",
+  "sourceSha256": "01dfe7d509fc48a72fc6646af38198b1369b388e300a7e81f0b33cbf8ad4c33a",
+  "inputSha256": "6703123c342525609472a8026e657d59d2289390b76693e56201b42db1563b6b",
+  "inputBytes": 788828,
+  "rgb8Sha256": "584d42a73f059f9eb39beedf82b2cb27eb16e5bbc73f6b8b032074235b339300",
+  "sha256": "371611f4d914a3e697512d40d01e0e827027364d5b90c74fb64b7452753af5ce",
+  "bytes": 1350571,
+  "seconds": 2.4191,
+  "encodeSeconds": 1.9872,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

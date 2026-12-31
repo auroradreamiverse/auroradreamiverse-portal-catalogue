@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Poison dart frog / hop-and-land motion",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "69f5be68cf47322ad54d8e62bbd087394749ec7303c494cd8bd49cb83c18bd5f",
+  "inputBytes": 2323203,
+  "rgb8Sha256": "987b93877fab7cd7a146dea30acc14fccd2d80dab266f9358cda25e4dc1c5c66",
+  "sha256": "2eee10fb072972e207bccc2f325534a2f9c9b49b5fe95618b10c6a97aa224dfa",
+  "bytes": 2913465,
+  "seconds": 2.8475,
+  "encodeSeconds": 2.5469,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

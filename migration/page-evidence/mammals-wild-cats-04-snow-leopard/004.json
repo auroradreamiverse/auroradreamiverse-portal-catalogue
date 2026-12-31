@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Stalking walk cycle",
+  "sourceSha256": "415991e7e0a9b5557d0e02ad727724ab437d1b0aa4558b7694b32c50493991d8",
+  "inputSha256": "713fd61ea4c9b7cd516915dad1528c50efaf297018d1e197704bd0b1b4261a88",
+  "inputBytes": 4257802,
+  "rgb8Sha256": "c32646220ccb9a83568c7ba87b3d19760d72f62cb501866cc58196c51586d3cd",
+  "sha256": "b5580cf6b19beda22dabc730145c6937074747bbd0840654e2e8780286671cdd",
+  "bytes": 5267837,
+  "seconds": 4.0334,
+  "encodeSeconds": 3.4777,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

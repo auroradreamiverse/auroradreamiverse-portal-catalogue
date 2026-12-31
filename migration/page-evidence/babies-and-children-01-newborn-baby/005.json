@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  NEWBORN BABY - SUPPORT AND CLEARANCES",
+  "sourceSha256": "302136906c796bfee7804e0ffdb8b024a0b5a2860f2146451739e3a9031e548f",
+  "inputSha256": "a4dd4c523db1b89db8d5638f0a8f4dcefb5e3e2a596fc91c836abdc9fb5a3ea4",
+  "inputBytes": 1682351,
+  "rgb8Sha256": "78071b7224a6eb6012026223439d91b0e4a46fd63442a67b356332b24101698e",
+  "sha256": "a42f24034e7664c525baa86a0fbd342d022a2eeb64190503a3b39bff6eb6de13",
+  "bytes": 2325399,
+  "seconds": 2.5801,
+  "encodeSeconds": 2.1661,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

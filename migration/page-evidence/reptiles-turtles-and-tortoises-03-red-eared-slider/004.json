@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Support, clearance & prop relationships",
+  "sourceSha256": "d6eda8e43fc9f804dcc4f3923478b9f3f814792b555f64205d24bad572faf954",
+  "inputSha256": "e85d0c485b931017696ef4ee81b400c4bbe1b9b36b415e2bc4d7d82072a5f2fe",
+  "inputBytes": 5018156,
+  "rgb8Sha256": "b5b73decd5ff2f97d80ce3068690a90b34ae53608e6a49620ec713f7c0c1aaf4",
+  "sha256": "265d7d1d5d945bf659f1ae37434a0a3050258230a187c4a3da2d0cc3e5feb6ee",
+  "bytes": 6269360,
+  "seconds": 4.9993,
+  "encodeSeconds": 4.4141,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

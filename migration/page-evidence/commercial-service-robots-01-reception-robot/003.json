@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Visitor-screen display form",
+  "sourceSha256": "91ccf5608905391705c1e42b94fea203ac8e33a53ba96c3030ce1d2d95d5788c",
+  "inputSha256": "2eb9ac54ca744e04ecfcb8d62865ef8899fd76f0cb71d954c7c723d957d509bc",
+  "inputBytes": 910908,
+  "rgb8Sha256": "4e7d76808415cce2160f4b64cf04dc3971f139321f989c60219000714e6cda57",
+  "sha256": "774fbc5f1fc68041e9b272eb76c4c12e84aa93271caff4a618914d21e0a8734d",
+  "bytes": 1381198,
+  "seconds": 1.9854,
+  "encodeSeconds": 1.7161,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

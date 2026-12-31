@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Exact catalogue subvariants; visual coverage and modeling handoff checks.",
+  "sourceSha256": "71b04663306fffad767c014d25d538745eb725fc8f2dac00dec6176f19daf5ec",
+  "inputSha256": "ad6f1f4267c68550c59637f3370831773acdf582d68eed44e317b6522dd03dd3",
+  "inputBytes": 541956,
+  "rgb8Sha256": "610c862a58caa4edb6234e92ffc67b068a80930b412c6c3501f96392c9fb67c5",
+  "sha256": "35a08eef68d7fdfca1d50ee55e96ade87bde2be47630f1643a3504bbb6c00937",
+  "bytes": 1319190,
+  "seconds": 2.4315,
+  "encodeSeconds": 2.1134,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

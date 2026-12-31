@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Galloping cycle",
+  "sourceSha256": "c44b5f1b341dee65379d814af1333dce48703aa804652d1d4146665b1fdc607a",
+  "inputSha256": "d86bc337dacaf63985b7a83d30c1e1ea9314d646017845e1ed3d908ebc0a3da2",
+  "inputBytes": 1514976,
+  "rgb8Sha256": "4799663698afc846bce5fa5b1526b94ce2375b567eb4aa8570685672c26cf450",
+  "sha256": "e3f093d0b3f85c0331a967e74a32908d64e9522426f95b2e0bc8a7985d43fcb5",
+  "bytes": 2100989,
+  "seconds": 2.5946,
+  "encodeSeconds": 2.2578,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

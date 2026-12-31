@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 UNIVERSITY STUDENT - STATIC ROLE POSES",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "9097cf1cf03677e7c4136e726612fd0c0c1ecb397d7eabad37c44f23e00d3d04",
+  "inputBytes": 2076521,
+  "rgb8Sha256": "13e0cef87cdaf64533ef55c9dee6577698913754d8518008bee66526f38305c7",
+  "sha256": "4fdbc2a7d73bf54ee4b58ff84e2e63fdeb6c7c003b1001ab4208cda7dbe59243",
+  "bytes": 3175684,
+  "seconds": 3.0401,
+  "encodeSeconds": 2.6421,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

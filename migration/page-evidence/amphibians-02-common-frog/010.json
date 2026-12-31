@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Common frog / catalogue coverage and acceptance",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "401117c8caf2ceff20e09114ce2a0c7ad919c3a97e6df867ac3ae47b6a451f64",
+  "inputBytes": 626102,
+  "rgb8Sha256": "14410a5ee141bc9ac75800d2f620155bfc02276c11656751d2d543570b9440ef",
+  "sha256": "afe38af467a2b55270d0fefea43e83e807453f6641a491d3db58cb004355b810",
+  "bytes": 1528394,
+  "seconds": 2.0717,
+  "encodeSeconds": 1.7361,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

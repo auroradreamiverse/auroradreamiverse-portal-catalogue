@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: Gloves-fitted neutral configuration",
+  "sourceSha256": "0a07ac6364896779756558b9df4d615af6faee769e1117074a2ad838ba477f7e",
+  "inputSha256": "9eced539274ba95b37dda73a729b42bad14a694d3ac4367191da8bef623c94b1",
+  "inputBytes": 3157336,
+  "rgb8Sha256": "25244be4aaad44be3ead00db470757f15cb302a90f41fc4863fad5a4d4914d4e",
+  "sha256": "968464bb46b1c40ada16b0d3162ce1ff2bdf906e51949efa6d96cb6c4304c704",
+  "bytes": 4338141,
+  "seconds": 3.6442,
+  "encodeSeconds": 3.2245,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

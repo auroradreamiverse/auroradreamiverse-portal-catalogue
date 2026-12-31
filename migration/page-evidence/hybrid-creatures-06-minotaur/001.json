@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Minotaur / turnaround",
+  "sourceSha256": "81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e",
+  "inputSha256": "3a474aa1d715fc497c0ac1416961041b42ac1df4fec2d4c51a192102cebcd1b6",
+  "inputBytes": 993594,
+  "rgb8Sha256": "bf7fd985c5b7f298194e2131c22eaaeebfc3728902db266b5ce3fb73c7324343",
+  "sha256": "427b4c8b9ceffa6e6025b66dc0c95551d5f4ad9a4457dfc9bd6cfc7159c652b5",
+  "bytes": 1364905,
+  "seconds": 1.9267,
+  "encodeSeconds": 1.6533,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

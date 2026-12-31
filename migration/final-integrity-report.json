@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "librarySchemaVersion": 2,
+  "storyboardSchemaVersion": 3,
+  "boards": 406,
+  "modules": 66,
+  "orderedPanels": 3864,
+  "avifMedia": 3864,
+  "attachments": 406,
+  "independentlyVerifiedPages": 3864,
+  "unchangedSourceFiles": 467,
+  "viewerQualification": "Static checks against local Sarga catalogue and storyboard reader schema; no installed Presentation runtime session executed."
+}

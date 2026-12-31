@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 03: Required static pose studies",
+  "sourceSha256": "d6eda8e43fc9f804dcc4f3923478b9f3f814792b555f64205d24bad572faf954",
+  "inputSha256": "d81d4b750bbc826808c0f5278aa64630694726c4686ae5cb695e4758e7c445cb",
+  "inputBytes": 4904003,
+  "rgb8Sha256": "4dd77141f76f79b45d4b850447745066e041c2c41f92a4543a2ecb1afede21b1",
+  "sha256": "af87db83dd211875c5baa6417b89247781a74ad44fd27d295325b6dbe002abb2",
+  "bytes": 6086436,
+  "seconds": 4.6766,
+  "encodeSeconds": 4.1023,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

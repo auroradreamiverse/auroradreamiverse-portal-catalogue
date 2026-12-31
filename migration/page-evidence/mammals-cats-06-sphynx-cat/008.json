@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  SPHYNX CAT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "004302ab0526d8d86c0135b77cd5eda7319764df5ec909248338e82c95f8b6fb",
+  "inputSha256": "459d63aa2f9e295d5d8b08c2d1e9b3335f25961ba2643d32f337ad42ff9e939e",
+  "inputBytes": 430216,
+  "rgb8Sha256": "89e8fe4f11090a95af8fa9cb0130fd7b2794538d3ed90abebec292116889de49",
+  "sha256": "c3e674be468dde3b09b769326fe5bf12373bd4dff2cc29dcf3d51c81519b0194",
+  "bytes": 972227,
+  "seconds": 1.5505,
+  "encodeSeconds": 1.3251,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

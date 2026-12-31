@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  CHEF - BASE & COMPONENT DETAILS",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "e912e70c7f4989f5f1ca711d382d9604f93b614865f737ea765c34ca6f2e9e53",
+  "inputBytes": 1860184,
+  "rgb8Sha256": "96de33557314490f05caa64fce587ecae045ed3b13677d3ba5080fdea12a9143",
+  "sha256": "134dce8881df327fafcc86d3aacef8b664a275713b31066e5721678f0e4558bf",
+  "bytes": 2904865,
+  "seconds": 3.2072,
+  "encodeSeconds": 2.7963,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

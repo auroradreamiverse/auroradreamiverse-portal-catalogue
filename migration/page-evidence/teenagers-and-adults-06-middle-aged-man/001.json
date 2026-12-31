@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  MIDDLE-AGED MAN - CHARACTER ASSEMBLY",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "638028ade55522c94146643cb79c404b8817d9015dd1b35ca2687ed1475732c0",
+  "inputBytes": 1888621,
+  "rgb8Sha256": "4326f8c600038c4224dfdf22c5b324b9bfb83ce752a7a1e27f8ba90f58a3b20b",
+  "sha256": "8b75010e07b068f64c19ee37c89e84d86433946642ae7b07da8f6a0a683a7d4b",
+  "bytes": 3023367,
+  "seconds": 3.2025,
+  "encodeSeconds": 2.7336,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

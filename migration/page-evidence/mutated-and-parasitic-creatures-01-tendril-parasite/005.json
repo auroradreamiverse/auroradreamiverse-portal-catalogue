@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Tendril crawling loop",
+  "sourceSha256": "214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850",
+  "inputSha256": "306d3172e2b892f8e16631632c9457e32d14096432dcafe299f66dfb9ef4d094",
+  "inputBytes": 1722325,
+  "rgb8Sha256": "17b022b4b6ef205ec3d1521ec9f16fc4d3a853ae6076752c9349bc2d211b86bf",
+  "sha256": "de1acd901452be165bb9c236d70784d75a612bcc89085540283a1448391b919d",
+  "bytes": 2304692,
+  "seconds": 2.7841,
+  "encodeSeconds": 2.3934,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

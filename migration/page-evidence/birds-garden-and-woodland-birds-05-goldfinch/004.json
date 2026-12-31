@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Goldfinch / preening pose",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "6f678c6ae4fde7de16c2d0e6f202af2b9cca88d165738941bf210f0e537c0477",
+  "inputBytes": 4085605,
+  "rgb8Sha256": "945e9638a7f4e1ebf9553165710c3957f26daa0ff7ce94d160e7d9395807a0f9",
+  "sha256": "0c2f7c24c95bd08b14c34278de39348121d7bbaca7bca28ca48092e4a56c3424",
+  "bytes": 4958675,
+  "seconds": 4.6046,
+  "encodeSeconds": 4.0883,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

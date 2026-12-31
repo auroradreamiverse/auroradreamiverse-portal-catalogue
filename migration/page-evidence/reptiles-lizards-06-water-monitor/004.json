@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Water monitor / walking cycle",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "fce1977c92cb67e393295a812edf734e4419de77d7f7800d41e6cb1364156282",
+  "inputBytes": 4373495,
+  "rgb8Sha256": "fbc2303a838723297ad2ae9771ff278595e8d74964d6e7fcfe9ecec2ac28e8ed",
+  "sha256": "418035b1a6a13f62ff781b18a4af6fad882aabcf95c8dd811a0fb08ab01a9b36",
+  "bytes": 5579915,
+  "seconds": 5.0968,
+  "encodeSeconds": 4.4726,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

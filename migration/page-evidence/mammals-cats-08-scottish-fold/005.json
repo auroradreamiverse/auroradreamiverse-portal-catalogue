@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  SCOTTISH FOLD - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "be27b08791b1fa5ddd5e3cf5cf93864151d6c033baacdc7a0c56556c1e0f00fe",
+  "inputBytes": 1481791,
+  "rgb8Sha256": "e6cd0c9d4fe2f2de233a269da012e58f0805502b12fa9068d31de032dfef34c4",
+  "sha256": "1d546be612e76277d04427da36eedea2c478d338672482b29684df6278f78487",
+  "bytes": 2279256,
+  "seconds": 2.5786,
+  "encodeSeconds": 2.2197,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Ant / identity and turnaround",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "cd86cb30d0d4a674fd7802c755f39978c13270c56068b208b42bf4ec6b9ce682",
+  "inputBytes": 3511843,
+  "rgb8Sha256": "a144c2edf09aa59365c2612d2a33063c29c239d86c3a6b69f682d00007e05258",
+  "sha256": "3ee021676a374efd39bd8a3d389ff7fff10fdf30e237235c9469e37c8274ad2e",
+  "bytes": 4779193,
+  "seconds": 4.3037,
+  "encodeSeconds": 3.8203,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

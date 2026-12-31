@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  BENGAL CAT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "181dbbd809583dc2a369d88c0678f16a9a2de7b409477facd86c1fd530435601",
+  "inputBytes": 428716,
+  "rgb8Sha256": "89527deafe5c09caabf002e3c0d9626750a8c2eada12a0b8ca929a19aba7af46",
+  "sha256": "841d0344bdc2db2fa2720c589e0e413afb455e814a3f09cf944e5cf9af4518c4",
+  "bytes": 969693,
+  "seconds": 1.5853,
+  "encodeSeconds": 1.3385,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

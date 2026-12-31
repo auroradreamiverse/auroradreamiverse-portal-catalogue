@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Wingbeat mechanics & cycle closure",
+  "sourceSha256": "704fd2d9cb731105dffb57a50e895e8bde23521d8bf1db16d3a2b98c29c96235",
+  "inputSha256": "4c2f1bb98b354c4c00be473acba323279d5eb5832d80b112f78b0bc466930410",
+  "inputBytes": 720635,
+  "rgb8Sha256": "7a2964a718afd9d3687161c9b788d19d38f1c8f435c8461ab7e19814c7bc8499",
+  "sha256": "0dc67277a0955292a53d5ce0388bceaaee002463e2b6398cddb2b8cbc64ae5eb",
+  "bytes": 1314721,
+  "seconds": 1.9409,
+  "encodeSeconds": 1.6395,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

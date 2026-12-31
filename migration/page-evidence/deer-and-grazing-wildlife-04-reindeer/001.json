@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Reindeer / turnaround",
+  "sourceSha256": "00bd4b21532e892d2c0613d3564b2e4231691867a2ac66fa41f5b5657f5955cc",
+  "inputSha256": "4ac7fbfb330f4e7a4c00c003685864a18d3b6045512b655b46f050042d2bd38b",
+  "inputBytes": 2494320,
+  "rgb8Sha256": "73cee1dac50fad04038954f69422571376874f79722f5e997a1f78bdc61db753",
+  "sha256": "318e4ad26e7663ed696356b441915c1344b8ac17e829f612a8dd729f07731732",
+  "bytes": 3676658,
+  "seconds": 3.2665,
+  "encodeSeconds": 2.8701,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

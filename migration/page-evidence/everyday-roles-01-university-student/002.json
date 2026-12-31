@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 UNIVERSITY STUDENT - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "5cdf1e49e1ddff2d2f767c7756f1cbcf7a662673e11f28d4b00e7210f226dd2d",
+  "inputBytes": 2253170,
+  "rgb8Sha256": "6531efd65bb2e8c1d23a55b7916a447e07dc143df3b383009e9994463f7b91ec",
+  "sha256": "792540e100ed0ff2a6399a1182e5600e67f825771faae4abcb90b08b3f1c4454",
+  "bytes": 3725987,
+  "seconds": 3.1072,
+  "encodeSeconds": 2.6414,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

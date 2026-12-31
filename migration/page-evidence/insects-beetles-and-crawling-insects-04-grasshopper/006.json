@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Grasshopper / motion timing and mechanics",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "2ca31a33b3527e19ca6969532e3d4eba43e13b7532a45251113dbe823cb4e1fd",
+  "inputBytes": 776047,
+  "rgb8Sha256": "5649a55c61ff2ee0be0113f357a1e9688bb89fc499dfcdcedeb040d1ed717062",
+  "sha256": "fa18d39dadcbd4aa9910fa058df904febf279ed495ff11cfdec90672ad1fd791",
+  "bytes": 1537103,
+  "seconds": 2.5639,
+  "encodeSeconds": 2.2084,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Common tern / wings-open flight pose",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "e06572d10eb0901435db86bf03b6e3bd24bd5c1f65b4cff57de4fd39b2fcdb4b",
+  "inputBytes": 1762218,
+  "rgb8Sha256": "41a6b97e5765fae9123ba5d06f334613967692a45f54011d380a98ce234208b1",
+  "sha256": "6b17d9a23cde4f2cb32a2b33d80850817aebe9085ae701657a77a1fa4319db6b",
+  "bytes": 3040321,
+  "seconds": 2.9138,
+  "encodeSeconds": 2.529,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

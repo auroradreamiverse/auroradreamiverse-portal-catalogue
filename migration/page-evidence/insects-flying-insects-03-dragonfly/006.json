@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Dragonfly / motion timing and mechanics",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "4e3c42fefb703a47fdeb05dd65c72ea5e6c8b2d8ff868eb11b00184cddf4bcf3",
+  "inputBytes": 756087,
+  "rgb8Sha256": "012504e73bcd8cc5cd81a0125847081f9ee6684a4b8f3cc66f9b1be941ac7e47",
+  "sha256": "9f79396f8861b4c761dea0b6aebb9b6ffc5ed1da4deaa484e640255367cc8cd7",
+  "bytes": 1525638,
+  "seconds": 3.1525,
+  "encodeSeconds": 2.7684,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

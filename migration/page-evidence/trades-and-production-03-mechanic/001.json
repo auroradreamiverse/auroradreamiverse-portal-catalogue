@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  MECHANIC - CHARACTER ASSEMBLY",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "ba29ab8345dc6ef25f6064f996e0ba5c73328a7551526d72c8bdfda5faa6d626",
+  "inputBytes": 2049378,
+  "rgb8Sha256": "00a82990bd62e3d6855ef3b80559008232abae8086c0a07a6741d148d41f7586",
+  "sha256": "1336bb8b0ca555bc84749661c175e7f10b2cc8476995fedb1dcae3f307e1d37b",
+  "bytes": 3229428,
+  "seconds": 3.3029,
+  "encodeSeconds": 2.8787,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

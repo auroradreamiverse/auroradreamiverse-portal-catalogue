@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Water monitor / visual styles 06-10",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "5fcb262de2153951cddbc90259877eae2c5c36a6175e3a86fef7ec01f0f76fee",
+  "inputBytes": 2985599,
+  "rgb8Sha256": "30d438a2c6d7cc432ce59db2b1c36a9bdaa64be94b82f35b11cd17f7733fc475",
+  "sha256": "963ae73ac4d0be9ec93261726727976367e3ef9a45c4d0bcf91589fe10c9a407",
+  "bytes": 3803248,
+  "seconds": 3.583,
+  "encodeSeconds": 3.1716,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

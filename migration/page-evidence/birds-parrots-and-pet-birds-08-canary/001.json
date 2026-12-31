@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Canary / turnaround",
+  "sourceSha256": "9b2c3b36ac24c976838c01c53dc261f30c982de66f10378e3207c39321fb24a2",
+  "inputSha256": "3e2d57a71c57c92c8b0d60a5433b204d1827055d24cb1cf0b3197f7b34440d6d",
+  "inputBytes": 2275846,
+  "rgb8Sha256": "80925a2704be41e29d6cbc58315ff2aa2b3519b5d6277955b0aa3fab714a5882",
+  "sha256": "d913a1fc3674d1ac792aeacab471da8ff6fa77f139536bd2a0f8ea3ed55c5591",
+  "bytes": 2995826,
+  "seconds": 2.2181,
+  "encodeSeconds": 1.8307,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

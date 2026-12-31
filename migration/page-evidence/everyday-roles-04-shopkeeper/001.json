@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 SHOPKEEPER - CHARACTER ASSEMBLY",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "ac99d099f9dfc6ca85dac88907a45e014cba652971dda08725d10ae39a660118",
+  "inputBytes": 1839039,
+  "rgb8Sha256": "e5f6b043dd2734afaa2e47e3c0829a2c2dabdf876e2dbfa5271746266d2bdca0",
+  "sha256": "abf1d3e7fe9f9161ab9012f75d0e833b596998359e4da88ce23cd239ea5050d5",
+  "bytes": 2900271,
+  "seconds": 2.6775,
+  "encodeSeconds": 2.3243,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

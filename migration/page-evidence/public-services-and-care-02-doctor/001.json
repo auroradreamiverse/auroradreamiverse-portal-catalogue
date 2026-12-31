@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  DOCTOR - CHARACTER ASSEMBLY",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "d8b0fe968504481d411a3eef8373044c22ef74fde37e2dc5711e3c8badb4f034",
+  "inputBytes": 2781518,
+  "rgb8Sha256": "8b2dd5251d0095ce7889c6f1c1a4a6ac875f4f02f8b29582f65e7c9f390b185b",
+  "sha256": "12df0aa7f3a2b9ba46d336dac183dfae0636ac24560ada28c33ee2b1a1f87e18",
+  "bytes": 3585530,
+  "seconds": 3.2244,
+  "encodeSeconds": 2.7635,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

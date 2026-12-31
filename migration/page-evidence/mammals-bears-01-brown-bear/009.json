@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Brown bear / visual styles 06-10",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "d19eebd374834787ee8b720efa179fc1e9ff3a4699b82599a4e3901e66a63b00",
+  "inputBytes": 5328432,
+  "rgb8Sha256": "669c9c9a7896042b6d353d1e859581abf787ffbe01f0d8604e10816028d01a33",
+  "sha256": "ab1e5784f45972ef09ea0a5b32f3df4cbf6bf9ea63c0630e59ae8d4903012dc1",
+  "bytes": 6310662,
+  "seconds": 4.4541,
+  "encodeSeconds": 3.9635,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

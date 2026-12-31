@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Wings-spread display pose",
+  "sourceSha256": "675069534ecf51da7de68a590356d2b72cecde79b519d15a5e1246cba4c26fb5",
+  "inputSha256": "a5e3a8b42fb4625d4741070dd093e68ed67650526298cbc4073bf10ecdc98ef7",
+  "inputBytes": 2587108,
+  "rgb8Sha256": "0d37c61ce529811f0bea3ea927184504b8d9acffb434740ed7ec32e135e1939b",
+  "sha256": "f16c57e32b1b7d576636d5759309d5998ac705bde0ff8d5209e512041ca09392",
+  "bytes": 3260513,
+  "seconds": 3.5924,
+  "encodeSeconds": 3.1221,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

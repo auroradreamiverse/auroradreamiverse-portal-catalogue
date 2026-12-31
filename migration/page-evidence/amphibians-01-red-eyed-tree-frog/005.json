@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Red-eyed tree frog / shallow-water swimming loop",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "11450b02f82e89a57e6435d638aca148cf823d51ea7c9c37f0120080caa93b63",
+  "inputBytes": 3341981,
+  "rgb8Sha256": "535ceb87e8b6176d7e9059fe1188d58dc2fe8deb157da7d9a453adf9b90b889c",
+  "sha256": "c6d8f91152a905eb3f3efe1875bb3a0d07c4481275a98bccc81d8693b808ce35",
+  "bytes": 3930519,
+  "seconds": 2.7904,
+  "encodeSeconds": 2.4503,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

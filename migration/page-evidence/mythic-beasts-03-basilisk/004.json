@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Basilisk / crawling cycle",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "b91607d4a87636f5862a635b146a5dd3b3b3cfb57c29d2f9d7a4f2e386cf2227",
+  "inputBytes": 2193435,
+  "rgb8Sha256": "c76a81028ff9ea0f0ddf9fe306bed2e3cf392a59cbbf7c85c5f76f909d0879c3",
+  "sha256": "a2935c0aa85690fab6330bbc52df2c0cbede86a0374096638960a04411530ae1",
+  "bytes": 2964494,
+  "seconds": 3.4668,
+  "encodeSeconds": 3.0843,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

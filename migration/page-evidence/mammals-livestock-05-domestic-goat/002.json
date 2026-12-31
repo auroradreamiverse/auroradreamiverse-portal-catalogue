@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  DOMESTIC GOAT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "df23f864f8119a729ab702996a266d15c5cd5dc546e9d038b5f90efe05ca7c12",
+  "inputBytes": 2020317,
+  "rgb8Sha256": "9fa59f45c668ba25282d90d1a3999f03d85b5080909c939c7a28510a8ea02695",
+  "sha256": "ed3dec36c0e47448dcad242ccc641c39e058cb9e9708df353cfa458a06e13f3b",
+  "bytes": 2765799,
+  "seconds": 2.4441,
+  "encodeSeconds": 2.0555,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

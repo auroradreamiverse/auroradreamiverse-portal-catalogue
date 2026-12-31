@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: 05  URBAN SCAVENGER - SEARCH WALK LOOP",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "63ddc80e81635da0d691efab1876d4f43e0cf7c8cbb38f154229086b9639b03a",
+  "inputBytes": 3064466,
+  "rgb8Sha256": "beb7e65fb92f63be53e0eb01958e32d9afdb59ce7dd9edbca092009e08266b30",
+  "sha256": "1a3d17fbf21d6560fb29c1996fbab660e5e5ce558b3d3e5f73cb1d4084e7e64a",
+  "bytes": 4284799,
+  "seconds": 4.0839,
+  "encodeSeconds": 3.557,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

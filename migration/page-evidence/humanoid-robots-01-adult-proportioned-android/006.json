@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Adult-proportioned android / motion timing and mechanics",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "ab167dbfb5c5a73f03c138a5493b3144409448d3c7582d83d8a9f6b3e4f3e6f2",
+  "inputBytes": 607970,
+  "rgb8Sha256": "af2ccd449c70d0709539b3405cfbc1bbbbd69968118ffa89ed52411e626b4f9d",
+  "sha256": "b65fca3e397f23234a8b76db3c013d5df886a814058cb79019965e01dbb52ad5",
+  "bytes": 1387321,
+  "seconds": 2.4429,
+  "encodeSeconds": 2.0678,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Retro tin robot / chest-door-open inspection form",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "99c73edd57ed6b14076705344ebcd93e4cce95b6971892136e6edbef928a4a2c",
+  "inputBytes": 2414845,
+  "rgb8Sha256": "5a9b19636250ced27eb686b890412aa89c857a503cfc5610b5cd5c3803afb286",
+  "sha256": "f0e5eeea25d7d42b8bdc2543d2f96becf8c6b42cd93a9fee7f095b67c7b818ab",
+  "bytes": 3493883,
+  "seconds": 3.9616,
+  "encodeSeconds": 3.4825,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

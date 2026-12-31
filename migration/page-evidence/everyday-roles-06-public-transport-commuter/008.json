@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 PUBLIC-TRANSPORT COMMUTER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "0978c30f56bd1aa95fc528780f6b9e03345f1d771d30600db23636dc3dc6bd6f",
+  "inputBytes": 552542,
+  "rgb8Sha256": "f260d9ea089b3f2ddf5a1e9f6a731d389053c83474c8d4bc780a56bdca01c332",
+  "sha256": "11dccd7c7eff8057213ffb24dbea190c9ba05216760d924eb4174fb4516b2814",
+  "bytes": 1835457,
+  "seconds": 2.6736,
+  "encodeSeconds": 2.3878,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

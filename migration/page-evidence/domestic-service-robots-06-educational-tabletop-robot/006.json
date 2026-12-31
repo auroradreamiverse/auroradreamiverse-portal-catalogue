@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Educational tabletop robot / motion timing and mechanics",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "dbd92bec6f57529a7da5d3ba928f83b9cbe5f170f66ccab878800199d5fe9879",
+  "inputBytes": 596241,
+  "rgb8Sha256": "69e9df71d9f8c9c2c40c54853a08c7828569d6b4365f64488d6f8fc1decd2bb2",
+  "sha256": "705e65725e6214c5aa045cf2cd2d3b1827816e69f707dc251bec2ad60b9ae9dc",
+  "bytes": 1360555,
+  "seconds": 2.3973,
+  "encodeSeconds": 2.0746,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

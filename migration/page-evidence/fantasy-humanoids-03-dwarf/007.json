@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Dwarf / rig and production controls",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "d8f821d760e361ff3c5275035f92f15db18ac245a8c1ea5a99afe7213b31343d",
+  "inputBytes": 528230,
+  "rgb8Sha256": "7d216b7adb40e32f6d839eef810be2f3402adc9d339dc4cd926e4b125a1ece75",
+  "sha256": "57a0917190e1bf3b20007f4f401e068f1bf1120ff15212b3216bd9ec12895bae",
+  "bytes": 1555740,
+  "seconds": 2.8301,
+  "encodeSeconds": 2.4891,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

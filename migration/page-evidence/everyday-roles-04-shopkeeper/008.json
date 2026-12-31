@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 SHOPKEEPER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "5197b877aa70f74c3a61f383f5fda6c9a5a95dc61766ec15e7b4386268071593",
+  "inputBytes": 525684,
+  "rgb8Sha256": "16f95aca2c702c20a15cf99bc9653f9010d6af474dfdedd96aa211a2d5ae31c9",
+  "sha256": "48272b778576e9896f3819505cbbc8fd146a66f9309442315eff45e38c2994cf",
+  "bytes": 1829163,
+  "seconds": 2.6625,
+  "encodeSeconds": 2.2721,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

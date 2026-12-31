@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  WHITE RHINOCEROS - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "40ad37f720086ea8568199fbac60fbaaaa5764a38fc12a245a607198eb2b3692",
+  "inputBytes": 3271169,
+  "rgb8Sha256": "e98226a85b0692a1e92f44099e6a917cd1ba555a02e64a831b24f4a7f9acf444",
+  "sha256": "ed09a47df73f420f1e02b542ab0ac35091cba9d5cdbe405d427e1fe232b5f77f",
+  "bytes": 3901328,
+  "seconds": 3.9975,
+  "encodeSeconds": 3.5281,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

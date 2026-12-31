@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Baby dragon / curled sleeping pose",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "b06d841aef775d5cad675c6d454c67a20c0a1c36950246e5863b03e553537dc4",
+  "inputBytes": 2941082,
+  "rgb8Sha256": "30376c52959398678c88bbe3c01c063e2b5af5b71fde0f1ef24360ab1f237d35",
+  "sha256": "e99f9807c1d6eecbc8bb8a8aacac37dfa8fd040a6115695b970bc414ad700edc",
+  "bytes": 4040307,
+  "seconds": 3.5892,
+  "encodeSeconds": 3.1389,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

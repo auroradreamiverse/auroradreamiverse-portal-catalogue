@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Ant / rig and production controls",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "2e4f801ca8d7fd83d4bf940127d05c452801e2b68f1dc550ed2e86592ca8e614",
+  "inputBytes": 625336,
+  "rgb8Sha256": "c1c284cfeb9c86fc3fd3048c53088127a7faf3daa748fb7ab1c723b6dfe83749",
+  "sha256": "417bc9e92d010c965b1da948b1613596a1c02e2819b5a39a354275f9b49c449c",
+  "bytes": 1444746,
+  "seconds": 2.6745,
+  "encodeSeconds": 2.2339,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

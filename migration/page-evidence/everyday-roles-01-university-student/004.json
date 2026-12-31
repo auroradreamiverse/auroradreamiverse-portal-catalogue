@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 UNIVERSITY STUDENT - LAPTOP TYPING LOOP",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "17802e1188f09de3d265573bd71bc231c6d9137983cc0d7a2526126333d73424",
+  "inputBytes": 3036816,
+  "rgb8Sha256": "3135df791ff464e8dd088dc593aad178a8b75c2cab707d58934ccfa940f267d5",
+  "sha256": "baa3692c239628c2798f817a089af20650d501fe5a00efcc31d5e8469c4f6b62",
+  "bytes": 4097250,
+  "seconds": 3.4952,
+  "encodeSeconds": 3.1117,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

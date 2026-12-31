@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  ZEBRA - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "a1d6a0e657071d27992c8d2623cf9114c779f3f1d5d94be51220a3602849c16e",
+  "inputBytes": 2501753,
+  "rgb8Sha256": "d7e4705e87b4147507d4d5d3af9646381723d789cc5315a766059d7b87ff0cb0",
+  "sha256": "f420b74d7cd56668ff8d872d12b89fb0f396962e928a5f17d4b7c7b0e6a42ab8",
+  "bytes": 3271829,
+  "seconds": 3.2123,
+  "encodeSeconds": 2.8042,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

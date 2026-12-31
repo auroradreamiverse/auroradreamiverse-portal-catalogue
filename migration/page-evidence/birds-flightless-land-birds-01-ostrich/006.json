@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Locomotion contact and balance",
+  "sourceSha256": "98ddf87fe8cba744cd51e5f8a4cf14b246f892780a5b88ca75df2a044c1fa15d",
+  "inputSha256": "4ea266bbaa7feadee112722fee07a791e3f426982344d0a608c1aa54d457811d",
+  "inputBytes": 885347,
+  "rgb8Sha256": "57c663350c7af164b13c8413db7c58c8736ba7cefb3e75f7f71a2e90a7fbf8ac",
+  "sha256": "d3b4f99be8ccfdf2048768f5ceafd84133cf2bc5b32c1bade470fc59bebd03a3",
+  "bytes": 1355576,
+  "seconds": 1.9715,
+  "encodeSeconds": 1.7187,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

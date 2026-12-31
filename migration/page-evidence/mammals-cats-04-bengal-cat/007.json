@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  BENGAL CAT - VISUAL STYLES 06-10",
+  "sourceSha256": "6e3a5b14978c45817b78571e09c55b25660fdad6c5901bcea731991225553cd8",
+  "inputSha256": "d00c9066336ff4afea364ee8f1af3717d0ee9d999762352a9d7e8da7db27a6a8",
+  "inputBytes": 2014593,
+  "rgb8Sha256": "2f59c712a2c131945beafe2b2c79d899c55506094afa9957281d5039afada38c",
+  "sha256": "d605b23eb2fb433cef0a66194c9ce5cbabc7e5d2a5d4cbcbd3cb92dd2c27f9fc",
+  "bytes": 2524196,
+  "seconds": 2.6428,
+  "encodeSeconds": 2.2932,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

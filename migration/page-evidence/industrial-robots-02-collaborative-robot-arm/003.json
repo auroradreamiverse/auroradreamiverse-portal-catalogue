@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Open-gripper reach pose",
+  "sourceSha256": "ef5f907b4e19fad2bf8e0267ddefbcb3488817f9b5c8ee2b9f0c276f7a0735c3",
+  "inputSha256": "67a55e68a1b390dc6394f5f0dbf90dc5ed7a44b995687d9d7d5a54b01d14fb8c",
+  "inputBytes": 816872,
+  "rgb8Sha256": "87f49537c4982a6cb0c6e18c9d35654a5a33ad1bb078531f3ebcf64c9a3b9267",
+  "sha256": "37a8d93532ce633874878f551313d72c9bdb50aeb59b1439129c8d6739b995e1",
+  "bytes": 1241555,
+  "seconds": 1.7069,
+  "encodeSeconds": 1.4432,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

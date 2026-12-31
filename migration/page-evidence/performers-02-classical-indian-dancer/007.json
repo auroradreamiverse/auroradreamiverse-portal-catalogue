@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 07: 07 KATHAK TURN MOTION - ONE UPRIGHT TURN",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "afb1c6f65fdf8166af35ae902add6c18ce24f6e921c00eb021993626ff521f3a",
+  "inputBytes": 3490326,
+  "rgb8Sha256": "f00742a42c4f321455ca759859f63f5ca198bbf46b39c1e8d9881287b2377d8b",
+  "sha256": "d563cccc69a56951b59305662db7a50c91e21146b7a1776f190c0fb36c63877a",
+  "bytes": 4324320,
+  "seconds": 4.0639,
+  "encodeSeconds": 3.5515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

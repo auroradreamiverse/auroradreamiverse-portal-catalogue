@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Centaur / turnaround",
+  "sourceSha256": "52067c5292e825fd61859b685bd751e7794481adb3b77d4e1f1d9cf3b9cd662a",
+  "inputSha256": "5f452b8288a7d5fe855a6f9a0e8aab9d1f7a423c0f790956c08d0a46a62cbb14",
+  "inputBytes": 1496030,
+  "rgb8Sha256": "4836299b9e1575eb181a6621986de315f514eaa942467930b9153d96b8069bd5",
+  "sha256": "c862d5bd22cb6881274fbf4270274a2a38af8dc52d202ba8b8b3358ceabba432",
+  "bytes": 2115992,
+  "seconds": 2.3551,
+  "encodeSeconds": 1.9822,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

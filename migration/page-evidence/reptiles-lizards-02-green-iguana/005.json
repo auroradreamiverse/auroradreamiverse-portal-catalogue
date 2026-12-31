@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Green iguana / contact and independent props",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "fc8f1d4e6f24b3b61e7fb98185c6a3cfe6c11b88b2410b49fc711c2655383743",
+  "inputBytes": 3473044,
+  "rgb8Sha256": "f07766cfe805c6bdff4fdd7a262b7bbd61fd62c3104450e37c3c5430d59c18ec",
+  "sha256": "0993b6ee41cb18015019dadfd9d1143f220a74f47d85f3d1014d857354d9cb8a",
+  "bytes": 4527080,
+  "seconds": 4.934,
+  "encodeSeconds": 4.4341,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

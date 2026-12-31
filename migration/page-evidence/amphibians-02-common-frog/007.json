@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Common frog / rig and production controls",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "edea20e02b2a79275a04e481fc507fad1fd97a27ea357c2982e8887023fe76f6",
+  "inputBytes": 578285,
+  "rgb8Sha256": "0ad0d2e0b74a5c52ede23f65b105114ffd24076896e427b9dd5978157dda3921",
+  "sha256": "f83a6c685b7089cfe8a9cfcdee2284780ed53d45616cd0deb94e2eb2ceb327a5",
+  "bytes": 1434660,
+  "seconds": 1.9271,
+  "encodeSeconds": 1.6652,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

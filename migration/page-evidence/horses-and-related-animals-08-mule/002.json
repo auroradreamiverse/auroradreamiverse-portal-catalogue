@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Preserve head shape, hair, hooves and breed-specific geometry in every pose.",
+  "sourceSha256": "4eb67bffbcfe47bf92d89e68b260dd4e999b5d39248299ca0dd5b6112bed47fb",
+  "inputSha256": "5e709228b6d65bdaded878fb15edf3ebcb7ec46e743112b911b13d1dda034ddb",
+  "inputBytes": 3137655,
+  "rgb8Sha256": "46779e24821193bcd1b8f502dc3cde6a3c98b15227b65a299ab746ce6311cc50",
+  "sha256": "72cfcdcc6ede5d43dceda8f535e8e3ee274c4e78bd60cb65cc309cc5a417721c",
+  "bytes": 4136881,
+  "seconds": 3.629,
+  "encodeSeconds": 3.1953,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

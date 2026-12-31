@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: Anatomy, grooming and component ownership",
+  "sourceSha256": "3b5c73d88793dd522ff0cad61fb90a1ee04decc1809182cbe500f876cb496a18",
+  "inputSha256": "f5b4c4ad2c7c0fdea99bf25a3da9bea67c00f723cd8969dbcb9d8fcde7c37620",
+  "inputBytes": 2093480,
+  "rgb8Sha256": "3f0eb204f0de6965cab9b416c21515908312f59e62b161e4b911a195f3c7ccdb",
+  "sha256": "86022fca7687c30a5a9289a80ee2eb64635720d6879b6ed99ae3b2333cb00f3f",
+  "bytes": 2969792,
+  "seconds": 3.8681,
+  "encodeSeconds": 3.479,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

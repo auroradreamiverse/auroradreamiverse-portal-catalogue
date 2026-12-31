@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Monarch butterfly / visual styles 06-10",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "2072022450b91f91589022afccba03322b533d180a2e977dba7eba2eab006cb2",
+  "inputBytes": 4682251,
+  "rgb8Sha256": "aeeb99ce19de1c40fd34285651b9679ccf431b3b8fdd4e1c1b9857c5de759706",
+  "sha256": "4d1780b9a2aab01b4fb0a4af0ab6a0abecf3a86e216bc9f5cafa43f8acc1e1c5",
+  "bytes": 5503159,
+  "seconds": 4.6836,
+  "encodeSeconds": 4.1162,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

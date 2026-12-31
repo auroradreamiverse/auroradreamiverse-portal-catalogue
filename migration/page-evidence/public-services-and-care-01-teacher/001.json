@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  TEACHER - CHARACTER ASSEMBLY",
+  "sourceSha256": "3debeb4b38791c9ad4b4d4ad132366977f3bb14105c5027b37cad0c0f2c450f4",
+  "inputSha256": "0235aa6f427a473d68ab28192454e5ea08d00bf871295ba13591968398fd1e29",
+  "inputBytes": 3460834,
+  "rgb8Sha256": "f4a313158c43807820a4aa4bc6003b5bfe8956cbc9e142c39f2f8a1e304180a6",
+  "sha256": "5842bff0566988999418b6160b9a369ced4b821d2c15e85b385102a74d6e04ea",
+  "bytes": 4245273,
+  "seconds": 3.8046,
+  "encodeSeconds": 3.2378,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

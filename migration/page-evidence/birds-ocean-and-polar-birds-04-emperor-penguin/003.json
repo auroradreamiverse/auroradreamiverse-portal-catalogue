@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Emperor penguin / belly-sliding pose",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "cd0c0a293481377438f916c02cbfd46e6c88b3ee060c6af1e14c5aa37f1175ae",
+  "inputBytes": 2894479,
+  "rgb8Sha256": "fc88476e444b80bb8c9c228230c8cae7bd41387721a665179256a4e9f4cb7068",
+  "sha256": "874fef3d8b9230b04d603dbe9e2855d78182bd9d0df2ac1909dab27b5404e58b",
+  "bytes": 4402913,
+  "seconds": 3.2306,
+  "encodeSeconds": 2.8153,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

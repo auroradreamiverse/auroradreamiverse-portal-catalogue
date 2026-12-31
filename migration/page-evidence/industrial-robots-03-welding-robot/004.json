@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Torch-service pose",
+  "sourceSha256": "2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d",
+  "inputSha256": "f5795cd609ece38bc6ed2bd51035124d2e4921fde9c2dea50dd26744533c0c14",
+  "inputBytes": 1444118,
+  "rgb8Sha256": "9352d97d13b60255b3089a8a7a6f37b1df3c7ac4dbcc5f190e8a66da4932bd1c",
+  "sha256": "2ecdee41824c3833312700ff28c04ca47be852f7fdf5adfced1b8c14f58e406b",
+  "bytes": 2130258,
+  "seconds": 2.3149,
+  "encodeSeconds": 1.9516,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

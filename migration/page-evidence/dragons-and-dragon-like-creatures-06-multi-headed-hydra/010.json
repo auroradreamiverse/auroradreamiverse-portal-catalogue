@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Multi-headed hydra / catalogue coverage and acceptance",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "606e13c6bcec64974b0a727bfd2d1e3890e3bec1d393d5e5f6e0c9c774e289d8",
+  "inputBytes": 650228,
+  "rgb8Sha256": "cf29cd2360529f37f3016b40ddff613de847b17cd281ea5f7d20673209152fe0",
+  "sha256": "0856783fba6160f7b380425d31a2aba893d7d46e81678152a87ecb33673b24ec",
+  "bytes": 2009931,
+  "seconds": 2.3845,
+  "encodeSeconds": 2.0469,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

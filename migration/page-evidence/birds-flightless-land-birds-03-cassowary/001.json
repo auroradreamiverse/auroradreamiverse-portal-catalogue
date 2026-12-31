@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Cassowary / turnaround",
+  "sourceSha256": "7ddf11b8db74865878a518dbe28d7e403a3c6977577075eb244d7e4b229b97d6",
+  "inputSha256": "bb133c5abb998c6d328b35990fc63677aeef78f032211a2a80123bbdbd92905c",
+  "inputBytes": 3304729,
+  "rgb8Sha256": "0af3bb1a439f5870a7cfac4b5f5580903ec92634ae946a816aaf1e131c854aa3",
+  "sha256": "d16542cb3677e200ca899549a168ab3a7249d4b9fea5132e12c8b4a4c221b580",
+  "bytes": 3938139,
+  "seconds": 3.1161,
+  "encodeSeconds": 2.6775,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

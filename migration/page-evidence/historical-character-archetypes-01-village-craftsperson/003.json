@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  VILLAGE CRAFTSPERSON - STATIC POSE STUDIES",
+  "sourceSha256": "f3338235c017b0dab9bdd8fa5d52a73a05952a1726c5278ea7174c4f01922ed6",
+  "inputSha256": "51795860289bf139542cc38f334941f69b4b456320c7856d4532f02bb5082c95",
+  "inputBytes": 2357160,
+  "rgb8Sha256": "6c65f0ac959859922cab5f7e2f0b0dd058a1c9f4f254565051ab1216c5b1a453",
+  "sha256": "27b82e5049b6eb6d008b63c37d81f02d195ea4366d8b523ce2157495dea6ccda",
+  "bytes": 3355349,
+  "seconds": 4.0373,
+  "encodeSeconds": 3.6253,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

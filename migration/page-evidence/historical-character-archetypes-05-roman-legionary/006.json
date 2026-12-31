@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  ROMAN LEGIONARY - VISUAL STYLES 01-05",
+  "sourceSha256": "843eda42c5caf9b5657d03d3d9c30a10c4739ceb442e4c671cd0b4f46519da69",
+  "inputSha256": "72cff58dfe97a8dc5254a2e1a17d860b3cd9633b54f4f64b34910bdd101d56aa",
+  "inputBytes": 2441693,
+  "rgb8Sha256": "4312fbdb0deb1e2819cb4210cb819b8de2d77d1929bd485805dbdf3354ba9e77",
+  "sha256": "2b0597b07c9586ab9e9e961d650771e38fe01a2d2fe1067c2b035f4fabd13b37",
+  "bytes": 3432232,
+  "seconds": 3.828,
+  "encodeSeconds": 3.4588,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

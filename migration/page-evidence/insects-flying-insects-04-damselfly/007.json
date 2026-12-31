@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Damselfly / rig and production controls",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "84d61c355cd3f2faaf81d7ad850a274aefb1a2f459ad503ba45573a7ae9f05ba",
+  "inputBytes": 630544,
+  "rgb8Sha256": "04b295cee4d1a6ed63624564d7ad8b2d522f155c23009b29129f481e9e10f667",
+  "sha256": "7c4a2370f76f034c0d05cadfd436bbd81b649e8d6f48fff480ae3c34271877ec",
+  "bytes": 1454706,
+  "seconds": 2.7487,
+  "encodeSeconds": 2.3835,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

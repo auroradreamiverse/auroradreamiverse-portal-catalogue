@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  AFRICAN ELEPHANT - VISUAL STYLES 06-10",
+  "sourceSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "inputSha256": "b6f0d86de2da285576eb433bc274c6527c6dd163afaf93abcd717c475cccc79f",
+  "inputBytes": 2243542,
+  "rgb8Sha256": "d5c14f24e58b663a84b49dc940f2e0a31b2c4849fe097ae22aea1e81678cbc9b",
+  "sha256": "ea2be83883000abda933a22c187ce9ecc7a2eb43e6e4f8add44cb54ccc4a6440",
+  "bytes": 2718227,
+  "seconds": 2.6859,
+  "encodeSeconds": 2.2943,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

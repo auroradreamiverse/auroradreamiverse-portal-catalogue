@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Damselfly / visual styles 06-10",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "d5824321ba83d62973ed1bb3bd8cc972dadcb8b8ce486828d26606a22d9e7f64",
+  "inputBytes": 3356994,
+  "rgb8Sha256": "220a102356f891e3d3b870a4468d4598a1ad588efab7347e549db5ddfc0fa60e",
+  "sha256": "f78556d6f1020db274819589b558a7286c83e3237157f37dcebde41c6a1525cf",
+  "bytes": 4162323,
+  "seconds": 4.1435,
+  "encodeSeconds": 3.7147,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

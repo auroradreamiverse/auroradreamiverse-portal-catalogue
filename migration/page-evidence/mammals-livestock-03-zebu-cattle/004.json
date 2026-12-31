@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  ZEBU CATTLE - WALKING CYCLE",
+  "sourceSha256": "192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36",
+  "inputSha256": "66db1258ce903b93c18bc8d2830ec2f1189b0ef11076042f9414132c6c65ea10",
+  "inputBytes": 2108357,
+  "rgb8Sha256": "16414f0f8825f4b81c61e98a03cd3233862da548a71c520023df5386e58c5157",
+  "sha256": "b7d696aaae305569e4bfe2eefc9abebe6d9ed7bf5ef4e6fea48471899eb472cb",
+  "bytes": 2712487,
+  "seconds": 2.308,
+  "encodeSeconds": 1.8649,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

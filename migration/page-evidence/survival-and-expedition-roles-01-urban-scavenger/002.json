@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: 02  URBAN SCAVENGER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "74a8821ea2d52430f9292b7b718a7c90ad4f8441b78b725f0340408ae3aa37d7",
+  "inputBytes": 2345210,
+  "rgb8Sha256": "f69e760a9942e8010d60bea93d474f18251c206517380578905aee4c77a80706",
+  "sha256": "85b60225a6d4d303b7cd2d715b3283c97a72f1bf8d93e93dc9f7fc78c36def49",
+  "bytes": 3735138,
+  "seconds": 3.8899,
+  "encodeSeconds": 3.4446,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

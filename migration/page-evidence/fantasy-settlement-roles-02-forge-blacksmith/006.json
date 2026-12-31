@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  FORGE BLACKSMITH — VISUAL STYLES 01–05",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "74213f867652c22a9ccba90ba6e94843171b7f8d40472a9fcb0bc5acee46e860",
+  "inputBytes": 2787098,
+  "rgb8Sha256": "1658d40fc4d24e9a5514a2e8d09e987b5090a0647ee0e9503d740b6e6d30fde0",
+  "sha256": "85f1efa0433970a7c82a77e2676a45c7b3cb4910630ccdc0cf7f61334c4c735f",
+  "bytes": 3385387,
+  "seconds": 3.0986,
+  "encodeSeconds": 2.6896,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

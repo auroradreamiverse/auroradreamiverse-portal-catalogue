@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Grasshopper / jump launch pose",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "cd93fd8a46f3b908f15f985970349f9b0f81365ee0ddd61de66dd31533d718b0",
+  "inputBytes": 3755626,
+  "rgb8Sha256": "11f5c551129af43fe2faeb02d48af2537d4f75cde4c2c18d09181e6489f0666c",
+  "sha256": "25f8783b2975e397207fcb2d3f9ea6a39877bee01106be3603888cd5213bda55",
+  "bytes": 4938307,
+  "seconds": 4.3592,
+  "encodeSeconds": 3.8152,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

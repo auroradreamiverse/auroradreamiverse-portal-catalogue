@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Guinea pig",
+  "sourceSha256": "3efc990eb84cdc9eafb60d16e9260ec652a93ee3b8fa65ce5f5d6e63bf38c32f",
+  "inputSha256": "3d80a0284dc0919d5b3f36a3eae242868a6337057f925fad485eeb2ec3788d38",
+  "inputBytes": 4745094,
+  "rgb8Sha256": "0aa17170286c879a1caebc66f5b3944e6ed6319447ca25c56120e92043b538e7",
+  "sha256": "6803719468990b8782952daa06d97ca3407da24b4b92a21b84f0a0b5b56f74c5",
+  "bytes": 6170722,
+  "seconds": 5.0826,
+  "encodeSeconds": 4.4619,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

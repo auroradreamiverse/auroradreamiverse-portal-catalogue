@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  TRAVELLING MERCHANT - VISUAL STYLES 01-05",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "11433bde555ddf3a7554fd9a0528e133449eede794e90c7f9502d456a3037528",
+  "inputBytes": 2204451,
+  "rgb8Sha256": "5cd4319638ec206f6483d75d77c59b27503bd6a0ef571f81945d9cf75b651d91",
+  "sha256": "e99a45924b4d9a7858c60690d3830557a6623f2120d255e84aaf3ec62acdedec",
+  "bytes": 3219002,
+  "seconds": 3.7709,
+  "encodeSeconds": 3.3849,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

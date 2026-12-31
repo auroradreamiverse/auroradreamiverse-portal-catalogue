@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Chameleon / slow branch-walk cycle",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "0a5410240648a6b206ff7fcbb1bc2094aa8d064abd04c33ce959e3151652a458",
+  "inputBytes": 6559522,
+  "rgb8Sha256": "55f38c3e0d90c7b556b88fb4092b4a56531d1736a3d12accaa94c9efa35afb42",
+  "sha256": "fae4e1ce556ed611b35f5224c687a97aee74cdc794faa499ffc8e04e21d288a5",
+  "bytes": 7666220,
+  "seconds": 6.7236,
+  "encodeSeconds": 6.0103,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

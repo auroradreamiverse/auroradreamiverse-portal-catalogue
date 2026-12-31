@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  DELIVERY WORKER - CHARACTER ASSEMBLY",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "93618effabf0e2a310f8562e96a170bc0322614479a5166c16dbaefe067fe069",
+  "inputBytes": 1845317,
+  "rgb8Sha256": "a1279096c72c8874b54cd084b00eff9a45b7bafec516541f1bc773e3ea164ec1",
+  "sha256": "19a30412c55a1340d663962c240cd886be21318152f29f7dddbee291e3039b02",
+  "bytes": 2976544,
+  "seconds": 3.5784,
+  "encodeSeconds": 3.167,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

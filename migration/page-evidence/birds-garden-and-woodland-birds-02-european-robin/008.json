@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: European robin / visual styles 01-05",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "d13ab1a455009a3d46889982d94a2409b101e90c81812ebf18ee8357c09dce0c",
+  "inputBytes": 4207753,
+  "rgb8Sha256": "85f2057d2478e6e1695609c7d95ba3b564762b24b777d8d69b635fcf74b1ffa1",
+  "sha256": "181835f727725d510c4c9e399fcc600fffae62699e622ee0b22dbd727c0fffbf",
+  "bytes": 5153545,
+  "seconds": 3.7607,
+  "encodeSeconds": 3.2527,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

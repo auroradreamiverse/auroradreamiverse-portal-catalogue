@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Cricket player - fitted assembly",
+  "sourceSha256": "c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2",
+  "inputSha256": "f424444f1c6846b560fb806f39a434677c7920a9e2b50ba99f43820d08abad4d",
+  "inputBytes": 3347265,
+  "rgb8Sha256": "113fadc29285b87878b3214ae62744332200dd336e2ec57f78f5b17ba3c6578c",
+  "sha256": "42d45b19c97fac187bb02759d185c788bba126030f22a3280ab26ac4b31bd260",
+  "bytes": 4372642,
+  "seconds": 3.1133,
+  "encodeSeconds": 2.7086,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

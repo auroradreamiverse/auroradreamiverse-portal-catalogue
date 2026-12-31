@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  BRITISH SHORTHAIR - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "e6adb194dd899e5780a775ffa2216711a396988ab0070cc57d3b173b1a4fd2b1",
+  "inputSha256": "9fffaf75d62e49010e97c0e457c0ed86d87127f0fda1ba3e28d32a43beb7cfe3",
+  "inputBytes": 1393013,
+  "rgb8Sha256": "b15703be3456a31231e48680bbf40e4040bdb56b71463998256cde1e23239772",
+  "sha256": "420cfa59d662c0610de0bfebeb822dc462a23b615fe49a21910cb94482195d94",
+  "bytes": 2204687,
+  "seconds": 2.3889,
+  "encodeSeconds": 2.0852,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

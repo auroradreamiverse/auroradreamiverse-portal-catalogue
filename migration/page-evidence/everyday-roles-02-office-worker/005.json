@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 OFFICE WORKER - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "871f03af0a0699bb5103e8b1973f056f88e59e93b934b83586c7be00b1eae8b1",
+  "inputBytes": 1205759,
+  "rgb8Sha256": "66eace2c846ec32fbc1bfeb88dda74dd50ba3f299995c824b94f88ad08457971",
+  "sha256": "ca9f1d8defacac0c835ab8ea561bcf077b0208d14e5ec334c07fc051ce773577",
+  "bytes": 2544420,
+  "seconds": 2.8301,
+  "encodeSeconds": 2.4202,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

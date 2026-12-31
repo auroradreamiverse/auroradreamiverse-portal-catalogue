@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  FIREFIGHTER - STATIC POSE STUDIES",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "0ac760213ece630302f776794bf074e48752829711cbb2b51c5dfe194190a1fd",
+  "inputBytes": 2327873,
+  "rgb8Sha256": "e330bc9e638a92ff00796a71b5dee12d3feafcaac1bed3f3aa4af01d3a3a49e0",
+  "sha256": "574471ea4678178a883289f7020ddff4481dcba435bfdadaff3319202a692274",
+  "bytes": 3305536,
+  "seconds": 3.4147,
+  "encodeSeconds": 3.0096,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

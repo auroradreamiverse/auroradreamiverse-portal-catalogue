@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Bearded dragon / rock-basking pose",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "090d90b27f80dd995e404c98f8bed6ab5cba55a5c2402c5548be9c8360e788ee",
+  "inputBytes": 3625372,
+  "rgb8Sha256": "4a2388d6d3f5a96f965cdc56a32f921b149ad2a10c75f866637edd1f993fdf70",
+  "sha256": "ece17a603f7404c0e41e9125fa684e126d0233de4e32dcb6cd5761bfdbe25f96",
+  "bytes": 4767355,
+  "seconds": 4.6007,
+  "encodeSeconds": 3.8455,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

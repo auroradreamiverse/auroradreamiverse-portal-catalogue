@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Nile crocodile / open-jaw pose",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "50b93eb364ef034288a4b5d2ed552796cc73ce1e748d96f84098cc78556697c0",
+  "inputBytes": 3195209,
+  "rgb8Sha256": "32f41c9c15ff2998e7cf189d59405f5b3ba8ca2318c4696d978fada321e13207",
+  "sha256": "19d05d019b3601b4422327f6ba42332f7888512feec251d12068ae1a9adff2de",
+  "bytes": 4270985,
+  "seconds": 4.4067,
+  "encodeSeconds": 3.8523,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

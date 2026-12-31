@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  VACUUM MAINTENANCE ASTRONAUT - CHARACTER ASSEMBLY",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "d855e1628e23a0051edfbca6a0b7237bcf9f95d3d25a1434c0a988a5a407337d",
+  "inputBytes": 3614608,
+  "rgb8Sha256": "bd26393e8b7da3a63878ec468018f9b52fb00fb101b614ae830efc353e571c2a",
+  "sha256": "4d7e207079149d7df3990213b94cf4c50a1bc783bc145cea5d594884061bd211",
+  "bytes": 4635662,
+  "seconds": 4.119,
+  "encodeSeconds": 3.5846,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

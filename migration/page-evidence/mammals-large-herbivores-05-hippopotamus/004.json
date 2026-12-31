@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  HIPPOPOTAMUS - RIVERBED WALKING CYCLE",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "63a462b3365a980f999d2ae67f3c0ea56d710a1f3de35a4b96beac74ec993c6d",
+  "inputBytes": 3327265,
+  "rgb8Sha256": "6e6f5430076351e41cb87c5ca3dcae3aa14550a8a595e5d982540d407d201aa5",
+  "sha256": "1b59e9a755245b7ac03759a8c814040a48f371985804ddc1f9e7bebaf1b6eac0",
+  "bytes": 3657475,
+  "seconds": 3.1398,
+  "encodeSeconds": 2.7098,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

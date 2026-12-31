@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Alternating-leg walking cycle",
+  "sourceSha256": "6e73a5f28dbfd0bc8df2ab71bcf21fc2d656ee2bcc382db681c8f233aaca932b",
+  "inputSha256": "97e1838c6c1027ef63017fdd7fae739672e1c03d5f8c6645692ebbbe39d4db87",
+  "inputBytes": 1545622,
+  "rgb8Sha256": "a1dec3cd57ca537e171cb7af2de2b9b41f990ac1a12a3501eb0f09d8867c5507",
+  "sha256": "97a7587a309a2f2f5381308d827b531a94603c5ee8a4dd5a99fa371744e28364",
+  "bytes": 1898495,
+  "seconds": 2.1684,
+  "encodeSeconds": 1.8728,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

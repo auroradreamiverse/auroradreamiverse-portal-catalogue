@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Winged imp / hovering wing loop",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "c99243ece267e55522a973e7784bd155700469866b4df1dcb78c6c9ed23ceb22",
+  "inputBytes": 2705908,
+  "rgb8Sha256": "f1eac8dfc5caedf278c96bea2b3ac24db59b55f67fc2be264d6da2b2bc70349b",
+  "sha256": "53c8759c9409ba73d2e226119e03d4849d130244e498b4d9d1bcf91c8cafcb20",
+  "bytes": 3604052,
+  "seconds": 3.5133,
+  "encodeSeconds": 3.1175,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

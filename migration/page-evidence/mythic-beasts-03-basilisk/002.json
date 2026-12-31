@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Basilisk / anatomy and materials",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "c1e733dba0d168466070235cfb7cec77c2e821c159b658c46855e800ff2f1ca8",
+  "inputBytes": 5467812,
+  "rgb8Sha256": "2875eedb45e018d138a14d5cea8e2f4e5f4c55e659fa1347c37a89bb50990b39",
+  "sha256": "c273b2ac8f70713bafb67c6b1804a8f2306cc0648d163e3ebfa0aac9a877a874",
+  "bytes": 6635478,
+  "seconds": 5.991,
+  "encodeSeconds": 5.3539,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

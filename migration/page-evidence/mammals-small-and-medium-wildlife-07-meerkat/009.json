@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Meerkat / visual styles 06-10",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "7d56b1ea948e139fc01c6f4d4270ed569c6ba4c916365bdc84d054c5bda65bbe",
+  "inputBytes": 3265958,
+  "rgb8Sha256": "ae80ab5cade673cd67815dfb28238c324596c2a8ebc13f06ec92a4944871d025",
+  "sha256": "233a9549e4a08014e4465b9e173d6a95281ec578fb21868f13f19371bf34c669",
+  "bytes": 4163642,
+  "seconds": 4.0112,
+  "encodeSeconds": 3.4768,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

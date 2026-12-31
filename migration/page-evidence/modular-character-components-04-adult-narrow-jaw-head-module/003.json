@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: Neutral face configuration",
+  "sourceSha256": "d701cbb27443ddff1f813afa0415a338abf872cf75c54aa53b5e00543e987b06",
+  "inputSha256": "6bb4b29f5a08d5f8f16a146185d4187c46576d6e5e5a4fd76502a91aad35e378",
+  "inputBytes": 2934988,
+  "rgb8Sha256": "6440ee82c1153220e66a38a15a31043363ba254bb4f35a58d333a0eab8976c80",
+  "sha256": "84139c6c235e84084e9de1f5075f44a1213e02df07d346a4fc4b3e0f4da6422f",
+  "bytes": 4172296,
+  "seconds": 3.3694,
+  "encodeSeconds": 2.9922,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

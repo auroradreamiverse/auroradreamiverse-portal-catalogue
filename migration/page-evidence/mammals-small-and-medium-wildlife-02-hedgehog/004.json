@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Hedgehog / contact and prop separation",
+  "sourceSha256": "80232612d1c06e3aa67b75e7b814031a2bec05f259dfd2c34e3dfbe680cccce7",
+  "inputSha256": "ca9fd835b375f02184ec831e9df19429e50dfd787a1197ae49ada19ddd1677ca",
+  "inputBytes": 5768171,
+  "rgb8Sha256": "23b9056ab22988931e39ba711cff022487164da39ad5f6061127f2dfc7561c0e",
+  "sha256": "f73a5cb391d7a408611bf694cc9838308f9066ddb8c880bb2462e27b65fa9413",
+  "bytes": 6802269,
+  "seconds": 6.3334,
+  "encodeSeconds": 5.7941,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

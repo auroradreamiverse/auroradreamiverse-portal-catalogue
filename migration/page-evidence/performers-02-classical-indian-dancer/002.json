@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 02: 02 CLASSICAL INDIAN DANCER - KATHAK ASSEMBLY",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "35ee139844b102ee22531e9c1cc3895a68964a839238359432e9389273fb1327",
+  "inputBytes": 3804387,
+  "rgb8Sha256": "734d6ecc37a84dd615b658a7ba8251e6bb56b212c129cda896c2959e4487b8c8",
+  "sha256": "828626acfd12842274c3338bcf6e54cfd44db959ee3fa5c823437abb7e0dbc37",
+  "bytes": 4744758,
+  "seconds": 4.2066,
+  "encodeSeconds": 3.7079,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

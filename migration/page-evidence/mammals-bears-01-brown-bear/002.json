@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Brown bear / anatomy and materials",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "af9bbbfe220bebdde81d7df575bd6bf62f95e4a32997a58ba765198ef3e08cc6",
+  "inputBytes": 5434086,
+  "rgb8Sha256": "94d13875a7fc54089d2e97b537ff52aa3af66626fdb300e631bce1070d3b2ac5",
+  "sha256": "21b9ffb209b8f3b2e55306c03fa07b040e32d3c4d4177d4847cb16b472d90b67",
+  "bytes": 6312266,
+  "seconds": 6.219,
+  "encodeSeconds": 5.5388,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

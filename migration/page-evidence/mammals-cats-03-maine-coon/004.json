@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  MAINE COON - SLOW WALK CYCLE",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "27a8838ad8c5b75db72a595613c05ba74cb5efb93b8268d6f281c441217e657d",
+  "inputBytes": 2313417,
+  "rgb8Sha256": "7b2d4e1f164d2986be06adb7e646c5eeba21536ee43b238506f050180d65a4a5",
+  "sha256": "ffeba37479f293bc8fe0e0e798cd423b7b57bf92edc392727ca3d8af018f5af7",
+  "bytes": 2898314,
+  "seconds": 2.7003,
+  "encodeSeconds": 2.3093,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

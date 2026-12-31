@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  ZEBRA - STATIC POSE STUDIES",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "797018378950fc43d5a9ff0606470e1648a82f581782db1bd1283c622141971d",
+  "inputBytes": 2389382,
+  "rgb8Sha256": "d30a0214ea0b6a8f24a939bccd0315ff6433db42e8923ac6b8a4cfb3533ba00f",
+  "sha256": "9e139dd332af3633a06a59192aca9763516fd63bc4c9b4831b5842a82a0d5f9d",
+  "bytes": 2934991,
+  "seconds": 3.05,
+  "encodeSeconds": 2.6384,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

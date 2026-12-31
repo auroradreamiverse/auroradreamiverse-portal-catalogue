@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Beaver / timing and motion controls",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "fbb860dea373c784349d0af6612eacb9330fbcd67cff0ff174f3d12ee320b8d5",
+  "inputBytes": 1717804,
+  "rgb8Sha256": "df8f32b67b673bbe4a0dcf22fa3f622b8ab3817a84c0ba555cfb409bf73f3172",
+  "sha256": "ffe030c054d5f2435bd749626f2ee44e1e5b20e496e546e330061f294ea673a3",
+  "bytes": 2313009,
+  "seconds": 3.0326,
+  "encodeSeconds": 2.6009,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

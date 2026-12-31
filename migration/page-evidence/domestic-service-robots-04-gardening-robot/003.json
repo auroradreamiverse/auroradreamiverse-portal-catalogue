@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Gardening robot / lawn-traversal cutting loop",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "888e8a1e1cccbd5687bcedcf3468738bb1019fb585bb91e8176ec6ea7822763a",
+  "inputBytes": 6649911,
+  "rgb8Sha256": "c3898274cf985bb69bf5b4122757e75878b1f9d6e2c68bf8fe8ab613b88a40c9",
+  "sha256": "ea73519b36c215da8db8759aed4de26a5e22d23298f0a705adfef49d9f765ce5",
+  "bytes": 7407095,
+  "seconds": 5.2726,
+  "encodeSeconds": 4.7738,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  CONSTRUCTION WORKER - PROP & CONTACT STUDIES",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "2882640820526dd2a9387b50ddbad6a20259f1d7cc6399542e18f2a493ef456e",
+  "inputBytes": 3042134,
+  "rgb8Sha256": "43c0d3dc68935793c3bafcb34323f0c553d996bb8af4fac79585c6d699e0b3f0",
+  "sha256": "5e756fe903192eca661b1f77ed29593e0fb331de454487ce0d42b4a2ad347738",
+  "bytes": 4159317,
+  "seconds": 3.9524,
+  "encodeSeconds": 3.442,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

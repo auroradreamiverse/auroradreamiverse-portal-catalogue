@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Gnome / seated resting pose",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "f43c3bed3a8ee2c0978f56b70e006236b628692e12c4c3b6ec055a592d7a38c2",
+  "inputBytes": 2465180,
+  "rgb8Sha256": "0b31c0fbe3dd30a6b345f65f16e5a3d1e7c901fdb8588c3c216641c6678deabe",
+  "sha256": "233f10bec0821ce8f9b1968fe7403c64704bfaaf9558293b33dc6ba9c6310128",
+  "bytes": 3501652,
+  "seconds": 3.8176,
+  "encodeSeconds": 3.3581,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

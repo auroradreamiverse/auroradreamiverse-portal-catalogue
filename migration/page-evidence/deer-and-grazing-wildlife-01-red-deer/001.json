@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Red deer / turnaround",
+  "sourceSha256": "373a4100928670951688590da6f683ccf01090a5aa0dec54b566ac3db9344863",
+  "inputSha256": "c9ea8a6d424e65ceb4152214a68302ebc3cec9e67f1c0ccbf1b8a5fd424513af",
+  "inputBytes": 2371331,
+  "rgb8Sha256": "a69dea700e18747e716543a98cdfd1b1797f7756ff4cd6fa082e2e3ae1ed1103",
+  "sha256": "bd72fdcdfa6627398ba3fa3ecc5144b9b93559d24a13aab5c8e7bad8fcab5b7d",
+  "bytes": 3458188,
+  "seconds": 3.0132,
+  "encodeSeconds": 2.6389,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  POLICE OFFICER - FIT, PROPS & CONTROLS",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "13f4fbc2f8f726ec7c1ed56f4e6d5532c12bcbf306542b56247b442df40fafe6",
+  "inputBytes": 1553849,
+  "rgb8Sha256": "ff3d186e3b5cba75d3eaa33d49889dd3a19ee662d1219a2fea4abec39bd0ea69",
+  "sha256": "0943688e720332beb5fd6f7ea3eb1ccc2e433144e570bc071d8deb7b867d2f80",
+  "bytes": 2387618,
+  "seconds": 3.0827,
+  "encodeSeconds": 2.651,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

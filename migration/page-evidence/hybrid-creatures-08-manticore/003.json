@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Tail-raised display pose",
+  "sourceSha256": "b1195996992579bc3b3eed3635f8a08829477af4dd082735b1cefb2165d2a756",
+  "inputSha256": "22ca4ebdd878fbaf2a3574e89ca54cd247e684f474bdfc559b0ef1ee76910251",
+  "inputBytes": 2126323,
+  "rgb8Sha256": "3cc7651320b2b82894366198131855000c8a758032b2a75026451d95cffa3e32",
+  "sha256": "ccb12cd145f84ec806c01f38a6efabd976b831bc11e63ab7aaa0e5ee2b2a3d88",
+  "bytes": 2872575,
+  "seconds": 2.8193,
+  "encodeSeconds": 2.4188,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: European robin / motion key-pose studies",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "a0ea9812974719a2e01350447c2376fdb53c721a08b9a93f52f87f5d33621412",
+  "inputBytes": 3318492,
+  "rgb8Sha256": "4d49de7a5b4cb4ca04c320f2258f56b2f1b0a381e4da2cccce37cf486b8de4c9",
+  "sha256": "16167a3786d76cb59b34c53d1e45544e50ad7bcbbae883930ab0b83549a98ccc",
+  "bytes": 4349767,
+  "seconds": 3.4072,
+  "encodeSeconds": 2.9768,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

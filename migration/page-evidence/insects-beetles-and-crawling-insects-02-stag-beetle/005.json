@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Stag beetle / contact and independent surfaces",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "c7f0e0c8c9944d19cc554ed71896d574e7ade4df7412285b6b10574c187d96d8",
+  "inputBytes": 3066764,
+  "rgb8Sha256": "f9508d1738084f34b44866cc55c79af7e3dd62aeeff96daa4774e2e6d7906e29",
+  "sha256": "8a01d2e03f6f647eca331e828819ccf6104b04ebd67155ac942d440b4abdb413",
+  "bytes": 4437378,
+  "seconds": 4.0273,
+  "encodeSeconds": 3.5916,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

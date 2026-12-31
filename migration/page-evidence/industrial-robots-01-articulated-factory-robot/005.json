@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Pick-and-place motion",
+  "sourceSha256": "1e62f78d4dc62c05a939df09414d1aa97aa0759d97e384032dcc735228b42082",
+  "inputSha256": "d0581e5ed3c8c956f618a2754047d6eec0f7ac421bece1e0f9a2b6c2c49e668b",
+  "inputBytes": 965377,
+  "rgb8Sha256": "217f7651a2d6471fbcf05af44c317abb7738544c52edb637e92f3b561e6cc843",
+  "sha256": "58f1e5cf2844698343f13a7fabfe65f9e87e0f262d9b51d078152d72d77923df",
+  "bytes": 1452582,
+  "seconds": 1.8342,
+  "encodeSeconds": 1.5814,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

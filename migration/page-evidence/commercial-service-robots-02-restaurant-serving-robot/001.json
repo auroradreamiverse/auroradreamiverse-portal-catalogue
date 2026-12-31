@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Restaurant serving robot / turnaround",
+  "sourceSha256": "49eb4f51bf35ee3750bd8ec6e8dad5a78345b6962d35169558088184ba299f18",
+  "inputSha256": "5c32cc0b804719fcebe7ef47f13f862c7eaab981440455636ed0a19182475827",
+  "inputBytes": 811769,
+  "rgb8Sha256": "5170c4f74708c5e0f44e8bca3237c04f0da7a2d118993d5e53878cc5add3633b",
+  "sha256": "5b62be04007c278285ca1ea5a2b37fb7f46ef8d0cf5ee96f298e939031a0b5f9",
+  "bytes": 1288781,
+  "seconds": 2.0045,
+  "encodeSeconds": 1.7747,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

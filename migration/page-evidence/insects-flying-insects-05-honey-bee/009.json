@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Honey bee / visual styles 06-10",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "96e6e800b1e8047b8440919688756d199eb4c2e0f40c9378fb37e146455493d9",
+  "inputBytes": 4721629,
+  "rgb8Sha256": "c5b12e36db45adc7d8f1ad18ebb45d142d5f8083e56155268097ecf031d76fb2",
+  "sha256": "0837ecdb1a006bb10818fb44609cad0c78012622f2121cb937bb4170a428308e",
+  "bytes": 5501481,
+  "seconds": 4.6867,
+  "encodeSeconds": 4.0487,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Camera-mast-raised form",
+  "sourceSha256": "f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421",
+  "inputSha256": "adf0da0bdd1e0da9fa090f93ee3f39456e894850382d98c0ed04abc63252bcf4",
+  "inputBytes": 1158110,
+  "rgb8Sha256": "4262114a2c180165425c42eb37126cb18e24223f4db2cd6bc338f79867fae9ea",
+  "sha256": "865c256d1ccdb483bacd354f12dc85088fbe61093ec4c45f15b86b66f5adb144",
+  "bytes": 1985136,
+  "seconds": 2.3392,
+  "encodeSeconds": 2.0114,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

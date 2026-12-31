@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Woodpecker / turnaround",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "93872a086c58987519f87033863f6ba3c0cd248bb140ba3a8e26e8bfac312c97",
+  "inputBytes": 3377236,
+  "rgb8Sha256": "d03b0c6098bb56a1c0afe686f0ef3c26170faef96b059912cf1cd26ba41f45dc",
+  "sha256": "516ea554470e318f5334a2890a0407fc0807b883dd5a0b95e791720f5df9e6f2",
+  "bytes": 4864965,
+  "seconds": 3.7092,
+  "encodeSeconds": 3.2322,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

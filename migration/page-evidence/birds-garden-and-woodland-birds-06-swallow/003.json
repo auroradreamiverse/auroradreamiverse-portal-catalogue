@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Swallow / wings-open flight pose",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "fb8a179763a9ac06b32d3cb8f31be315c0519d4112c42770726469603061ff41",
+  "inputBytes": 2154914,
+  "rgb8Sha256": "de2ff03a120ccead9373cf643c5668132bb19d2a3c9f98fb6ce08ee9fcd4d4f5",
+  "sha256": "5c5e760da58b685f9854ac483930fc54958bd38463922b0722aec53b645a4507",
+  "bytes": 3394073,
+  "seconds": 3.0915,
+  "encodeSeconds": 2.6621,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

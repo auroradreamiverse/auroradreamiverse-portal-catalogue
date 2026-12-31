@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Troll / seated resting pose",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "0146ad2f8d5d1746fb33d459ded78ddc149e4e5e199a9b25be7b648db75fa2f2",
+  "inputBytes": 2280470,
+  "rgb8Sha256": "2eec79cac6f1c87f597c2783125f7aeedf90c56db869348a87b136e2b49de6a8",
+  "sha256": "38b50a78dff13a333cfff552d5f4ee2109588183707806fd05b75d5aaf7c3e69",
+  "bytes": 3336995,
+  "seconds": 3.7743,
+  "encodeSeconds": 3.3515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

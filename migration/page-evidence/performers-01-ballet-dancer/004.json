@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04 BALLET - PIROUETTE MOTION",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "e117d561fa9ede3dd54920eb6356284b1afd5a52d40d48cab03b5fb0092b98b1",
+  "inputBytes": 2396689,
+  "rgb8Sha256": "8b5de54e8301c051eebb7dfec769634c6a1e04d07d2ecfe2c3cd49be51a3f473",
+  "sha256": "9104534c8a0bf90456ced2487a5ce2b291e48f14b8bad2717aaf48993f917510",
+  "bytes": 3067276,
+  "seconds": 3.2723,
+  "encodeSeconds": 2.7983,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

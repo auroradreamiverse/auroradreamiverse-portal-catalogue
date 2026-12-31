@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Gardening robot / blade-cover-open inspection form",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "1810e00b7454e760e783a2f4f0b1cc83ba99ae13a440ed98990a9a9605ff8eb4",
+  "inputBytes": 2781653,
+  "rgb8Sha256": "3929b16435d359a270ba5a6c789eeefd41dd834700eaf213f2351a58fd14f9ac",
+  "sha256": "c0d091129fa5c43466fb068d4f00ff5944b220d0cbf6935c4dbfa79e316372ca",
+  "bytes": 3860397,
+  "seconds": 3.5085,
+  "encodeSeconds": 3.0887,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

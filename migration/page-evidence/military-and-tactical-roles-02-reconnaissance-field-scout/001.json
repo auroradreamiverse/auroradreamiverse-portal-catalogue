@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01 RECONNAISSANCE FIELD SCOUT - CHARACTER ASSEMBLY",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "394b21877774c08279128bf916c76e9bb0aab68a956185cea83880b2ea83cc03",
+  "inputBytes": 2087002,
+  "rgb8Sha256": "e4b5d9ec63acf7d5a9aa5af608a25642d2d05233c1e04e6eb7f0dd30a86a14ad",
+  "sha256": "8035ce2843354a6c12650a4bc96d41e6049abb995532d84ea17c091620550be6",
+  "bytes": 2738542,
+  "seconds": 2.8949,
+  "encodeSeconds": 2.529,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

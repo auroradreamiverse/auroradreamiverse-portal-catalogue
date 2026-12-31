@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  DROMEDARY CAMEL - VISUAL STYLES 01-05",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "517e631c07a6e561bffdef895af64e2ec815750a7ad758d3937a3a662353a177",
+  "inputBytes": 1484246,
+  "rgb8Sha256": "dbf0f3fd23dd1a17b4b198b90e6c574941e011466d9ec5ef67be0d641fa5b6b2",
+  "sha256": "8ae493fb4cfa2d84440048f8f14d3a53a07305156f7140f55c308c97c7193adb",
+  "bytes": 1816489,
+  "seconds": 1.9964,
+  "encodeSeconds": 1.7241,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

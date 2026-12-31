@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Retro tin robot / catalogue coverage and acceptance",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "cae1a2dc5d334457def11cea9eb91fbf783422b0dbbb5f83f5720f641375740f",
+  "inputBytes": 650298,
+  "rgb8Sha256": "835b4a45209ec3a80693f5cb1819059d1110ba25fe7fa21742d20434717da94a",
+  "sha256": "5d683fc63759fa99d47ebb23efd16687fc92e9d36a09dfdaca1d7531f828240b",
+  "bytes": 1918081,
+  "seconds": 2.5599,
+  "encodeSeconds": 2.236,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

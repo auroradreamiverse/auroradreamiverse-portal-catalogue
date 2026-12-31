@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Modular props & contact details",
+  "sourceSha256": "f42fcc301da8120965b71ad233b371612bde32a50c3591f19d3668548433a4bf",
+  "inputSha256": "941aae89dc5575684aa7146392ff158b4ecdd7af6858ad57bb3e45f36da1b5bd",
+  "inputBytes": 2431505,
+  "rgb8Sha256": "0bb0321f7ade3d74125e1dad43b194497fa555585ec77306ed6cc632172e4d64",
+  "sha256": "6fc58084ca7e0719a877ecf73eb2757d84984be5f914587bdc50d1e0c2e93850",
+  "bytes": 3678548,
+  "seconds": 3.4198,
+  "encodeSeconds": 2.8886,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

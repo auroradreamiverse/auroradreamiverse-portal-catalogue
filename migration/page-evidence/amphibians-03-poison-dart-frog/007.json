@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Poison dart frog / rig and production controls",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "c60a26e3d69202323d9dfbc71d90fd484548ba4ed40ddfdeaaa4986313d876a2",
+  "inputBytes": 591623,
+  "rgb8Sha256": "8f4ce65ce419d9736d02c79e41a2badb9bcbcceab2ac35ee9ab31c955d495bb3",
+  "sha256": "d5f694e43b16eb25f67aa6952ae73fb5cc52c87bad6706fdfc8c5c54c902f0f5",
+  "bytes": 1442312,
+  "seconds": 2.0551,
+  "encodeSeconds": 1.7434,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

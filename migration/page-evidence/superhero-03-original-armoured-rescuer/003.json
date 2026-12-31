@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 03: 03  Poses and readable configurations",
+  "sourceSha256": "b5e5a0c1b7739a2c085e26228b24551e62b9210c3a3654afaa92595d9ad2d46d",
+  "inputSha256": "bc0e2a6f5d87327d51f4e54843c3639236dd67dad79a004f30533a3fb04ff349",
+  "inputBytes": 4248501,
+  "rgb8Sha256": "cd9e8069eb90dcf16735882533f152a23b99bbd52b83865c3667be1b3c044241",
+  "sha256": "c2ed3bcf3e3207eeeb3a3df3f988d71f7dc89ab01054db1fa035b8c264e086c9",
+  "bytes": 4852369,
+  "seconds": 4.4199,
+  "encodeSeconds": 3.9214,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

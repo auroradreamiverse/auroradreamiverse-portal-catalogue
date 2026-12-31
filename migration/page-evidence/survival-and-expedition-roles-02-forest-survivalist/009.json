@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: 09  FOREST SURVIVALIST - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "963f83142d2a49c3c031261701fc8cb3f4fdc3e77272b8b1adc7f954f7ba86b3",
+  "inputBytes": 607698,
+  "rgb8Sha256": "09e0ea4a736f58d4373ec4a0b78b783e0ebafc0992cc3de62c4ee2faef09a047",
+  "sha256": "8a1d6d9b198e93aea4d3b677c3b341ee670172a96893bb3b054d916b80537bc7",
+  "bytes": 1499399,
+  "seconds": 2.8544,
+  "encodeSeconds": 2.5101,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

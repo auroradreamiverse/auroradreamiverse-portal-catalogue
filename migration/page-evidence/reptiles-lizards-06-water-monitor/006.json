@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Water monitor / gait timing and contact mechanics",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "8f6977a188807f38b4b85cf184fdfe4054c5ae71fc963b17a5b5569da21effd9",
+  "inputBytes": 860492,
+  "rgb8Sha256": "92ec444fc5259f57b181b4de3d823ef34931080fb238d154fe1daa26ea52136e",
+  "sha256": "877989d7cd01f80cd8e89c7d0743a6130cff5121c719b9d332567e08714b1f3d",
+  "bytes": 1884565,
+  "seconds": 2.6068,
+  "encodeSeconds": 2.2104,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

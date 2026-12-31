@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Meerkat / anatomy and materials",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "e5b4e90d9dbb226f6dad597a159ce5c1bf4db73e58609e362b36f75470550b4f",
+  "inputBytes": 5780183,
+  "rgb8Sha256": "a30a663e1c5ed7b222187222d76b88e1e40d4d7df6611af2670be88edf2d4b3d",
+  "sha256": "af578d7af01544dd9a047bfa7d0b0a3b3543564a7ecb4b865dd8ef5e55a55bc0",
+  "bytes": 6729737,
+  "seconds": 6.3817,
+  "encodeSeconds": 5.7874,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

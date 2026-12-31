@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 09: Catalogue traceability and production checklist",
+  "sourceSha256": "3efc990eb84cdc9eafb60d16e9260ec652a93ee3b8fa65ce5f5d6e63bf38c32f",
+  "inputSha256": "5d0785d3af0b95eeddc0eba8265b8bfaabc6bb8f3d6f96dc3a117527e5d6038e",
+  "inputBytes": 486605,
+  "rgb8Sha256": "a086cdd72c0355aebb9806b6f0b1676444ac17f11d10b176ad459890c1fecfd4",
+  "sha256": "44b2baf8871035b6d496b6874772fbf3c8c11c416714b9b8875b46dfc505c3cf",
+  "bytes": 1236731,
+  "seconds": 2.5611,
+  "encodeSeconds": 2.1986,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

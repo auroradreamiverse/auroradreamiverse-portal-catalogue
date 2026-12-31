@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 BACKPACKER - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "0b871cb42340f6d528c5484a7b0d433321d5304d9ced215046cef3f07f402043",
+  "inputBytes": 2452439,
+  "rgb8Sha256": "5281ef0bdf4932905692a8dbf6974496f5f7ea5a96c188a205927307ec80356b",
+  "sha256": "b3dd0e30e759d5773e3131ffa1f68ace1ab539a47ef3904d8ed09ec83bc92d5a",
+  "bytes": 3897646,
+  "seconds": 3.7797,
+  "encodeSeconds": 3.2873,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

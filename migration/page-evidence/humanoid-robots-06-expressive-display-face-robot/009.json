@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Expressive display-face robot / visual styles 06-10",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "d800fc20a2f279ab811de8344f8896cbc749f714f035ff0abf36bdc58fa3da87",
+  "inputBytes": 3312884,
+  "rgb8Sha256": "b5c8838d5d265083c27af22b474eec12877d52e6d32dfc34f8d90f69f747409d",
+  "sha256": "1c038e8e12f2617d6d892f0cbe1631be486d5d2cfdc573d79736b93a02693261",
+  "bytes": 4155224,
+  "seconds": 3.4921,
+  "encodeSeconds": 3.0295,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

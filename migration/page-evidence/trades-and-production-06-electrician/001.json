@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  ELECTRICIAN - CHARACTER ASSEMBLY",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "9ff42e38c48960d09e15b3f70fd3ed6fdcd78534ace4ce2e900fc84d7d7092ea",
+  "inputBytes": 1914511,
+  "rgb8Sha256": "bc5be848c524628db6c5cac2bbf7a0516816a4b51e1f88d7dbb18cffd8f2f03c",
+  "sha256": "b33123d632f12c641101685bddd4b7e631a09ad4a8b7921d8a92415ebe72bd5a",
+  "bytes": 3052215,
+  "seconds": 3.2782,
+  "encodeSeconds": 2.8025,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

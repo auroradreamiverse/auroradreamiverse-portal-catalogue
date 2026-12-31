@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: 09  URBAN SCAVENGER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "7218cefe6079c0134eab482595d32c5e30423f5cf949a5f26d6471bd109b7a4d",
+  "inputBytes": 605383,
+  "rgb8Sha256": "bad932d72816522aaac5b3e4a996bde5baa7cdb6fab481dfcdf1b9ea46738d2d",
+  "sha256": "8ceeadafee9453ca3d82ddbd3a52d8d551ce15669d5c3f0d054edcd4f1908472",
+  "bytes": 1489941,
+  "seconds": 2.5588,
+  "encodeSeconds": 2.2319,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

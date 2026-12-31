@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Emperor penguin / turnaround",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "1edd9cd79967bf74ea241cd673d18ce7f61ef98cdf1b382914cf6f3bab5ae5e4",
+  "inputBytes": 3810529,
+  "rgb8Sha256": "ffe957d471d2367cf4676017c66b706e96109b1580bc39576b88608f524e5cde",
+  "sha256": "8972ea6c869673fc97467166f5825f1ea53f938b37c0bb35852c7e833aaa556c",
+  "bytes": 5468407,
+  "seconds": 4.0106,
+  "encodeSeconds": 3.5582,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Tail-gripping pose",
+  "sourceSha256": "caf9abbf50204de83b500f341dc20b1a1df28f647b03a4820ec1bc53daf3796a",
+  "inputSha256": "18b63aba3d2c9c8f545fe2fe59a8469625137613521e76e871c595c1043d4314",
+  "inputBytes": 2322284,
+  "rgb8Sha256": "f80e431d6b279350224c766f6894a38ed8764f7a61ab55fdc884de5c18b8adc5",
+  "sha256": "c6595bb785c4d08e588dc86b0e9dedc7c848aa9ac1d61535585b72a9f0d61e89",
+  "bytes": 2928253,
+  "seconds": 2.6339,
+  "encodeSeconds": 2.2508,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

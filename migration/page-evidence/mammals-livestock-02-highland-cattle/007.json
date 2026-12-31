@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  HIGHLAND CATTLE - VISUAL STYLES 06-10",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "b58c7000ed33f59b4347c966c3bc8260389ff6009f221973fd89ebe8f00797eb",
+  "inputBytes": 1687021,
+  "rgb8Sha256": "c5312cdeafbee56ec41821c54bb9bbfb4a46e98a09bc01f67cd2ae4cca616f61",
+  "sha256": "2dc2e29ccc2d8bb8169f45c26ab945e09765cd6b45e36932b1591a202901b42b",
+  "bytes": 2145591,
+  "seconds": 2.2779,
+  "encodeSeconds": 1.9798,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

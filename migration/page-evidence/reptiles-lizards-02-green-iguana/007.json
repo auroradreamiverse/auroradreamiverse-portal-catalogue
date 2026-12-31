@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Green iguana / rig and production controls",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "dc6e7a2ceddb6e89bdaa5dd1749f31e6757fe1bed9fd0c672bfacca3a739fa00",
+  "inputBytes": 599006,
+  "rgb8Sha256": "e1ecf802ddcc840981e7b9fa396bf5017a9eb1ba4ea933203e214155e8516814",
+  "sha256": "b955c86d992ad8f77fce396a685f44d7a4d7782641d4513e1458684606ab331f",
+  "bytes": 1566071,
+  "seconds": 2.5621,
+  "encodeSeconds": 2.2172,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

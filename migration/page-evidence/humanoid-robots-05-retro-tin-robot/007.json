@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Retro tin robot / rig and production controls",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "1f10a82ff079da6dca0b35386fd60dac4b220655672f32df4749c2e2c5f8673f",
+  "inputBytes": 565574,
+  "rgb8Sha256": "39e4f9af3785ce37a8b66d1256a7147a74a6db5f6e5dc45e6002ccaf304f3a22",
+  "sha256": "79dcd44e2a41f6facb9bb813eb5eaa023df4fae2bb2800b28fdc671e846dee58",
+  "bytes": 1534704,
+  "seconds": 2.4836,
+  "encodeSeconds": 2.1866,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

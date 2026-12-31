@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Common blackbird / rig and production controls",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "2082c66276888cdb45960961038c77ee39dc231f1d2050831af791da78a29d02",
+  "inputBytes": 614342,
+  "rgb8Sha256": "634608b67e4be790f8f4490688de53fca0037fe7fbca372fd00ee952685819f7",
+  "sha256": "4c3c612f42a88424138c25bd583426fdfdcb23ae88295efa9f2a1789a262fed4",
+  "bytes": 1665955,
+  "seconds": 2.2887,
+  "encodeSeconds": 1.971,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

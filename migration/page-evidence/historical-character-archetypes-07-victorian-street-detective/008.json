@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  VICTORIAN STREET DETECTIVE - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "c9e9cc4c661196af933663ae12223780ab6d75a6e630ca5f4bd32978e860d483",
+  "inputBytes": 649242,
+  "rgb8Sha256": "e913890494cdae43e65189dfb1b47128e8cb427e7db4547ca6253166e86cafb7",
+  "sha256": "21c468b15f771c6927d833c75cd65677f45efee7cb5fc890aaa065a16aa6f5f5",
+  "bytes": 1530747,
+  "seconds": 2.5202,
+  "encodeSeconds": 2.1626,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

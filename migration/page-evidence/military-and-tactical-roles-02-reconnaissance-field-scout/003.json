@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03 RECONNAISSANCE FIELD SCOUT - STATIC CONFIGURATIONS",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "ef502904b7959a71c8f4687c7c8bc19bc84ca19fcbb9b72410cb1c1f2b36e57f",
+  "inputBytes": 1404758,
+  "rgb8Sha256": "149fad3ee27e5bd770d7a4ea21ee98004438e1ca7b9d445d0f330c48bc44c914",
+  "sha256": "91ac60157673ec444366a44361e93b01e62d3382071b1ef07640c9448ba308f7",
+  "bytes": 1979425,
+  "seconds": 2.4283,
+  "encodeSeconds": 2.0819,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

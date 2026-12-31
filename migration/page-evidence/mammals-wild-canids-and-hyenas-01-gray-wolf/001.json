@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Gray wolf / Standing alert pose",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "1d855c04cc547f0a90e2d303fcc27769ebd2be9ef21f1344b9109e48c9fc7159",
+  "inputBytes": 3500124,
+  "rgb8Sha256": "73be031a734ffb72d7fac9e6b4d3fde29f22ff85734f922f470216bc08a011b3",
+  "sha256": "cf339a4317cafb36e5582e691791952f96255a1122dca64738e66ed598e1a2da",
+  "bytes": 4796181,
+  "seconds": 4.7308,
+  "encodeSeconds": 4.2342,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Red panda / contact and prop separation",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "08d02090f1ce2f53983a3163f8cc872b37328766a14fca4066696c40e74f8d35",
+  "inputBytes": 4027101,
+  "rgb8Sha256": "bdf13164d116ef5bab75662871f2e1dc8bd6d48fd4b76cb147873c8201ded08d",
+  "sha256": "fd8183c36fcc2a15d8f345c98d7314006dd46de6bfa75e90291fc407fe9a7aab",
+  "bytes": 5293677,
+  "seconds": 4.4397,
+  "encodeSeconds": 3.9472,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

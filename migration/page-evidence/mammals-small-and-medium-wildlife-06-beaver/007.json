@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Beaver / rig and production controls",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "a5b7ce6ab4fdb2c79e3ce2e36dd1815ef23b24e17690b0ceb5825be1074273e5",
+  "inputBytes": 537612,
+  "rgb8Sha256": "4cf7c4773189831709202c577e419e323952efd9ce17366d8fc938eb0741162f",
+  "sha256": "6406ba9eed51a9e12962f21da9f8da858b9ec887198cb9d77389f76b5c9219c7",
+  "bytes": 1575005,
+  "seconds": 2.8329,
+  "encodeSeconds": 2.5249,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

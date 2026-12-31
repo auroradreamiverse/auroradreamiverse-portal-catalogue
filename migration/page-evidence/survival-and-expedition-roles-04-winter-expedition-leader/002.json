@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: 02  WINTER EXPEDITION LEADER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "84723603e4d2e0e5b7fe47dfb1f60f71ec66e3a969f26beeba1773c701a4d212",
+  "inputBytes": 2515071,
+  "rgb8Sha256": "04b401ec32378950ca74591e76266c1e2081ff7c4f280db9038e975a48bc4ba1",
+  "sha256": "5521f2351216009f5b9cb52cebfb42871f588afe3b74da9a8fc0ff9373f03356",
+  "bytes": 3874898,
+  "seconds": 3.9571,
+  "encodeSeconds": 3.4445,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

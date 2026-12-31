@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Gardening robot / visual styles 06-10",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "7249d3856cfc81d2a1fd598ca0b96aedbcc5ab48ac6f38368388ad101bb51472",
+  "inputBytes": 4091940,
+  "rgb8Sha256": "fcfcc0ed96e54f3d3acc787ef8803261eac220d22a807b65b5e9443780c88923",
+  "sha256": "40e5e79b1187fc483a34ffe12ba3b150a2faa0598d87a885af36f33c695bfa33",
+  "bytes": 4912355,
+  "seconds": 3.7963,
+  "encodeSeconds": 3.3078,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

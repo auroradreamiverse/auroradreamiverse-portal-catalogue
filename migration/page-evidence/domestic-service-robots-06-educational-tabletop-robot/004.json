@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Educational tabletop robot / screen lesson-display form",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "25499d2a7b0a6e1f7db2eb83202a588baf2f04604769db25fb427dc7f5a350cc",
+  "inputBytes": 1963711,
+  "rgb8Sha256": "654cc7cc3f068d26ac8afce3dbe56157f1fc3d0cfb88926568c2b24635176085",
+  "sha256": "41ce347371f373b41b46431da76dcc21348b52e9fbb77ed99fc285b13140d2c9",
+  "bytes": 3130146,
+  "seconds": 3.0463,
+  "encodeSeconds": 2.6335,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

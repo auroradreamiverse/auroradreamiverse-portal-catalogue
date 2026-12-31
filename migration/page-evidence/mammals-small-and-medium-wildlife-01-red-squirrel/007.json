@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Red squirrel / rig and production controls",
+  "sourceSha256": "a901cc249539bf7b82916a4a3ad2a73540ce204ebd26718f3096b6ceb85e4c33",
+  "inputSha256": "4c46dd2d1f1a4ce1b07968bc127ebfe71afc22a1d5719f22a84f0833cd3680d4",
+  "inputBytes": 546556,
+  "rgb8Sha256": "91a4d45a7df987edaeb96d80b44fd8f1469a3ad1d6fa8a13c6747cb029740a08",
+  "sha256": "8b41c64a496918220e023fdedefc438a0f8f16976052a46b10d1c88eabf824ed",
+  "bytes": 1593738,
+  "seconds": 2.5165,
+  "encodeSeconds": 2.2063,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

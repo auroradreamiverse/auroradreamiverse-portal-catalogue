@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 03: Standing alert pose & resting pose",
+  "sourceSha256": "24dbe2699b1a7e0541b30e249f160a18cb3c06829820db67555eced759f7f635",
+  "inputSha256": "b26e6f48cebdd50ded688d02d89b2ffa1569755b3c1626d0ddc348503c71800b",
+  "inputBytes": 3507813,
+  "rgb8Sha256": "4533be9d4835204d48f8ac23ba5af6de631da8392406f747704fabe783a47c82",
+  "sha256": "82a74dbad053cd1fc166a2e8c76cd15e00c149430caead92ec913cb77daee4f5",
+  "bytes": 4843572,
+  "seconds": 4.0116,
+  "encodeSeconds": 3.5514,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  YOUNG GIRL - VISUAL STYLES 01-05",
+  "sourceSha256": "df49db184e7ee26eaaef8c658c46088a75140577bf15bb28d0e3750a3525a87e",
+  "inputSha256": "69dcb856640c43f3524bdf1119cdd75bad4d8acafe16790dd67e56fe96437a32",
+  "inputBytes": 2275399,
+  "rgb8Sha256": "3355473cf204a5b05e3c318446802f2e18cecd7b3d2032087b6bfee06e905a6b",
+  "sha256": "393664c1d214f6a90c45d4b4303723a103936dfe8a2c5d00c661cf6f8cd00604",
+  "bytes": 3278228,
+  "seconds": 2.9679,
+  "encodeSeconds": 2.6026,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

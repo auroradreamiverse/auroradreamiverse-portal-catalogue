@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Ant / catalogue coverage and acceptance",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "de3e084c5fa727b641afecf9c6425a03515ff38777e1702dee3a4a1d359e03b7",
+  "inputBytes": 519414,
+  "rgb8Sha256": "4a9c463b138a18abfe5ce692930b9a5bbdcb31fc7904d583b9a3fa54f5bc602d",
+  "sha256": "c81fa51ff52bff8dede2623c40252962d862cdaaf35cb6caeb24efd917c14bff",
+  "bytes": 1314034,
+  "seconds": 2.9107,
+  "encodeSeconds": 2.5308,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

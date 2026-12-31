@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Chameleon / tongue-extended pose",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "ef4a757e6986165d79b9047268e6082be769de5b18c30e2756f5962dd52a6cf5",
+  "inputBytes": 3252790,
+  "rgb8Sha256": "7b3c70bfe9efec1d3932fd8c6796ae05f0fc44a5549c15e84326db32a650474f",
+  "sha256": "3990b21219797d1121209f5084cfdc0b5c220af9cd0e8188ef59a642b4acc2a6",
+  "bytes": 4388410,
+  "seconds": 5.0697,
+  "encodeSeconds": 4.6312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

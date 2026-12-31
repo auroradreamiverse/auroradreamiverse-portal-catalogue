@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Orangutan / turnaround",
+  "sourceSha256": "bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91",
+  "inputSha256": "903d11ef9e9b3984ca4c5a2b597cb46a01452a5fc1c3861391190be75b2853ad",
+  "inputBytes": 2349934,
+  "rgb8Sha256": "c885c9e267b3bb84e140ce850caaf11e9821b080a4193b12b54af1e79b4196b7",
+  "sha256": "a3d2584167f52ac9b1b1479cc9dfc0dca0b12d11ecc19d5a81cad3becfaa4ea3",
+  "bytes": 2787550,
+  "seconds": 2.4624,
+  "encodeSeconds": 2.0405,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

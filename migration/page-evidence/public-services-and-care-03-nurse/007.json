@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  NURSE - VISUAL STYLES 06-10",
+  "sourceSha256": "9df6f1f5f019635077234c0ee7d81a68bbaa1091bf67449c485bb4a6af8aae78",
+  "inputSha256": "22bf1ed6bf80b55119eb1268a5ef5defa6c5042899a48c980e743602acf80858",
+  "inputBytes": 2723545,
+  "rgb8Sha256": "ac4373fa24a3ee68659f02da3ca29da47b70299b22989ce4217d56b5dce8171e",
+  "sha256": "e97da413bf3794d2152fd5f1ec4e01994ca467c9a83375d4274a8cb92fcc5005",
+  "bytes": 3941624,
+  "seconds": 3.8213,
+  "encodeSeconds": 3.4055,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 OFFICE WORKER - CHARACTER ASSEMBLY",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "f63bdfa5c1f7bba6d0fdbb77dfa1e52a21e2eabfeb83e15b3d8f5dfdc9eeab57",
+  "inputBytes": 1875496,
+  "rgb8Sha256": "77875bbddd1e7892a4552eb9b710bd2fc7c1215848a7da83b117cc6ea8d62071",
+  "sha256": "45576d5f76e67a9e4cadf5183844ab9ec5521b5bd59459e9aef3cb1314d80c33",
+  "bytes": 2984461,
+  "seconds": 2.8508,
+  "encodeSeconds": 2.3993,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

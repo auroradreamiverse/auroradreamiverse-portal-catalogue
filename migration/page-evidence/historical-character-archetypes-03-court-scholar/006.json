@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  COURT SCHOLAR - VISUAL STYLES 01-05",
+  "sourceSha256": "b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb",
+  "inputSha256": "80678a38fe06321d06220e50651ad204bb927ee7138e44a856b4132d9c5ced67",
+  "inputBytes": 2245149,
+  "rgb8Sha256": "fd64dc661f2f35f6cee0167366055089b348263b81c8f9f80cc2369ca816504a",
+  "sha256": "dffaba05a946c62dd65cb942394bb1799a4e2fb1b5dde7296073d5b423421c49",
+  "bytes": 3356138,
+  "seconds": 3.2478,
+  "encodeSeconds": 2.6871,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

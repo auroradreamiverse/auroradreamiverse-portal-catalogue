@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Climbing cycle",
+  "sourceSha256": "f42fcc301da8120965b71ad233b371612bde32a50c3591f19d3668548433a4bf",
+  "inputSha256": "4789388dd2519f67b626d0fc2a6d98a5a8823e3c1fca19e4041307590b63482c",
+  "inputBytes": 3675460,
+  "rgb8Sha256": "1ced90bfca2523a0b2967de6418f718a9823b389fb7e49828782c8ecbad0d51c",
+  "sha256": "f589c950dda3ca0127060ca7dee24e11ae29bf64543320c8a320e3feca98098c",
+  "bytes": 4218297,
+  "seconds": 4.7383,
+  "encodeSeconds": 4.272,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

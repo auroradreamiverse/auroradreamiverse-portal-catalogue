@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  TEENAGE GIRL - STATIC POSE STUDIES",
+  "sourceSha256": "f44208aac4cbcb86c6f800b70f419cc07acdc4574e49b386d79ff702d512c35b",
+  "inputSha256": "947b7c7ab764ca41030702bfd5c27d4a2c2b9fbdacc90b5e2cad8ed07f31c0ba",
+  "inputBytes": 2173532,
+  "rgb8Sha256": "b196c9e9b20672f5a3578158a78b8ffb8f664a06d9bf1e655a474a7eb085220a",
+  "sha256": "716a285386f2491906bd16a327c35074046e56a60503e4920df188f2b95c52bc",
+  "bytes": 3252439,
+  "seconds": 3.5515,
+  "encodeSeconds": 3.0292,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Nile crocodile / surface swimming loop",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "707a8783c92a22c0acbee32538c16016b2c2b7b2edb504bd47b3247de9c74882",
+  "inputBytes": 6103077,
+  "rgb8Sha256": "43463077eb8076e7817422cd39c95d0d003e6e74b80577b4acd12887d89cdce7",
+  "sha256": "fb72a9be0324e9d602e2ca2345b1f1a88e7d5274859d7288885a0d7bd4c0165a",
+  "bytes": 7013427,
+  "seconds": 5.13,
+  "encodeSeconds": 4.6289,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

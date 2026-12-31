@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Water monitor / rig and production controls",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "f63fd3c89cc2d1a7bd729f709969e4bd96818e7c340cd71d93298aa7ecc66526",
+  "inputBytes": 599998,
+  "rgb8Sha256": "4e8cc01131311dda54f5a89906f6f7471bbc74af063d3e92941d305004e1f2b8",
+  "sha256": "6f5b5a5f826490dad1bc3fab2bcce5f64a1dce91d4c3f143cee34f66bfae78f6",
+  "bytes": 1549062,
+  "seconds": 2.3905,
+  "encodeSeconds": 2.0933,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

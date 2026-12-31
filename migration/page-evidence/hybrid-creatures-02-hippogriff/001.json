@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Hippogriff / turnaround",
+  "sourceSha256": "37a9ffc67d126f6609f280f7968d10e55b2c46a57d819ed5fa3b2c549494765a",
+  "inputSha256": "26b34817b24ed86c55088a1d7008179f32969ed155a21b1271ef85601945a078",
+  "inputBytes": 1976690,
+  "rgb8Sha256": "d84f5619bd594ce1645874c673cb5d483f040e0162b193994d97b65ed34fbd85",
+  "sha256": "5d3b9e968f1df19926bed0dcb7a75cce152b32bfe958591146f4bedb131f51b4",
+  "bytes": 2496092,
+  "seconds": 3.1205,
+  "encodeSeconds": 2.6316,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

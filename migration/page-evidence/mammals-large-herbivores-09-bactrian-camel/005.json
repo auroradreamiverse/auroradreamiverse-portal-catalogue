@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  BACTRIAN CAMEL - CONTACT AND RIG PLAN",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "290669d0b6ff9ccdc1b6a086504ad8dd06ec2c019108adf6afdb6583c21ede16",
+  "inputBytes": 1306485,
+  "rgb8Sha256": "f6e45383a167af0e30a4a89a41b17481041c1eb656384b52ec4001548621ee46",
+  "sha256": "d30352be40bb705b00649b478a8fb0c7cf70f907ba2c63df1706193faa612c9c",
+  "bytes": 2054043,
+  "seconds": 2.5929,
+  "encodeSeconds": 2.2764,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  BAKER - VISUAL STYLES 01-05",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "57fbd576dbf12fa89c75a5aec249ceae5ee94e1ad4a983fba3c505ef0896d8b7",
+  "inputBytes": 2334466,
+  "rgb8Sha256": "5d640eb176addb0bfe18eff3ee4f361e56138e054c2dbb56a0fc272e58213089",
+  "sha256": "61e3d105b87d166cceb930f91958ea20c913eb0520b0478d387196f2dc06956b",
+  "bytes": 3287528,
+  "seconds": 3.1311,
+  "encodeSeconds": 2.7542,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

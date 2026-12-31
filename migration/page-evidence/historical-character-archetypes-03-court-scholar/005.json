@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  COURT SCHOLAR - PROP & CONTACT STUDIES",
+  "sourceSha256": "b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb",
+  "inputSha256": "0540efbcba6667497f312ee7e12d06618716d2d59adbf4441bac5ab2d558bd86",
+  "inputBytes": 3092286,
+  "rgb8Sha256": "f5af0dfd0dc00c16f5381c4d674598946ff10336daa87b8980f292512ef3d352",
+  "sha256": "e789c332e296e5728c7fd8f99584aa9f1826aa902875670d377180a4625f6a17",
+  "bytes": 4092567,
+  "seconds": 4.1543,
+  "encodeSeconds": 3.5448,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

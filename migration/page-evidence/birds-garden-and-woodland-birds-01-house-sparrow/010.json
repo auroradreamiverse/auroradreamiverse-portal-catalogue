@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: House sparrow / catalogue coverage and acceptance",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "059fda0fc87d2cfe1e1a5abe6d3b28178c8e45d7d386caaf1bb216b4eceaed6a",
+  "inputBytes": 566464,
+  "rgb8Sha256": "6e65964597dd2f80897bf8c608d580991dcbce1785e53504e94e2f3dfd48ea43",
+  "sha256": "dca14e22ec5aad58d64dc0f0931aefe1f6f712f0958d9e375fe35fac2718d921",
+  "bytes": 1655178,
+  "seconds": 2.4383,
+  "encodeSeconds": 2.1098,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

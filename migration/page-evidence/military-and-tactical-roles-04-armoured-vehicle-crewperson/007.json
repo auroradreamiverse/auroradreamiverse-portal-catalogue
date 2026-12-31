@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07 ARMOURED VEHICLE CREWPERSON - VISUAL STYLES 06 - 10",
+  "sourceSha256": "d4ae1b4d68c0b7f55e99e8e2a41d976994da1cfac6d34eca039a870d124bcb47",
+  "inputSha256": "88a35a8addfbccb8ae7de68bc75f65a9919812271929c4c15a513524ce40e785",
+  "inputBytes": 2363124,
+  "rgb8Sha256": "c6bd7ad1237690988e6d881202363ba7e45dde13e57a8006499ac1c6d6fd3e74",
+  "sha256": "3019b19b23b168720c39e5ebb5c83be2992e793d1667419242f2d54365e82d12",
+  "bytes": 3048259,
+  "seconds": 3.1031,
+  "encodeSeconds": 2.7431,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

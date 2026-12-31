@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: African wild dog / Feeding pose",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "14136411aff321903cac2835ea3e904b89ab6aadc171caacd6ecd433c5e8c197",
+  "inputBytes": 2427534,
+  "rgb8Sha256": "6325a6617e9640d14bd295bc597c42117f641430cb84175d92d5893194a3be91",
+  "sha256": "4da21c22a55f9f58dcf61adcbd3854caefb1995630bc68e081ac7298485ee170",
+  "bytes": 3569804,
+  "seconds": 4.0609,
+  "encodeSeconds": 3.6038,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

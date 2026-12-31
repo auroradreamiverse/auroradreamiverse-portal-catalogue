@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  ASIAN ELEPHANT - VISUAL STYLES 06-10",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "3526452378247e271fa0bd2ddc3b7ffc6077e7b0502d5494a79bdd3d115ec5c4",
+  "inputBytes": 1866168,
+  "rgb8Sha256": "ba0ce59fdffe3b5e793ef201a0722b0eb4b34994720ef81b2f332cd42afda033",
+  "sha256": "916170ff5517a4a51529a682311efb309d69667a4aebce40725c8d225d382ca3",
+  "bytes": 2355742,
+  "seconds": 2.485,
+  "encodeSeconds": 2.1327,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

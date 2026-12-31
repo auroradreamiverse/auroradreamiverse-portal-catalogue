@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: 09  DESERT SALVAGE TRADER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "ba628fd23134dcfcc7ad56e161d9aad4cbab704a07174651b30cf092047051e1",
+  "inputBytes": 597159,
+  "rgb8Sha256": "c1ea7cb5abc683917877f35c09a393360b0d63ab254ad9fed5dd959e4114aaaa",
+  "sha256": "2df2c78daaf443ae765ffd410a24fe4119a440d86a2c1013f1769e4af38b68d6",
+  "bytes": 1552236,
+  "seconds": 2.7856,
+  "encodeSeconds": 2.4863,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

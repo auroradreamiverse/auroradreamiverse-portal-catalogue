@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Sulphur-crested cockatoo / turnaround",
+  "sourceSha256": "ed5ca392ad56130985b840728bad820daad38f57571048271e38b7ea43f868a0",
+  "inputSha256": "0330302cabb1ffe02dcf37cf4b644a341d9e7950889ac1f138fd557952af4e69",
+  "inputBytes": 2089619,
+  "rgb8Sha256": "857152650bb4a99a0331aaa816e77b01f10a419d96fdd1754e4d2ae3c888883a",
+  "sha256": "ac1d6617a287a7b3a84090fdf29653fa12967c188ef6edd7d2e0f4e4ea83b0b2",
+  "bytes": 2632177,
+  "seconds": 2.2386,
+  "encodeSeconds": 1.9156,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

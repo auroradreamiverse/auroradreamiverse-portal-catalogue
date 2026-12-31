@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Spotted hyena / Walking cycle",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "7f19f996d131ccf6fddc152c0a89bd6e89fb83f0847ddd258a54838ef5b0deef",
+  "inputBytes": 3815910,
+  "rgb8Sha256": "213fd5993240d673869707f79846030ef90f5374beb698e5af91f979104642c7",
+  "sha256": "870a9cfae30821575b88ab16b50d8ecc789e41953c3f512addab2afbc1f28afa",
+  "bytes": 4890882,
+  "seconds": 4.7012,
+  "encodeSeconds": 4.1505,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

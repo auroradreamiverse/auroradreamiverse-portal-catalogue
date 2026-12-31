@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Carton-gripping pose",
+  "sourceSha256": "d21276e8fd50bf8dd30ded296de3268a653e0f51f50626cfad4220766515809b",
+  "inputSha256": "73401c32d76bccaf259ce07f1c397f5d35ddfad787d5dbdcb898b12c750ff942",
+  "inputBytes": 1170628,
+  "rgb8Sha256": "f4181671c37752b012579f0f1210c9d3acbe977e391f1d4da6fb6d55dc402734",
+  "sha256": "573dc099adfcb58eaa4c1e16a81953b7e774166e55720dc49d1675a2d320b41e",
+  "bytes": 1625406,
+  "seconds": 2.038,
+  "encodeSeconds": 1.7584,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

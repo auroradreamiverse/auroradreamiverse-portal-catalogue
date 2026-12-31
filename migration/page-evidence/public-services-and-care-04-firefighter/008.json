@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  FIREFIGHTER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "6cbc86fd30bf2a96512f47a76a5329fa332f87cf52e91135c785214eec3498c3",
+  "inputBytes": 518198,
+  "rgb8Sha256": "6a36b97e3555c171daf8be99ccbf27e0950d525ccb99406d7b17aad05632c49a",
+  "sha256": "c972c953d169aeb96f4d67abf31fa1f07c10ef1ae00555228a0ba654168cd1c1",
+  "bytes": 1243586,
+  "seconds": 2.4777,
+  "encodeSeconds": 2.1966,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

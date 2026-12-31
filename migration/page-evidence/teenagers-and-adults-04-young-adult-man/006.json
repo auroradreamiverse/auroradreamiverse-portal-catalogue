@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  YOUNG ADULT MAN - VISUAL STYLES 01-05",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "35aefddc1dd4f2ffcad01c056d94ff57da6f65f45799a9e32207655f91c4e329",
+  "inputBytes": 2217686,
+  "rgb8Sha256": "d7a16e14c4fd4f66ad7a0a5469961f0b591f13f513d4e9ea8cd0e1ced164372e",
+  "sha256": "cbe5e881367ce176bcb71c5882330441f9d2f84dde64ca8212d22ad483b2e391",
+  "bytes": 3111466,
+  "seconds": 3.4199,
+  "encodeSeconds": 3.0271,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

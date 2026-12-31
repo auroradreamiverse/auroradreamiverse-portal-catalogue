@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 07: 07 BALLET - VISUAL STYLE STUDIES 06-10",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "93b49ca110bffb1d0481076433f23ff2b3dc0a05390718e2ba2d3e583620aaa8",
+  "inputBytes": 2449009,
+  "rgb8Sha256": "c47f626e723cbc3a9b0d6d8feb7b886d3894c59c400f5461807dc79cfb3a7112",
+  "sha256": "77730fa9cf05265827bb16d99e2f2942b1c0b6d2d6b769680f539a0213e30c32",
+  "bytes": 3486433,
+  "seconds": 3.5997,
+  "encodeSeconds": 3.1461,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

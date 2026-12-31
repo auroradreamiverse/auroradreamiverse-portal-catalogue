@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  APOTHECARY ALCHEMIST — COMPONENT AND FIT DETAILS",
+  "sourceSha256": "89d6cc62acc81b81c1d77718fb419009aaa5087117a2ef6095e27b7bfeef3341",
+  "inputSha256": "146af208a598f003e23124cbfe18c15d93174ff722d7582a0b364465b029e25f",
+  "inputBytes": 2124635,
+  "rgb8Sha256": "a361e82d8ea5ff348acedc03bb90fbc0b44a385223aeddfbd3a9de42bd5cab35",
+  "sha256": "b00c71338f1e43c8339aa3dcbde13e35dfac6fba906e049edcd3b0e31aae30c3",
+  "bytes": 2883190,
+  "seconds": 2.8789,
+  "encodeSeconds": 2.5222,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

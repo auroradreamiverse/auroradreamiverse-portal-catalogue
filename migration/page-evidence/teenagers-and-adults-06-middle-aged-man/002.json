@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  MIDDLE-AGED MAN - BASE & COMPONENT DETAILS",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "ce3b278d925b5697c86febcb3eda4bab773b717ffca4fcf46e1eb37f6191e129",
+  "inputBytes": 2050980,
+  "rgb8Sha256": "3477f5c5d5bfe00dd013e10a785f91100e5d9c2ffb900605f31148baae2240cc",
+  "sha256": "2e46a688f6726a100cacab8a427c6882bbb6d66a226d7b2eaa89e0fbffb2fece",
+  "bytes": 3096337,
+  "seconds": 3.6515,
+  "encodeSeconds": 3.1622,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

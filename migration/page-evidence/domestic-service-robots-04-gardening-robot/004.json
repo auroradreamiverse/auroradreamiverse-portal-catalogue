@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Gardening robot / charging-dock form",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "814ee92be9fea2b5e9768a83ab8c48b4cb71d5947654a7cb4b1f1269439daac0",
+  "inputBytes": 2391705,
+  "rgb8Sha256": "c317bd2ab1f0645caf20440fd805c57571709b3f1cf2ee9a883a961c80772d1b",
+  "sha256": "fad1e3af2f805491c6cab09d992e014165f41ae6d4514899ef407921408b4450",
+  "bytes": 3464178,
+  "seconds": 3.5609,
+  "encodeSeconds": 3.1596,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

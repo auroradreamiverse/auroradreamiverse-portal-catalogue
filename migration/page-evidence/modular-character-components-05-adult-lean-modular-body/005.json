@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: Fit, contact and attachment study",
+  "sourceSha256": "48c262891a207415bc0de0c929ccd366b5e7c81d12694ada98c0800523960bfb",
+  "inputSha256": "436361d7fae9ae1a2b7ab416c9d6bd43c8926b1d97169ec5d2d5525e07beb216",
+  "inputBytes": 1747999,
+  "rgb8Sha256": "057e82f28e7522bb01de0e90d8530051653969f923706c825f10344e785a5790",
+  "sha256": "68234402d596be8db4c8dbdbabc420a2c3af3b9a4f242f0aa5ae04c73b100d09",
+  "bytes": 2610438,
+  "seconds": 2.4741,
+  "encodeSeconds": 2.085,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

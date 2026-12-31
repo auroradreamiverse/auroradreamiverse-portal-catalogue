@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  VILLAGE INNKEEPER — CHARACTER ASSEMBLY",
+  "sourceSha256": "6a3d6efbac1ccb49adb5d631e78badf41c157dd6f55d0e2db051e45f7ed60123",
+  "inputSha256": "eb38a5124674f8daf1d3c8dcc11bc2283e72511e4fa1f985454cb35f1a6510fe",
+  "inputBytes": 3226677,
+  "rgb8Sha256": "b97cc2e82f86de9637c4dd8b88ba9adc8e87cb0595088045c66516d6983630d3",
+  "sha256": "f8723fcf052f7e8e2a74175f80c5fb76f33412e5c7caf995a592595a48fd68bd",
+  "bytes": 4029599,
+  "seconds": 3.6289,
+  "encodeSeconds": 3.0708,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

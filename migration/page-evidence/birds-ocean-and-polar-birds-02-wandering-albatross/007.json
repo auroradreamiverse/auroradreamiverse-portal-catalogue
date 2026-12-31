@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Wandering albatross / rig and production controls",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "b4c37d7852860a067899c94a12ee7cee1bd163b25cdda9a186e7301923e28894",
+  "inputBytes": 598830,
+  "rgb8Sha256": "a750f2de57317c5debee823056dc40c014a019a2c6de005d948b5252ee0f0ee4",
+  "sha256": "758d6f5388a0983bed8f1f31efaabf6ae655eaf2787af10abf04ace2765c4939",
+  "bytes": 1710447,
+  "seconds": 2.2578,
+  "encodeSeconds": 1.9475,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

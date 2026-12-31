@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Ogre / identity and turnaround",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "574626a8e49cf59cb007049ed44da1599db4cae91a658a2ab6a897310de1a39d",
+  "inputBytes": 3343854,
+  "rgb8Sha256": "f500407e0ad0206d8a6e5219fd039d8bd205f3ba8550d928e5e42cad830e13cb",
+  "sha256": "04c24e45db3fad341a0eb0e2f6366088a568e441656ac41f8402f74ce7ddb21d",
+  "bytes": 4748692,
+  "seconds": 4.0901,
+  "encodeSeconds": 3.6427,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

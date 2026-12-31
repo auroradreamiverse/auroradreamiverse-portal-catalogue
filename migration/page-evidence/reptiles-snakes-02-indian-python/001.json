@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Indian python / turnaround",
+  "sourceSha256": "6c46eb4494694232cde71a367bc14ca23c0827e92be1d65e7d716e90a3c24a95",
+  "inputSha256": "7fc3de6e2965ded463ffa64b28663e3d99f965db2895f781ff8b878c5f993ecc",
+  "inputBytes": 2243981,
+  "rgb8Sha256": "b7b7fb49932778d0d89a58fe369fcb7cdd4ca6d0e3b000cdc679761da35b9a9d",
+  "sha256": "6e974ce82b93fd05019d6b5ab21a04110bbee324b306716ebca7482cc0f4992e",
+  "bytes": 2663766,
+  "seconds": 3.4017,
+  "encodeSeconds": 2.9803,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

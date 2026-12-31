@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  HOLSTEIN COW - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "623d1c831c3e04efae131b4b2863e3ffb16590843fcba360027710f8a53f086a",
+  "inputBytes": 460793,
+  "rgb8Sha256": "41e4a0904d426551c1f6d0421187886481a87e15591d31adcde4326d4c40f958",
+  "sha256": "d2547ed71b580acf27d9fcd7628a46a848b92da205ad359dccb14ca0994c7564",
+  "bytes": 1006138,
+  "seconds": 1.6825,
+  "encodeSeconds": 1.4219,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

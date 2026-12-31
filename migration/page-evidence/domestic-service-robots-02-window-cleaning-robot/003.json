@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Window-cleaning robot / vertical cleaning travel loop",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "2a9330853021ba6f15d63e8518bf233f623a08488b4facdce5a1a91412e021b3",
+  "inputBytes": 3380784,
+  "rgb8Sha256": "61ba4e152d7346dbd7244f5d92a65f4a50ff343663d9d55633fa24c5dbc21a8c",
+  "sha256": "c0a56a47a70b4cdc56cf130fd0796c341d9462db6c235277f02d7e09026958db",
+  "bytes": 4141124,
+  "seconds": 3.2467,
+  "encodeSeconds": 2.8113,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

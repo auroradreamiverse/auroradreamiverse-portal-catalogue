@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  ORBITAL STATION ENGINEER - RIG & MOTION TARGETS",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "05d0179920e9530a8947bc0608d9e5e55253fb3064dc8db7277894d661a55538",
+  "inputBytes": 537510,
+  "rgb8Sha256": "4f7e5d8a05c15fcd4fafa82e292591b30a5af7f7cd537c2d265b1b86495946b7",
+  "sha256": "c19b1ba92ae5922a105560403a4b509c8ffc81c335b244654adc8c454284d5a9",
+  "bytes": 1272882,
+  "seconds": 2.3677,
+  "encodeSeconds": 2.0534,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

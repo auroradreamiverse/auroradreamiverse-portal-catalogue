@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06 PUBLIC-TRANSPORT COMMUTER - VISUAL STYLES 01 - 05",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "0bf67217a627377e91d4e31a7171c52cb4cb8f4e74aa1781648a565f38cebfd9",
+  "inputBytes": 2306245,
+  "rgb8Sha256": "5e4526ce749b768e96ba7c1c997f65865025b0b65c8226b58f38fd07ffeb6eac",
+  "sha256": "7f5c172b4912f4164cec33a4f242fc0b1ef681d2082dc6ef521350e0772ea011",
+  "bytes": 3228710,
+  "seconds": 3.2514,
+  "encodeSeconds": 2.8321,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

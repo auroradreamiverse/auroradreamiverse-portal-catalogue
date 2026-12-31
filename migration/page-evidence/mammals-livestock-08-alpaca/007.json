@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  ALPACA - VISUAL STYLES 06-10",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "bee08262ae6ef0fc16fc8463203723a2eb75a723b763c837afd61bcb65263478",
+  "inputBytes": 1146011,
+  "rgb8Sha256": "ea6033f3c0477b6abdabcef2246c804a82f6c0f0db1a82bfd1a4ecb66c0417f8",
+  "sha256": "80725b47ae8ce56f374ce572d3b62b611fc1aafc2159da3f8324914d3cea8b96",
+  "bytes": 1461982,
+  "seconds": 1.8841,
+  "encodeSeconds": 1.5739,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

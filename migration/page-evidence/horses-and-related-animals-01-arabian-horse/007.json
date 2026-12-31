@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Five production directions on this page; retain recognizable breed anatomy and selected coat identity.",
+  "sourceSha256": "d1cef443b8e1ae5d69fa318be7f2ace17804d6347400b2b0f306d86dad0b7f05",
+  "inputSha256": "08ead2c52bd2487ceab3bac839be1927ac6f343805de4b907e8f4deb22a041d0",
+  "inputBytes": 3092556,
+  "rgb8Sha256": "9457c62b7248c098d34bd259edd93b5e206e04a0cacae558b6f40ded6426ff19",
+  "sha256": "52ba7f441591f4fffaee78512215f3f6598c54ad4fe32460ae32c308f8da0ac0",
+  "bytes": 3820795,
+  "seconds": 3.6349,
+  "encodeSeconds": 3.1821,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

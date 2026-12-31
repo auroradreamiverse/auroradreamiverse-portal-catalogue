@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  WATER BUFFALO - CONTACT AND RIG PLAN",
+  "sourceSha256": "0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc",
+  "inputSha256": "2117781b1586dd7f6ccd0f7849d9534c56ddc5ca605d26f475ef12c930ded7f1",
+  "inputBytes": 1503138,
+  "rgb8Sha256": "18b4938bf527c0e486be3d682837057da9d24690512de0f8e09082e76958e519",
+  "sha256": "6e6d7bae196740181f3a918515b7d68ecd4285e63b26b80f62d5e5c1073d204d",
+  "bytes": 2363458,
+  "seconds": 2.5593,
+  "encodeSeconds": 2.2056,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

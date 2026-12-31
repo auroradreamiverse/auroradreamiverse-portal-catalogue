@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Raised-head display pose",
+  "sourceSha256": "64aec1bcce1cb7e4e60f34488ec8ab9836c3161f69651b5feccb8bb66ac4b768",
+  "inputSha256": "e8beedb28393af838977d43b1610a309711d986479f3d9cea56eeac4b8c97c46",
+  "inputBytes": 2299884,
+  "rgb8Sha256": "2bbe96827804bfad48583720de009525809f34539211f2abae1add24700e5fc8",
+  "sha256": "3c15ed2673b550137c0bb67b5b8440c751c6c454283ea2b83baff25e1956ec35",
+  "bytes": 2939561,
+  "seconds": 2.7532,
+  "encodeSeconds": 2.3421,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

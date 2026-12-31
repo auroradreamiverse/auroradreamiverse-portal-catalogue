@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  MECHANIC - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "7bb25e190eef996d6bc6fb21115f4dc861bdb72b1d9d7cecc0b9e2a8bbf6956e",
+  "inputBytes": 541911,
+  "rgb8Sha256": "582a73ba96dd4627506062cd8601de1c6466665440f7bacffb2d9380c858da15",
+  "sha256": "36b9fa91c01cd05c9ccec44fe261b9d2851b19c3e856fba79b079fd18af77cf8",
+  "bytes": 1493673,
+  "seconds": 2.6503,
+  "encodeSeconds": 2.3515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

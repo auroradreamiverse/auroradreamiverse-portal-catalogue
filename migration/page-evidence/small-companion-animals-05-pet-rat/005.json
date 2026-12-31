@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: Fit, contact and separate asset study",
+  "sourceSha256": "0200725c0f7f33f2ad56a1752df65839513ec5ead0493d76e8b227fc84afa2e7",
+  "inputSha256": "e346fdda21cc8c3ced8827fa684e86c3fb41783ed18f5a401f6f33c2e9f93cac",
+  "inputBytes": 1819990,
+  "rgb8Sha256": "fd237d2b4e362f1c911723c99aa0d6b08a01e367348484d2b77f47de83e3231e",
+  "sha256": "7dd67427591c3a8c36078b3a661e6616428f7398f05470205844c814afa6c917",
+  "bytes": 2633430,
+  "seconds": 3.0397,
+  "encodeSeconds": 2.5348,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

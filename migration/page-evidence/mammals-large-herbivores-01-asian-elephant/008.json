@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  ASIAN ELEPHANT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "3d484dbb45ffe628563da1799bf61b895f3cfa2fcb3782966d115333dbcd66ce",
+  "inputBytes": 465430,
+  "rgb8Sha256": "2381dd918b7ec0383a1387b58f99dcb2dfe2622e855676c485d0737a61f62d0e",
+  "sha256": "a3f583f2b76ac37a73069a8fec3e8e2e0aff18d6d845d796b7e694bc856993e8",
+  "bytes": 844168,
+  "seconds": 1.7659,
+  "encodeSeconds": 1.5288,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

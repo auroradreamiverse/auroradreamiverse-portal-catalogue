@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  ABYSSINIAN CAT - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "7bc81f06b3835c86a22ca540c6e72b281c464b93a946fca401bae317b7226125",
+  "inputSha256": "2175cfb4573565a8f4000ce0c7d6d6dc45511f7963723df2ad2d739e46fab05b",
+  "inputBytes": 1533320,
+  "rgb8Sha256": "47a0e863a419006d3b1cf26c2d85d923c03f3ddb815eb7e9d0f2321f3ed7cd9e",
+  "sha256": "8d09103ee521b520a1c418d18ea6937cdfda5802d14cc2ea7d30148c7949c182",
+  "bytes": 2308276,
+  "seconds": 2.9927,
+  "encodeSeconds": 2.602,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

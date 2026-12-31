@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Kingfisher / wings-open flight pose",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "bd4157245db9ff9aef652f6f32ff2338113a648d6ecc6b20112565c5a27bc4ad",
+  "inputBytes": 2604710,
+  "rgb8Sha256": "08bd6d0e0f286062166811435dc84252272d49dd674853a4ba5f0b837a01859c",
+  "sha256": "a0a3e767c3ba69e7e3b67f3e516b25ecc9da1310655522814c243485007e2d49",
+  "bytes": 3706284,
+  "seconds": 3.4778,
+  "encodeSeconds": 3.0743,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

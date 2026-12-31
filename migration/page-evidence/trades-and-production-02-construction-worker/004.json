@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  CONSTRUCTION WORKER - BRICK PLACING MOTION",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "ef6e2acbc4529301ddd1e8220c9bc867500ab594de940db713cc65afd598b514",
+  "inputBytes": 3216299,
+  "rgb8Sha256": "43ee4817d9a915399c1ae6f81aa5682854ace97b342039a8c940f645786426dd",
+  "sha256": "b416c99a10a98def84f712276e45af28cd57142ee94190a727790dd53790f542",
+  "bytes": 4375524,
+  "seconds": 4.2515,
+  "encodeSeconds": 3.6983,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

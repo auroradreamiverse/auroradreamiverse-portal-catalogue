@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Hummingbird / hovering pose",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "402ce60d0689567e895d68c701248a63d29ac31fbf31d12ced2190a884efca82",
+  "inputBytes": 3279252,
+  "rgb8Sha256": "e107468d549e68469a543f1477f336d11807ad6c3a186c26dcda688db424cea1",
+  "sha256": "68b84fb7ef9607bbf858e792ecc8f348e6f6bed9219868c666f76af0db8260fd",
+  "bytes": 4816860,
+  "seconds": 3.847,
+  "encodeSeconds": 3.3812,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

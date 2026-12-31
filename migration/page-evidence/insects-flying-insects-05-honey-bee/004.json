@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Honey bee / flying wingbeat loop",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "c869bfdff0d19fe83298ded05631e70647ad86526f26b2560b949214b0028b23",
+  "inputBytes": 2415017,
+  "rgb8Sha256": "85249a6406f9d02a4d7806930e9180026c01df70b17e4e6aa0c1c0994eaf27c4",
+  "sha256": "373d9dc2bea3f29df5fdbdaf136e66782ca148ff7c49f21424b34f4417cea9cc",
+  "bytes": 3090900,
+  "seconds": 3.5841,
+  "encodeSeconds": 3.1645,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

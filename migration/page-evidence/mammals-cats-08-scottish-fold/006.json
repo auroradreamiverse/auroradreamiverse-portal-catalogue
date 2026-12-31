@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  SCOTTISH FOLD - VISUAL STYLES 01-05",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "a7862508b6f8c4606d77109d14c61caf5b8f182902eb8788820d8552abcbff89",
+  "inputBytes": 2304278,
+  "rgb8Sha256": "3f44e716f58f79670982d3b7f26f6ea6aaa83ee2c46c7926e84cded7cefad76e",
+  "sha256": "6604ee53de60840fe3c50497d50462b1dc23622be1ac1d2dfcdb3c2d82780d91",
+  "bytes": 2782217,
+  "seconds": 2.7946,
+  "encodeSeconds": 2.3687,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

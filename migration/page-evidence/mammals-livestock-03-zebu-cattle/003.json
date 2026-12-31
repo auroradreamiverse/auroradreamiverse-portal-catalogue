@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  ZEBU CATTLE - FEEDING AND RESTING POSES",
+  "sourceSha256": "192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36",
+  "inputSha256": "fbb2c6fb4c66914425f723cbaeb7da05ff35327cae65ec7aabecbab308e2dd59",
+  "inputBytes": 2221915,
+  "rgb8Sha256": "0e141823aac201991d40f6fba3a09949ed7a2869d17108e8a637ab391f00b274",
+  "sha256": "1315e377be116639d3f071da96432355cf2d0b69d95810792c89d463652e13ce",
+  "bytes": 2985074,
+  "seconds": 2.6996,
+  "encodeSeconds": 2.2705,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

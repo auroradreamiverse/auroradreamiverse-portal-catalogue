@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Common blackbird / motion key-pose studies",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "48386b6b1dd2891d093efdbbc8f2f74c4250bd6ea986925db5d3172eabe549d9",
+  "inputBytes": 3357813,
+  "rgb8Sha256": "5b528d7e633fda3b102b59c45d86e3db7d02514aea9fdb7465f194b85591e3ed",
+  "sha256": "a281b9278aca2a0da4f069d82a0dcf12ebec0a373efd01e9e66f51bb74db47ea",
+  "bytes": 4457882,
+  "seconds": 3.422,
+  "encodeSeconds": 2.9895,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

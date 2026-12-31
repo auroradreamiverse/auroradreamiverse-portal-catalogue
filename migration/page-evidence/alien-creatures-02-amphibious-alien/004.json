@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Contact, clearance & component relationships",
+  "sourceSha256": "f18d513a8923d900017b829d7858e4693e86bdfd4e2ed95b4d16a034765d9cfa",
+  "inputSha256": "45331cc62b854deab444a5db23bd7701782aa11c578d15b792755d30e9a5cd50",
+  "inputBytes": 2242382,
+  "rgb8Sha256": "72dc63ea5b0d0a33e7be82b7ea164a0775d1b10d0b56edb3bfd41c0f78e2ff0a",
+  "sha256": "ef7e7d6b2551b61226b5fee012e0fccd8f78c34e8577791cf2222a4d80ddd560",
+  "bytes": 2721377,
+  "seconds": 2.152,
+  "encodeSeconds": 1.8337,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

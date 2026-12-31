@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  DOMESTIC PIG - STANDING ALERT POSE",
+  "sourceSha256": "deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064",
+  "inputSha256": "14d49e357baa6743d73c1f79082a2f6e561040cb32324874eb82755bc8e8db65",
+  "inputBytes": 2140999,
+  "rgb8Sha256": "8216828b0de0c6ad7c3bc5e739a4cc9ba05719c19714c57463bd5d33353214b4",
+  "sha256": "679e8fa2ea3f12c444d753d846c12066166fe72ad37f09ec9cba19f75a59cbf5",
+  "bytes": 2871453,
+  "seconds": 2.3736,
+  "encodeSeconds": 1.9774,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Red fox / Catalogue scope and acceptance",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "e7a1540af05fb3c3ab6709f13313829040d37ad028ead6848db0087b3d3fa530",
+  "inputBytes": 583806,
+  "rgb8Sha256": "25293023027ceb194353f087c2ba6a5a760085cd84abca36932850334f85491a",
+  "sha256": "eae38cb1724116ae781a357304c1963c34540326d9ac7c44bb024be0719264f5",
+  "bytes": 1590301,
+  "seconds": 2.6715,
+  "encodeSeconds": 2.3697,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

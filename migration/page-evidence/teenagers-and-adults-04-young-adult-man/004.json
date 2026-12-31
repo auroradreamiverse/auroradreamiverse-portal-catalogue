@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  YOUNG ADULT MAN - WALKING CYCLE",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "8c7f8d30ee63051cbc476e586cebe3119255bd6dfffbfe29666f59380a95a3da",
+  "inputBytes": 2036284,
+  "rgb8Sha256": "77c1f3cd12c0a88a8c3d75165333845b315b5811eca71d868f5867f4687f3f77",
+  "sha256": "bea4cb7df2028cf875f7d555642e09fc42e1fee46bc01cefa1ff8784000130fc",
+  "bytes": 2985501,
+  "seconds": 3.3493,
+  "encodeSeconds": 2.9362,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

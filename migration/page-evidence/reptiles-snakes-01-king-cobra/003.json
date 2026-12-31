@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Relaxed coil pose",
+  "sourceSha256": "810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74",
+  "inputSha256": "65b9d73d88e0a824a7ec6554359068892aec1f64e95126a9deaa9dc302e38935",
+  "inputBytes": 2215971,
+  "rgb8Sha256": "69132064e28216f896ae25cf43dfd8af8dff4697726abdf26ed8babc7caf512c",
+  "sha256": "d793d71c2c9dd330af6bd40472ad6e5b0dae59d84491df4bbd77c283a74824e9",
+  "bytes": 2575138,
+  "seconds": 3.2311,
+  "encodeSeconds": 2.8563,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Swallow / timing and motion controls",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "4455957ca45225ca57e10d4fd3a458a1c8c485593ef79f9b387a6f2ebe2b429b",
+  "inputBytes": 839634,
+  "rgb8Sha256": "771560debdeeccd84e50654c02a4e72331c04f0d3c24b5902a2ea70a2f3bc66d",
+  "sha256": "dd701e035e49a7a10dbd656064efd5904fc0abc6680cdca1cf81001f95cd452a",
+  "bytes": 1741060,
+  "seconds": 2.8064,
+  "encodeSeconds": 2.43,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Honey bee / motion timing and mechanics",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "1f62c6201b2e220b86756af417f9b1a2aed2621151d5a899245ffd7c5cabdee4",
+  "inputBytes": 754005,
+  "rgb8Sha256": "f0823653b64add7ba286055dd61cd723e43059a1cd5dce0d5ccd868b676c75b8",
+  "sha256": "d235f038618290832bcee5412c15251d8a8c5363fc32e69d6a5022eddb22df95",
+  "bytes": 1460063,
+  "seconds": 2.2073,
+  "encodeSeconds": 1.8486,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  INTERSTELLAR PILOT - STATIC CONFIGURATIONS",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "f60bde182628a5086096bac138fd05733ce2e8cbc7328ca15bc7355b54b3407d",
+  "inputBytes": 2179892,
+  "rgb8Sha256": "e4929b460b704366c0cdfaf8cd8a4fb1c9275b9ab86a8ffe4e806446cb2ca3f0",
+  "sha256": "700b6d215c756ba90433ea697e237a0d063c571d9dd43b10aba5e87c5cf7ce0e",
+  "bytes": 3549594,
+  "seconds": 3.658,
+  "encodeSeconds": 3.174,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

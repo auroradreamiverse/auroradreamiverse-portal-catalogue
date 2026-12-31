@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Atlantic puffin / preening pose",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "1282fc0cedb2d7e88ba9001f65160ade3a6a9082f2488d02b9104fba93cedf1d",
+  "inputBytes": 3875766,
+  "rgb8Sha256": "26cb5910b17834fafab183e8c55f61fc276fc5cf9e8adbb544775b4c44b4ab05",
+  "sha256": "ee573ff4aa0782541fc094e5f73341b5f6dff7c418d0f9786493234ad526255e",
+  "bytes": 4795956,
+  "seconds": 3.7344,
+  "encodeSeconds": 3.2539,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

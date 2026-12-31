@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Wandering albatross / catalogue coverage and acceptance",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "44e0683827086dbe1609acbb7cb0c9517da1ee8935091ee3d100ec7e050b5ba7",
+  "inputBytes": 547359,
+  "rgb8Sha256": "894a5ae07cd089072bf51081c1bca5ed236ccc82581cd06c622a0b28f4737075",
+  "sha256": "deab41f521a641ee7ce60e7bfb3449f8a72926e8369ca7e6401d8c0f0c8fe725",
+  "bytes": 1681053,
+  "seconds": 2.2554,
+  "encodeSeconds": 1.9665,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

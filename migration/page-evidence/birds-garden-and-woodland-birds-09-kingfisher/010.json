@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Kingfisher / catalogue coverage and acceptance",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "dfdcedc3e1241b82b4e6f793adc5e3268ed8eb3bb3e69edadf8db30b2bfd3a7c",
+  "inputBytes": 552297,
+  "rgb8Sha256": "170730b289c7483a6fcf1f92da4cfded77447bc06223e9f848569476640c1897",
+  "sha256": "3599947d09dedfcc184788665408783669cb8718eafa4786ef182dc0a066f7c4",
+  "bytes": 1627921,
+  "seconds": 2.2705,
+  "encodeSeconds": 1.8694,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

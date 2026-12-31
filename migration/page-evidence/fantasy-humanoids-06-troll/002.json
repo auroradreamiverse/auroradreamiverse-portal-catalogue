@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Troll / anatomy and materials",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "5997ae825d95918fa17ca1e8f736f64b82b1ebe100b71d232a40d520d71c2af3",
+  "inputBytes": 4592226,
+  "rgb8Sha256": "633c1c1e4864a433d35e8c55368ae6dc66cfecb289855cfb65d4af74465e5848",
+  "sha256": "f2bcf9ee1e5764834c77f684492de6d003213427dca5b3824cd7c06e09e2cd59",
+  "bytes": 5472703,
+  "seconds": 4.7,
+  "encodeSeconds": 4.093,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

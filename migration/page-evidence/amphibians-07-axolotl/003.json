@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Axolotl / turning pose",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "48474845dcad4ae92b866a1a5578f3f2ad3279216b92b4859031f638d799b161",
+  "inputBytes": 3002636,
+  "rgb8Sha256": "28d08e9e89ef955ec0b38082eed8024db9ace67accfdbf4613ad48e287bdb044",
+  "sha256": "c572078bfa9bf29ea492dee7c0224c976e2f6aa6b35de9a9d75d52e70974f883",
+  "bytes": 3955512,
+  "seconds": 2.9651,
+  "encodeSeconds": 2.6007,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  TEENAGE BOY - WALKING CYCLE",
+  "sourceSha256": "8d8c89b3adaec302b9d76a81636f44843edff31943ea79bab3634d61493e51a8",
+  "inputSha256": "784e8ba4a43de61143758d2f4e33884f1c62e8104cee39818a846092fafab7ad",
+  "inputBytes": 2047168,
+  "rgb8Sha256": "2c25fe49a8ddb873e7a7d09fc7e4c0cf8e3f9efd4863185da9bf72a596ba35aa",
+  "sha256": "eaf1b4dd9f489107c12737778bcc7a46377a84b447b7f251a86821478b13e722",
+  "bytes": 3029699,
+  "seconds": 3.3707,
+  "encodeSeconds": 3.0003,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

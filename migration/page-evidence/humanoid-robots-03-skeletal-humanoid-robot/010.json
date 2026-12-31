@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Skeletal humanoid robot / catalogue coverage and acceptance",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "8dddea2087ef68afffe6d30519d369d14295265a449a445938540ccead7448ac",
+  "inputBytes": 658107,
+  "rgb8Sha256": "21b59c4f7b4d4d1611cce96dd82e610a346439c4fe45445a1fd239a81d4e71d5",
+  "sha256": "8494bde304010ebfcfc0356e06d1c68e441071e154cc75ccd2d5aa42dd6beaa2",
+  "bytes": 1966190,
+  "seconds": 2.4291,
+  "encodeSeconds": 2.0829,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Torch-contact welding pose",
+  "sourceSha256": "2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d",
+  "inputSha256": "a1c99c5d74b0370e97d8082843e8bfb8fc23705ec2b15f4b1f9e5fd7425050f2",
+  "inputBytes": 1662257,
+  "rgb8Sha256": "09d090a7f76961280175509e32fcfbeea18b7aa46a4167432ea03726e2950236",
+  "sha256": "6e48ae221ad2eaa956414efbe642d0f3e3908a31ac67f582124140060ee68dc1",
+  "bytes": 2347365,
+  "seconds": 2.4532,
+  "encodeSeconds": 2.1487,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

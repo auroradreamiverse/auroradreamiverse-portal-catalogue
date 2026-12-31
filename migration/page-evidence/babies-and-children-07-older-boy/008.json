@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  OLDER BOY - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0",
+  "inputSha256": "0d4d14d31dcce3faf0b22f3210f29a76e512d7571de3e4c97126e13491af9dcb",
+  "inputBytes": 479678,
+  "rgb8Sha256": "b7b1add652c62987b31c6a63a0d7a08ebeead5144b524574cde65e1703886005",
+  "sha256": "831e08982e706a558f1f173291e5a62f4a26a9395616b32a74a11d9dddd7fcd3",
+  "bytes": 1182846,
+  "seconds": 1.7891,
+  "encodeSeconds": 1.5298,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

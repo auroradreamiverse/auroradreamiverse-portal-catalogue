@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Arctic fox / Identity and anatomy",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "0962fba519811aacc3c2a0729c6e8f1d27e14f7d609d9f1cf18ebfe3b109dd1f",
+  "inputBytes": 3677931,
+  "rgb8Sha256": "2f497982260d10bb81b40d057beec018781c8bbe72e2757e0c8e1a6101dbda95",
+  "sha256": "5b5cbf86b15a903c05260ee9fd253682272f3ea8a85324eb54abe15da51c48f9",
+  "bytes": 4983771,
+  "seconds": 3.6417,
+  "encodeSeconds": 3.1333,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

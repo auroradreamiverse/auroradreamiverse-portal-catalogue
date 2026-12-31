@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Wheeled travel loop",
+  "sourceSha256": "9ac884fab4ba14240732a766291f16ae2745c8912be436798c9d1d6d1b2bb087",
+  "inputSha256": "30a8c89e48ac2a0999b035048e7a3752698883632c042e76f392ada2ca37080a",
+  "inputBytes": 1327631,
+  "rgb8Sha256": "3895fa5134e6afcc5fdbb40fcfa1646f9dc3617f88a4905b6e1639c33cfc99b9",
+  "sha256": "476b7e197fe62491143980968ab5c22cdbe5b723374ba0f58723d7321543c7ef",
+  "bytes": 1719770,
+  "seconds": 2.1979,
+  "encodeSeconds": 1.8706,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

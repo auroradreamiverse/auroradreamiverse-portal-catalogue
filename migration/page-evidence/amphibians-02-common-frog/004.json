@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Common frog / hop-and-land motion",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "9bf7f85dd44e4570c6ab8a6f955cb9275335cf4c629e043057bef9cf8d9fd4e1",
+  "inputBytes": 2016833,
+  "rgb8Sha256": "3f6bcd5ffca5ada68bc51bef65bf13f6dfc7ab97006d59c1671be0d21efb3ae4",
+  "sha256": "77e3dda47ab45a7acb7c891906b7672ddf3f71f41ca6d410e705d8b7677b4a12",
+  "bytes": 2609528,
+  "seconds": 2.5609,
+  "encodeSeconds": 2.2556,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

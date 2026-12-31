@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 OFFICE WORKER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "90c648efa730947fb7e94c4ab160022801e97b6ff479cf2cb3f90fb6989b9e17",
+  "inputSha256": "27a46d0aee99dd8e5c071b602b919b023f40a37fb04313840d75edd810ebee2b",
+  "inputBytes": 519723,
+  "rgb8Sha256": "424bc8e421febe377cbaeb6969d59ab50afb787eb9d14b2ee5b677402b7bcddb",
+  "sha256": "c14baa86b54ebcabac1dd8f1ce75b3283fa04224ca304758ff760f9e862e688a",
+  "bytes": 1817210,
+  "seconds": 2.6306,
+  "encodeSeconds": 2.2339,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

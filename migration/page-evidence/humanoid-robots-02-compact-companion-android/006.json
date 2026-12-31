@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Compact companion android / motion timing and mechanics",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "b6e16fe6d68190b5785edd4a67a70f21be458aed38f05af3c4164b7c63bcfe38",
+  "inputBytes": 570749,
+  "rgb8Sha256": "670023d5dd239edac42478618809aaf806df5fa2aae848de2c60982c67ce98b2",
+  "sha256": "9ecc8ca758124c745f48c8884cdcece77dd9e41c31ea02ccb1b55b0a4f9c171f",
+  "bytes": 1030059,
+  "seconds": 2.458,
+  "encodeSeconds": 2.1582,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

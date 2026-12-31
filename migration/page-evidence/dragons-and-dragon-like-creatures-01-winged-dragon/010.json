@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Winged dragon / catalogue coverage and acceptance",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "dc7cfd07c2a0ed8fb131a0729a35712018d405fde3e7bbf7a38505f0c5707001",
+  "inputBytes": 627209,
+  "rgb8Sha256": "b149762258250997e1e5bd3fa2e99d66674704910b5fd41ec3115a33e764e761",
+  "sha256": "804ff1777edadfcb058e54107a1785ac25915263fcf0bc23de224ceb1fcbd5eb",
+  "bytes": 1929809,
+  "seconds": 2.625,
+  "encodeSeconds": 2.2437,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  INDIAN RHINOCEROS - STATIC POSE STUDIES",
+  "sourceSha256": "445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2",
+  "inputSha256": "19b0290c9be8fd6fab52c65a3b83fe71227a4af60adc0dffe2fe99aeaeb3baba",
+  "inputBytes": 2543868,
+  "rgb8Sha256": "447fb573540eecf48e9e5799ffaf328ec843c6e0aeac1abf9c4c1fad82dded17",
+  "sha256": "020455b08d9702d5c062a07b101527a324212052b2ef00e656cd9a1bdc68bdf5",
+  "bytes": 3098109,
+  "seconds": 3.2622,
+  "encodeSeconds": 2.8298,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

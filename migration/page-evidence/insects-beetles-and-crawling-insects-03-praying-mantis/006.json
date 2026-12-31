@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Praying mantis / motion timing and mechanics",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "f264ed1623dfa1120c9336724086b66c0224017a7f41bbaca666b8286da8d1eb",
+  "inputBytes": 772451,
+  "rgb8Sha256": "5aedbc6583de8a69c80beab86ff0c1fb4b7ac84ed578272a4a15c00e26c397c5",
+  "sha256": "cc9eb85a8b969c901123689d59fa4f5d9580d51ca73938108b20377b880886c5",
+  "bytes": 1531685,
+  "seconds": 2.6656,
+  "encodeSeconds": 2.3136,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

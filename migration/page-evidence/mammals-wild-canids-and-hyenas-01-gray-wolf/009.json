@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Gray wolf / Visual styles 06-10",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "2f19ee9f5884d73088ad938f3f622f86437e27b623d1aaef11091d6e993b0d71",
+  "inputBytes": 3039537,
+  "rgb8Sha256": "c47258d23ea114fd615bf7c17b75ddadf11876f9ada491be76d15e74261ea20f",
+  "sha256": "49de364526d35e58a355225259db3c17be5f8c01d203a698d78cae64c3b2c63a",
+  "bytes": 3750305,
+  "seconds": 3.8754,
+  "encodeSeconds": 3.4407,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

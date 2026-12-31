@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Stingray / turnaround",
+  "sourceSha256": "3574419a1baef0b853d0fb9f9be3f154f090d3b11096ee68d3d7c4766986dd78",
+  "inputSha256": "c1df135c5fd9b12e6ccf1d5c34350381bb89410410bd4d763c6336db043ff111",
+  "inputBytes": 1889253,
+  "rgb8Sha256": "688ac52af9b8a95741f3a45509173cc97b63977f9c7ebc2f3d458e225113745c",
+  "sha256": "28561aa95dc0952bdeef52c5eced88912347633ef46b277e32221d26691b4314",
+  "bytes": 2392672,
+  "seconds": 2.1567,
+  "encodeSeconds": 1.7944,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

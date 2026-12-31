@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Wingless drake / anatomy and materials",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "71a031db36c8188f09ec80e954214101f546fbf9b54495287b53fb40a2f026b7",
+  "inputBytes": 6468186,
+  "rgb8Sha256": "5ed8ea44a3417e850ea926c67b1b5ff5c2b132782b7ee32902fb3c625e253f01",
+  "sha256": "200d1502105dafb275fdc5dcdf54ecd3670bab2327100ef37b3cf7ca2921bdda",
+  "bytes": 7540579,
+  "seconds": 6.0074,
+  "encodeSeconds": 5.3087,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Meerkat / rig and production controls",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "5a7549dc1c6704730160022ee50124289abdbd51027937a7adeb847936996689",
+  "inputBytes": 519142,
+  "rgb8Sha256": "9e6d7fe969c414d66c41448ca730e8cf782abef486d108c38900ac184bbffff3",
+  "sha256": "98e61a3dc55085269ccecddedd4a6b4a340c963a8b7e8d2a3228dfec22874e22",
+  "bytes": 1546791,
+  "seconds": 2.6773,
+  "encodeSeconds": 2.2719,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

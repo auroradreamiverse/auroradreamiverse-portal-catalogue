@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 10: Catalogue coverage and validation",
+  "sourceSha256": "373a4100928670951688590da6f683ccf01090a5aa0dec54b566ac3db9344863",
+  "inputSha256": "1d388aef4f8da090499f51f7a1ae3ccd519d0c72b9cb3643321e793ca41aefb1",
+  "inputBytes": 520843,
+  "rgb8Sha256": "f7b3d134e467facc9f661dbbc36bd83c5f5e2330ca0d51b3bd1196be539704f9",
+  "sha256": "0f716ee497ce07e99b4b32b99e5d3618d621d2fca334f87605aaf257d016741e",
+  "bytes": 1587545,
+  "seconds": 2.254,
+  "encodeSeconds": 1.9399,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

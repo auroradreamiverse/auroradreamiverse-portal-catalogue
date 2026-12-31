@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Giant / rig and production controls",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "37e4304233ce5dc0b7bae46e58201eb78c4b8a98cd86e5f7a22c9fbb358cfdf5",
+  "inputBytes": 524250,
+  "rgb8Sha256": "a85f4b200ba0cfe9abc294ba51c205cd8732e00f989e7a7a779f14654822f46d",
+  "sha256": "24bdc36a8f93335ece17e9116d90708905d536439595249b65cafc3e141b0764",
+  "bytes": 1592272,
+  "seconds": 2.5151,
+  "encodeSeconds": 2.1906,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

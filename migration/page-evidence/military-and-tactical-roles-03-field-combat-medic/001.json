@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01 FIELD COMBAT MEDIC - CHARACTER ASSEMBLY",
+  "sourceSha256": "31e15248cce548df6708d15a5aa26871b7829869daabc950a85623ae81378012",
+  "inputSha256": "94d23d602a1072513e2a541a55061008b462b00f74dbde589413aa6013ffa862",
+  "inputBytes": 1699538,
+  "rgb8Sha256": "61abd04efb0775d5102f6ee69916c0a6c7a6b68d356eb8d8933c5a436799c7f0",
+  "sha256": "26fd835b1db6757e0464692e6e39860a4caebc8aee1d96b443388086e5f519ac",
+  "bytes": 2199382,
+  "seconds": 2.6246,
+  "encodeSeconds": 2.2466,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Fin-wave swimming loop",
+  "sourceSha256": "3574419a1baef0b853d0fb9f9be3f154f090d3b11096ee68d3d7c4766986dd78",
+  "inputSha256": "5939800668d4bb04f239a944b7acd010fe4cfecf9b4510f3aa9d4789af9f4f1f",
+  "inputBytes": 2155466,
+  "rgb8Sha256": "23d102cc9eb5bcfe57117642035bdba673b4c029c1710e182fd846d0a460b7ea",
+  "sha256": "cad78859bf40fb4b42f71431948545b08c1bb4f6bb30526748c6dc9fb4de2890",
+  "bytes": 2605257,
+  "seconds": 2.5666,
+  "encodeSeconds": 2.242,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

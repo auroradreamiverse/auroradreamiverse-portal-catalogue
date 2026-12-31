@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Slow walking cycle",
+  "sourceSha256": "f8091903a75f72ebf6d65afbd9e5ff299bcbd45068df92b6bf2780c54467bbdb",
+  "inputSha256": "3f56f418e8c7a93d9f8ff97a91b9cb051d9d646d719c4b092b872beaf2332667",
+  "inputBytes": 1743628,
+  "rgb8Sha256": "a173bafec9bb1035466edef054326e2490cf489a77de4e78b5e7b503a187d470",
+  "sha256": "8fa5cf5ea6bafd4446d49395899573e8ecefdc11179311883f4484f14189da85",
+  "bytes": 2299592,
+  "seconds": 2.4168,
+  "encodeSeconds": 2.0866,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

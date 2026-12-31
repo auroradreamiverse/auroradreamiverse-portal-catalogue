@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Sloth / anatomy and materials",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "b35c156fffe629598c1d5d83b1217b1a0a41a8a31b9cc0f4415a73c395fcf889",
+  "inputBytes": 5149954,
+  "rgb8Sha256": "35441d92ba6fd97ef243bb36905dabfdcc5bcd9a032dd518aa7485396cd83991",
+  "sha256": "8bd5bfa866ee10c38ed2df1bce67b7cf107a8798c25c0cf167eb18c6fe99420d",
+  "bytes": 5941792,
+  "seconds": 5.6408,
+  "encodeSeconds": 5.0177,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

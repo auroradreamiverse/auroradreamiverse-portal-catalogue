@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Kitchen assistant robot / motion timing and mechanics",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "300f642fef09fd9dbf5c868d481d5d9a7b920bd21b4a856074ec70c3eaafa66c",
+  "inputBytes": 717357,
+  "rgb8Sha256": "dea523f7f9d03fae1632ec825465fb2c760d290f5c0a740bfca949f18ceeefa4",
+  "sha256": "4a59e4db3aaa3e84f04c531a574b1c13612af8c3de3c62787a4c247efd6e2829",
+  "bytes": 1519455,
+  "seconds": 2.482,
+  "encodeSeconds": 2.2202,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Atlantic puffin / catalogue coverage and acceptance",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "394ceb5aca06a01c7e811c785b9be41fda5de0365fbda858038599059f2d8a28",
+  "inputBytes": 515608,
+  "rgb8Sha256": "e86bf0fc8339eece55da4a314ee9cbd727bb3616d6ab2fd41ea422ca7bb05bdf",
+  "sha256": "8d218059f2b22fe5364792b0b3b732d45aac9cb241455fc2edc970104e015037",
+  "bytes": 1553099,
+  "seconds": 2.1157,
+  "encodeSeconds": 1.7976,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

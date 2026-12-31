@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Fantasy guardian — fitted assembly",
+  "sourceSha256": "6350fe84b7515249a032870c7ab55977caef274c32f2959e693578c97d6eb069",
+  "inputSha256": "b1ebffe4afc6b8bb7be1e680a6f0155c46d5047a9bfa88ad812a2fe71e8188bf",
+  "inputBytes": 4143503,
+  "rgb8Sha256": "ff5f3994ae3c714ea992decfed60c2a478faf794efe076a122f09a3c2b47a669",
+  "sha256": "270cb5a1032f6777a021a11d62378e0ddc780408f432e5520ab9ee3dd4b5c637",
+  "bytes": 5263612,
+  "seconds": 4.2412,
+  "encodeSeconds": 3.6532,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

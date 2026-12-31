@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  WATER BUFFALO - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc",
+  "inputSha256": "6681ebc498e9f653c5cd524246b776d99c9bcade17fb5057d7c3dedef13bd145",
+  "inputBytes": 457208,
+  "rgb8Sha256": "5db243bcdc00493cd67cc591c2228045328b0c4681e3a5ce6f1e3c22036c8b95",
+  "sha256": "0b09e203b58a4bfc3e8476633c502fa46c573863d470ec9b9fca0f7f792a4091",
+  "bytes": 984474,
+  "seconds": 1.5432,
+  "encodeSeconds": 1.3086,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

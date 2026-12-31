@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Lovebird / turnaround",
+  "sourceSha256": "754f838547a58026466b28439b87307d40b596c00e16f269878838e3084fc6eb",
+  "inputSha256": "204c13d52b8161eccad1cf97c0706cdaa4c3096c807c320f42478aebd430eec4",
+  "inputBytes": 3090257,
+  "rgb8Sha256": "8c0a2dfd59b9b8f4fd4fcffec791cebb0d131f4368ffb541312c6eb4e46f6fba",
+  "sha256": "d4c35149847b39213d2ab329a7d9a2f660067b268553eeca6e6e991216c86c57",
+  "bytes": 3725144,
+  "seconds": 2.6814,
+  "encodeSeconds": 2.2986,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

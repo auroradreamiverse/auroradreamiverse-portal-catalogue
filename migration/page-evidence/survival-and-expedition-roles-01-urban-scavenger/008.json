@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: 08  URBAN SCAVENGER - VISUAL STYLES 06-10",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "2948cb10762970e8b859daab3b79089485efff8262da713fea45f3cb55ed5676",
+  "inputBytes": 2242892,
+  "rgb8Sha256": "8f14f160cb2453614ced5543294461076e2e1b42a30c122895d3e01a39c1c661",
+  "sha256": "df37c88ec35dbdd71d022fc16f664896917f0e6565f78f8eb5fdfd8181d19b9b",
+  "bytes": 3186405,
+  "seconds": 3.446,
+  "encodeSeconds": 2.8222,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

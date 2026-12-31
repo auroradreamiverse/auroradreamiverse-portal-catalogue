@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: Visual styles 01–05",
+  "sourceSha256": "42d5dade3c1f9b80e5342b86bafb8b7b7fc9aa95011e90ead4950c108513c6e8",
+  "inputSha256": "4a7f2b1cb913865aa1e1e52517cc1258b53b664439c0d734b17d06247d6672ae",
+  "inputBytes": 2022844,
+  "rgb8Sha256": "0c9da00557b4eceba42c30539849b7677b9d8754daf08fd1f02c6a43acf83a21",
+  "sha256": "aff2f9d4de29a53fcf0aa872d85333b9aae1697d02ec9949a16f85c2f64a6ae7",
+  "bytes": 2401977,
+  "seconds": 2.5106,
+  "encodeSeconds": 2.2351,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Bearded dragon / rig and production controls",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "5f1ce3cddcebc6c224eff4110da4bcbf2906036d519a84a2b4d89f9200978c50",
+  "inputBytes": 598660,
+  "rgb8Sha256": "adaaa77adf0af3a7fde8be7717df20c68f25ccc6c81fa277fcae4a428d8246c9",
+  "sha256": "cf5afb3cddb60f32e70ab497b6b010282a715b9e8eddae0dc9a795c580cb808f",
+  "bytes": 1551535,
+  "seconds": 2.5038,
+  "encodeSeconds": 2.1227,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

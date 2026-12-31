@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Atlantic puffin / visual styles 01-05",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "222e35e7bf4f49ddd1c4c6ee414ef320de3cc12d707b275ba7167c16ccf60e66",
+  "inputBytes": 3830172,
+  "rgb8Sha256": "9790a8870da1a6b0451de584f2dac2c1bbbd6651ac6d7ff4d9f1c9ed32501583",
+  "sha256": "f126c796ba120c506d6c941e2cd98369cae5018f696673639561f64972ed5147",
+  "bytes": 4706482,
+  "seconds": 3.7994,
+  "encodeSeconds": 3.324,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

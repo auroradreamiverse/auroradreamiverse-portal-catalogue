@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Otter / static pose library",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "47d4eb636f37d8de5dcf8c5c9fddd8acaba32b9c658b9f42747a33c42b8dcf5a",
+  "inputBytes": 5823179,
+  "rgb8Sha256": "7125799e0c034089ede157c0f1ce8297ed55bee6efcebdfb32dc7a55234f3022",
+  "sha256": "c5a99e9649d123203af4581a909d2eea8b82d6a1d7b7f90b2263c125fef8ad9a",
+  "bytes": 6616348,
+  "seconds": 5.2467,
+  "encodeSeconds": 4.5574,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

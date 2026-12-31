@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  GIRAFFE - NEUTRAL TURNAROUND",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "914f656a882c8572eab71c8af5e970e34dd075bbbb7942621ffb15a355069063",
+  "inputBytes": 1346744,
+  "rgb8Sha256": "5f767ac928f6d560e3eddaf5896fa9abff636e71f9a817efdb85459cc2c5c8aa",
+  "sha256": "11939131beebe732a820ff122fc5d4cbd18c86c9e72d759604b896add3ce77c1",
+  "bytes": 2124902,
+  "seconds": 2.3575,
+  "encodeSeconds": 2.0155,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

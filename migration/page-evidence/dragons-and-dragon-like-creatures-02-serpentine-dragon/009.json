@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Serpentine dragon / visual styles 06-10",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "9a929e19df578b5db7b2de624425b2114806f4d43b9fdba859a84c3fddd5ac06",
+  "inputBytes": 5775953,
+  "rgb8Sha256": "30b5f2dd19217db14bf90484c1572cdd8978383d4b5bbc29a860cbd8e40bd1d5",
+  "sha256": "2f849f6c0b5ceb257c7774f3a1f61ba17ffcba084d4f9bb1174bebcd3b070deb",
+  "bytes": 6964567,
+  "seconds": 4.9639,
+  "encodeSeconds": 4.3119,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

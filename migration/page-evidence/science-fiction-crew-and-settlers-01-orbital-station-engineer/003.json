@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  ORBITAL STATION ENGINEER - STATIC CONFIGURATIONS",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "e965f33ecb61a708e245ee67d372392de2ca4be4145791b3e48dd3c53a330070",
+  "inputBytes": 2670705,
+  "rgb8Sha256": "9e6acf1fbf438d863508d27be34d2adfc3de3d004cc702e072bb22a0852a9ddf",
+  "sha256": "40f47c9b8a72f6a82c817e537b7b4b17831d1c95fdd4d7e834b87c31ac7ad255",
+  "bytes": 3898280,
+  "seconds": 3.6212,
+  "encodeSeconds": 3.2171,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Kitchen assistant robot / catalogue coverage and acceptance",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "cfa5df91ccf3d933f8818be7ce941bde618ea6df05f439f0fa467ce6d37ba120",
+  "inputBytes": 670156,
+  "rgb8Sha256": "e7bc41320569d23dfc4adc70815d50bb84a9942a4e3623c7d9c97f7217f6398a",
+  "sha256": "14f7fd19290c08ee004e71bde9a984791be662d5bcfe12b15c7867ed297d9b40",
+  "bytes": 1958741,
+  "seconds": 2.3435,
+  "encodeSeconds": 1.9688,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Four-legged walking loop",
+  "sourceSha256": "3665325da6ef042b0893e2c749f6f9d218fc6c73bbedbc61131d0903cfa98967",
+  "inputSha256": "db9f06741d3be6e9e541ea251a2c5011037c1ed2155936f832a20da170f79296",
+  "inputBytes": 2630448,
+  "rgb8Sha256": "f78a0d0c267c5541fdc424e0032a39d66b8a9a2ec3c0bcab12376fa3447efed8",
+  "sha256": "a677af0caf1d04b9b5c7517a90b1b63b1c8e000182eb583b894fc1c27e4f94a7",
+  "bytes": 3259009,
+  "seconds": 3.3628,
+  "encodeSeconds": 2.909,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

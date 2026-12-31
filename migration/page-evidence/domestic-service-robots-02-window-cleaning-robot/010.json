@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Window-cleaning robot / catalogue coverage and acceptance",
+  "sourceSha256": "994506f8deebb3c8e1373527af2ff2827b9a4c47bd81abb9948e8758c9f52a91",
+  "inputSha256": "79dfbb50548fe83ca27756f1a95d46af8bd8ea9eb54e8d2c9e34dd8fe6dfecfd",
+  "inputBytes": 666857,
+  "rgb8Sha256": "f4cdd0f7148188eebeeff2abb63d47dd8727799b2dedc149b429431c7adaf52d",
+  "sha256": "187c96f1aac9ad54b51a33946f625d0b0792f0ae7c58661ac4ddb68f3bd7bd82",
+  "bytes": 1982695,
+  "seconds": 2.728,
+  "encodeSeconds": 2.4261,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

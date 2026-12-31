@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 06: 06 KATHAK - STANDING GESTURE AND CONTACTS",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "720771427eee9e6dddda3a361d1fcb10cb8b21311952acf9fbd85c98fe0258e5",
+  "inputBytes": 2947663,
+  "rgb8Sha256": "daac8732f96205daa53e79c7daa5f0e404c5bce1705ac38bcdce7ba324910a97",
+  "sha256": "9130c292d0c159cd8865c515a40f9cdf753bc6447d840bacf15213fe6c100316",
+  "bytes": 3712847,
+  "seconds": 4.1949,
+  "encodeSeconds": 3.616,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

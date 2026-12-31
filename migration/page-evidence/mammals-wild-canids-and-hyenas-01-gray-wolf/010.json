@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Gray wolf / Catalogue scope and acceptance",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "c14a689410e42223f1e1c68051a157ec88a697419544ceec347698f7bf5e7807",
+  "inputBytes": 586237,
+  "rgb8Sha256": "30f8daacb71053bc81f4dc6fc22cd0202f32350bde383ba1b606c6cabc7121f4",
+  "sha256": "584afac614dbb7e4ff4f9fb5cee6c2d8db85505bed6a638e5d21e011724f7592",
+  "bytes": 1594996,
+  "seconds": 2.8121,
+  "encodeSeconds": 2.5104,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

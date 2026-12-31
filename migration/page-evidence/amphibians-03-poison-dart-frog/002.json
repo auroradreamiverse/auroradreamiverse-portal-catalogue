@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Poison dart frog / anatomy and materials",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "c62544f1eb86acfaf4dd77d27bc68840ac43abf9e14d85f16d6cc4cb3295388e",
+  "inputBytes": 4165412,
+  "rgb8Sha256": "be338982862828fd0d386f70e5b2a332d490a911d1f59bef87509e3299df4ecf",
+  "sha256": "df037d90d4864a9092f089beb86121418a7a49bfdebfa4f3510abba5ecc4e5fb",
+  "bytes": 5063014,
+  "seconds": 3.6086,
+  "encodeSeconds": 3.0187,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

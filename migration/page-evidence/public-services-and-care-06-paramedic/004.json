@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  PARAMEDIC - STRETCHER PUSHING CYCLE",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "e96e34a4f7f9039caba02e67beea587fca1fc1908a197f964903fd40d84dc919",
+  "inputBytes": 3260452,
+  "rgb8Sha256": "ee47c3c88fede669ead96c570a6a1d2a0356eed888be0a22ccbecf697ce8fcae",
+  "sha256": "b32ca0a81a4939a076b29c78db1281ea1b0599b394f4a74eaeba4c18439a9db2",
+  "bytes": 4160077,
+  "seconds": 4.1984,
+  "encodeSeconds": 3.7894,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

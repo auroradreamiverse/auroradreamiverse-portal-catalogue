@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  HIPPOPOTAMUS - RIVERBANK STANDING POSE",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "d80bcd77394725b964229f616482821f183627e03e3d74133c90a78a1ca2aef9",
+  "inputBytes": 2504209,
+  "rgb8Sha256": "ae45960a9f0c916b9c0a02e0d98d87532b95179fdc52583efd8a2ab5e57f31e6",
+  "sha256": "aeb118784c954e1499d11f1c7c7567fe91bcd51f04d4d72327c55672c20f5f44",
+  "bytes": 3391682,
+  "seconds": 3.0462,
+  "encodeSeconds": 2.5742,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Exact catalogue wording, visual page mapping and asset-modeling handoff.",
+  "sourceSha256": "70297d4f17819ab0f7e0406e77b7f96450c8d9502204907e8976de8f5fe8d0f2",
+  "inputSha256": "150aca5219834153ab825ce2e541d090ffe2356b7c0bebcc44a98cad52d1a7b6",
+  "inputBytes": 554908,
+  "rgb8Sha256": "f2c704392041181188e3c01ba7d12238c14f9638f38bd9f82d7e63699388aede",
+  "sha256": "8e7fbf768982ae67e6894faea10d5f0c8c4b4a290fc6cda6d192989bb7a991b4",
+  "bytes": 1287785,
+  "seconds": 2.7705,
+  "encodeSeconds": 2.4339,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

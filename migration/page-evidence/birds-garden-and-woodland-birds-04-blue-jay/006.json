@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Blue jay / timing and motion controls",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "235ccef9f6bd876492df1e47c36306d2d7d6ace616c0969fffbc139788f95207",
+  "inputBytes": 848818,
+  "rgb8Sha256": "3c95c0e6f584f33701da04f32f52f7719615afaa78d546eee27a0727a140b36c",
+  "sha256": "8046ff457564c64b2512c8e64bc693201217b04156c75cd3afb0bc00541ccce3",
+  "bytes": 1736518,
+  "seconds": 2.3059,
+  "encodeSeconds": 1.9984,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

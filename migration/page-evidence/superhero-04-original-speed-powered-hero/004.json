@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Fast run loop",
+  "sourceSha256": "f0299c39e88736aba3c0b03f8a1f1dca3ab7d392fd55de802a3e994da90aecb6",
+  "inputSha256": "c5749457fd74235855c2efed0c01d038cb6336ca2770a6bad3295caa070331ac",
+  "inputBytes": 3074865,
+  "rgb8Sha256": "275297965043ef65b15d201bc14faae3839412f6cff03a398c674836140feea8",
+  "sha256": "fb1147856ec90c93a81fdc51c1349355679306159a83f679a2576ec6a6f4006b",
+  "bytes": 3912300,
+  "seconds": 3.7255,
+  "encodeSeconds": 3.3233,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

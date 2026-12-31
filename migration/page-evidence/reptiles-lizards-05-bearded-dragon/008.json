@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Bearded dragon / visual styles 01-05",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "80ac3da114e6b3554bece80923a584f71dfdc130cc4fd8f96ef9888ee06de1b0",
+  "inputBytes": 3393145,
+  "rgb8Sha256": "4a9d84231ede8db8912319c333d8efaa58b2fbc124e2511638f946bd9d797dc0",
+  "sha256": "0348f3cb6d4320bab5dcc0f2afaf2a8ec631963a3ccf789bc7be761c33e3de37",
+  "bytes": 4202515,
+  "seconds": 4.0135,
+  "encodeSeconds": 3.5313,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

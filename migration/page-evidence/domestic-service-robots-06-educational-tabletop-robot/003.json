@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Educational tabletop robot / pointing gesture motion",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "31bb1c5e826eda0cf82ee08181c2d73a3106afbe29bc53f53b85f6ae5e19cb5b",
+  "inputBytes": 2396933,
+  "rgb8Sha256": "18227ca641dc9f9f6a292540e32232dd14b73e7133a69372f1335d8fd4a0ba39",
+  "sha256": "13fac200a81e9c75d6465aa498f07c023382c8677835fa60a0a86fc715bc31bc",
+  "bytes": 3282337,
+  "seconds": 3.2281,
+  "encodeSeconds": 2.8692,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

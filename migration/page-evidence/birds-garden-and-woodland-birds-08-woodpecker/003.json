@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Woodpecker / trunk-clinging pose",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "29e1eca0a1d2a8f042887eccf34a0d86dc689f0e381dce57778fb7545e48701a",
+  "inputBytes": 4511890,
+  "rgb8Sha256": "cb61e8e5a30df374ab5dfec0e6bbdfb4f25c0e3fc0e89938a93c2b84b4e8401f",
+  "sha256": "f0e757f26c547716e3927bb09f99c10cc2af9a7c12c05f16b1a0e109dba28e47",
+  "bytes": 5682699,
+  "seconds": 5.0986,
+  "encodeSeconds": 4.6576,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Red-eyed tree frog / motion timing and mechanics",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "e052e6fdde00d9756303624b80908a7f23f0a254cff7b7dfba3b23c02140a5ab",
+  "inputBytes": 633220,
+  "rgb8Sha256": "81fe2ce3bed640257203c294322f9c2e84982c3f5f3203d3bae0eeb3c45721cc",
+  "sha256": "b87663deab1aaf552dbf125e8b65bed5f12bfc1053b81c7fa7adfa10d724bbd6",
+  "bytes": 1258437,
+  "seconds": 1.9218,
+  "encodeSeconds": 1.6706,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

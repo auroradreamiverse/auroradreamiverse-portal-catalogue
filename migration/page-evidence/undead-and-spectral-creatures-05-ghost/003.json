@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Floating drift loop",
+  "sourceSha256": "5dc18fa3ebef8b4b10cb7130b5d860e75388ebab935efb855aa8ae766ddc7c07",
+  "inputSha256": "85392a88562466d442632e3760b40cf0731e08f22a0fb85a05a4eb2d4270ff76",
+  "inputBytes": 1383677,
+  "rgb8Sha256": "70d2579977ea2f3acdf555adb08a75da5c010fcdae1efbd3e6e0f22321d8332b",
+  "sha256": "abf83d4ccbd5319bfe254813d44f376465bd62ec252ff4cca0d0a5f3841872c4",
+  "bytes": 1939900,
+  "seconds": 2.3963,
+  "encodeSeconds": 2.0448,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

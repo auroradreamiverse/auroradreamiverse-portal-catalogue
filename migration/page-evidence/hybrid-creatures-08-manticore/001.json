@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Manticore / turnaround",
+  "sourceSha256": "b1195996992579bc3b3eed3635f8a08829477af4dd082735b1cefb2165d2a756",
+  "inputSha256": "fdec792d873a0409289d60c7aee0ab03dac30a303ded4b5097bf411d9a51c3db",
+  "inputBytes": 2118980,
+  "rgb8Sha256": "75764d4081396f1ad97b44dafc7a342fc51eb21eb33d29854a2043a9f72eccaa",
+  "sha256": "2791826d98fb42781df35435724903e7b9ac2400bc93b1e20a509d9dbff9cf63",
+  "bytes": 2660319,
+  "seconds": 2.4563,
+  "encodeSeconds": 2.0714,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

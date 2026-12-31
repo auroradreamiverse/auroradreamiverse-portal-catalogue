@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  DELIVERY WORKER - STATIC POSE STUDIES",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "871f11e872719fbc81670492bef59e3b96dfcbdf652a430750027bd7dd257543",
+  "inputBytes": 1590178,
+  "rgb8Sha256": "67fc33d7f93c5089b86e3fca1b1a946b6a0fb4a37426910db2fc01c4f6cd9bca",
+  "sha256": "3f2e6975344179da5900b3e01c30b1cd25cf998d9a9b16c8c595b82c1cca04c0",
+  "bytes": 2527448,
+  "seconds": 2.8206,
+  "encodeSeconds": 2.5104,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

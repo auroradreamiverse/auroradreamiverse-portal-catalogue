@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Blue whale / turnaround",
+  "sourceSha256": "9f94d3bd77b3d70bbfa60340b3f9304acd0dd6b230bb83f62e4ef1cd1fd47bb7",
+  "inputSha256": "50a102aed708caf40860f5aec2a57a679cfbf9f0b46030b089faab8000a38590",
+  "inputBytes": 2144171,
+  "rgb8Sha256": "35892513e6dcac3bf5d127442d5b2f965eeab1d989add48f8d4e4ace0519ad62",
+  "sha256": "1780abe845393c1263400485ddd024f5eab6652acc011ae4d4c6c241e3e27274",
+  "bytes": 2535008,
+  "seconds": 2.7177,
+  "encodeSeconds": 2.3833,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

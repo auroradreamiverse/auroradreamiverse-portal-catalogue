@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  BACTRIAN CAMEL - STANDING ALERT POSE",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "37a0b3fd15f2f4f1b68788c5f53cd27d748aa383349b79f6771691604e64501a",
+  "inputBytes": 2036149,
+  "rgb8Sha256": "4b23f31878d0e4c82d0a75d2adb312552e40101e2fc038517f544ffc8983a623",
+  "sha256": "508ca21edb96483a7cbbceabb3b0200fe2207504c378012d058e47e1dc360aa0",
+  "bytes": 2759697,
+  "seconds": 2.601,
+  "encodeSeconds": 2.2041,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

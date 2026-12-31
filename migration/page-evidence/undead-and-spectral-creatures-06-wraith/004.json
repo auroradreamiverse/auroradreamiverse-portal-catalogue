@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Arms-outstretched pose",
+  "sourceSha256": "4b85a306bf5cd08196f038f9c31f3059faafc89e58912e087c435705d9af491c",
+  "inputSha256": "b9de94044979d494e7cfdb6b25fdb1d777c436f1d2eb171c628c0a915a39e477",
+  "inputBytes": 1669398,
+  "rgb8Sha256": "72a3443d17622513adc3ce8862327d83922f814d097d31057e8e5261f3bea4e1",
+  "sha256": "b36b8d670ee97dfeb2c1a6bcee6a52cd84ca4b81794ceac7db513ef09e1fad3b",
+  "bytes": 2435089,
+  "seconds": 1.743,
+  "encodeSeconds": 1.514,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

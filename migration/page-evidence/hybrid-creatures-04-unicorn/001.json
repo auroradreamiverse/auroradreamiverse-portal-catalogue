@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Unicorn / turnaround",
+  "sourceSha256": "4f73b9da825f4be45efc5bcfe9c0e82d5832adaec3c49cc02c7454b31ac97ea4",
+  "inputSha256": "ed89e8757161f62e954f1736e4dc719872fbbfe42f2c379e0efb6fe03102036d",
+  "inputBytes": 1760614,
+  "rgb8Sha256": "91ca2ae99247f0dd49625a36cd4cb3cc1bf8d76b34a18c49a834073c135fb8a9",
+  "sha256": "63409bdf20ee8f7c5897c3aa0be68778b270ba30318d1be3846b1391ea1ac855",
+  "bytes": 2269332,
+  "seconds": 2.8458,
+  "encodeSeconds": 2.404,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

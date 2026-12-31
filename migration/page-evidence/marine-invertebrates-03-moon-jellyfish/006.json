@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Radial bell pulse / delayed oral-arm follow",
+  "sourceSha256": "70ef2182f10d6e20f5f584a171f964aad6b00305919a11530d59df8f5a235412",
+  "inputSha256": "4457d8cd33a9a32f0207212bac264846a68956be66c377f5872ed15bd5a1ca1b",
+  "inputBytes": 705259,
+  "rgb8Sha256": "7779944253a5d1a6b9b1138049c6dab43dba20edc8e7550aa870e896f6f25f29",
+  "sha256": "bb923a9e1aa473db82432b07c1f21c17ccb29b5a7de14b5e2528365ec93993f8",
+  "bytes": 1275156,
+  "seconds": 2.6159,
+  "encodeSeconds": 2.2848,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

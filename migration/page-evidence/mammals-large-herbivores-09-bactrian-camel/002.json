@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  BACTRIAN CAMEL - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "5a6274a26a773928a9037f7768927241ecf52f2a6701f5ec75bd6e11be7c3f8b",
+  "inputBytes": 2493859,
+  "rgb8Sha256": "dbea2b6162c3d3228bc86fd896fb8afe8181c64947fa0201d183982b949ce10b",
+  "sha256": "8bd33859054ae01b50059404523e3025bb16377c1d2700fcc9a503b28b6c4bd3",
+  "bytes": 3218831,
+  "seconds": 2.9174,
+  "encodeSeconds": 2.4923,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

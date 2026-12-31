@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Goblin / anatomy and materials",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "49a6569f33545031876d0d519205730afe66a4a15e8974cd629925f7b6654b60",
+  "inputBytes": 4486453,
+  "rgb8Sha256": "9b48bc0b92f300f693539b7d3412e8b43d8775250e2d1754463894e114909015",
+  "sha256": "01f6f97f5a4a07133fd835d5ce5f5434dba6535c36b94ad6437403e7b83a4cc3",
+  "bytes": 5506529,
+  "seconds": 4.8234,
+  "encodeSeconds": 4.3134,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

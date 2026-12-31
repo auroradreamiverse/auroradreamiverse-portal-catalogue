@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05 BALLET - CONTACTS AND CLEARANCES",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "6bf1cf401da35e6271d5e1634ad86f8bfefc49f0602804b979f7d2c0a9bab865",
+  "inputBytes": 1686208,
+  "rgb8Sha256": "f1c89b2bb9850d8a6bc3ff562f4d9a4471bee779a2a0e75b446db2a7ead111f8",
+  "sha256": "3b2ed3fbc1c0b7d5d53f29cc314c6f73416a2ba3846477293c9d3634036618e4",
+  "bytes": 2314339,
+  "seconds": 2.384,
+  "encodeSeconds": 2.0019,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

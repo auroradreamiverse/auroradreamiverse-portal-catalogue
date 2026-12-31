@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Damselfly / catalogue coverage and acceptance",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "6676a4d9d00a8f7ac98b755bd8fcf121b420b05dec5edf69a3a48d4b16f2bb6b",
+  "inputBytes": 542090,
+  "rgb8Sha256": "78c6b1f69f621d2684f581636605a09f92946985a1b25c077d0433ad4662f1cc",
+  "sha256": "7a7ac6a9874949f5d355c90ea0574dfb2ca93972ddb4ca0429a16c891f883ae0",
+  "bytes": 1271862,
+  "seconds": 2.2344,
+  "encodeSeconds": 1.8662,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Wasp / perched wings-visible pose",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "7043e70c30f58eb258365562547cff58e3d78fe0ecb208a86a6207e996acdbd7",
+  "inputBytes": 2696704,
+  "rgb8Sha256": "9248f11fd88bde3128f9d23eb10033ee1dd490d0a8afb0cd3628df953d2d0a59",
+  "sha256": "9a4bc61ed8f2db74c9a16b0fd4cc9e716d68a15c7963eeb4399ddcdeee37b907",
+  "bytes": 3657758,
+  "seconds": 3.811,
+  "encodeSeconds": 3.2945,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

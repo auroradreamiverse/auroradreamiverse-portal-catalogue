@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01 CLASSICAL INDIAN DANCER - BHARATANATYAM ASSEMBLY",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "71de9892016cb7288fc524bdb96eed67fb0b6214da2e81a77adae9554b6be8f4",
+  "inputBytes": 3952684,
+  "rgb8Sha256": "19b52a866fd2d748252b5b4dacd2dbbb516699c61a282b659be676430b9b10ae",
+  "sha256": "e659394bfbf9368bd3bf69d2c6f57a208868fb396eff45212587bfe80d8b1346",
+  "bytes": 4880618,
+  "seconds": 4.0219,
+  "encodeSeconds": 3.4633,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

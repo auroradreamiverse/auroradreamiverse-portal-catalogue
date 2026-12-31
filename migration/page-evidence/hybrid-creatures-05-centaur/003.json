@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Trotting cycle",
+  "sourceSha256": "52067c5292e825fd61859b685bd751e7794481adb3b77d4e1f1d9cf3b9cd662a",
+  "inputSha256": "d51d85188a6e07bea19bce3613f2c262fa56256e0ba22412bdc5d535368a4b77",
+  "inputBytes": 1560676,
+  "rgb8Sha256": "aba8cd70fc3fc1e505e16d3fe70494a95caaa5274489fe50748cef2e13c35ebf",
+  "sha256": "87be8c33a07cb4dda075a64fc3c02bf009fb709c57b28d0368fe451948d7c663",
+  "bytes": 2079662,
+  "seconds": 2.3953,
+  "encodeSeconds": 2.0829,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

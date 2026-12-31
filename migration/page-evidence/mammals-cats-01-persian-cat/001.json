@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  PERSIAN CAT - QUADRUPED ASSEMBLY",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "c5285b67e956fb668b25ab46b86104db303918543783ed713f4897abec3afe71",
+  "inputBytes": 1726951,
+  "rgb8Sha256": "5d6887d0722345a523ebeabac147667a497a14c9aa85cb72c490a4ae29d9f954",
+  "sha256": "48bef2ea8376eaaf4d8b3b8d175660318d116f5a151360a5a3ccea6815d1d58e",
+  "bytes": 2408770,
+  "seconds": 2.4378,
+  "encodeSeconds": 2.0486,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Honey bee / surface walking cycle",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "8753cfde3c655a7533b7f5a7b43820ccfa3b5b30234079c55b525f0abeeaa27c",
+  "inputBytes": 3530045,
+  "rgb8Sha256": "b76c98619e37e0b963a5b09c02e2b136c49dc5bbd40e1dd5db90a406e53a3b93",
+  "sha256": "61c5e1552ead89ead0508223d13dffe863fa97fd29564ec07e353fb9b5e1eb7b",
+  "bytes": 4122606,
+  "seconds": 4.6729,
+  "encodeSeconds": 4.1631,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

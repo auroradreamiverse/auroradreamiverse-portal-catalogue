@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Common frog / visual styles 06-10",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "02235eb4f7e409607674982ada898d2479e9906cbd0408275a34f8bd51f02dcd",
+  "inputBytes": 5628962,
+  "rgb8Sha256": "66e9c9c8da88667e1f97ca0739ac251b23a059e0fd0e3da83a0313f81b369da0",
+  "sha256": "9fe9bde289dc369a8285f05eddb3729eb1f9bddf7ecda090001c4b4cdfc39373",
+  "bytes": 6949751,
+  "seconds": 4.5642,
+  "encodeSeconds": 4.0921,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

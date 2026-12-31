@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Nile crocodile / visual styles 06-10",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "b8805052aa2f1ba2434753bae53c7d3857718da9b5572e184259371916bda516",
+  "inputBytes": 4099876,
+  "rgb8Sha256": "9ac7db559514c5e32cce988c174286be091dff273daa526021122c36514160bc",
+  "sha256": "b65b511d6a90afb3568d938efc0cdea574d3dc460208068702cdea5c9233841e",
+  "bytes": 4964136,
+  "seconds": 4.6268,
+  "encodeSeconds": 4.0949,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

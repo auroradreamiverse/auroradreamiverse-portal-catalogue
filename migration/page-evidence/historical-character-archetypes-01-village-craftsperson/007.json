@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  VILLAGE CRAFTSPERSON - VISUAL STYLES 06-10",
+  "sourceSha256": "f3338235c017b0dab9bdd8fa5d52a73a05952a1726c5278ea7174c4f01922ed6",
+  "inputSha256": "1252c76d4d4bfdf52a1dded4784f0d954be01491ffc48fab17217f7f0cfd8b43",
+  "inputBytes": 2112076,
+  "rgb8Sha256": "c78c6f1769e9a2e0fa4e27f7ad4dd3676e10f27cf73f7630bb000b6218474000",
+  "sha256": "7a4b27115193ed778a7b96327ccb72d656a56aabe75bdbf6a6f9ce88c51224ae",
+  "bytes": 3045404,
+  "seconds": 3.1852,
+  "encodeSeconds": 2.7684,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

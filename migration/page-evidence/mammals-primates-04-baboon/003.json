@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Rock-standing pose",
+  "sourceSha256": "5bde73c88f583f3f29d950795cf184e230440b06f4bd9df187e6c5b3d28db0bc",
+  "inputSha256": "d1c84469af7831567e210f28bb3da8e331bf059af39afb5d047f4a34da0a1077",
+  "inputBytes": 2567498,
+  "rgb8Sha256": "5a92b2b54bdcd7c53b039622526b0408d94b1d7671e123a6e5cc3e8a307c83cb",
+  "sha256": "73f03f5d5c33cd0427977cf31fd61040da5e143a95408fc7540a3c0341657542",
+  "bytes": 3029454,
+  "seconds": 3.1935,
+  "encodeSeconds": 2.7942,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

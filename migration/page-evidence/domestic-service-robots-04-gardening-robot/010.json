@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Gardening robot / catalogue coverage and acceptance",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "4deb5ac991f41113302107e3da7890d86fcd7019dfc3fd911c9bb06687435cf2",
+  "inputBytes": 658898,
+  "rgb8Sha256": "84c4a3aad7dd91f68adb8d1ba0c5931c093a00d44460cbc6828546bf158ce498",
+  "sha256": "db9f18884026cb0c81bf8204206c3b572068ed57a6548c034769911d4cf9da17",
+  "bytes": 1942556,
+  "seconds": 2.1794,
+  "encodeSeconds": 1.8795,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

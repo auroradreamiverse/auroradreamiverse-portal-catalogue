@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  COURT SCHOLAR - CHARACTER ASSEMBLY",
+  "sourceSha256": "b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb",
+  "inputSha256": "058567c76cebcad5c4478fcdfe2faf75c03616d98220a2b44e33bb1f700f88d8",
+  "inputBytes": 2101422,
+  "rgb8Sha256": "52cbbc7c978ecd6fc4bb8e9fed6e65721732610a3b1cff4de49e08812edece68",
+  "sha256": "4524b3f68f4701db9f17191f40c85c834ae95f09c4e6bc66c11b996062f300f9",
+  "bytes": 3404254,
+  "seconds": 3.3688,
+  "encodeSeconds": 2.8515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

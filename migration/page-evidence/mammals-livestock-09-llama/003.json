@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  LLAMA - FEEDING AND RESTING POSES",
+  "sourceSha256": "15d7100688e7b5faf9ac85fe209c0fc073d875f84c6f1f873558da7432ad0adb",
+  "inputSha256": "f8ec296113a605e47b7e3fddf5a4bcc101914ddc0aafa35510d21e522c89131e",
+  "inputBytes": 2420362,
+  "rgb8Sha256": "44519a2dcacaef28d754c2dc30a7bd51d007fa36688180b4414add3f7f9f9574",
+  "sha256": "8bc7225839a4979195e8981fc99e152186c6aefd2877dffe3bb5fa3050719342",
+  "bytes": 3151372,
+  "seconds": 3.297,
+  "encodeSeconds": 2.8841,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

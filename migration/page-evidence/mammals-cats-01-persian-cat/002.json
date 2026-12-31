@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  PERSIAN CAT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "13769c24aa7e50913d549312d6640b656839d5165f1e92e41925c7e64cb3b065",
+  "inputBytes": 2703733,
+  "rgb8Sha256": "130530ac9ee12dab6bd9639d63e4958d24a514cbca70f36b2f8b3e2dae8f70c5",
+  "sha256": "c7a2b59d2a73f1ddad20eae973714e37d625069b25c2b115985d84133f6e5866",
+  "bytes": 3471583,
+  "seconds": 2.9744,
+  "encodeSeconds": 2.4758,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

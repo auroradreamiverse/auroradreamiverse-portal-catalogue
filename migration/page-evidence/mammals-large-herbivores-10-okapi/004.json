@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  OKAPI - WALKING CYCLE",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "965b5d664d21dc1f17a6c49bcf4345fedb61d0d9ca134c22dec50c9c10110961",
+  "inputBytes": 1749542,
+  "rgb8Sha256": "f536989930c66a748170bb9b0582a2c3bd8c6b1766b60d4da73b586501acf71a",
+  "sha256": "872ff278f433d81288250b79dba64024e84f6b179aeae636f460304a604eb1ce",
+  "bytes": 2241174,
+  "seconds": 2.1662,
+  "encodeSeconds": 1.8126,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

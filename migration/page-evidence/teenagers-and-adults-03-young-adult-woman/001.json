@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  YOUNG ADULT WOMAN - CHARACTER ASSEMBLY",
+  "sourceSha256": "a57e512f0682b321e8df25ac1499ca8377fea2652464a1b90d82a511574abc94",
+  "inputSha256": "a7ae720a8eba329918a24af143d8a309616dcdc457b7d762cadef9dbeb946590",
+  "inputBytes": 1505280,
+  "rgb8Sha256": "cb9f588ef3db6f59e91b6d0809dec4f37a37f8cc514890b2c65b1c334e568bc5",
+  "sha256": "5cf73810633117a9eb6a1170be94adc874269e10c6b506d220c1c23b8536f5a0",
+  "bytes": 2458224,
+  "seconds": 3.0981,
+  "encodeSeconds": 2.6535,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

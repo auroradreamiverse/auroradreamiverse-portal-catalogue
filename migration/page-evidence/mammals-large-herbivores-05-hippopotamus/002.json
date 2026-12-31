@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  HIPPOPOTAMUS - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "436b437c782dab11425ed4dcc1728f927a4b0d021b31135af400c0a2b84c0d0d",
+  "inputSha256": "4b15aaf7526edbfd1cd2a0277db5d07c9590d1a3a57706b58a86cf01b1f03390",
+  "inputBytes": 2431195,
+  "rgb8Sha256": "654f5e6799087552cdf7f1ad10993f8a73ef06989751b77ca1945f2e81cf42fd",
+  "sha256": "7f483710e52458820ba5959c2fba64504249bc5ad5ccc2a1f1becf2a24ba5c49",
+  "bytes": 3197680,
+  "seconds": 3.268,
+  "encodeSeconds": 2.8252,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

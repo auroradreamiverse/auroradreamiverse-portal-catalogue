@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  DROMEDARY CAMEL - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "368547120467e2a4cbb0b6c6f79f81b2c8ef9e9b14cd2d8094977302e3312775",
+  "inputSha256": "6445842511cbb85840848c55120e258284ac3ac774ac5469f5ec306a8c3e7262",
+  "inputBytes": 2199946,
+  "rgb8Sha256": "c97b68bb4a830d2fbc398f3b12b28d979beb7f1c5d3b374ef537eb91230e792c",
+  "sha256": "1f0df76e659b61134bdcd6055715c0a8a918e850da156095ddace93f079f4516",
+  "bytes": 2965253,
+  "seconds": 2.9719,
+  "encodeSeconds": 2.5841,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

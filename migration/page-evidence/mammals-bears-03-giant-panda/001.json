@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Giant panda / turnaround",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "092446e8427b3cfb29d46f804f53b68fccb4070da33e365a4445d8d5215d8c20",
+  "inputBytes": 3186218,
+  "rgb8Sha256": "afee3c4471ba01d5adcbcf233107e138cae58b42aee3a5cb70daaca97514053a",
+  "sha256": "68aaa0bca981b4a1508a8cd35d9762b5c1dd1046f78c1b9eddde0abe318461f4",
+  "bytes": 4566717,
+  "seconds": 3.8657,
+  "encodeSeconds": 3.3908,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

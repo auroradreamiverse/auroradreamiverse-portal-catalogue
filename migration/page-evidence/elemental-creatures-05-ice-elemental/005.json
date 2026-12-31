@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Slow jointed walk cycle",
+  "sourceSha256": "6ec20d97ad3cb42229fa4b7916902c1aa69548f3517a820580ffddfeeefeaae9",
+  "inputSha256": "be4b851adaf5aaa7d9798a1f60635c501791892fa0a635d1d6228111d45cb476",
+  "inputBytes": 1143642,
+  "rgb8Sha256": "1fbdc0aa516dc38753b604b502e8470717f4ab1248cc2787e04f2b7566d85461",
+  "sha256": "daf2aeb15d765e1ceeee95c82e3cdd17e4ee08947b3a3f7505bd57271487ea5b",
+  "bytes": 1554930,
+  "seconds": 1.8984,
+  "encodeSeconds": 1.6492,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

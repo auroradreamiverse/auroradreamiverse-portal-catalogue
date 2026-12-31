@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: European robin / wings-open flight pose",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "16e5b9f7ab2812fa165280e460da0f867116ef164236c0c4855869f8939e3d91",
+  "inputBytes": 2666607,
+  "rgb8Sha256": "9fbeb48345e81aad5e1420d6482390bc8e9ad7e11fdff25a2daee5af50e69dde",
+  "sha256": "c95a0c1dbd73aabea15777a1269ee14f74ffd3c2a67306e6ea4d70b4e02eef67",
+  "bytes": 3820172,
+  "seconds": 3.285,
+  "encodeSeconds": 2.8867,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

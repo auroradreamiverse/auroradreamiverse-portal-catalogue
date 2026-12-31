@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Atlantic puffin / anatomy and materials",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "822df88110f691ebcf34048a4baf2b4c7d89a964e60eeb22ee29f4cc429fb659",
+  "inputBytes": 5627487,
+  "rgb8Sha256": "5ff3fef5c7251a6a87aabb4e8b996f38a68207d450272796c60cf8ad6b8c19e1",
+  "sha256": "bbea4648a3fa5f25ebb2cee97d24b1a21933d8b86c8d788084f541c06d54d3df",
+  "bytes": 6831175,
+  "seconds": 5.0877,
+  "encodeSeconds": 4.5394,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

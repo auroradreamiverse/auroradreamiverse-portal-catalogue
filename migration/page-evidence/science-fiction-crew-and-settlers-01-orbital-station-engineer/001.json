@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  ORBITAL STATION ENGINEER - CHARACTER ASSEMBLY",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "40fd29ed7540447e2a570672227ba3ac80c317b91866a01dfc2804236c98a3e2",
+  "inputBytes": 3216213,
+  "rgb8Sha256": "4302204effa61199cf7117f811cad0f8f7896eee6cd5028b1e1f2e5ab35e75fd",
+  "sha256": "4e0433d1c4b4d01fad20b5acf512d4f80fcc9731392945bbdd91a13efaf78c9c",
+  "bytes": 4193952,
+  "seconds": 3.66,
+  "encodeSeconds": 3.1563,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

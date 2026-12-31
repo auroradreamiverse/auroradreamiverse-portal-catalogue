@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Common blackbird / visual styles 01-05",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "cc6b0405c22b9b4bff2c7fa0cf1bebc4e15afb4781defd56111e54c40f83edae",
+  "inputBytes": 3590061,
+  "rgb8Sha256": "129cfd90294615df99ac14f20e45cc818cdbb1aed560ad9e4031ad72808cad76",
+  "sha256": "d421612db0f51d083d7ac6e6cb08a4fe97fa6335556acf22d73ce6db10308b78",
+  "bytes": 4548554,
+  "seconds": 3.3672,
+  "encodeSeconds": 2.9276,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

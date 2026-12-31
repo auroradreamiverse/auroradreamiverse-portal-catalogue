@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Goldfinch / timing and motion controls",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "f100887c40c0d0ddfd712e252e4b43181df9ab47ca77c8a0bda64539a12d8257",
+  "inputBytes": 852908,
+  "rgb8Sha256": "b4b1449dd85ee275b9df34752b4685a2e2fe2158f1a949b4931521abc983917b",
+  "sha256": "4362c7253895ff3ed6cc86702d5f5f2714976be5ff9c6546385285a92054892d",
+  "bytes": 1718028,
+  "seconds": 2.0841,
+  "encodeSeconds": 1.755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

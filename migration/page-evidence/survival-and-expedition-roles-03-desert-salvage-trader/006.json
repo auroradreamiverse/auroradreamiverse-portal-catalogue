@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: 06  DESERT SALVAGE TRADER - PROP & CONTACT STUDIES",
+  "sourceSha256": "d4dc37653666f8a934d39691b83d9ba3522d9fbeec97e40d3ec3134439cb9dbc",
+  "inputSha256": "13cef26442e3fec5adce85833fdd98f7984a6752d00e9d68a522e7ee409be6da",
+  "inputBytes": 3564648,
+  "rgb8Sha256": "7c959c4a011679e2dfb25d93fd654fafd99c6a65e2560742a20c654a1db482d2",
+  "sha256": "fb5a3f6249c4b745a7312cf37348b54537d35ca02e33b7aaaf52269b5563cb6c",
+  "bytes": 4992445,
+  "seconds": 4.6178,
+  "encodeSeconds": 4.0707,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

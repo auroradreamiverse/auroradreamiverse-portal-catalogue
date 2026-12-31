@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  OKAPI - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "ffce8038dce2c417bee88ddfff41083e516403f7a8b3522d96c8c04701412fda",
+  "inputBytes": 1869117,
+  "rgb8Sha256": "fa7989e46a16a76137a7b7292972af3a9e98dba70b2a02113913fef5cd9616bf",
+  "sha256": "a5ba288e5ae628bfac90670b6c118c8be035b25493c07d8e2c443b0f94350a5b",
+  "bytes": 2603355,
+  "seconds": 2.3227,
+  "encodeSeconds": 1.9556,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

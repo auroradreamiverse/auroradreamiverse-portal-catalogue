@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Stone golem / turnaround",
+  "sourceSha256": "2cdff46895b000c3cdc63e8ec491d5a08062919bee9f8761dff5c3ab28e7a408",
+  "inputSha256": "90f25b5edce572b9301e3b14d892412e47efcea8865800a7609232e08af81291",
+  "inputBytes": 1978342,
+  "rgb8Sha256": "961e424f70b1acfa63eba6b66229a00c74ddd7dd89d8268f9a5dd743ee83c969",
+  "sha256": "dcb1ce34abb2d3c6c2ca94353fd173c104629188afa81ee30a5edd6c8cf9d5d5",
+  "bytes": 2371995,
+  "seconds": 2.3639,
+  "encodeSeconds": 1.9589,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

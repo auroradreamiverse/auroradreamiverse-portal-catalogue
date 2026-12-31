@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: American alligator / rig and production controls",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "37de853fd2da4f42d787da270caed40b09ba308bd95892a79e3bdf550f827ace",
+  "inputBytes": 603434,
+  "rgb8Sha256": "8e551289af621f1abe74e9f3b18767a735b70b921700257405622f965e8b749f",
+  "sha256": "0d8a0e5cd60f70183e7b46ee076da975062f2f369ad5b85c477d942c2e29ca08",
+  "bytes": 1537263,
+  "seconds": 2.8295,
+  "encodeSeconds": 2.5303,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

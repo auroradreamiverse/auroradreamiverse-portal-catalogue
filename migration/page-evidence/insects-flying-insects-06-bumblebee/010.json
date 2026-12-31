@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Bumblebee / catalogue coverage and acceptance",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "2682b7233700b2f009524a093e550bf76f233f8b0585da04be1429262323197b",
+  "inputBytes": 561809,
+  "rgb8Sha256": "75ef41f85a535cc00c90614b35f0bb5b9dae1f1b8c2a8a5dc0b352daba9b1bf8",
+  "sha256": "108ef98f322c452b146a70f5ea7c6533c1f81907e4278bbfbe8a46db3f9906c2",
+  "bytes": 1338178,
+  "seconds": 2.8467,
+  "encodeSeconds": 2.5026,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

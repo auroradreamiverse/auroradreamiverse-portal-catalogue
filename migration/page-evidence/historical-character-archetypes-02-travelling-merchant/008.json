@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  TRAVELLING MERCHANT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "e11a3c865b38ec4bfd6101f2797f2fd96b90fc2ccb97507ddd11426d7646247b",
+  "inputBytes": 573822,
+  "rgb8Sha256": "a36be6d01e799ac50b51f0611a3539a03eee0710f85052baf68f6ec699ca9fd1",
+  "sha256": "b8c3b6c1140ea735a57bfba79f36b01abd1f4b6eb5857d4e7599dd3722517b75",
+  "bytes": 1348095,
+  "seconds": 2.4345,
+  "encodeSeconds": 1.9905,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

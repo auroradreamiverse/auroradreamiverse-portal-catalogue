@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Serpentine dragon / anatomy and materials",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "b662ae12e48548b87926972da787967851881437ffa557dd21bcfdb49181a0ff",
+  "inputBytes": 4534906,
+  "rgb8Sha256": "9b11444bbdf4e7299dc70f7fd5430ed529046f7533751c8e2e403ddfb07c6cab",
+  "sha256": "975844f9c4f20a7efdd9edb7a66f5adf00abf8ec01fa9add97d9d2c47de30067",
+  "bytes": 5536455,
+  "seconds": 5.2441,
+  "encodeSeconds": 4.6324,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

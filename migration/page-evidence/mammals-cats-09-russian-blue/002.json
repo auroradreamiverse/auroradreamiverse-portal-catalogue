@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  RUSSIAN BLUE - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "6983b92263a9a41c31c324fdec12ca36d3fe735fa0bd64d8a485e10920c65c62",
+  "inputSha256": "d3567b4bba9d671b96def8d2a1a25f9d2e1366e4ff4d14e62434e4c249a84b98",
+  "inputBytes": 2912734,
+  "rgb8Sha256": "2b6ec7a1a12482058268c247c0c8d2ed9ad2f7a1ac88c59b2f184379fc512110",
+  "sha256": "a360c94a087c72ab8ea5013be8bd6f88227488e979eb6d9ac754fc5687678559",
+  "bytes": 3587038,
+  "seconds": 3.655,
+  "encodeSeconds": 3.1707,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

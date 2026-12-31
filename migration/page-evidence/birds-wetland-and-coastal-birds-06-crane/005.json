@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Wading walk cycle",
+  "sourceSha256": "9494708655536a6c3ab12366a0d1ecbba9d8c664841d2c9963475b33dd7e81f1",
+  "inputSha256": "38fb3d4852bd39109a2e588743ab42c80e3813edbe5be0addef4560ede0f46dd",
+  "inputBytes": 3048996,
+  "rgb8Sha256": "50d2d968b3849cd34132bc64ea30701fb108723393b4d45b5ac01760a179be54",
+  "sha256": "452a8bb6db67ea0acca3b284bcca0ef35bf536be30fea15f118013cf181ffe22",
+  "bytes": 3870397,
+  "seconds": 3.1995,
+  "encodeSeconds": 2.8106,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

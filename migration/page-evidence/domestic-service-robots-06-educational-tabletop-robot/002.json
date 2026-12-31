@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Educational tabletop robot / mechanical details and materials",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "5aa63cbd9db86d122dd01da45c8b94e5eda32d561d1330941e1a711954f4290a",
+  "inputBytes": 2915635,
+  "rgb8Sha256": "04c283daa52069d69a8521d194301a2aca52f7d5526c86f98a5b888b75d2043f",
+  "sha256": "dd36e0f0cb46c54d904a5459a35551a6b0f2398e4f48293c0aba753ef98ca021",
+  "bytes": 4129621,
+  "seconds": 3.6682,
+  "encodeSeconds": 3.1775,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

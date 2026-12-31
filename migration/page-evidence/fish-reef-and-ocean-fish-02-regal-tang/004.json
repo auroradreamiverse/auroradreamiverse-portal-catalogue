@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Control, contact and clearance",
+  "sourceSha256": "ea3a9add09e29bbfc8d2c972df0bb0e6fb3deac5399347ad3f93d8b6efed74da",
+  "inputSha256": "3ca880131224d7b126b0cbe3bbe99ba4394a788ebf01a1841fd501e31c977f32",
+  "inputBytes": 1311221,
+  "rgb8Sha256": "e15de4e0102e4236e9b88e8a8a247388630a10fddbbafe6eb4444b527970eb7c",
+  "sha256": "ee01dab5fee044c53dd5037c40c52b67eaf0cdf0134024a06b87b4a41c36d492",
+  "bytes": 1771171,
+  "seconds": 2.2331,
+  "encodeSeconds": 1.9443,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

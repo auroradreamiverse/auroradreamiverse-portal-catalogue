@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Common blackbird / anatomy and materials",
+  "sourceSha256": "f3d95c5b8824abf1f2de75323fe13215aff9f298f401d507ce5b40eb826cd149",
+  "inputSha256": "eb88b536d2c9d6272ad9d58ec1076720dcb0f1c8d5b2ae574705f00c5f7f09b3",
+  "inputBytes": 4671588,
+  "rgb8Sha256": "1b484be33ba80aaa3d2c2ec0870e3021c64bf0a67e13d74ee0c086684be0d322",
+  "sha256": "01bb74032b8f8a04417ad7e738a42542f9447d5572dccbf80d4486e57bf9f29b",
+  "bytes": 5913560,
+  "seconds": 3.918,
+  "encodeSeconds": 3.3742,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

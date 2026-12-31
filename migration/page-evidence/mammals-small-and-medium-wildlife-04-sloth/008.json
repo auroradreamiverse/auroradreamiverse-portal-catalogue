@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Sloth / visual styles 01-05",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "fc033c392e0741f60a369c002522e25cf4d66d48099878a65446969d5ef788e7",
+  "inputBytes": 5002966,
+  "rgb8Sha256": "9b358468af42b008f872ae737eb8bcd879daab6f636dc67dce00672719db0a1e",
+  "sha256": "498acd670f28b0de62cb0870070878b6ffd5105fcf7aa3175a4fbe5a3412ec34",
+  "bytes": 5904860,
+  "seconds": 5.2731,
+  "encodeSeconds": 4.7118,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

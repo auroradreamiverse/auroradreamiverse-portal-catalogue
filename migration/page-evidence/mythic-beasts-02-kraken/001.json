@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Kraken / identity and turnaround",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "539b3a7cf52dcace448cd3771fe635520035b458f90565a30b8f179c2420da22",
+  "inputBytes": 2930426,
+  "rgb8Sha256": "881f9cd2265b2169322819de7de887b6f0af9e54c67b8e6228977fc0e7652154",
+  "sha256": "209a258104ce4c30791dc350e71d1c6bb2b3aceae3a90845a74ac6ee817a0fad",
+  "bytes": 3813780,
+  "seconds": 4.1337,
+  "encodeSeconds": 3.6561,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

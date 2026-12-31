@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Educational tabletop robot / chassis identity and turnaround",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "549b22927429511fb85b0e89b7a5c48f3cda4889397cd50181737d50d748a466",
+  "inputBytes": 2788594,
+  "rgb8Sha256": "d2a1d4432cb2cd6ffe7ec52afad304c192d7d18b8c0f81832658c9410ab5b329",
+  "sha256": "ae4f88f3de9c2478f1749a17ab96871b107cc1ae94834ae6d2f50a03eb4ef97b",
+  "bytes": 4221300,
+  "seconds": 3.4831,
+  "encodeSeconds": 3.0582,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

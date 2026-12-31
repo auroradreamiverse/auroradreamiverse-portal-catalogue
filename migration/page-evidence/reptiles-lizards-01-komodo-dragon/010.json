@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Komodo dragon / catalogue coverage and acceptance",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "70d779f2b8083ac8087327a3126dfa33cbb5058a9479ad09dff50eb4802de271",
+  "inputBytes": 513436,
+  "rgb8Sha256": "06c843f5b6f38ed9d6cb7cdd5b1f5b86050dfb1abddde339cfcd9c17e226ad86",
+  "sha256": "fc32b2fe4dc7ad4eb460b437ffe4bac0c8e3673b2468e09dd22f383d497b69ef",
+  "bytes": 1464202,
+  "seconds": 2.6898,
+  "encodeSeconds": 2.2446,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

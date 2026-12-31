@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 07: Ground walking cycle",
+  "sourceSha256": "d6eda8e43fc9f804dcc4f3923478b9f3f814792b555f64205d24bad572faf954",
+  "inputSha256": "4e7159d2dce8619d38f9d6200ea3a53fa502602d455a9d6c41198f891a852c87",
+  "inputBytes": 3872971,
+  "rgb8Sha256": "b2e3ac58481f754691be86f5c9fd15ca12a1aba493736ea73ad4484027281999",
+  "sha256": "47378217e2eede25169a576924bbccc0efea3db6cec9d418033866200e03d6c2",
+  "bytes": 4545559,
+  "seconds": 4.6257,
+  "encodeSeconds": 4.1472,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

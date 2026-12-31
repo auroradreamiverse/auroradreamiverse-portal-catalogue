@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Expressive display-face robot / smiling-screen waving pose",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "c208e70529d680c6e833c1c2cf87eb013db39b75c1d71dcac13583fa6de17c2a",
+  "inputBytes": 2088428,
+  "rgb8Sha256": "0a32c17b494b33d802ab9decdd5c359c27e8c3086c930059b42df5d196fa09b8",
+  "sha256": "dffb83148c9e08ba07cdbaefa4e02b07d4bc9315e033e179b4146504a7ae06b3",
+  "bytes": 3150802,
+  "seconds": 3.5575,
+  "encodeSeconds": 3.1152,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

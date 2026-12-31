@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Wrist-camera inspection pose",
+  "sourceSha256": "ef5f907b4e19fad2bf8e0267ddefbcb3488817f9b5c8ee2b9f0c276f7a0735c3",
+  "inputSha256": "ae85f981d6a3a3bd63166f14c3a2472087a417ce25dc41ec10f95fc038e44edd",
+  "inputBytes": 979078,
+  "rgb8Sha256": "860329670c43871e670e2eb3414fb9e1153a1bb879630ab951ef258bd969d9c6",
+  "sha256": "57a9485bc55c238271dbcdc57d688c07c4cc15ba943c2e865751df30ad90cbab",
+  "bytes": 1453561,
+  "seconds": 1.8149,
+  "encodeSeconds": 1.5562,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

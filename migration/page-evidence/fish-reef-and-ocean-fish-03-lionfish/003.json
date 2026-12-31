@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Turning pose",
+  "sourceSha256": "72fd43b66816db8b64bba178b661a1d17e04cdee80c7e0b745e030a3bbc4cbcc",
+  "inputSha256": "890da96098fbb46c07b62a293bff637f4dc4a0f0e54980c895f5b223c4c8979a",
+  "inputBytes": 1869793,
+  "rgb8Sha256": "247dee355181c8d513933bc6dd0537268e49b6828a4d9aa6ab0d6bbf3bdbd7bb",
+  "sha256": "b688d0d73686a4c2f51cbb37247971a237e0ffb620fc417ccd01e759fdb54119",
+  "bytes": 2206816,
+  "seconds": 2.9757,
+  "encodeSeconds": 2.5701,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

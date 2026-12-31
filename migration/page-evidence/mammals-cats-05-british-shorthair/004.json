@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  BRITISH SHORTHAIR - SLOW WALK CYCLE",
+  "sourceSha256": "e6adb194dd899e5780a775ffa2216711a396988ab0070cc57d3b173b1a4fd2b1",
+  "inputSha256": "cde96d1627af888e11307863c7fe02e88a1053027fc0f145361d5ef3e3bf3a23",
+  "inputBytes": 2743565,
+  "rgb8Sha256": "a8da2187b5e692971aea011237d5fff16c2b26c4b795abab8c9517e88669cd1e",
+  "sha256": "c378cdd0be202e64f2375108b9f5686329c6020bb28e1f5a7826b56c6b470763",
+  "bytes": 3344854,
+  "seconds": 2.8702,
+  "encodeSeconds": 2.4712,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

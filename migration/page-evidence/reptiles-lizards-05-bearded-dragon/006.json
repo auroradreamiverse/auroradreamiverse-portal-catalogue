@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Bearded dragon / gait timing and contact mechanics",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "34054adffb562f2d39f036ee7496b2631307c31547d51248d3799703a0453694",
+  "inputBytes": 847537,
+  "rgb8Sha256": "440fb0e1c32594d5a2c67f22c1b8e57a013692303fedad15422ff6a61c48827e",
+  "sha256": "f63a7c5885f8d30a1bba750ebf93352962c16ae7c18517d51c8ab2b7c3722b85",
+  "bytes": 1857166,
+  "seconds": 2.7864,
+  "encodeSeconds": 2.459,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

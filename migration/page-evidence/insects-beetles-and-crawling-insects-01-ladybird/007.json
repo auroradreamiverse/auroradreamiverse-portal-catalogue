@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Ladybird / rig and production controls",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "21112affa4ce76c65c876d9696c9839ff5e14e5d87c61f2e3053900831b5612a",
+  "inputBytes": 620559,
+  "rgb8Sha256": "5fd400af2c21374917bbc110de6cfb9d6a7475d74b7103ce69b3398ad00b93d7",
+  "sha256": "877f36454a88fc68d7333049cc2ff0dd63d4af039d0e04297bc2a71a156f6e42",
+  "bytes": 1465136,
+  "seconds": 2.4528,
+  "encodeSeconds": 2.1255,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

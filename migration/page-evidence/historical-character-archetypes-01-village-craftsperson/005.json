@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  VILLAGE CRAFTSPERSON - PROP & CONTACT STUDIES",
+  "sourceSha256": "f3338235c017b0dab9bdd8fa5d52a73a05952a1726c5278ea7174c4f01922ed6",
+  "inputSha256": "1d9a942a52dfa3308fc77444dac4d13e2026eb70e82fd9df7b90b2128b813d39",
+  "inputBytes": 3345657,
+  "rgb8Sha256": "52a2d849c2b248392669319254daf0418b9e750e860cb47ab2e39ab2e4dcd1e2",
+  "sha256": "31ccdd8e35adbf7d73803a5b06d052aad98f1daefc28ef41e81808c4e3f83470",
+  "bytes": 4502032,
+  "seconds": 4.0016,
+  "encodeSeconds": 3.4384,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

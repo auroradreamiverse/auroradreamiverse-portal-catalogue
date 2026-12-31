@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Basilisk / visual styles 06-10",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "70fa03411485b5f382fecbdb911c0fdc001cb88025c117d64834e8a0739dad13",
+  "inputBytes": 3787482,
+  "rgb8Sha256": "11f83dc7ca70e6c440d232aa3917b1d69c20f9a5dba116892862edaee14ad691",
+  "sha256": "1306760bf8d666ff3e2b8bd30bcbb1b6a0067fb211766a760bb91775ffe814f7",
+  "bytes": 4572679,
+  "seconds": 4.1215,
+  "encodeSeconds": 3.6361,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

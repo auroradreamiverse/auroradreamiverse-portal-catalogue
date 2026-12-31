@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  FIREFIGHTER - LADDER CLIMBING MOTION",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "1b09777f0ee4d9253fa0efcf80ef2eedc8e8b773e9bb821c706ff1dad467c067",
+  "inputBytes": 3202073,
+  "rgb8Sha256": "b9be2398395cadd4b22525aadf65b500fd5c27bc43c62dc9b41e994bd8ed0478",
+  "sha256": "57a00c3bcc705ffdf5926449a94eb7e39ec0c77b3c0c60f28b788c6443508868",
+  "bytes": 4091437,
+  "seconds": 4.1353,
+  "encodeSeconds": 3.7113,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

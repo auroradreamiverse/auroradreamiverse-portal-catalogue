@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Polar bear / rig and production controls",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "231ac3e4f34878fe17ccacd93bf386ff2704b10fe304af0162fd8dcdb2a8e630",
+  "inputBytes": 508106,
+  "rgb8Sha256": "72cb9fd67d0dceec70ac1242da983d8802eb04be9bb8aae2145e951efb41cdb4",
+  "sha256": "ea7881f792cb4fe43f2f73947527bd6de1066011fa038fe888bcb10b0fff3e4a",
+  "bytes": 1505849,
+  "seconds": 2.3759,
+  "encodeSeconds": 2.0501,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

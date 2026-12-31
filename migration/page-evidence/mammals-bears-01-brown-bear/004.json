@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Brown bear / feeding and prop contact",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "2273f7f35789568726bfd5914c65d73a59e1bd4a4c060eaa85abf13dbcfa13ed",
+  "inputBytes": 4166327,
+  "rgb8Sha256": "4e1a215d57ac9d81d471c0465d254389a1d854c5aae75653440ecc4d57f6d13c",
+  "sha256": "e1ff82afbdd1668e3412cfca476e994b15c51877a9d0d00308ee1e40a9746024",
+  "bytes": 5514798,
+  "seconds": 5.035,
+  "encodeSeconds": 4.3992,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

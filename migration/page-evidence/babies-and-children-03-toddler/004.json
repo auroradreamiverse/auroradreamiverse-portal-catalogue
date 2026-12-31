@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  TODDLER - SHORT-STEP WALK CYCLE",
+  "sourceSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "inputSha256": "20a80a2b009f9467626502872380d93b9bf3013505301ec1c2daecd6d35ababd",
+  "inputBytes": 2431823,
+  "rgb8Sha256": "4bd3a1476e655cd10dbfe516555796485c95dcd32afaeb814b88e811a104acf3",
+  "sha256": "cf0db82293272b8a7e489e08e183d535e8bba67ec4fe8f7b31f27639df761dd4",
+  "bytes": 3617680,
+  "seconds": 2.8991,
+  "encodeSeconds": 2.5274,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  DOMESTIC PIG - CONTACT AND RIG PLAN",
+  "sourceSha256": "deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064",
+  "inputSha256": "efa1ba63bf4218567b3f4ba37d4955e291c7985612287a636f1db50f7a3b7ec2",
+  "inputBytes": 1334126,
+  "rgb8Sha256": "f94d0d6307987ae99a2e02632b19fcea7869a5c581430a406e70ce502284b90b",
+  "sha256": "aed12b18d59f764579b60f4268beab8a28de4839c76169b27dc865aa2adadae7",
+  "bytes": 2269690,
+  "seconds": 2.5226,
+  "encodeSeconds": 2.1517,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

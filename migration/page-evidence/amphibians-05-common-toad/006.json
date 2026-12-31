@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Common toad / motion timing and mechanics",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "ca683fb740f4d77393c2f99226278fa4fc06ed3582c3f0888563457e6dfb82dc",
+  "inputBytes": 625102,
+  "rgb8Sha256": "0ff9b78a830a63ba3900606fa7abfc9d2a592933c6468492bae716bf6b2a6fed",
+  "sha256": "2d39a2142f87fbfef37617fb0427507af783b45f1e376dfc01d103324b551518",
+  "bytes": 1208797,
+  "seconds": 1.9792,
+  "encodeSeconds": 1.7137,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

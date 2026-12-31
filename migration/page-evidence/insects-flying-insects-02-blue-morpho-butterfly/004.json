@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Blue morpho butterfly / fluttering flight loop",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "4d1231f2abae54e22eb6b31f85233988b4918e5ae73447df9f5641dcf5037bb8",
+  "inputBytes": 2294251,
+  "rgb8Sha256": "cbf137991c495794bd40e321dd8ceb327881d272360a6d84c765f5f14a62f7a6",
+  "sha256": "fd2240b73c22926453df306c99fa31ab1717e8253c71ad172dc97447314d65ee",
+  "bytes": 2940941,
+  "seconds": 3.3601,
+  "encodeSeconds": 2.9423,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  APOTHECARY ALCHEMIST — CHARACTER ASSEMBLY",
+  "sourceSha256": "89d6cc62acc81b81c1d77718fb419009aaa5087117a2ef6095e27b7bfeef3341",
+  "inputSha256": "322debfc4468909333f666d52cd6d193941d50b6b35d22cebc265b4309c83c89",
+  "inputBytes": 2880604,
+  "rgb8Sha256": "fd5b3511a98118198cde880f86aa2da2b13e462ec0d4029046f28439dd54e0ee",
+  "sha256": "2b95e65fff1e6065bd53d4be6df97325183f20623e63e4c3dc85b3179feb671d",
+  "bytes": 3708542,
+  "seconds": 3.3091,
+  "encodeSeconds": 2.8219,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

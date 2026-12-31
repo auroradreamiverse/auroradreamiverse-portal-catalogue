@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Branch-hanging pose",
+  "sourceSha256": "468fcb54d0547b842a927d8ed125b40f35a47eb1d3741198b0d9f4fd3a608e0b",
+  "inputSha256": "0bac31ed9df93c6e87506c7f5f2c954096f1dd86106c656f8902ed06e3534b42",
+  "inputBytes": 1448768,
+  "rgb8Sha256": "d70200489e1b099c99988b54b81884d353c9ad76d1aa068b3416fd010521e3d4",
+  "sha256": "11ebb0daca461f5dda03e4728bfc03342efcb85af4ac34b5f15a3f9f74517d65",
+  "bytes": 2047948,
+  "seconds": 2.2453,
+  "encodeSeconds": 1.9378,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

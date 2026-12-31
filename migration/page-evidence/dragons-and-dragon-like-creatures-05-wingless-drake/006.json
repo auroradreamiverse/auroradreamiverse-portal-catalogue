@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Wingless drake / motion timing and mechanics",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "99677c0bfa9a563345a193aa21a2556919b6d9abb26ae239d20515c5f1abc888",
+  "inputBytes": 691436,
+  "rgb8Sha256": "7229e1af67423321e9c2c32a64c402823f57a0c1ad50171d02113327c18fabf4",
+  "sha256": "8f9e731f6e9dfbf4065d3eb9fba773b4f64891ecbe265af54ab15f6ee4b1b6fa",
+  "bytes": 1571435,
+  "seconds": 2.4906,
+  "encodeSeconds": 2.1816,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

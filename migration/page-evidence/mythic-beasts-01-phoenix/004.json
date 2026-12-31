@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Phoenix / wingbeat flight cycle",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "4b90d7464ab9643e42ea3ed4d23c55eea1a3d0ef35e4a43eb327ee6ca288c4d5",
+  "inputBytes": 3058359,
+  "rgb8Sha256": "2003e2d9bdf0990fcfb4a6e79fde5e018d93934b80e771b4514218f8ed679dbb",
+  "sha256": "453d21a9fce604e178984832542035215f4b0ab9eb43c60cf97c19e76c6d6cec",
+  "bytes": 3957363,
+  "seconds": 3.9382,
+  "encodeSeconds": 3.5354,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

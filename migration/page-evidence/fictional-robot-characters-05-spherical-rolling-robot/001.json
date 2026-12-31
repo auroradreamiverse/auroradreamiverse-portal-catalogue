@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Spherical rolling robot / turnaround",
+  "sourceSha256": "353faaf5db5d107c614e5f2e1cf938a6eecadaffd833e613dabc0409c3823cf8",
+  "inputSha256": "d7f0a5fb779f9bec4b4a549f629fd3fdb41aba6c006c3c61b9615cccc147e4e0",
+  "inputBytes": 1388226,
+  "rgb8Sha256": "ebe8ba73a97391067cc26614af7c54ef96cecb560b5c10ce2f9b7f2ab618a641",
+  "sha256": "0d9979b0d6be407ee60a5dac608e10f67710744d6768110f363b6eae17b24860",
+  "bytes": 1838014,
+  "seconds": 2.3554,
+  "encodeSeconds": 1.9736,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

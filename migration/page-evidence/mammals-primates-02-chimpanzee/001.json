@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Chimpanzee / turnaround",
+  "sourceSha256": "468fcb54d0547b842a927d8ed125b40f35a47eb1d3741198b0d9f4fd3a608e0b",
+  "inputSha256": "baf4c3c854881ad71ec69996f4977679cc2100879c575b818bb0fa0495dc084b",
+  "inputBytes": 2926447,
+  "rgb8Sha256": "e83b356d051c4280ebf1b7312d770570b03feb1d66a245d784b0bd7bab97bae3",
+  "sha256": "05fdfa8b05e76b8bd8e79d500e8e1c8fc2a03a3504a45c935cf24fcd27b07320",
+  "bytes": 3453717,
+  "seconds": 2.6599,
+  "encodeSeconds": 2.22,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

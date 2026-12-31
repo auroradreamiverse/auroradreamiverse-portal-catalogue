@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  OLDER GIRL - CHARACTER ASSEMBLY",
+  "sourceSha256": "eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7",
+  "inputSha256": "416b613e02fcaebee3d1c2d7cc740bf7a79c2f00e4701692386fe89959c2d4eb",
+  "inputBytes": 2709349,
+  "rgb8Sha256": "20d9dd68bbe458921041126a29f805d15b80ef2c332bd68c24121085f8a2a02e",
+  "sha256": "4a5e29cc03fa53896770f00534c0066b2e73b5fb937f13b1d444d77265366ccc",
+  "bytes": 3510345,
+  "seconds": 3.1273,
+  "encodeSeconds": 2.7406,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

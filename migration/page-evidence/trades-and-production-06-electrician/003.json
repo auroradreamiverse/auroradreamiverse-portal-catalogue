@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  ELECTRICIAN - STATIC POSE STUDIES",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "dfe6aaa7db472a1862d0691f08a169c459ce9e3c80e88f6eb27e48a180c0952d",
+  "inputBytes": 2507636,
+  "rgb8Sha256": "212e49ba68fe76034c3ef081e56b49b376676662881d49b1bf7f7f9c12914756",
+  "sha256": "15adb6376b8d2b7932cb9c5b6b8d2ccd72d40e28c2cd4ed89db535050e145955",
+  "bytes": 3500788,
+  "seconds": 3.5596,
+  "encodeSeconds": 3.0732,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

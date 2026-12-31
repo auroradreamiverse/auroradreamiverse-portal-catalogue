@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  MEDIEVAL LONGBOW ARCHER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "ea2b56d25f4b3aef413deffa4883b219ad30fef489281a119b64d36b15c50b3c",
+  "inputBytes": 2400413,
+  "rgb8Sha256": "a754e7046ee35bb1d9693cbf904e5fd69ad372281ae5695fb5e99a5e09a55905",
+  "sha256": "9040282c721afbd64154664ffe4407b3cc6b8e06cbebd519b2177c69b93b0f67",
+  "bytes": 3465800,
+  "seconds": 3.717,
+  "encodeSeconds": 3.3209,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  TEENAGE GIRL - CHARACTER ASSEMBLY",
+  "sourceSha256": "f44208aac4cbcb86c6f800b70f419cc07acdc4574e49b386d79ff702d512c35b",
+  "inputSha256": "dc2cf59256ecd0cf653f83422548e39c996b94a6f9d14709988c6f28eb6fe77a",
+  "inputBytes": 1820964,
+  "rgb8Sha256": "5ee929858471fa0cf3a7d816377188c5171b23a786481d519f1cd9a5c2a74fee",
+  "sha256": "6659ff711dd17fd1bdf3a90f1172cd967525d2b15dc3fe79bc3af6bd83c6932e",
+  "bytes": 2924167,
+  "seconds": 3.3143,
+  "encodeSeconds": 2.8397,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

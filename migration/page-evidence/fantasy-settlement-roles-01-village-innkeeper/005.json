@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  VILLAGE INNKEEPER — PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "6a3d6efbac1ccb49adb5d631e78badf41c157dd6f55d0e2db051e45f7ed60123",
+  "inputSha256": "ada3ace29d02e24463cd3d844cf7405d10fd0fa10af609218e330583d4a99f09",
+  "inputBytes": 1050899,
+  "rgb8Sha256": "44bb396059beb50077e1ce1c0f6fc730f42ef39f0307cdbce853fc3a0561a367",
+  "sha256": "39d67ff77922e3cf4b4ed1aa797e6f3e8745fd0c7d506f9cdbd05021b5cda763",
+  "bytes": 1668765,
+  "seconds": 2.3475,
+  "encodeSeconds": 1.9647,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  ELDERLY MAN - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "7fa86a0a65c2f6e4d2915d357684a9d35d8543a7e7cad87fc218cbe6fe837f80",
+  "inputSha256": "4b5c0a98ca9fcd1ca40dbc68283208af175c8f17766f62a9527e4fb69fef62f6",
+  "inputBytes": 552796,
+  "rgb8Sha256": "5fec98f62099775ad3e70fd8f5b5284810c1b8e1171b0d514fb5af9118c9eb20",
+  "sha256": "2e75cb5b99578217b1f62f1dc0de0d162597495cea5e4570b2c9c491d5891ecc",
+  "bytes": 1367100,
+  "seconds": 2.5737,
+  "encodeSeconds": 2.2355,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

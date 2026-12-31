@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  SPHYNX CAT - CURLED REST AND CONTACT PLAN",
+  "sourceSha256": "004302ab0526d8d86c0135b77cd5eda7319764df5ec909248338e82c95f8b6fb",
+  "inputSha256": "b1b752c31dca91198eda9aacf4efccf3f2da2ba7e2f97931da47adce9cbaec15",
+  "inputBytes": 1216646,
+  "rgb8Sha256": "12f5b180019fb8abac0be75a62ed085c7de41a392de1b2320fd583c06dcf26b5",
+  "sha256": "9f6907fb3cdd91d8b5bfad46e4d084604b7365a5e2ae0ca1af5207596285ee61",
+  "bytes": 2035821,
+  "seconds": 2.2069,
+  "encodeSeconds": 1.8695,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

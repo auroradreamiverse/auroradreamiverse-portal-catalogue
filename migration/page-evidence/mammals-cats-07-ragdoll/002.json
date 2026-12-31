@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  RAGDOLL - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "82a3a305c768fbe926dffb932081425727e176a6635b3892f34ec5e828e75e55",
+  "inputSha256": "1774f3536cd4568c0730dfe83c18f3bc20c9d8ce42b22a51d89765105194d7a1",
+  "inputBytes": 2607284,
+  "rgb8Sha256": "37222eb10256d3c22edbd5158a62f4ea602f1804658183ff22d2b8b78a014554",
+  "sha256": "21d8031aedecfcf7418af7a8bf1fb96fa884bbd7e8600464ffdf3938fa035ae6",
+  "bytes": 3415011,
+  "seconds": 2.7236,
+  "encodeSeconds": 2.2993,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

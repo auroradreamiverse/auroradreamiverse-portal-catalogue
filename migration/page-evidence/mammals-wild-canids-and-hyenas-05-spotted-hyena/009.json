@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Spotted hyena / Visual styles 06-10",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "d7d9008d21fecc60a32515b4fcd68e1d9286273c8e7bc1f44fe47569f90b08b2",
+  "inputBytes": 3308753,
+  "rgb8Sha256": "c5feeabc21a0b47a00b420aa9722e930567b8c3c8e8dacfe5842f232092e98fa",
+  "sha256": "e962e8ae8e80113aae94c8cd2fd980678619a3abb6c4c2e2776bbea3e778bb7a",
+  "bytes": 4039586,
+  "seconds": 3.5272,
+  "encodeSeconds": 3.0421,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

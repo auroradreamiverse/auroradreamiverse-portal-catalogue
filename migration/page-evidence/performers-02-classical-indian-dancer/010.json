@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 10: 10 KATHAK - VISUAL STYLES 01-05",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "d4de0ca9675176fd9a302d034df95a9c117e0f84718abd44cbbf637e244c450d",
+  "inputBytes": 3244887,
+  "rgb8Sha256": "40f9d8afa1d908b74366c489bac454bcae2c42c457ce3c43d162e4ba1edb6371",
+  "sha256": "ea6c9cb0199ff7e041b528dda048a920edeadc66a83d06cad68eaaa1d5df9c9a",
+  "bytes": 4253440,
+  "seconds": 3.9125,
+  "encodeSeconds": 3.4913,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

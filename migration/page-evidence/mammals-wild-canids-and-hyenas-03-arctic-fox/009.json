@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Arctic fox / Visual styles 06-10",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "703f04d64daa8187e0d7eaf9c91ee758c10d4e631ad169a9c9ca9c1df7c1ab38",
+  "inputBytes": 2584110,
+  "rgb8Sha256": "7f9cf0f3d68983f4b05fd4db58a546e1ca1185bab9b4755813ed0b58bba8fcec",
+  "sha256": "0eb6e1becd6652173aec6ab76dc52516444a8c1c60b283dac9495145be4bbaf5",
+  "bytes": 3328922,
+  "seconds": 3.4882,
+  "encodeSeconds": 3.0906,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

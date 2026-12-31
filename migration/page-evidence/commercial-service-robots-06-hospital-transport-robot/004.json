@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Docked charging form",
+  "sourceSha256": "0c0165c13546fdf5558c76fba8f56767216b2f2cc346891bcde1822ebdbb986b",
+  "inputSha256": "3bd8b8d2158750cb371dfffdb40e50cb0025ac71e961d00f9f549e59a477e09c",
+  "inputBytes": 783014,
+  "rgb8Sha256": "b58f9f705ab45602a834d23bc3d60e803e12270c5617bb2ad27db22efff307f9",
+  "sha256": "164749712210d995e06971a972c4b08935b553c2dd063cae70d2e80d7d6974cb",
+  "bytes": 1311723,
+  "seconds": 1.6461,
+  "encodeSeconds": 1.4203,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

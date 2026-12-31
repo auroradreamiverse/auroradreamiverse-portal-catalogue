@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Grasshopper / catalogue coverage and acceptance",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "9ae85cc1e6df152fec8ffde60935c479b5270609c264aa54c5210facece389b7",
+  "inputBytes": 540143,
+  "rgb8Sha256": "ed1fd6ce055edc91c1f7fd775bac751688c5391ddbbc3798b557f58c05b3361a",
+  "sha256": "94e00d94e1bcc1485e0fb07b61ab6d79f42d6e3407297a32930d99ec087d66be",
+  "bytes": 1333470,
+  "seconds": 2.6826,
+  "encodeSeconds": 2.3476,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

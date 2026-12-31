@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Reception robot / turnaround",
+  "sourceSha256": "91ccf5608905391705c1e42b94fea203ac8e33a53ba96c3030ce1d2d95d5788c",
+  "inputSha256": "dae1b2625c4ee5a7aaa85a3b2d467b8d16045b991b71156e4a51c325af8487cb",
+  "inputBytes": 804539,
+  "rgb8Sha256": "a53ca3d8772cfd4c8911472965c57ca2e52f3bcdf51398a313a56430d50a2890",
+  "sha256": "8820b7ea75ffb5d2a6d17bc16b44b9dab96c0a64cec06c04275809be7ddeaacc",
+  "bytes": 1402182,
+  "seconds": 1.8605,
+  "encodeSeconds": 1.5556,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Flying fox / turnaround",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "2660e81634c70a26878a39dcb79e54a9aa0263ed3191a289eaa72cf98bb19f88",
+  "inputBytes": 3195157,
+  "rgb8Sha256": "0caff13d3f775787d2e8cb46fff273a1bfd4c3fad4bb15ab8a8fa2587ddd6261",
+  "sha256": "b420d7bd83a225219d4aa810adc43d92ede7ade19cc4ae1887434429eb71e077",
+  "bytes": 4719113,
+  "seconds": 4.1199,
+  "encodeSeconds": 3.5171,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

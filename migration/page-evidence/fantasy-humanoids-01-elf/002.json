@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Elf / anatomy and materials",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "580bada1090308c988719a343516b944014e4b0e55faf680f96c6ba18c7347f5",
+  "inputBytes": 4438011,
+  "rgb8Sha256": "9ca8ee6abb2b68f3bb2e1a7b444e56f0f8fd94963651e27ed7fcfda9a22d2ca6",
+  "sha256": "cfa46a671c185a9496a37579db05752aef111c776af64dcae725ff9545752d6f",
+  "bytes": 5416857,
+  "seconds": 4.3475,
+  "encodeSeconds": 3.7713,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

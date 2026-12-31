@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Basilisk / rig and production controls",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "02d8781e8faba459964e3da9d1e9e577007357a1fbbf4865fbbd63bbbb087859",
+  "inputBytes": 589275,
+  "rgb8Sha256": "0dec810d5e0ed75977e8598bea02e35719f5ea070826e9153017a83e66824543",
+  "sha256": "bd5dd89c10c7783a5e9f3e8d41e6620172e00c141a2480a176030ced68d8f321",
+  "bytes": 1657210,
+  "seconds": 2.7933,
+  "encodeSeconds": 2.4049,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

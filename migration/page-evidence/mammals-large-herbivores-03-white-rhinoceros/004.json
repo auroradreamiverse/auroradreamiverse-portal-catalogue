@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  WHITE RHINOCEROS - WALKING CYCLE",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "d34a454bbf451ea6e0124b7a62ad9a5e20c6c9342c90496e784fe97f2fffbf6a",
+  "inputBytes": 2299429,
+  "rgb8Sha256": "e5924e051548f014344636d296e1fd21436b75840b3fa2127a64d91305a7ab9d",
+  "sha256": "27c1804c4d9b6e8dbb7575fd2b786209dc0ae17c7866aa33b63e4961cdb8cdcd",
+  "bytes": 2814058,
+  "seconds": 2.7062,
+  "encodeSeconds": 2.2993,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

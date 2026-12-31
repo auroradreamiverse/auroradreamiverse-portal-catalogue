@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Polar bear / gait timing and contact",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "8993b055550a8266748e654d0cc3c838ee21b627b509a1fa2083e6d49989ebad",
+  "inputBytes": 463616,
+  "rgb8Sha256": "3f44e30a0eaf8cc91a03990a0ad36b847054d3705e596bb747d986fadfd69801",
+  "sha256": "36e0b0ecc55173ef87205be5da91f4fa5c67d62e5c0cd4c316a997afd7cfacf7",
+  "bytes": 984206,
+  "seconds": 2.2994,
+  "encodeSeconds": 1.9566,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

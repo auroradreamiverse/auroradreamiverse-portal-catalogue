@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Water monitor / anatomy and materials",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "c682f627ddef5e725e5ee46b833660e49d92240f4b9cae47f9b02bed9aef8ec9",
+  "inputBytes": 5487709,
+  "rgb8Sha256": "4b98621e136801c3a8953563e5342f1564e067f5cf0ba82a730a5f50395eab1e",
+  "sha256": "c7f1c1dde30705c4f7fd31bdec31f1d40e9f8c078938204b8f2f09fbeca6e9fd",
+  "bytes": 6498900,
+  "seconds": 6.0613,
+  "encodeSeconds": 5.4467,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

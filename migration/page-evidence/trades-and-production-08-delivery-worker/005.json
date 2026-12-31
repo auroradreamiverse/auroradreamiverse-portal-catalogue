@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  DELIVERY WORKER - LOADED WALKING CYCLE",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "7eecf561ad5067d9b7741c3924f6847697d5c7cf7a70b33d0cfe2dc670628c5d",
+  "inputBytes": 1539284,
+  "rgb8Sha256": "7ba20c8edb37a9fdd5585b55d54dd4708ee6673ff614148d09d10cc01f88b2bc",
+  "sha256": "cd27f8bd1759c97d3254b7a595c14c25ef818a1559e3bafda861d4cb5a273741",
+  "bytes": 2449752,
+  "seconds": 2.7347,
+  "encodeSeconds": 2.4252,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

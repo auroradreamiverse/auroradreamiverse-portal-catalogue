@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  DOMESTIC SHEEP - STANDING ALERT POSE",
+  "sourceSha256": "1c92b23f9a05e1442dcff0935e103a440a2215048f4668e8b3e51a55ed1f1e28",
+  "inputSha256": "c255908bff9d585ec3426019a168266ad6a72b44d6658f10d8dae9e729c5f172",
+  "inputBytes": 2023185,
+  "rgb8Sha256": "97b3de7b3e429b8f75a1e3c6fd88eda184e03796a4ed224d196a81d1a9bbe761",
+  "sha256": "65f49ecec3c70f062aebf79faadb0593c43ade4f25a66994a996238774046f77",
+  "bytes": 2608324,
+  "seconds": 2.7876,
+  "encodeSeconds": 2.4201,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

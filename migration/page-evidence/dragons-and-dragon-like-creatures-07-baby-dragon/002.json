@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Baby dragon / anatomy and materials",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "d568f5ed9da7a05f5175f082200e3ce554c84006c850ab5bb61ec72bb90f71d3",
+  "inputBytes": 4715343,
+  "rgb8Sha256": "f5b2c0b32fdb6bf6b34ddba5807426b8cb0dfea0d0ff91cfe450da951b1ae705",
+  "sha256": "05b16f2d1144969bf9295f61464999c90fc29e0e4676b9c4efd184df2dc272fd",
+  "bytes": 5924055,
+  "seconds": 4.5307,
+  "encodeSeconds": 3.976,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  TRAVELLING MERCHANT - PACK CARRYING WALK CYCLE",
+  "sourceSha256": "5d281c1478e9d389f0f5dc1dd2bc93c662da45fe2318354c635a13b4bd99f95b",
+  "inputSha256": "17610762c862d7a474dc9a53860d43cbd5bb5cdc673d769cafef238a99b9302f",
+  "inputBytes": 2748010,
+  "rgb8Sha256": "5bdad04bad46126bff84d095e0b65545672de7ff94b1e4f78c9f10748c10c3c4",
+  "sha256": "bfba622408e3d83276462debf0d2074026e3493b0bc240d4bb01168917cee218",
+  "bytes": 3878849,
+  "seconds": 4.1344,
+  "encodeSeconds": 3.592,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

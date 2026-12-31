@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Grasshopper / rig and production controls",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "13f3470d0305f39e34fa1e6a3e48a0ef1ca8206ef1184e2357d8ccd6a258b062",
+  "inputBytes": 632055,
+  "rgb8Sha256": "6efa32436293bdc420835b0ca0fd7ba5cfaf0993fa16a763dab85329af9c5ba2",
+  "sha256": "ee1e5984c2e0cc8f26554e4a2653c2c7bafbe5f28211d7960b00c4ca9927cf26",
+  "bytes": 1529221,
+  "seconds": 2.8197,
+  "encodeSeconds": 2.4577,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

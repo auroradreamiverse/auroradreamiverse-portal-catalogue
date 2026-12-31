@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  SCOTTISH FOLD - QUADRUPED ASSEMBLY",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "1b9169148e0853c623f1818d0872a35ed11db60c147a736856187796a8dd6b9d",
+  "inputBytes": 2175385,
+  "rgb8Sha256": "610c078c319d7e4c41bb3b6c466273b9ffdb93596d499d59caa02e602295a3c9",
+  "sha256": "b2329af3c40089c94f4b6d4b77fd223f07fefc4192e9f8101eebf8ba46c4e388",
+  "bytes": 2762296,
+  "seconds": 2.9419,
+  "encodeSeconds": 2.5607,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

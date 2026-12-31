@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Arm-crawling loop",
+  "sourceSha256": "c787417c40ebc24ebffce96626b9d377ccee94d7c02d4da3c2bdcb0b1d0e0b80",
+  "inputSha256": "9bc04ac01b7f617470296eab71ca3fcd3192a4acfd41c71769e2b6ea3977a5d9",
+  "inputBytes": 6151924,
+  "rgb8Sha256": "f31c8d1a13496f5aab12f30376f7be6fac66b5e87ea3f8417c47270db87f253e",
+  "sha256": "a30aa62480f03d5510c84ea2b561ecff7779f41a3136087a497225b5aea8508f",
+  "bytes": 6805588,
+  "seconds": 4.9067,
+  "encodeSeconds": 4.3689,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

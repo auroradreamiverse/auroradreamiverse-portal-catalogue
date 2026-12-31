@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Common frog / motion timing and mechanics",
+  "sourceSha256": "dc60cd0ca2d91f1bc563e34791eee8e79cc93c0f86501943905a11a6cb004023",
+  "inputSha256": "cfd82e87e66d0912b33530705398df70aa27d1c6516a9ed51719c10f75db9f98",
+  "inputBytes": 625839,
+  "rgb8Sha256": "05348dfe5b066cd3776f12b70d9fb79eb09272245a73f6309fb1d0454a95054a",
+  "sha256": "3684e0b60d33c777f98d65c6e895262c83ff043f203d67d9fa4a3b52afe7c926",
+  "bytes": 1213714,
+  "seconds": 1.8882,
+  "encodeSeconds": 1.6323,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

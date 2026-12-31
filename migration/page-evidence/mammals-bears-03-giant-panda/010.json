@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Giant panda / catalogue coverage and acceptance",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "a65019b0f0309aff3f3ad369c952c93daca670f82c9cb6bfaba302b32d83a92f",
+  "inputBytes": 550805,
+  "rgb8Sha256": "43845fc954a5ea56252885d316b6835ce4eb03ad17d3e79d9ee4df219e74a1c8",
+  "sha256": "254cf5b4014f36cdf18dce98b2a3fd37f41af8ffd0c9b5dd017a73c97ed0c94b",
+  "bytes": 1495772,
+  "seconds": 2.3532,
+  "encodeSeconds": 2.0136,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

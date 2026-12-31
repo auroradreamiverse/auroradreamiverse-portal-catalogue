@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Tray-access doors-open form",
+  "sourceSha256": "49eb4f51bf35ee3750bd8ec6e8dad5a78345b6962d35169558088184ba299f18",
+  "inputSha256": "4dad3b35e4031f958d0b3abc8e89f97a93ff314c79074842049621277e2f230f",
+  "inputBytes": 1427387,
+  "rgb8Sha256": "c3611f0abf93d44f16902b5fa3f96fd8127952db233ee5d0897ff4ded3a23a59",
+  "sha256": "2d4bba188b610e00594a7feaeac0a55e823dddd68d5d4fb905c151f92536c38c",
+  "bytes": 2163588,
+  "seconds": 2.2023,
+  "encodeSeconds": 1.8906,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

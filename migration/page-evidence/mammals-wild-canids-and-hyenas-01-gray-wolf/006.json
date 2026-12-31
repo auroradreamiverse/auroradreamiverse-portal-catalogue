@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Gray wolf / Rig and contact design",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "63de690b3c94af532c6ba679a078209f5b582e8d474322c46803149e99a02f06",
+  "inputBytes": 658193,
+  "rgb8Sha256": "519722f1236b1310e49d06549877fe076240c12f7c79306ac8f080cfec56046f",
+  "sha256": "5f2a2eb0404d1d48d4e058ca4060a07650c6fd60ec1338d9827951403b73efab",
+  "bytes": 1405475,
+  "seconds": 2.1275,
+  "encodeSeconds": 1.8356,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

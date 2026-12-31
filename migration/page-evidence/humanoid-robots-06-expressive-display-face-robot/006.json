@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Expressive display-face robot / motion timing and mechanics",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "ef844228c23d393d5d9e66bf0870e85daf703b82fb819edca24f08c99b4cb7ef",
+  "inputBytes": 648052,
+  "rgb8Sha256": "f7bb523611413dc1fcbe5e0c104817434b8b9fdde13b7bd1926b9a7f733258be",
+  "sha256": "cdb2b4adbd749b0fab3125a63187d625c7d5470630e01607f553d64baeb43318",
+  "bytes": 1421957,
+  "seconds": 2.5872,
+  "encodeSeconds": 2.2901,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

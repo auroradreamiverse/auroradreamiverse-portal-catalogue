@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Prowling cycle",
+  "sourceSha256": "b1195996992579bc3b3eed3635f8a08829477af4dd082735b1cefb2165d2a756",
+  "inputSha256": "ec199222c68cbec7ae1703252223d089fc8ce422b1d42a156fbece19f6d2ba64",
+  "inputBytes": 1742509,
+  "rgb8Sha256": "9e180d3d82b9b18d9d899d7d6644000bcd06c971b285c5c0ab557a5ee7176982",
+  "sha256": "600faf5ff88d1ee3ad42ade7e68d0efb8b605607cf31f49d4cc443db34f14dcb",
+  "bytes": 2278273,
+  "seconds": 2.296,
+  "encodeSeconds": 1.9917,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

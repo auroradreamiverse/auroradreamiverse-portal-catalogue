@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Dragonfly / catalogue coverage and acceptance",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "7aab2435ad076332ef2dd489ee141feb43e6785144b10cb74d3e8d4667a3e718",
+  "inputBytes": 527649,
+  "rgb8Sha256": "b539355fbb960754a0e27fa33fd9b1f2f723b3dd128c013a7a37e138f7421fe9",
+  "sha256": "a92224b00c6c72ae5fd18f94adf5399a19b2fd85de1640f49ded464163d91928",
+  "bytes": 1331270,
+  "seconds": 2.6163,
+  "encodeSeconds": 2.2734,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

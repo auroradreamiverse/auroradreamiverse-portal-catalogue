@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Ladybird / head-raised pose",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "e7a5a3b20f03657b8053a6169e7702ed6e72b7d12fbe8cb5af0077b75dd1af09",
+  "inputBytes": 2728649,
+  "rgb8Sha256": "c24c001a024ac51aafae382e65e195341cc7725e375b0a9310530015d3fd8ddb",
+  "sha256": "014e1018a92fbf1fe5e15f0251e12a10a9091500e266b35b3f1365031d7db4ce",
+  "bytes": 3864080,
+  "seconds": 3.5123,
+  "encodeSeconds": 3.0675,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

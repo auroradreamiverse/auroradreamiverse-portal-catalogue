@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Baby dragon / short hopping motion",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "cf024ace08a9ff71a2e9c5d9d5e463b701c468158ae21065e469a6b5775bbf78",
+  "inputBytes": 2763242,
+  "rgb8Sha256": "62ee871cc9404683c66243bd31107de7da909fc5dad54f7ac3fbf9304f78f20b",
+  "sha256": "838d9dedb3ebe8cd2cc2a44c94d32f7998758bd3c848693f7495420c9e63ee91",
+  "bytes": 3693205,
+  "seconds": 3.4273,
+  "encodeSeconds": 3.0042,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

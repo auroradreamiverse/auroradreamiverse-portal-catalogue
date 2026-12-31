@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: Identity and component details",
+  "sourceSha256": "4f73b9da825f4be45efc5bcfe9c0e82d5832adaec3c49cc02c7454b31ac97ea4",
+  "inputSha256": "4c6b3c77f580d047f691e77f17ecba0b1df3edd5da3755785232bda150cf62fd",
+  "inputBytes": 2952661,
+  "rgb8Sha256": "8875bf960e3c09bc5bcadc80a4d491047cb2392ea28854b86051c0d9714817bf",
+  "sha256": "71d807fa80b391d19ccb8b5e07b627ee5de5b72cfa39364a7fe87f31685e46f9",
+  "bytes": 3346695,
+  "seconds": 3.5801,
+  "encodeSeconds": 3.1134,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

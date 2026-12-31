@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Common tern / timing and motion controls",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "f0e0e8da2a3ee679fd679e9d61c71064db84b6a396dd1a57e16457f3e81af7b1",
+  "inputBytes": 876917,
+  "rgb8Sha256": "8d0178bb9efadac70799a610c013b4a997501cd3f589997b3ee08f8733bff89d",
+  "sha256": "63d63d28dc4709288269b930d21156c90f556bd2f451d0b68f57e322d99d1d88",
+  "bytes": 1802724,
+  "seconds": 2.3728,
+  "encodeSeconds": 2.0331,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

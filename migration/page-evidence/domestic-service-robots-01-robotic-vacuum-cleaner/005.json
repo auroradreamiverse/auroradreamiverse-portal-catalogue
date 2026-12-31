@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Robotic vacuum cleaner / brush-cover-open form",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "26966fad5958a15e23984535fcb5c39f864095370f1e5a485a605c702c09e95c",
+  "inputBytes": 2901919,
+  "rgb8Sha256": "8df2b7f3b2ac7d801948bd6dce176cc5820081a65f223444cb06211156d324e6",
+  "sha256": "44b12f9d471fae482be77fb2c3eb2f56a67fbdcabbe9fed0b6ed61e377287fa1",
+  "bytes": 4141239,
+  "seconds": 3.9428,
+  "encodeSeconds": 3.5603,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

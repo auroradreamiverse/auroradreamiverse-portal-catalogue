@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Beaver / contact and prop separation",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "e23bd541f461e28ccfa616c46d52e21aa9ee3626fb5afbc217d70c5672211207",
+  "inputBytes": 4958544,
+  "rgb8Sha256": "6632f89528606f1bfebb8b64aea7e71b7e2a0d0cdb65b42c9144827fa4b35b58",
+  "sha256": "aaeab96397cc4f55f4c814f8cceefd6729f37b2d1e57b91391eda7e24ea2aea4",
+  "bytes": 6001861,
+  "seconds": 5.6542,
+  "encodeSeconds": 5.0225,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

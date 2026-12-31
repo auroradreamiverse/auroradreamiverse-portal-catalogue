@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Tyrannosaurus rex / turnaround",
+  "sourceSha256": "f30d5904c2e845ba8a9ea3363f05f480c9e9c4482553674c1d03c5005b2d6bee",
+  "inputSha256": "8c6d31c623bc66eb62451a51882446c812084d57f72d104e942e765a319292b8",
+  "inputBytes": 1639258,
+  "rgb8Sha256": "5efe9a69fc32d25f3828be34fd59d15137555f360d024bef0b626e38b55d29e1",
+  "sha256": "f3ddbe077faea5e803e293eb3959177681f310dcbfabbf3fd54bae6ba762ab31",
+  "bytes": 2325661,
+  "seconds": 2.6579,
+  "encodeSeconds": 2.1965,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

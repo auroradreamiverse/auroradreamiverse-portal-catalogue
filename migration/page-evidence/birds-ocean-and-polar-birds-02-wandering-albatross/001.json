@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Wandering albatross / turnaround",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "1814165e8db9e91c6e5c3271a12044a37a425ecf51455a9fa933fe00ee6f29d1",
+  "inputBytes": 3515961,
+  "rgb8Sha256": "03ee5789a08197d021119236aa289fc78beeefe241452fbde708d16f1620ef9b",
+  "sha256": "cc60a28090d158a5ee1e4b017c622ac6d8bbf4848f407fb5f31ace98d9438b00",
+  "bytes": 5033762,
+  "seconds": 3.9628,
+  "encodeSeconds": 3.4457,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

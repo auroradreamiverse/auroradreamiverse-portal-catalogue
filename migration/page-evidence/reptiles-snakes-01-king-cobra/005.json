@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Forward slither cycle",
+  "sourceSha256": "810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74",
+  "inputSha256": "f4b918ee02aafb38b7a7731bef44dd89b6e24a0d9d98326ae21395541b11f1bf",
+  "inputBytes": 1039409,
+  "rgb8Sha256": "01ba2898e6b90f201d35004187fba13607b12325e984629d46d7e0deb547e0be",
+  "sha256": "bd570c2ec03a4139e7e1e7c497c819ad5dfdb5811d9631b09faca1488987d813",
+  "bytes": 1312698,
+  "seconds": 2.3814,
+  "encodeSeconds": 2.1136,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Bullfrog / identity and turnaround",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "1b635a329b3bb2fa654081c327bf030258fac156d644b169c3326393c9c995c1",
+  "inputBytes": 3587637,
+  "rgb8Sha256": "0049d880a9667a0b2ef66a61444896230fbb17016d7a025bdd78e43a2e2f8af1",
+  "sha256": "395a0bba7313f1780fc77399970761b33bd0b101cd105978a6d6787cf523072d",
+  "bytes": 4567310,
+  "seconds": 4.2025,
+  "encodeSeconds": 3.7099,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

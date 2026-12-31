@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  WAREHOUSE WORKER - VISUAL STYLES 06-10",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "a659d0edc265ba0d075eb7c588e25c16b6d91c1552951834567646c58e0bc62a",
+  "inputBytes": 2153194,
+  "rgb8Sha256": "f7b191ce1c4507a256a4e6c2c6c8a07c7e9fd506de041a1b90b24e82e3f7af58",
+  "sha256": "b614d76b6585e2df7a8806b7bb24e1932bf32e03f522162983bcbb804c3536b7",
+  "bytes": 3041047,
+  "seconds": 2.9627,
+  "encodeSeconds": 2.5645,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

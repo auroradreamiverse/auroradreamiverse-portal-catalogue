@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Scurrying cycle",
+  "sourceSha256": "0200725c0f7f33f2ad56a1752df65839513ec5ead0493d76e8b227fc84afa2e7",
+  "inputSha256": "b075b906c781a18fc0d958d599fb8fe2c611542e6e38a3ce25fb75bad30b6db2",
+  "inputBytes": 2780446,
+  "rgb8Sha256": "e26f45029378355298f21c926ef75be322c18d9728fd516b81ad733751ffc0b5",
+  "sha256": "b7a97a0022f27b2218ddb00ca70253cf35c65b7ed39c224b93265f85db8dc435",
+  "bytes": 3560111,
+  "seconds": 3.1945,
+  "encodeSeconds": 2.7038,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

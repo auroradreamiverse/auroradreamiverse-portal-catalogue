@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Pulsing electric loop",
+  "sourceSha256": "45314f6cbbccd6fc878a0ba00ea7da6e28c6bf42e75661ae58fb8120adfc34ea",
+  "inputSha256": "2a86f66e5484bf7fc5e0d2112827698b642b4fc367a2932e3fae0c14ec65443a",
+  "inputBytes": 1510562,
+  "rgb8Sha256": "9821dd6a28959a1760f3aff2d431fd229ecef3bcbcfdf8ea9ef15714884692ce",
+  "sha256": "2ad5e2fc9b2565b3721ea1c3b67f473d62f728ce3d82a2e7870f14d61291382f",
+  "bytes": 1857730,
+  "seconds": 2.1261,
+  "encodeSeconds": 1.8517,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Woodpecker / rig and production controls",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "443ab368c14be9316575ba513a590fb6f8cb5034a8bbe0d2158c19c1ee5da92c",
+  "inputBytes": 625274,
+  "rgb8Sha256": "ba1aa9c4d1b8e2aa9937d334ffbfbd18da5b03ddf3ed25372ccf8845bacc9a9f",
+  "sha256": "ee8514fa1f8ec6af03893433e5592a6d36e25e9678dfc4354d600a73234189e6",
+  "bytes": 1717705,
+  "seconds": 2.329,
+  "encodeSeconds": 2.0228,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

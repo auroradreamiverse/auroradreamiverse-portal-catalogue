@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Giant panda / walking key-pose studies",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "a62212d042ed4c92806b5afd83eb637ccc161341b67dcb5c0763a6dece950f52",
+  "inputBytes": 3371740,
+  "rgb8Sha256": "7a468c96db625a03bdcfec1c6f9142963541437578f7fc47859488401abfcb57",
+  "sha256": "2044c009bfe6ce4c1831d19277785e4366cf75e8e26da9c8c197d9d68c3cfaa0",
+  "bytes": 4277703,
+  "seconds": 3.5134,
+  "encodeSeconds": 3.0562,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

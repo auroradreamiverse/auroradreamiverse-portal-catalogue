@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Stag beetle / catalogue coverage and acceptance",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "4c2ba0346e98a25c9a3fca662b3cd5e414b1815db1a0f107a464e3f5e989eb44",
+  "inputBytes": 509431,
+  "rgb8Sha256": "84e2cefdbccbdadec1a52abf84ec8502460b4792c711b5ef21226947f6015409",
+  "sha256": "1a84fac109216758ab9c93ce0c7b15230a440c77bc3a63b6727f5ca56415bcd8",
+  "bytes": 1257289,
+  "seconds": 2.5148,
+  "encodeSeconds": 2.1668,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  CONSTRUCTION WORKER - CHARACTER ASSEMBLY",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "b6223cf917a5ce6573c147f6c30427da19d3865b816288459f3cc35816b47c8d",
+  "inputBytes": 2021951,
+  "rgb8Sha256": "37c5332f67b3fe06ff5e5a910d6b8c791ec2aee63bf1dac2a35e1e60dd9882e9",
+  "sha256": "6406710b7fe59826260ba79ff10f2e3b8490c13939f6bff1fa944a80c4db8af2",
+  "bytes": 3198281,
+  "seconds": 3.4985,
+  "encodeSeconds": 2.9622,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  HOLSTEIN COW - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "99c132ba479c8d8569c7c51e51328cdc3514b3213ae87faa6c7b2dd4354f0879",
+  "inputSha256": "abda806dda0385167ba8ef5c5ca26c7eac8cbf71017a60cfc46eb244fdd2643a",
+  "inputBytes": 2167792,
+  "rgb8Sha256": "0b58627d93f06055bef7beb4457a914d90e0374bd761647bb19f55939946ea41",
+  "sha256": "5ed902ce748d64b68bd2b5b14e6b7bcd450c54b24f894c3fdcdc9f6e59d7f50e",
+  "bytes": 2890447,
+  "seconds": 2.3516,
+  "encodeSeconds": 1.9681,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

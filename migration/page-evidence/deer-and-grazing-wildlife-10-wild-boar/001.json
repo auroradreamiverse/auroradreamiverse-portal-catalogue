@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Wild boar / turnaround",
+  "sourceSha256": "24dbe2699b1a7e0541b30e249f160a18cb3c06829820db67555eced759f7f635",
+  "inputSha256": "517e0b837085c613d21fe6b2398828f634825c49c2d14394807cfd5044b994f2",
+  "inputBytes": 3375276,
+  "rgb8Sha256": "8934906a17a75e64371c6dff928df9f0cc450813ae5f84eec0da7acc88db10ea",
+  "sha256": "46398bdddf354712eaac6311bcd48306dfe065261c68cb7a0fd7fa6714c9844f",
+  "bytes": 4490208,
+  "seconds": 3.7249,
+  "encodeSeconds": 3.2172,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

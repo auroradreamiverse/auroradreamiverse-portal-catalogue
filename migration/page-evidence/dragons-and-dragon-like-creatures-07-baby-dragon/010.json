@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Baby dragon / catalogue coverage and acceptance",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "9c7621223b0ed58964c3ab3c7e4a349d54a78a11bc35d0257ff06ea3c9a41d46",
+  "inputBytes": 605862,
+  "rgb8Sha256": "18e5571fd61e89054be33febe67b76c1e887f9e5213ed9238eb225571c0740dd",
+  "sha256": "2fde9e0d99af3105f9a8bd33b080c64dc78b89251f1ba604daf6bb39e8a5ccd6",
+  "bytes": 1983260,
+  "seconds": 2.3502,
+  "encodeSeconds": 2.0094,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

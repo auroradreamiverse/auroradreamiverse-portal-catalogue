@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "id": "mammals-primates-02-chimpanzee",
+  "pageCount": 10,
+  "reportSha256": "8b9c595239fa5128d57e6fcbf619e8c85c11ff15860043822c5c58db707ce598",
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "checkedAt": "2026-12-30T16:37:33+01:00"
+}

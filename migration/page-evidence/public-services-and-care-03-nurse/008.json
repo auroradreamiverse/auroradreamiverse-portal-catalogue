@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  NURSE - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "9df6f1f5f019635077234c0ee7d81a68bbaa1091bf67449c485bb4a6af8aae78",
+  "inputSha256": "0e8d91337400275b7723d54e739b1b7aa6907fa429e581a8965b27f5e12d5a84",
+  "inputBytes": 525659,
+  "rgb8Sha256": "22be132807c5aa9abd6a309f289a9cbdb963c3351a6f9b675f82c9f8447c02d6",
+  "sha256": "52ddb6a52490ff8bbbe45144e5b945cd2e809f60cab2d6b130357584597be063",
+  "bytes": 1238951,
+  "seconds": 2.4625,
+  "encodeSeconds": 2.1526,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

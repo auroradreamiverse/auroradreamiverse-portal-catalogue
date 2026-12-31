@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Paddling swim loop",
+  "sourceSha256": "d6eda8e43fc9f804dcc4f3923478b9f3f814792b555f64205d24bad572faf954",
+  "inputSha256": "a008b0ca7f3545d7e02dfaf7b6051988940f331c37dc8ec549431e61da3c40b3",
+  "inputBytes": 3482574,
+  "rgb8Sha256": "e2a7287e82c0b983da8f929c8344fd93461cab59f9151974a2ff4519d7824f25",
+  "sha256": "f62d46d5f18cc8493c647b37822ac64e67d2ec118364748a95c68cce475230af",
+  "bytes": 4142027,
+  "seconds": 3.8424,
+  "encodeSeconds": 3.446,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

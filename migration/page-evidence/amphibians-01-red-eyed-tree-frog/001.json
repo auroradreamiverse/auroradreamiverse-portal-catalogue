@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Red-eyed tree frog / identity and turnaround",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "f37bb750b8bcafd2c6d8be929b2631bcd622d57c7a312fda784b5f14fd3a1288",
+  "inputBytes": 3471367,
+  "rgb8Sha256": "5341bb0c6d0880ec3616cc3b9fd95cbec2230d7be7ac3f5d9c1ee372650c1716",
+  "sha256": "8172af2a9938bd06003d6fe64aef93b8ec7159af00d3160abdf48bff2fd20d11",
+  "bytes": 4565863,
+  "seconds": 3.8404,
+  "encodeSeconds": 3.4159,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

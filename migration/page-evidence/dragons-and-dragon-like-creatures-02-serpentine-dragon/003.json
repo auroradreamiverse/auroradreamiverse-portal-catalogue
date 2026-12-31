@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Serpentine dragon / head-raised coil pose",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "ebdc68b0b2c89be0488817c9eb2b556afbcf260d4fd35e2e75456750d32a16c9",
+  "inputBytes": 3310119,
+  "rgb8Sha256": "99cc69bf4efb3a70a88551c3903e3d03554ce5719cd309fa4f4561ec7353003f",
+  "sha256": "99dad999b434d1eb6ddb701ba55ce4d5d637a1d582f47753f0197a30131504a4",
+  "bytes": 4474673,
+  "seconds": 3.9636,
+  "encodeSeconds": 3.4955,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

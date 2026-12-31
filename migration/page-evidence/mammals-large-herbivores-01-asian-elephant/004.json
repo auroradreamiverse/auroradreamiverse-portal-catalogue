@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  ASIAN ELEPHANT - WALKING CYCLE",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "562008bdfce50516876374da963b5a7479f9452340bc6dcec3bba16f9d98da32",
+  "inputBytes": 2670099,
+  "rgb8Sha256": "84f26303c5fac1762cf0992ca5c79c8988dd272ff70229216ba0dcbc249828d3",
+  "sha256": "77c79c44f0696391f40b8518e331a3ddf2f01cf52d4875d7608b16d0c0b5c83c",
+  "bytes": 3134393,
+  "seconds": 2.7299,
+  "encodeSeconds": 2.2996,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

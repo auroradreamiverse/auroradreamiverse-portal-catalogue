@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Stag beetle / head-raised pose",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "90fe915408efb84425aced182c80434ffc6fca3af3d18796ba58c46adc3fac89",
+  "inputBytes": 3764376,
+  "rgb8Sha256": "f3ed57c2c842459cf89993960666fa398ee8bd5c61880385ad4596e278d4f1e7",
+  "sha256": "60b567838fe568388c4282ebcbdb5d27cddbae6b249568fa259ad83baee5c962",
+  "bytes": 4987819,
+  "seconds": 4.1396,
+  "encodeSeconds": 3.7177,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

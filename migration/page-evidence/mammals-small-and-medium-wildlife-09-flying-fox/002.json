@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Flying fox / anatomy and materials",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "a1f4b0513254de509e20c27970e14c0cdddbb11ddd675858609b7b91d6289ca6",
+  "inputBytes": 5381318,
+  "rgb8Sha256": "421b3a19c82ecb04e5e4ae977841f388117b091abf2403466421e8f4b58a0317",
+  "sha256": "c8c0be62340c2f21580c2a3819b6d5f98181adb6727eb78891ceae598e64e22f",
+  "bytes": 6508418,
+  "seconds": 5.3598,
+  "encodeSeconds": 4.7011,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

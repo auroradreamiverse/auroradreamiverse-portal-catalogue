@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Multi-headed hydra / low waterline pose",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "ba2d8a1348a0d4833578ed0364d3f3eeff1fe600f4d6ed4380be7ea1c6bff978",
+  "inputBytes": 3573929,
+  "rgb8Sha256": "d7e3527818274c80c13411888caaf74366153995f55c134523daec7441567bbb",
+  "sha256": "a15e09d614aff24bf3e7a2d4a2215dc8567ce869d6653ad67435b90c04192784",
+  "bytes": 4835998,
+  "seconds": 4.1713,
+  "encodeSeconds": 3.7704,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

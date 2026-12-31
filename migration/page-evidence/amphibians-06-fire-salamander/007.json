@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Fire salamander / rig and production controls",
+  "sourceSha256": "405c54e3ee3f4a3e2b4b2054604848dec52b0d9071c166e3c938298128c052c4",
+  "inputSha256": "2fc6651cf305bbcfdf4da44e446e3053bcb8ec12df7af3b4357dd213c6ba9afb",
+  "inputBytes": 605122,
+  "rgb8Sha256": "7775d2f84dc3dbbe7cf91bb1dcc0ad351b827f597fb0d53cdc20e5168d6956f0",
+  "sha256": "55954ffc9bb226e958efda77acef2e81f59bf4303fa84cedcf7d5d0bed5401f9",
+  "bytes": 1487746,
+  "seconds": 1.9569,
+  "encodeSeconds": 1.7013,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

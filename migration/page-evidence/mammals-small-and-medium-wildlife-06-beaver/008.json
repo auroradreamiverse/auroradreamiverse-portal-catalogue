@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Beaver / visual styles 01-05",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "6237234a16d060e94a6b18f3bb40337298bd4d55b304519f21ef0b0bd3a0c69d",
+  "inputBytes": 5186357,
+  "rgb8Sha256": "020d71ba250dcca993f0cb5fa34ab82ad643be8c7bc15684325204e840f5c62e",
+  "sha256": "008b5668660747572505b3b5a947edc5ed64fa13a05d2d8b4319bf2b760ddbec",
+  "bytes": 6092088,
+  "seconds": 4.7996,
+  "encodeSeconds": 4.3219,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Robotic vacuum cleaner / rig and production controls",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "341533c3142339c557931874d8ae2576d0106ceeffba182e451ad3d8dfb71b51",
+  "inputBytes": 553239,
+  "rgb8Sha256": "77f8b1650916fd2b6418ccf6b4564a1e46c4893b67a8fc3ac34e79e8b292df27",
+  "sha256": "4d9f5f50191880caed2d584cf7fc111f57bb504a13a48711cdced0e5bc0c2929",
+  "bytes": 1493680,
+  "seconds": 2.3279,
+  "encodeSeconds": 2.0027,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

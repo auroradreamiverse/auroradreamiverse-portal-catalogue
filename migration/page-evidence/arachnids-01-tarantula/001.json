@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Tarantula / turnaround",
+  "sourceSha256": "f2adb7ae64aae0e8b18d007a45b64f18f524552865d73ca049e925f20554d9b8",
+  "inputSha256": "55b0ee8539b675d7a4e46abcefa4330dc7084500a8891a1282e99aeffe322deb",
+  "inputBytes": 2372414,
+  "rgb8Sha256": "25b2816bb08ff944f10b4245c057e7836664c95c9f266399dcb11d2527addf0d",
+  "sha256": "38122c109a1d9847aceb0da801a98845668006c585990d41e71abde5f9e94e23",
+  "bytes": 2929982,
+  "seconds": 2.6081,
+  "encodeSeconds": 2.1991,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

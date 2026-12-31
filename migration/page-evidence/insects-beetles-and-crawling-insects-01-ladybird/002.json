@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Ladybird / anatomy and materials",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "050fcf0204fd22e561d939bedbd72f7e34b867cae0880fa391a9ffc5c1f29387",
+  "inputBytes": 4430579,
+  "rgb8Sha256": "cef7f8e7659b91fe880a57744f15e7972485deb82abe4a830eadd593a7ebc1fe",
+  "sha256": "ec0218744b8795e8de4c6702cbf1d4b184c279676c5075cf6162fd18f5c717e4",
+  "bytes": 5401109,
+  "seconds": 4.903,
+  "encodeSeconds": 4.3566,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Contact logic and loop plan",
+  "sourceSha256": "e6250853b981be4e651aa2e280bfd47eb4eab4ee7e8ef4e1f40ff623103837eb",
+  "inputSha256": "1ed52257cc9daea4dcf469baf6f7b23fa5344bbaddd1cc630226cb3659a0f090",
+  "inputBytes": 2127769,
+  "rgb8Sha256": "775c8d7270d085648ba5cf07bb178912c208dcc0000e084dd16062cc67a07276",
+  "sha256": "c2394257d960852914e79b9ee5365db9d63161e534ff524daceb085cf0643daa",
+  "bytes": 2622073,
+  "seconds": 3.1102,
+  "encodeSeconds": 2.7661,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

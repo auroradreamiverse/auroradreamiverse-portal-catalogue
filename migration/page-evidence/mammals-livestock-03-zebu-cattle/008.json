@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  ZEBU CATTLE - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "192aa540c48175a5335c810d85ae9ef4cef318b0d749355013d9381d6ec44e36",
+  "inputSha256": "a859c40b6bb19db20379b6e5aea5074a3e9e2656caf180407bfec3f83a982202",
+  "inputBytes": 456110,
+  "rgb8Sha256": "0e0f78e424d18c5486f5212e503d81086b39ef0b843d4a94c032eaea7bdb1858",
+  "sha256": "95b9e879fecb18010bbcd228bb2a4824b88aa84179702f0e32c3267ba169be06",
+  "bytes": 1010286,
+  "seconds": 1.6331,
+  "encodeSeconds": 1.4098,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Kitchen assistant robot / mechanical details and materials",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "6b07e0847d26ed8242592adae253363a6e6d4d7048cbc41ea3c18e6cab34ab34",
+  "inputBytes": 3389443,
+  "rgb8Sha256": "23aeec33e92029cca146cbbfe1afb546869d138563adb0e39ede549157e8cf53",
+  "sha256": "96e5ab549585d786083d903463bfc450d0a4ba9f68dae2d30640ba05ac8aec69",
+  "bytes": 4555850,
+  "seconds": 3.9104,
+  "encodeSeconds": 3.4319,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

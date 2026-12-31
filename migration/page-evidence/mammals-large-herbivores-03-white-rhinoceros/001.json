@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  WHITE RHINOCEROS - STANDING ALERT POSE",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "4a5c406634a4023a249689d9e4d89197382e27a8f39bacf137279a41dff06c7c",
+  "inputBytes": 2362116,
+  "rgb8Sha256": "65c432e9e72420f7adea81d948048c302499b3496d11f8e019791d1820316128",
+  "sha256": "8fba296be96b092242d18949195b003b6ac857234f150990f0ec739401ef7057",
+  "bytes": 3203864,
+  "seconds": 3.4377,
+  "encodeSeconds": 2.9644,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

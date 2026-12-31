@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  ROMAN LEGIONARY - SHIELD-CARRY WALK LOOP",
+  "sourceSha256": "843eda42c5caf9b5657d03d3d9c30a10c4739ceb442e4c671cd0b4f46519da69",
+  "inputSha256": "09bb584ac1fac32c3811571156a47b96427a7bc9fbc60dd348da748898d007fe",
+  "inputBytes": 2119834,
+  "rgb8Sha256": "d78849564879eb6f740b5d394e6b7123ffc08e5b774efa7b8ad40f7b816e61ef",
+  "sha256": "5b775319cf332de878fa9d78aef6ffde4b8c1ce7daa7839ebacb5b1d59e9b04f",
+  "bytes": 3027075,
+  "seconds": 3.6424,
+  "encodeSeconds": 3.2784,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

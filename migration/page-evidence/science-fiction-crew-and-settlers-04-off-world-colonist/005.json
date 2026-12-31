@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  OFF-WORLD COLONIST - PROPS & FIT",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "276dfdf221e173bbfcaba6f19af77c77f7a9dd19545bc9a7d6459d79f9ccbc46",
+  "inputBytes": 1918968,
+  "rgb8Sha256": "543ca44da381e72408909e07e78a8ff04d940d3c35a27a46d3efbf121b53a1cc",
+  "sha256": "91349e0599a3a99a24f311f49fede1753286b64dcab2812c5786f03e663eba8d",
+  "bytes": 2945622,
+  "seconds": 3.2908,
+  "encodeSeconds": 2.8807,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

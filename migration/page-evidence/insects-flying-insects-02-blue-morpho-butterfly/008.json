@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Blue morpho butterfly / visual styles 01-05",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "6abce72bb8ab118fca75f02c184ca86bd43036f9b205ff658ced2014c0498e84",
+  "inputBytes": 5249897,
+  "rgb8Sha256": "04edf26fcd700954ae3fdc08ca1decc18a1a75602cbebbc4e71e32d8344676a5",
+  "sha256": "9895225c9e992d6b249c406f0202a8539c40568bae03d1a152b110f936bed975",
+  "bytes": 6032682,
+  "seconds": 4.8064,
+  "encodeSeconds": 4.232,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

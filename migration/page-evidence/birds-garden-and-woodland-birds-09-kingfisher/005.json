@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Kingfisher / motion key-pose studies",
+  "sourceSha256": "76042868be0b044a8f8e9e974e4b7a672ce0e115c1bc554a4a92cdf96cba51b5",
+  "inputSha256": "058eb7d442ef1df13343a7419553e5b1a2f2c3f2ce8ec0ea61e69c3bb42b0ef7",
+  "inputBytes": 3525763,
+  "rgb8Sha256": "73b1f1d7f7c961f0aa94c503186b5157651a8d3e798a7bc4cdb874a2f3519833",
+  "sha256": "a1f2f23ab41880d35eadb95b25858a80f794559beb0a7556fd626999480e84ee",
+  "bytes": 4530025,
+  "seconds": 3.7349,
+  "encodeSeconds": 3.3041,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

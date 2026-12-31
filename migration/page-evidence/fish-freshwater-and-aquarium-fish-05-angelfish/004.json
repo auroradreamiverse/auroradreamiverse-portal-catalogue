@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Turning geometry & fin clearance",
+  "sourceSha256": "1666ee8b6df4ea97e0368e649a4093a03ae0dbccfcf3ec7547bb349e36a869bc",
+  "inputSha256": "3b2897a6051da900d873ea5c499c3c14c620ded78a32d36194643ddcfd4918fd",
+  "inputBytes": 2261125,
+  "rgb8Sha256": "b18e1dde9ce8a52d82d64ea9ea41bb3392cd322e81ff293d52ca89b0d4139f26",
+  "sha256": "6b8f6e769efd65ce82802c4c6706eac6a62dc8cb997f6d91d34b98d7dfea1d94",
+  "bytes": 3389900,
+  "seconds": 3.7203,
+  "encodeSeconds": 3.2638,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

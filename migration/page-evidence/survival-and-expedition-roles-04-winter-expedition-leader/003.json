@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: 03  WINTER EXPEDITION LEADER - HOOD-UP TRAVEL CONFIGURATION",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "b493482ea812b2db8928825ae8ca91857938cf15b76d3c6ac9b8c9bd6a2f6535",
+  "inputBytes": 1950074,
+  "rgb8Sha256": "4ae3e566f89a69e1fa279fa8d13fb41f2a63d6c648fd67b3fc3aea0b7f3e20b6",
+  "sha256": "6c0315b4781e732def79d05a7bab922d52bf1cce7174ba8fd1b67c2ebfb99751",
+  "bytes": 2842279,
+  "seconds": 3.4342,
+  "encodeSeconds": 3.0638,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

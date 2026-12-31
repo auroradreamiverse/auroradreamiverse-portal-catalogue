@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Science-fiction explorer — fitted assembly",
+  "sourceSha256": "b0e05cabfb24cddd7d508783b45da16289b03354467a79d2cc4e619dcccbb9a0",
+  "inputSha256": "dcfb20bb80a56de56587b6d8fea6fe12f5838cc8b09de377e2755ecaa8ea2cd9",
+  "inputBytes": 3539942,
+  "rgb8Sha256": "0be782ca9fff9a8350e0cd32c1bdf77e017dc797963728ee5fde31ab16a37cf5",
+  "sha256": "564f4d2a735142d25c8ef4913aab9cf285c81cb1d381cdb4340bab7cdaea1165",
+  "bytes": 4562399,
+  "seconds": 4.0543,
+  "encodeSeconds": 3.5464,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

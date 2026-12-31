@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  MIDDLE-AGED WOMAN - WALKING CYCLE",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "27d43dddb63b0d1f3811dc08ea321020fb62b8fc7b664550409cfbaedcc57826",
+  "inputBytes": 2613350,
+  "rgb8Sha256": "4603cbd024f7d6dabf53daa07edbd1149113a4e2c7160ce1d17686fdc265b0e7",
+  "sha256": "45a2ec6708d904aab4d6e7dca4490e2be4ddb2a914450f2d255b0a46361e750a",
+  "bytes": 3679621,
+  "seconds": 3.5568,
+  "encodeSeconds": 3.1395,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

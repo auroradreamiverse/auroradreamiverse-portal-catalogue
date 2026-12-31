@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Leopard gecko / anatomy and materials",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "5a1de5cd1ef89c0837eccdb327b9ba67669cf4a747c4b22c1125c5fb547f6d94",
+  "inputBytes": 5473673,
+  "rgb8Sha256": "6c5db2dd1d981c5dc529ee9e3dc5f4fdbb2bc4bebf32fbc92e626091b532bd84",
+  "sha256": "93d681f6375e33d58d1ce55be6ad145df41931c387fdd675b69cd1a7a2820e18",
+  "bytes": 6512064,
+  "seconds": 5.8532,
+  "encodeSeconds": 5.2027,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

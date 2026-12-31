@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Woodpecker / trunk-pecking motion",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "df0bcf08f6cad76be7e294b0d137c3ae607fb743f153f9e28d9c497baaa84b6f",
+  "inputBytes": 4816969,
+  "rgb8Sha256": "94430a96b76c73de0ffd4c7e9f07a9a8769857ff643866f5b3bb24e0684ed6c9",
+  "sha256": "67f00a0aecab1a43bd8477051b870d2986b55ab5aeb5655a4f6339dda5ebd2d2",
+  "bytes": 5454577,
+  "seconds": 4.8389,
+  "encodeSeconds": 4.4332,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Red panda / static pose library",
+  "sourceSha256": "7b8c4d57a1456857588fd623a5d8f12f0b1d27b0378254d099cd19394f2af53e",
+  "inputSha256": "a25e0fbea2721815d4d8692f965eb01aa1c201f2043fa1e6a0e3c6ab6dbf7b5d",
+  "inputBytes": 5344110,
+  "rgb8Sha256": "018234e8be6874e8985bd52061e9ee73a423c4cc5ba68221cadc38a598f0d8cc",
+  "sha256": "9efcd82fc04e95001873049a6efc43ef9181ac487135aaffb73ec3076046385c",
+  "bytes": 6423698,
+  "seconds": 4.6401,
+  "encodeSeconds": 3.9387,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  ZEBRA - VISUAL STYLES 01-05",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "ed92444c3c9213f4a51a28993463df45c009dbc56e02d4d4b89dfdbda035966c",
+  "inputBytes": 1944757,
+  "rgb8Sha256": "c8b35b8c746f0859049a1ed36799dfaba121aa961246a7ff0eb37acb27d5904c",
+  "sha256": "4dcde253f8acb80f6e3ffba05fe55e3a81d20c0ab3f58919cd9680eff26debe3",
+  "bytes": 2302096,
+  "seconds": 2.5461,
+  "encodeSeconds": 2.2312,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

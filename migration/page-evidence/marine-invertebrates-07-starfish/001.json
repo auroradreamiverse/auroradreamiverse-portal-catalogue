@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Species identity & turnaround",
+  "sourceSha256": "5ebc23179dc082431f467dd067ca129968d1c326f7e794fc09f60259e482c489",
+  "inputSha256": "ea7563108913843d6bb5e7f6e317fee9ddb6360916f2a44fa928d9974cb3ee05",
+  "inputBytes": 2526259,
+  "rgb8Sha256": "5586a32a554642a981c49a9f018781fdcf8ff15865eece0e5d0cde1fa9239c85",
+  "sha256": "2fc70b83582dcb3c4f31b88d6fef7693b45d726a15b69c4b200cb4bdf6a51776",
+  "bytes": 3112984,
+  "seconds": 3.8129,
+  "encodeSeconds": 3.3629,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

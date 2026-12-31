@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Bearded dragon / catalogue coverage and acceptance",
+  "sourceSha256": "cb0b8b240a95be17f786ba7e334e0deab506e86c55ee8a1a1140ee6e2509f21e",
+  "inputSha256": "9dd2db8216101696086e54ff3e20874e605cf9ddd65b3ed599004c51a997e24b",
+  "inputBytes": 503500,
+  "rgb8Sha256": "c8bd1435f0c7af3868975a388a3921348e8c0f12c766012ab7e58262b9d420d1",
+  "sha256": "150e8c63dab30b044b497475e7d974bbe1d5ad9254dcaa7730dfaea71e8d7df5",
+  "bytes": 1452988,
+  "seconds": 2.3454,
+  "encodeSeconds": 1.9755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

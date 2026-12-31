@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Four-foot standing pose",
+  "sourceSha256": "f8091903a75f72ebf6d65afbd9e5ff299bcbd45068df92b6bf2780c54467bbdb",
+  "inputSha256": "88f03e478a43f60979bc50a6891c5aa164092378a6d9b6fb87cd56bead3184b9",
+  "inputBytes": 1886892,
+  "rgb8Sha256": "c6163a50c7099eafa01c555c68fd48570540b05e17055f660a393dd367d96406",
+  "sha256": "7b9eb856839c439f2c877614e2844a9841ecd999b4300745ed31cc0ca8c90af9",
+  "bytes": 2599087,
+  "seconds": 2.5766,
+  "encodeSeconds": 2.224,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

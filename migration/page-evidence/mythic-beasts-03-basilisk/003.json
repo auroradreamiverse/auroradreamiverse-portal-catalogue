@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Basilisk / crest-raised display pose",
+  "sourceSha256": "e5506366d4be0ebb91614d42d57de7f898c50008fb6a2e39aefca3ebef1a7045",
+  "inputSha256": "b9ae215efabb08c2b06f5b45196fd5a0823dcd894515aeddf2b13f8be803b85f",
+  "inputBytes": 2745791,
+  "rgb8Sha256": "cf3ce39b9590b49ed4dea0657f4351d96e8f6c2fe9a221aae311387a577757da",
+  "sha256": "0b403b91e5158c3c35e368fce857fd9c99346c732e886b34c664b58d68bafa8c",
+  "bytes": 3811411,
+  "seconds": 4.4013,
+  "encodeSeconds": 3.9397,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

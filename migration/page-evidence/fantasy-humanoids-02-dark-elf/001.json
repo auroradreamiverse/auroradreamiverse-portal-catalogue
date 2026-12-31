@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Dark elf / identity and turnaround",
+  "sourceSha256": "f40071db643db9efc8cd3eebc4182a4a0a38e10c6946ff51ec5b3f65ec124bf1",
+  "inputSha256": "e242aff4ff4ed311ed72d5c663603bc90f35012ef87c8c03fd1183e6caa71d95",
+  "inputBytes": 2737728,
+  "rgb8Sha256": "d29d860e3ff89485211ef331e44f32dc5b7573dd296bac9ce3356f860e695a55",
+  "sha256": "5409c100d34481df3abd3fefd499b128b0cc4ced6538789ffbebb7ebd26021a7",
+  "bytes": 4007188,
+  "seconds": 3.3314,
+  "encodeSeconds": 2.8786,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

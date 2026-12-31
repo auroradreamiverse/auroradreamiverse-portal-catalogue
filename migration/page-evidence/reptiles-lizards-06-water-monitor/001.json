@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Water monitor / identity and turnaround",
+  "sourceSha256": "851ee8eb48f344c6d8a9fb4609d0d01da77d3ef304b75462ce263a03f5c4f3fa",
+  "inputSha256": "4d6b1ddb2b2c20239570541fa0a49cf481f35872de1bbf235634e3f22e055824",
+  "inputBytes": 3891809,
+  "rgb8Sha256": "70af5ef0876f20cfe483737ee98a501ed4824ea092f8c745da9c6f76d7c7a615",
+  "sha256": "1dfb94b96c9ca16b428c31b268b9589cd92c53a2b16e6a579a1458f2fd2001f2",
+  "bytes": 5225006,
+  "seconds": 5.159,
+  "encodeSeconds": 4.5113,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

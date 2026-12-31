@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  POLICE OFFICER - TRAFFIC DIRECTION MOTION",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "7b78d269599f2ef46dd43c0954b7880a7081610759b87ca226b2e29c9ac05805",
+  "inputBytes": 2758945,
+  "rgb8Sha256": "f24cfdfadd3add1067b3ae5a4dc0f1d5f168f6098fb1e9b3177003d9d3c5be21",
+  "sha256": "80ab0646fd6c041576cab4638d9711437569e9e0f72c89e52240c2ca1ea9348e",
+  "bytes": 3601755,
+  "seconds": 3.5224,
+  "encodeSeconds": 3.106,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

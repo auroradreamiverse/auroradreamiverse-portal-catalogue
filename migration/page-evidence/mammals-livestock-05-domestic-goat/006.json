@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  DOMESTIC GOAT - VISUAL STYLES 01-05",
+  "sourceSha256": "19c9181266069c079df1e77fb14b5a372771b1edee4ed2354577ee51496a3664",
+  "inputSha256": "2ea85a4ac4facc6a7472829b5e7a74a486701235973217ae33ba5f6c0d431539",
+  "inputBytes": 1242344,
+  "rgb8Sha256": "ad609020560163a998a6579ec1f44dfe2ed6bd8cb01d047e87e8283cc9577de0",
+  "sha256": "5e8242446ccf2e06e8f1bc816034f4b53db3793b1db8fb97f972297b4a7019ca",
+  "bytes": 1613011,
+  "seconds": 1.8704,
+  "encodeSeconds": 1.5832,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

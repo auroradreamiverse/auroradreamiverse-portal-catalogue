@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  PARAMEDIC - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "4f974401ad094f7330cbfc1ad9b27aa2741f835322db17330c2cbd8f71d2af6b",
+  "inputBytes": 520896,
+  "rgb8Sha256": "00d3a61792e02cc8dd830a23dc0511c604acceec765cf344b3961109d046d958",
+  "sha256": "f965971a959fbf53dfc3b352f1e134dae5116769488603abc4eef55b856c22f1",
+  "bytes": 1255826,
+  "seconds": 2.7938,
+  "encodeSeconds": 2.52,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

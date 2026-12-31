@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  ASIAN ELEPHANT - STANDING TRUNK-DOWN POSE",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "caadaff65964d1a5324b2b4c33c2f10e7fb52b9af1d63c4e1d74f189656a4ca7",
+  "inputBytes": 2383112,
+  "rgb8Sha256": "0e3f21389727b2e150190f267814125b88668fc4ebd5d79c7ceb2a5b2f1efe15",
+  "sha256": "6500cc673769a9ea3f7051340c71534e12c3408c33d190823690cbbf02109046",
+  "bytes": 3318172,
+  "seconds": 3.2485,
+  "encodeSeconds": 2.7395,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

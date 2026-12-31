@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: European robin / preening pose",
+  "sourceSha256": "71d7c98a1d69297668f30776e649ec37f32bdc8c3a6b0be420eb98a281e7099a",
+  "inputSha256": "d93da4dae5dfe4051b8f6caa27e0061038bdc397e848135e67b4a4b30e7ab42d",
+  "inputBytes": 4282463,
+  "rgb8Sha256": "87fc69a13c33f5a791b214a278f370942918d9d07035c4117461d38e7575b76d",
+  "sha256": "62dfe3b487103ddacb8f6f0d4dd655966f8d633ff152c644185aa31d8b582fc4",
+  "bytes": 5091768,
+  "seconds": 4.8981,
+  "encodeSeconds": 4.34,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

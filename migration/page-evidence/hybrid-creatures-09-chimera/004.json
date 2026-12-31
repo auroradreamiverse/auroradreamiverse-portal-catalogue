@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Independent-head display pose",
+  "sourceSha256": "d38b37fadb40a8b31185e86b0923f2ff0942d5f3c826044edc60bd6893fc6870",
+  "inputSha256": "a2e21ebe0fe918571148f730707ed666ebe2e2367f3a92af621d77941d55ac66",
+  "inputBytes": 2358485,
+  "rgb8Sha256": "7a786921f7dd1beda2d573fe225bf127c8928e4701b9a130ac001638aba6a948",
+  "sha256": "94528fd2004328a19d5bde839c018a97e5e321fa8993ba7ed0fd070d19a0e39c",
+  "bytes": 3133872,
+  "seconds": 3.0752,
+  "encodeSeconds": 2.7075,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

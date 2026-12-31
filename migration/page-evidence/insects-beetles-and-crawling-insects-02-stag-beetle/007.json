@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Stag beetle / rig and production controls",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "0133a2463408074122edbfa62f13f9267bab7496235d5d0e459343b482e2e18d",
+  "inputBytes": 634331,
+  "rgb8Sha256": "fc9387b58df1b3f4782620603e4a211bb79f40cc21ef58cfdc60f571a4815a4b",
+  "sha256": "5f77ec0cb19d26173bec4891ac725bb1794d489e6af80cdf4a4a013b00ef14c5",
+  "bytes": 1474026,
+  "seconds": 2.2851,
+  "encodeSeconds": 1.8917,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

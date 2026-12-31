@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  TODDLER - CHARACTER ASSEMBLY",
+  "sourceSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "inputSha256": "2d26d06653cb875fdd96fb2cc833f259b27d4c7707c9e8b332268ad4bc69764b",
+  "inputBytes": 3161820,
+  "rgb8Sha256": "ee5b3b9473a2d0e2c765117f6909f52f191e6e16d9a5bc82c7ec4b3d84485b01",
+  "sha256": "25abc99a0cf37456dd815cbc0afd419f51a16a228a218ab01b76d720fb2d1362",
+  "bytes": 3865520,
+  "seconds": 3.2492,
+  "encodeSeconds": 2.8078,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

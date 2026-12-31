@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Orc / seated resting pose",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "12715da8838ece06af72d2a8cd8ca0cb3b70c785469027a98ad71e9f14ed038f",
+  "inputBytes": 1780971,
+  "rgb8Sha256": "6884c3cd64032048c163b7bd958f6622943e6ae2bdc36e2c5c406bbe55bea419",
+  "sha256": "3b029ea13830ea048590954ad95fc3c75278aa693be0b7895bd5bb7cf8f88d45",
+  "bytes": 2581608,
+  "seconds": 2.9665,
+  "encodeSeconds": 2.5417,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

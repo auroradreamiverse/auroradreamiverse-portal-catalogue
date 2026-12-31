@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Meerkat / timing and motion controls",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "238551b44757ab4533bacd6258b04d6a5704ac23bcc5a5af20c6641f47d62633",
+  "inputBytes": 459134,
+  "rgb8Sha256": "d0d1fd2eae14cba9ce93e17acbb1ab94750121d3ee4a63cbf6ef358039f5ef30",
+  "sha256": "fbc6357407cc88369c1488f82e2694f9822a6a40718e430f22989ac4eaff95db",
+  "bytes": 928156,
+  "seconds": 2.1882,
+  "encodeSeconds": 1.9105,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  OKAPI - STATIC POSE STUDIES",
+  "sourceSha256": "200454a01d6c8f6fe9ca6b82144ff039e0e1b06c9590af7be39f222d3326485a",
+  "inputSha256": "743326d9336758419c2f101d288abd2b2b807a925e6fe4ba4bfd0e256dca192e",
+  "inputBytes": 1916103,
+  "rgb8Sha256": "e8371f2d31a707ad490f824bb689adfa6f9a54685d05357f27beab230e5c882c",
+  "sha256": "daa4814791e20202d958f2a92c0a3689e863bc33d870089997f4b6854869fda1",
+  "bytes": 2616685,
+  "seconds": 2.3492,
+  "encodeSeconds": 1.9495,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

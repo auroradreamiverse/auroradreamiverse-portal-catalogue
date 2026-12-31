@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Griffin / turnaround",
+  "sourceSha256": "675069534ecf51da7de68a590356d2b72cecde79b519d15a5e1246cba4c26fb5",
+  "inputSha256": "3ac7b7e03a9261abf507cc0828741e7e5c1c4016baa31744f1b9f6d53f31c11b",
+  "inputBytes": 2129203,
+  "rgb8Sha256": "1bf4bc763b3732339ce20a069d2f222452004a97e71dfc0161fdc878d93b5108",
+  "sha256": "4f636622602da4d718b3d2f635adf198c2e63148a31e1528aa21a35039536877",
+  "bytes": 2617828,
+  "seconds": 2.875,
+  "encodeSeconds": 2.4668,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Wasp / identity and turnaround",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "4e41a103bfbc983d0b46711df38e7a44377d5ed448e5617e2302da1872eda4f5",
+  "inputBytes": 3471047,
+  "rgb8Sha256": "8b5fdb61dd3c562a5e0a8f5d9bcf7e0f66da014779447f34a8f2cd7775bc8fee",
+  "sha256": "24c781a715513fd7d0e2ccf4480204cb4b218ebdc94321a905c2a1a835d39cea",
+  "bytes": 4606785,
+  "seconds": 4.9541,
+  "encodeSeconds": 4.3681,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

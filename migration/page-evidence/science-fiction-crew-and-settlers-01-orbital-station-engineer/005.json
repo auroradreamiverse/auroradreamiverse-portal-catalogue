@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  ORBITAL STATION ENGINEER - PROPS & FIT",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "b4254c7a939b2e2edbb06158402b1607423d86b59751483bcea5d1079b995fec",
+  "inputBytes": 2377880,
+  "rgb8Sha256": "b50dad623f2e594e8123dde061553b792af9c4b00c71de8b8edb4d892dccc7ac",
+  "sha256": "535039abbfc77bded49b009c975be198493659e0fd3fb7c6aca832686cc8aac9",
+  "bytes": 3289458,
+  "seconds": 3.4689,
+  "encodeSeconds": 3.0748,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

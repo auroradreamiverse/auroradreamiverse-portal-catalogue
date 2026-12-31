@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Beaver / static pose library",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "1b04ef14e7b559a7d47cd3bcc05736db90c1d1e9b68095f3210a7570baf5a516",
+  "inputBytes": 5858054,
+  "rgb8Sha256": "8f134efec38512f30a89dc1615825e3a164dd557854f93958eace7449f93fac7",
+  "sha256": "0a743473eec6f76556122e4edce6757b0b736fb2506f181686762132e66c8085",
+  "bytes": 6615752,
+  "seconds": 5.3926,
+  "encodeSeconds": 4.7427,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

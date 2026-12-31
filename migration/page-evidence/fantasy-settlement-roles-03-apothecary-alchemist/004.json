@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  APOTHECARY ALCHEMIST — PESTLE MIXING LOOP",
+  "sourceSha256": "89d6cc62acc81b81c1d77718fb419009aaa5087117a2ef6095e27b7bfeef3341",
+  "inputSha256": "d5784960785c9bf0ca833c33117c1fbf1748d9c181cabbb9e579fcfb94ff3d55",
+  "inputBytes": 1990050,
+  "rgb8Sha256": "a72606a50c89669cc8df59d65805eb5d49570b244fd5f32d7fd0a461db3c57ab",
+  "sha256": "10140070f5ad1c36e0957f1908dc7f8e8368e663d52bf2132054f58811e03bde",
+  "bytes": 2602235,
+  "seconds": 2.81,
+  "encodeSeconds": 2.4686,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

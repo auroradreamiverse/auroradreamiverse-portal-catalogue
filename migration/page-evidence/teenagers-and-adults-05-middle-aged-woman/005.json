@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  MIDDLE-AGED WOMAN - GREETING HAND-WAVE",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "dd0fa970329a05396c91396f0452e925c3513d49bbbed970d3678f7dfa95ab84",
+  "inputBytes": 2830867,
+  "rgb8Sha256": "bd12efc1a8379ad0d2b9fd814c2e0758788343826ce263fc9458a6966221b10d",
+  "sha256": "761f5fec5707cab4a6f47f4921435ccd82593dace04fec7bc121f667f6e40464",
+  "bytes": 3838541,
+  "seconds": 3.8223,
+  "encodeSeconds": 3.387,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Moray eel / turnaround",
+  "sourceSha256": "12d12786b77d1d3202778b61414250a171795b5f861cad913526b323bffc8a11",
+  "inputSha256": "13a444e0d6ec59769811bd09b2dde4dbe636190a31ed1bb597fce6aabcb3e112",
+  "inputBytes": 2345886,
+  "rgb8Sha256": "314741c0eb4753285520422d7d6bb5dd5b3333c32a4cb4a007f3ed5cff457129",
+  "sha256": "39038b9873ac4c98ad27ec324ffcb5aac7f07885c33db285c1c9a918d34e002c",
+  "bytes": 2825364,
+  "seconds": 3.2815,
+  "encodeSeconds": 2.8486,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Swallow / catalogue coverage and acceptance",
+  "sourceSha256": "51b01d86fae9fdc4bad6ea2b20b99fb366993023777bb0948c812bf9a2a755e3",
+  "inputSha256": "0658708eef209f190013a8167a693a459494586ce67e44a5e8d6e9f09553ec39",
+  "inputBytes": 551760,
+  "rgb8Sha256": "7866b17bb09077a92629b6445a00bdae7e32087168331c41813406f0efae8900",
+  "sha256": "43b5d46ed3881319f83d7c3935005d7ec9c924ca43534ae531330fe2b8a00341",
+  "bytes": 1634209,
+  "seconds": 2.2069,
+  "encodeSeconds": 1.9123,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

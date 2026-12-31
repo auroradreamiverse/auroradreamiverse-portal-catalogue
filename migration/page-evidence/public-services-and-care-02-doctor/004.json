@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  DOCTOR - CLINICAL NOTE-WRITING MOTION",
+  "sourceSha256": "5433dfd25f7971cc21f9fd00aa44cf2092974d52e3531a1b1d117cc11d3fe06c",
+  "inputSha256": "8c435797dec7e20e14c33b0e25573e12ea6d1140783a982793444aaa7c7a1c4d",
+  "inputBytes": 2917789,
+  "rgb8Sha256": "38799b251a54f8ae1aef6ee5d7d959b411baa917e9075efe33292d1b30d45085",
+  "sha256": "ed420fe46f8966f623c1cb52d4fc58b2a25e4b8ed2b0339a68c2f91b3cb16abc",
+  "bytes": 3770610,
+  "seconds": 3.4957,
+  "encodeSeconds": 2.9905,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

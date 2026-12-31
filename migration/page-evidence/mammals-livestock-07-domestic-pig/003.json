@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  DOMESTIC PIG - FEEDING AND RESTING POSES",
+  "sourceSha256": "deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064",
+  "inputSha256": "0a60c2a8d9e1aa295c7131cb53b26f4ec1f2b6165a4719d4d4f9c51a7bd0ca49",
+  "inputBytes": 2374604,
+  "rgb8Sha256": "3e20570625cd2221c357ef202bfa8d6ef9069c906bee9dce8eb92f2471e17f46",
+  "sha256": "6c155f30f925ad5bf654d7f1481669a81f4f6b1965341a9a7767a8ff200a1606",
+  "bytes": 3091173,
+  "seconds": 2.7961,
+  "encodeSeconds": 2.3933,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Grasshopper / contact and independent surfaces",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "7fb5a35f710bbce2b4bed8585fafb09aee86408addd1363845d20e7184cd7058",
+  "inputBytes": 3010520,
+  "rgb8Sha256": "3c99e96080558779da1c64e5a751a0a1fa45e96b0cc2681db11a2b8511a01486",
+  "sha256": "acbe7e9d6d6c8146ecdc3ed60b95550455d83559cd40b62a1f39afe28c178049",
+  "bytes": 4359723,
+  "seconds": 4.403,
+  "encodeSeconds": 3.9124,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

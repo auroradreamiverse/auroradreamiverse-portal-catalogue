@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  VACUUM MAINTENANCE ASTRONAUT - RIG & MOTION TARGETS",
+  "sourceSha256": "e016af394c2de62a7735b710116322bf142940de4ba9b712bee4c7b4c703ddf2",
+  "inputSha256": "b4a7835618dc63f0679a1ad4f9c72fc029250c5e39537a3f1fb641940cc36a6b",
+  "inputBytes": 582672,
+  "rgb8Sha256": "3cab4060b8893d25908429ca6b11276ac6937dc300eff50dbc1da407989a76f5",
+  "sha256": "01316a39c831adbc71807eadd4093bbcf7b5d4781206bb381466d0407ab255c2",
+  "bytes": 1447392,
+  "seconds": 2.6382,
+  "encodeSeconds": 2.2675,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Stag beetle / walking cycle",
+  "sourceSha256": "014a0bbadd5f8d9695b8da64387a95b4c84668b52c885dcd99cff2180f876baf",
+  "inputSha256": "e1e2da3f19cf051d5ddd69a76b5d569a79575a4fab8327adea34cf930499bd9f",
+  "inputBytes": 3851041,
+  "rgb8Sha256": "04a8042affd6162eaa4184fbf7626874c5d639c7dbfba00502410480b3adc39f",
+  "sha256": "a75814810bde41ff5e0f48cca24cf0583f62ce4e98ca180e8ce1d0dc118e81bd",
+  "bytes": 4397935,
+  "seconds": 3.9876,
+  "encodeSeconds": 3.5372,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

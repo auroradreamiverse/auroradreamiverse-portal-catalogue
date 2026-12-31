@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Sideways leg contact and shell stability",
+  "sourceSha256": "85b6601f4c3cc5f59d0abceb4c45669c5a44e3356178b8ffee15883bbacc90f8",
+  "inputSha256": "771c714206c6fd489684c1bad67b25fdef03b02d9f95abf3f17726a1edd80dc1",
+  "inputBytes": 786636,
+  "rgb8Sha256": "ed0b7d6e9415f46709d12e81dbac889cb3027f5cf879cd74369c860125ba8463",
+  "sha256": "a4d493bb708ba569d0355c205ebe3e47989ae1c977d36fa158e6cef59c88cb8a",
+  "bytes": 1390502,
+  "seconds": 2.7719,
+  "encodeSeconds": 2.3967,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  SIAMESE CAT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "0234a3a33264dcc057365dbae7c6e55b8d99de50f0e4e51eece6c621497f7e7b",
+  "inputBytes": 2519431,
+  "rgb8Sha256": "a740745467eb18e239c40bf82d1d24c3911dfe20f416cd0589c9aed84e8b27b3",
+  "sha256": "d2d5ab2e87491a19437cc1bb171c106b7fac334b1a0cc1b0494c56388e32b9b7",
+  "bytes": 3303147,
+  "seconds": 2.9803,
+  "encodeSeconds": 2.5154,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Green iguana / rock-basking pose",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "64220e0585b9c176496e5db61a19412e501b8092862a01c8f90bd3aea9930683",
+  "inputBytes": 3628101,
+  "rgb8Sha256": "71a9bf2cc15c2303c81ba6299f8180cb2288e37e020f17e1d843c11f4f372762",
+  "sha256": "18d998628677ec13fdd1f15b3ed8c6e3bbc4abdd9e2f7f946c56abd87ebf9144",
+  "bytes": 4641298,
+  "seconds": 4.8142,
+  "encodeSeconds": 4.2894,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

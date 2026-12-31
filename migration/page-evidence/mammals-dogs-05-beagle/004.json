@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Four illustrated stride targets with a separate native timing and contact plan.",
+  "sourceSha256": "d907427be5e89c20f02274f46bc413c77fe3ec3a5ea942a52ed9e02f6a77de12",
+  "inputSha256": "58269cd34e0773064a679e3efcbe94ddfbd6080b91bd594456427a29cd225a59",
+  "inputBytes": 2366749,
+  "rgb8Sha256": "25ecf12694f7caa3cc4612bea5f1390f6e1231a81b182a63ebc042e80f78590f",
+  "sha256": "15a692103dfabb022c699033a497e61371b0a24ecd4efff137b0f7038c291e78",
+  "bytes": 3146874,
+  "seconds": 3.3903,
+  "encodeSeconds": 3.0301,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

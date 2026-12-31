@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Sea dragon / coiled seabed pose",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "346f543c57ab62d757917a3c93d8c23ce8832e99d29233fed1ce5169b3df0c0e",
+  "inputBytes": 4240202,
+  "rgb8Sha256": "22ea899043da5dcc15182783bd3d4ce2cc73deab11d751519f4960171e8aee29",
+  "sha256": "9435c98815846c73c90010b2e0b63b970f97fbffc94739e7849911fb84f559c9",
+  "bytes": 5553490,
+  "seconds": 4.2944,
+  "encodeSeconds": 3.8355,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Common toad / rig and production controls",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "e9ce11ba0a2891731a2ffb0efda41f71b9a424454b167f6f834cf5223b486c77",
+  "inputBytes": 575996,
+  "rgb8Sha256": "2841efff446f92b74fa58275e6825202f884993e45145bb7fa3ca0536b3896c5",
+  "sha256": "6161885f29ad88e4a01215d0110843eef4ce6e74fe08552cae95c01901bbe4c4",
+  "bytes": 1439235,
+  "seconds": 2.1149,
+  "encodeSeconds": 1.8274,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

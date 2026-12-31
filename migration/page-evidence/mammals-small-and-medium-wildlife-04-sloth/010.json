@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Sloth / catalogue coverage and acceptance",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "3e009fc9562ffe8e72546dde7f171445701ae4d2cb14b200b4d1cf6da36383be",
+  "inputBytes": 545698,
+  "rgb8Sha256": "181edfacb0612ebd640f0f1daa068c7068cb72012e533313f3fc6673abd6e265",
+  "sha256": "fcef8c3ad5a108eafb104f86925b0f6ee5d5fbd26e46b3fd024e64c772074a7e",
+  "bytes": 1473506,
+  "seconds": 2.5373,
+  "encodeSeconds": 2.1355,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

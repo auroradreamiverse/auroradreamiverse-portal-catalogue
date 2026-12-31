@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Baboon / turnaround",
+  "sourceSha256": "5bde73c88f583f3f29d950795cf184e230440b06f4bd9df187e6c5b3d28db0bc",
+  "inputSha256": "dbcfba84ae2dd058cfc144f02860d54db0595aecf64e78936f1d55011f64b88e",
+  "inputBytes": 2267972,
+  "rgb8Sha256": "204ef18d8824e87bc62ef3b7d134bb35f3dc6e1ad6332c5357f98531ae242922",
+  "sha256": "9d4657542e781369190d3abb5a0bedd242b7ade9ede58473b3eabc33ef719a88",
+  "bytes": 2683730,
+  "seconds": 2.6119,
+  "encodeSeconds": 2.2244,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

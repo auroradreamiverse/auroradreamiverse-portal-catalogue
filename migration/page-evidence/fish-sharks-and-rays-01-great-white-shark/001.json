@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Great white shark / turnaround",
+  "sourceSha256": "297243405154957a2cccca99b48d7575a744c1048cfe3d36314cf19b28cb8fd1",
+  "inputSha256": "2d2b78224edc6c3f42c7930611cb5b0689629a4a7fd13ee26ea1a43f19f92460",
+  "inputBytes": 1152187,
+  "rgb8Sha256": "a22c70b43af0907a0ca0c9fc085e1ec9893a6f5aae2192497defa615ef87a7f8",
+  "sha256": "25b82ce407e9a4a72af38066d682bfaaa98af6c5926612916a5e095b9dfbf793",
+  "bytes": 1496587,
+  "seconds": 1.794,
+  "encodeSeconds": 1.5251,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

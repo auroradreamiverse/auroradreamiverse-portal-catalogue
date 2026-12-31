@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 09: 09  OFF-WORLD COLONIST - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "9b87ae10ec700eefaa2b134acf23464c8b782299de50e37afad022d17ee97722",
+  "inputBytes": 519062,
+  "rgb8Sha256": "5d4f4b02dd257cc0774ec2b65d6f72a5ccbe36d7d760ca1e4d0642ca56bbaaf3",
+  "sha256": "528b226b0be40721df16a1cdc23bf24f213bce01dacc6018dafaf5b378ecdbaa",
+  "bytes": 1243092,
+  "seconds": 2.6717,
+  "encodeSeconds": 2.3443,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

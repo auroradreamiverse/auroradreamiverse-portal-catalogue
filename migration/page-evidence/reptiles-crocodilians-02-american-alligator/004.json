@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: American alligator / high-walk cycle",
+  "sourceSha256": "c81b53cd868540f15101d579ab3b22fab500ceaeaf072d43d977334ddb950ab6",
+  "inputSha256": "12e53c50f67159258ea8c0460230cc6c3f57e0fa32fa7a5f688a60d47aa4d06b",
+  "inputBytes": 3778575,
+  "rgb8Sha256": "019804e7ee0c91b4a5a919b41d6a34484eb6e1158dd6e4d4b967a0565a163f79",
+  "sha256": "29dcd5ba67064bd6170a8c2aef25327394a4b7d3564c40c64be713bebbb52437",
+  "bytes": 4608883,
+  "seconds": 4.7332,
+  "encodeSeconds": 4.3066,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

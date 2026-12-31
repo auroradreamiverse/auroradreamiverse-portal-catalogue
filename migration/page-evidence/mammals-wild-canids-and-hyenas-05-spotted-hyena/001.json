@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Spotted hyena / Standing alert pose",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "78bbd7063f189cd6aca208ed79926279d92431e22ded03d74be4630ec2fb127b",
+  "inputBytes": 3684757,
+  "rgb8Sha256": "9f6126dce19db331ae05520abe5aa9a417354c878274666e33ff43f438d779eb",
+  "sha256": "387aec7e69536fe9f357c959d830e1fb355dc92e2abc18b8a2fd48b7494195b5",
+  "bytes": 5064350,
+  "seconds": 4.6556,
+  "encodeSeconds": 4.0854,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

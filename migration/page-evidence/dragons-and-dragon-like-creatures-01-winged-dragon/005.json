@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Winged dragon / fire-breathing pose",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "90e120c9ab936d7ae090afe7b744902ad785d5ef904b119a0535d470f8901d8a",
+  "inputBytes": 3248633,
+  "rgb8Sha256": "7e13bbd2677c9034a55ba5bb28268da8c9d3068651d1ee518cbdd622b371e554",
+  "sha256": "9274bf19ecfee2e821dfa9e61f6463d63ff5481d386f2f0fe0e1731e39601204",
+  "bytes": 4391453,
+  "seconds": 4.2332,
+  "encodeSeconds": 3.7495,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

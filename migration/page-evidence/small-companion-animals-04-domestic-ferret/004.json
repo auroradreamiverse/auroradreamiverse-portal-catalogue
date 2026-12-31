@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Bounding cycle",
+  "sourceSha256": "95f14003e703dd72259a45975954d1e04424bb75f0df8156b770a3462f295d5e",
+  "inputSha256": "a5e4f1b8d09ca46d003d0d7aa039fb91cd5f8100a7bda75ecf866a0684c0020b",
+  "inputBytes": 3080929,
+  "rgb8Sha256": "f9b731a3c6f90f8fbe2aaddd96c4db4d7a79bc60ec7028ef9d6ecbc994e6f40f",
+  "sha256": "a7b605d6f08f6a7ae25872c7288849e00a474e14678643a9f1c71cdbf92bc028",
+  "bytes": 3889915,
+  "seconds": 3.6373,
+  "encodeSeconds": 3.2411,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Educational tabletop robot / rig and production controls",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "7ec68b8a0cf89daedaa1af35131073b60964f0f978c3bb1d40959f280fe6e61f",
+  "inputBytes": 564270,
+  "rgb8Sha256": "40f4b30c0d551718b78e775a63486d7b9529a0417dd5a938f952dd2ace90e314",
+  "sha256": "c9f444945538dfdcb81eae0dc2f972d932a09a70e55baa7aeba94bb4a495d319",
+  "bytes": 1534238,
+  "seconds": 2.289,
+  "encodeSeconds": 1.9514,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

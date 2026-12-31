@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: 01  WINTER EXPEDITION LEADER - CHARACTER ASSEMBLY",
+  "sourceSha256": "e74ca92b619a5454ddd3c01a69748e42efd2bccda2f61994b6f6a2ec0607fd59",
+  "inputSha256": "4aeb7b0d92ce21ca7805b2ae2381fc10e1f3aa5327732aff163dc60f6cf9d373",
+  "inputBytes": 2127690,
+  "rgb8Sha256": "3694e29461662a07f153e1d53d8c003da44952aa15601c981eec853aba37075f",
+  "sha256": "5a09cb0ad7dc1479c0f41d54062d1b359899ff0d304beb6f05b8af8ed662c0c0",
+  "bytes": 3473994,
+  "seconds": 3.8274,
+  "encodeSeconds": 3.3382,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

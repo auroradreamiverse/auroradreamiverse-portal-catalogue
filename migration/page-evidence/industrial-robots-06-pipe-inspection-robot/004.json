@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Camera-head-rotated form",
+  "sourceSha256": "ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a",
+  "inputSha256": "1e248493fa1a2d835ea376eb30f4a48b2b68d906b89f9ac436eeb30151c499fc",
+  "inputBytes": 2037152,
+  "rgb8Sha256": "9c25569cd4f765e58812d335ed85bb41451153d3f28a1a09d4095e3e8d7caae4",
+  "sha256": "a145c92f63cb9a688d7bd7467220bff91ce5bf1529c15862c61437861130a8a0",
+  "bytes": 2753825,
+  "seconds": 2.9764,
+  "encodeSeconds": 2.5943,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

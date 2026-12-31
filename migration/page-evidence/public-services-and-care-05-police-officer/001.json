@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  POLICE OFFICER - CHARACTER ASSEMBLY",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "19650c0758339fe83af68fe6ea1ac0bd044c34798f97a53a79c7644d897c852a",
+  "inputBytes": 3180991,
+  "rgb8Sha256": "26c9d835c46ce7ec985b1e0fa8a1a7f3e02967ce502d02afeec3c0c658f47f23",
+  "sha256": "7c1eb9152e7474807d8d94a4b12843d1c6b6a2e05618640669e20bd030ace983",
+  "bytes": 4056135,
+  "seconds": 3.8093,
+  "encodeSeconds": 3.3017,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

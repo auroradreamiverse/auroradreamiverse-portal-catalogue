@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Goblin / seated resting pose",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "7ce589a36e5f9ea1e0e97d81122bef878465c23fe5cbfa84ec1b66839191f68d",
+  "inputBytes": 2209021,
+  "rgb8Sha256": "99bcd981a8166e4cb3a4d9bb3318d421695d2bcc6982fadbfcd9995d81b66cae",
+  "sha256": "8c4e6e5a0fec43faa556434e61451abf23160885317fc3736b30042b4c8f138e",
+  "bytes": 3246122,
+  "seconds": 3.7048,
+  "encodeSeconds": 3.2489,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

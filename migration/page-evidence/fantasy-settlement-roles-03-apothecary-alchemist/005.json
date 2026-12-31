@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  APOTHECARY ALCHEMIST — PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "89d6cc62acc81b81c1d77718fb419009aaa5087117a2ef6095e27b7bfeef3341",
+  "inputSha256": "54145f3c60d3e68ae5f007ed2a6921fd30ea74b4e58207941c7eab9ffb637f0e",
+  "inputBytes": 1215640,
+  "rgb8Sha256": "83f9260c7dcf879951c3bb49f8a7cc4c08dfe418f3b7bc0a354dad80368ad5ee",
+  "sha256": "6ebba48ae8b803d3d5dbb773f74d2ee8f69b7a6409843578e706dba0ae15cff8",
+  "bytes": 1780972,
+  "seconds": 2.1757,
+  "encodeSeconds": 1.8546,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

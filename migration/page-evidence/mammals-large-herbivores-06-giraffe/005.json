@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  GIRAFFE - FOLDED-LEG RESTING POSE / RIG PLAN",
+  "sourceSha256": "b4d152f6133290991bf8d84f3935b5cf68cf52e45abde74d324b3a4716b128f4",
+  "inputSha256": "8395dd594bce96580419af8eeae6e5c48c47f5323a766f5babf314d1db767022",
+  "inputBytes": 1063440,
+  "rgb8Sha256": "bbe8adc9454dd76109357730885bf76270b3aabf03c898798bd21753811752c5",
+  "sha256": "755c35d8768b896650fb99e9caef5aaf2e962fb9ff8a02beec63e99af1b50d10",
+  "bytes": 1695544,
+  "seconds": 2.0319,
+  "encodeSeconds": 1.7419,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

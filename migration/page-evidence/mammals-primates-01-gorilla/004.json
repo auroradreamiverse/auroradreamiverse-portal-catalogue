@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Leaf-feeding pose",
+  "sourceSha256": "af858e871d258ef56e710629223acc2a353ad062932a8fcab657106986531120",
+  "inputSha256": "98b63fa14c3495eb13c67068811b4a37d2cc3d14d58207bef57e507a21fd4337",
+  "inputBytes": 2049843,
+  "rgb8Sha256": "ed22cdfe6a68eb90fdfa8424b92364a4cdc47b82ac71af2604fb2412014f30a3",
+  "sha256": "33686683131eb1a314d38ef442102df1c3dde32909da819541b8ba2408535195",
+  "bytes": 2733294,
+  "seconds": 2.5519,
+  "encodeSeconds": 2.1878,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

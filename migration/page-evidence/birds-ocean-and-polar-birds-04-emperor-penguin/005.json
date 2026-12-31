@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Emperor penguin / motion key-pose studies",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "0ef50ce2a985dcc90c06acae43f4cf124d4a99a777c567413ed97babad07f9ae",
+  "inputBytes": 3803984,
+  "rgb8Sha256": "b971f941ca6d1a333c4ca3afd3c3de6a20fb8cf7b3bd2395c0ddee8fead875b7",
+  "sha256": "26e49afe9ea914982d5753e28a5c57618f88d806b0f3660119300a76925c887a",
+  "bytes": 4691785,
+  "seconds": 3.4754,
+  "encodeSeconds": 3.0452,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Expressive display-face robot / mechanical details and materials",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "fd4d169f23b0326f07fe1f5930c0864dea04f7d6532b80e2cce883f11277d975",
+  "inputBytes": 3554574,
+  "rgb8Sha256": "491cbd87cb388f63ce4aae71b1856a0844652424fe470b5309c20e007230d600",
+  "sha256": "af5c839148cf9f6cbf76d26b0351959109cc6ea540006cf1a0f4fe260b7b4a76",
+  "bytes": 4700995,
+  "seconds": 4.151,
+  "encodeSeconds": 3.6609,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

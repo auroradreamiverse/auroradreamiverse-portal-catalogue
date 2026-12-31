@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Monarch butterfly / motion timing and mechanics",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "cd7165cdce4219b1b05d06a4ce5eb20ee11e12aef277c6ada2f2244bfc933a38",
+  "inputBytes": 611763,
+  "rgb8Sha256": "0633c5cc8472bde68195c45a7f27aabce0d467bd5a0e133b88fc68fe8b7d7293",
+  "sha256": "8a8ba0ea1c541426af2bc9e690251a0e878809993cacff27846ee90fb7cc0e9c",
+  "bytes": 1336323,
+  "seconds": 2.8748,
+  "encodeSeconds": 2.5543,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

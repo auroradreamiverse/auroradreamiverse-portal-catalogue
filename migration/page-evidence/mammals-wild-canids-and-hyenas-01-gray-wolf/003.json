@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Gray wolf / Feeding pose",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "7fcb752537fcf1720ccf3f0193ab145dc92661878eec943c2cb0131b87d1e29b",
+  "inputBytes": 2749690,
+  "rgb8Sha256": "fa7404fcbcb1f9b3288f3d6c0c62ed277a2360fa55ab3a11b21f27b3c834d46b",
+  "sha256": "3629447fa3b3e026ad841c4ebff5615709f5766d8ba44aab4dfd55f9d924229a",
+  "bytes": 3908039,
+  "seconds": 4.238,
+  "encodeSeconds": 3.7199,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

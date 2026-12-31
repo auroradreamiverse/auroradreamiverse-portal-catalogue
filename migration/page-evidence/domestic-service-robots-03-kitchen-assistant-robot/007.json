@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Kitchen assistant robot / rig and production controls",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "39ceb3c5508278e7e49537374510f9a2e15e7715f5e21717e93bdfd69cad601e",
+  "inputBytes": 566023,
+  "rgb8Sha256": "7d7290a702919a0aa833f85edd7549bb2eafcc32458ce7bdfcd174345de81ce5",
+  "sha256": "5172d388da26b43a6d610f503819b6d147b55e221c94741100a3089f40c34a5b",
+  "bytes": 1522914,
+  "seconds": 2.4262,
+  "encodeSeconds": 2.1084,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

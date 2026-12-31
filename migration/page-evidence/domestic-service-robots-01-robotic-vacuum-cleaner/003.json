@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Robotic vacuum cleaner / floor-cleaning travel loop",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "49a21a4209d4e7bedfbf22bf395772cf202834b4196bd02954454fa1a068a934",
+  "inputBytes": 5007580,
+  "rgb8Sha256": "3b0fc0f9fa22bc2132755bca7fcb923465b35984924977052d04caa40fde50e3",
+  "sha256": "d4dbf7f180ec1a95bc309ba1734181133f01bc701f50d2fc1ddea96002b28766",
+  "bytes": 5911504,
+  "seconds": 3.6741,
+  "encodeSeconds": 3.212,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

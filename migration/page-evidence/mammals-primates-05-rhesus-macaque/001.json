@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Rhesus macaque / turnaround",
+  "sourceSha256": "25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a",
+  "inputSha256": "bb07f7da4adde4b373d7edf0013c61ead237097051f7f7f9dddfe60aedee69a5",
+  "inputBytes": 2349027,
+  "rgb8Sha256": "e3da91f9e04cd9f2567323e9ef162ce895b6fe844ff50dcec9847bb7045b5d5b",
+  "sha256": "651b9ccde6525d4809872f61de58dac62c3121a47c7559b86f015f5a76ecf357",
+  "bytes": 2818457,
+  "seconds": 2.4025,
+  "encodeSeconds": 2.0215,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

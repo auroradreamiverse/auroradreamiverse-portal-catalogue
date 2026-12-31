@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  FORGE BLACKSMITH — CHARACTER ASSEMBLY",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "82e67bc0bf3f2f84b964d30f468ef6e5bf65a00a930cfa80f47384fa1ba159d3",
+  "inputBytes": 2903181,
+  "rgb8Sha256": "0ac6760ab189f864e19d38f1c9be93e029bacbd66f356106a2054720f759cb1e",
+  "sha256": "96c4ac2a0059b0a744e367417275077671ec19cd53c78cc8e9b10f01ffd7cc9d",
+  "bytes": 3728572,
+  "seconds": 3.1153,
+  "encodeSeconds": 2.5951,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

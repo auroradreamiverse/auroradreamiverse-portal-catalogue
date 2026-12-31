@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  ELDERLY MAN - GREETING HAND-WAVE",
+  "sourceSha256": "7fa86a0a65c2f6e4d2915d357684a9d35d8543a7e7cad87fc218cbe6fe837f80",
+  "inputSha256": "249aec1d059f8eebeae3d4cafebce0c16337898f38ad112a33e458c88a8a6993",
+  "inputBytes": 2728514,
+  "rgb8Sha256": "f4a960c99360e36714fe92f61219c72fc56992b7051a7813042b82f25335dd4a",
+  "sha256": "e47d34ec957387680ee78cceedc2799dba4f32a2dad84916777f7380d825349e",
+  "bytes": 3874974,
+  "seconds": 3.6774,
+  "encodeSeconds": 3.2962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Child adventure protagonist — fitted assembly",
+  "sourceSha256": "f92bbf1c007683f43816900351190f8ced115276f7c6626333758ae154d9b174",
+  "inputSha256": "bc931857d333b16299344160385639e7b3565f7b9fd511c8e56fa703f20ef4d1",
+  "inputBytes": 3369179,
+  "rgb8Sha256": "30da1bdb22c9b40b199d6e2e608bc60b84a0e78cf4808a4b6f4189607dc50d12",
+  "sha256": "2a9a11a1b57b80281691cdc7d4cb3d675acf10a4930d9a7a611cae5e7a03a96e",
+  "bytes": 4354919,
+  "seconds": 3.6382,
+  "encodeSeconds": 3.181,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

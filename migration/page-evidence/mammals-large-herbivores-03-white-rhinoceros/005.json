@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  WHITE RHINOCEROS - CONTACT AND RIG PLAN",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "9be485e9eff1e225cc81803c9fa924bcb2c02080f6fc574d9be33801083dccf5",
+  "inputBytes": 943537,
+  "rgb8Sha256": "3c0e17cf3ae87dec5b14dc6a061b6e85d9edf074978b7430cb9f9827075d180e",
+  "sha256": "0790e108939932e92f3396e4ea8aaf55b76a349c0609a3c5589f16ee2429c784",
+  "bytes": 1686557,
+  "seconds": 2.1541,
+  "encodeSeconds": 1.8745,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

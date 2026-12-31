@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Goldfinch / catalogue coverage and acceptance",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "ae4d463fed6ad56eb52f92ae0a67acace34df422df14357de8e5fe841a13bed6",
+  "inputBytes": 560106,
+  "rgb8Sha256": "4c62be8fc5adaa76f69c5bdf9942b7d3064c6e675e31952d8c43a57c59fe26bb",
+  "sha256": "3d0b8879e161e9ff7cc8e60d0a1fc700fb6c772a4f1463a81836e6ce5f76fe2f",
+  "bytes": 1603738,
+  "seconds": 2.283,
+  "encodeSeconds": 1.9584,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

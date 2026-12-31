@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Sea dragon / surface-emerging pose",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "a4c542a85bff10aea232ee772ac383f4477d1bdeffa0264e3a42bebb7afa2dcc",
+  "inputBytes": 3831060,
+  "rgb8Sha256": "a82e6ead603d04371b7b3adb4e042fe92f0f447f927c0e998de78bb12845b487",
+  "sha256": "8c9f6bee4befd4907672162bb551726aeda6b221f892c79e9df025129cead3fe",
+  "bytes": 5058598,
+  "seconds": 4.1519,
+  "encodeSeconds": 3.6614,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

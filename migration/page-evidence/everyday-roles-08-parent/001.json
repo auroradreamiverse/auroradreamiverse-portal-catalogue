@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 PARENT - CHARACTER ASSEMBLY",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "5c9b3dec47cc8587cc5d93a0dd7b0d07f192f3d3bacb9c185193f22de725ad37",
+  "inputBytes": 2207499,
+  "rgb8Sha256": "2467318498b9eca23a4b682c0b5d81c7f200c695747a944ac572a8e83b75493c",
+  "sha256": "6b33f45288744bacb3a58ce564719c3e6255f7f49587680b3bd1d2b423d5cf4f",
+  "bytes": 3276473,
+  "seconds": 3.716,
+  "encodeSeconds": 3.2384,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

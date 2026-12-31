@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  ROYAL ATTENDANT - TRAY CARRYING WALK CYCLE",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "e4e4847ce6c58860dfb916e71523396202b5de979bf21c46cc5a9c11f4d95750",
+  "inputBytes": 2094731,
+  "rgb8Sha256": "7abb17cb447f7f60a6653ff89f3f7d38d3c759f63a7802405cfb812f416538bc",
+  "sha256": "d69c145e710929daf72f37219cd1a197dcf20e4b3d3e210a429fefd2e33ee9c7",
+  "bytes": 3240720,
+  "seconds": 3.5653,
+  "encodeSeconds": 3.0143,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

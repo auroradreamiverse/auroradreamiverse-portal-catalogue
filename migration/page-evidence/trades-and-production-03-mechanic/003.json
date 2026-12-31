@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  MECHANIC - STATIC POSE STUDIES",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "22efcfaef0dd4dad75121e4c989cbe9296c2a2a3d2e3120531d12f587cfcef35",
+  "inputBytes": 2507315,
+  "rgb8Sha256": "99835d19ead77f116606d87f25cc59b66d220ae2b329b8b06cc9b74a74e1fca0",
+  "sha256": "76e9fee876d1f536ff12d97748edd538a90e8cfc3cbd79d6e03bb9cd7671b15f",
+  "bytes": 3554773,
+  "seconds": 3.6169,
+  "encodeSeconds": 3.2319,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

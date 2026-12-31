@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Orc / motion timing and mechanics",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "09c940c43312f8766697f2c539848f879a58353ffbc06b0f9f6a400d1c0ce519",
+  "inputBytes": 590918,
+  "rgb8Sha256": "4a13e1340b8ec55511ad11621c9e71b89a0969005a0ecf2dab10b3f0f1386283",
+  "sha256": "a983e22bf7d0f7a21f2a102aa375ca18cf3bfd8759d4a8ed37efc69119c784b9",
+  "bytes": 1451212,
+  "seconds": 2.3248,
+  "encodeSeconds": 1.9525,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

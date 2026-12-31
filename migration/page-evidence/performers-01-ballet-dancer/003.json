@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 03: 03 BALLET - STATIC POSES AND SUPPORT",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "8dd7e563c2622329a9f246ebdd747d6ddd1ad8ad3592e68b76e1c6275e87e729",
+  "inputBytes": 1988688,
+  "rgb8Sha256": "ca48a01c443f431fec34bcf18bfea662adde4189abd6cb28910a5d714a968b04",
+  "sha256": "6e5675168ac603007e8a652fc47ffa653ee497f2274659c552945d743404f4a3",
+  "bytes": 2833690,
+  "seconds": 2.9539,
+  "encodeSeconds": 2.6146,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

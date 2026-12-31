@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Gorilla / turnaround",
+  "sourceSha256": "af858e871d258ef56e710629223acc2a353ad062932a8fcab657106986531120",
+  "inputSha256": "23185fa56f63420ef94e4418cbebae20935c3b163749fdee829e0c686f3ecee9",
+  "inputBytes": 2899001,
+  "rgb8Sha256": "b048e4ecdfdc95253337d3929b95417abb77fc32012fd9f8233be9d86e837a33",
+  "sha256": "565fa85c3aa0c08f9bee6a06c4edfa7b52ef6437646f80c491577771ffc90ed4",
+  "bytes": 3378905,
+  "seconds": 2.7938,
+  "encodeSeconds": 2.3515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

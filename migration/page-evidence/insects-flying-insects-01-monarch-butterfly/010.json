@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Monarch butterfly / catalogue coverage and acceptance",
+  "sourceSha256": "4a7ced2183b126df5d6979ad7250b0678c7bf434f1c34ffe68a3396142338ae1",
+  "inputSha256": "42f297028be53c6fd31a0b3763078d254bc708358e704debf38462b05e4f622d",
+  "inputBytes": 533578,
+  "rgb8Sha256": "fe55065ebe38f65d1d1627d78553d9f3ec8ee8fc7c11e3b012eaa4ca3044ffaa",
+  "sha256": "4a58000afaaa42178f80277e95cf127745d02bc0c7d9428fde7268e3ceb46d4d",
+  "bytes": 1390084,
+  "seconds": 2.5096,
+  "encodeSeconds": 2.2109,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

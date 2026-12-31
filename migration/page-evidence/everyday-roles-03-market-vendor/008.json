@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08 MARKET VENDOR - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "00b7a8dfaa96d2856f67a85240933a4a8a455c01396ac11f3c80907aebbf7ad8",
+  "inputBytes": 531967,
+  "rgb8Sha256": "16b686fd2d8352d1a16f5779a194521f21bcac09f4de913f9e34ae6ac548681a",
+  "sha256": "4df1e27d305677143e0395ce7076d2e1180c2ad75993e34f7755fb0cc23b50bb",
+  "bytes": 1830782,
+  "seconds": 2.6112,
+  "encodeSeconds": 2.1728,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

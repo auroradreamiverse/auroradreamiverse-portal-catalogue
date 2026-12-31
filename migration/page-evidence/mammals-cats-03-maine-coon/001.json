@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  MAINE COON - QUADRUPED ASSEMBLY",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "1495b92e4ba915a719b77a0147f6075f0603634f26f6724222bd8601b569149b",
+  "inputBytes": 1802984,
+  "rgb8Sha256": "d13ab6f015e016c039d5523d419991c35ecb762b21f0b15d0bc684a9bfab02ea",
+  "sha256": "9612ff2120f354a5f65aa2635b0faa892a44ec0da3f5269693b65f15adbc7a68",
+  "bytes": 2427384,
+  "seconds": 2.73,
+  "encodeSeconds": 2.3476,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

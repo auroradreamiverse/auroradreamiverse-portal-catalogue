@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Surface-leap pose",
+  "sourceSha256": "043ee4e063b6021ba2dd6c6852f017da9b0fc3511accce5c6801d763a3ebeecc",
+  "inputSha256": "10ae2189a9eb7830cf213ce75435376e248855abc8e42105c6ca6eee1503fc3d",
+  "inputBytes": 1671194,
+  "rgb8Sha256": "e4fa691391b0806aaaf38f9aaf0875a4be9dcc2c4b6cfea948bbfee4c197f779",
+  "sha256": "38343dbc72da2658e4a3efd2348402cbd67ebe83cd0753dfbc35c700e2df9b52",
+  "bytes": 2112392,
+  "seconds": 2.3771,
+  "encodeSeconds": 2.0854,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

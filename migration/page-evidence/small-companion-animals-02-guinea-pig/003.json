@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: Static pose configurations",
+  "sourceSha256": "3efc990eb84cdc9eafb60d16e9260ec652a93ee3b8fa65ce5f5d6e63bf38c32f",
+  "inputSha256": "5ad34832e1ef6cc3b2b05dcd8dfec947fed2969aa41feb52f34d7e19cbf2993a",
+  "inputBytes": 3860893,
+  "rgb8Sha256": "6745605916e50f1926318a4a065d1ca5e93f086acab2d662784581f52722d68e",
+  "sha256": "ece1e7a5c249b3d5f0059ed493654122b2a435f947ea7f7f4b91a594185ec427",
+  "bytes": 5129454,
+  "seconds": 4.3428,
+  "encodeSeconds": 3.8326,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

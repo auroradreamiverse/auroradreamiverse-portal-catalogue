@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: House sparrow / anatomy and materials",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "d24f8373c53d8c94e1a7958f577367d38b1a8bdab75cf853a55599ae1f676002",
+  "inputBytes": 5880713,
+  "rgb8Sha256": "1cbeaa728b2532ffdca9668e4ddbe97b1c718da9433961572928e5ea23c1230b",
+  "sha256": "ccca7b34a7bbc25827ccaeb981424d5a92b926fe979b3553950f35a173d0d1db",
+  "bytes": 6925808,
+  "seconds": 5.7475,
+  "encodeSeconds": 5.1772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

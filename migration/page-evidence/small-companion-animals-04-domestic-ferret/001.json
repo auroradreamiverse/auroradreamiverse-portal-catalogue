@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Domestic ferret",
+  "sourceSha256": "95f14003e703dd72259a45975954d1e04424bb75f0df8156b770a3462f295d5e",
+  "inputSha256": "68ebf31c2663a5aa7bd3f4bf11985598691be4be9e7ecfdddebd548e0f573ed1",
+  "inputBytes": 3481399,
+  "rgb8Sha256": "1182cfa0fbc3867a95e97f361bdf744e41583e903cfd45aa015a94dbb10000f0",
+  "sha256": "ee0785c723a98a7f176d635934d4bbebc5e1e892b4d19e3e370e54dd16b70d49",
+  "bytes": 4789857,
+  "seconds": 4.3346,
+  "encodeSeconds": 3.7696,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

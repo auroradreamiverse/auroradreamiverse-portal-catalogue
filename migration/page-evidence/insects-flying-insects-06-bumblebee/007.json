@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Bumblebee / rig and production controls",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "4648bfe9f9790390a65432c357b6e0bf42648f0fa91a04e9f10a651f13941f8a",
+  "inputBytes": 633062,
+  "rgb8Sha256": "3a6fce10ce5a110628ad2031fe73451888fdaede6d6a94881ba6db7612495827",
+  "sha256": "7ae2b9610d6c36bae6ff34da0fb0d101b85bf92d0d1d3a797ac7840ab6e07684",
+  "bytes": 1476647,
+  "seconds": 2.2683,
+  "encodeSeconds": 1.9617,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

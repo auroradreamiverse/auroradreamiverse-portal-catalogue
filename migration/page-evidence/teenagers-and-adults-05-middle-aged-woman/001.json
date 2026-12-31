@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  MIDDLE-AGED WOMAN - CHARACTER ASSEMBLY",
+  "sourceSha256": "eb6c578c64198e50ecfda1019b9a22cae6d10a403e9c8c2e0fe3ffa314c180c9",
+  "inputSha256": "92669f12152ad61806d8dc2764cd9f1521ac57dfac3809f43780b513d5e73bd9",
+  "inputBytes": 2267645,
+  "rgb8Sha256": "7c2912c56cf80cd5ad6e2ccbdbefb0f2edb07a2db031267c3a2172312979332f",
+  "sha256": "cc32965ce9826d55805a8e1c58a9aaed5e658117478ab95293c1b646064796a8",
+  "bytes": 3494705,
+  "seconds": 3.7173,
+  "encodeSeconds": 3.1542,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

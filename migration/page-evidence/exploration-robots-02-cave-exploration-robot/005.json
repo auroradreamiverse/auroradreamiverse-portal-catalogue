@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Uneven-ground travel loop",
+  "sourceSha256": "ed8f78a1e5fc33c875b720e452d316255d7dffda7020c320e4389729304a1a1c",
+  "inputSha256": "3581c713acc98fd211d3fa49861b6e701eb5ffec46c2d6096db3034572b2be0c",
+  "inputBytes": 1679486,
+  "rgb8Sha256": "725b4304747bf8a645ee0ff39ab8818753bd569c3447b81453d7788c39180514",
+  "sha256": "2f1cb38c1ea238b37c78a97131986a214753ee6f19c914ba60eb6e9122a88b29",
+  "bytes": 2073664,
+  "seconds": 2.3018,
+  "encodeSeconds": 1.9522,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

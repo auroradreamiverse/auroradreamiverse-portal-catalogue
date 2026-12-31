@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Giant / visual styles 01-05",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "1f9e59d8a05e571a19ef5a5521ec43f402211d8c809e238d54be345de830cd89",
+  "inputBytes": 3350172,
+  "rgb8Sha256": "a7a11d789c1e69fce3982dc593cc9ec29f917e64992f4ba418cd4cbcc9d3b2e4",
+  "sha256": "9fe3b754f8337ed103dcd6efb1d35f8c24edae50f0cf3ac7889340f2917cc557",
+  "bytes": 3971839,
+  "seconds": 3.7297,
+  "encodeSeconds": 3.2772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

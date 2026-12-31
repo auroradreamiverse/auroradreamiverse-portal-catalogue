@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Compact companion android / catalogue coverage and acceptance",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "84f0eabeabb40da91ce324a2fb1d4863a27160b05a78560f5264ece2a835a8b3",
+  "inputBytes": 652053,
+  "rgb8Sha256": "eeed6faafebeb0e444d8c63e2057fa5ef378ea4f78f901f63a347d763851f143",
+  "sha256": "9054cfe01d01d3268d9ac23482d5890a5a22a3a0d550171f47d27da26f6bbfc4",
+  "bytes": 1975302,
+  "seconds": 2.7702,
+  "encodeSeconds": 2.4314,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

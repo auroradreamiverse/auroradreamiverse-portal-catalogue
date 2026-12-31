@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06  BACTRIAN CAMEL - VISUAL STYLES 01-05",
+  "sourceSha256": "b0e2b119cf2ea8adf0b80dbd0183693557e2fb07bb9fdc743da9024e2b7e8b3e",
+  "inputSha256": "c77b280ac98e4b0a6db3e212f252d791887b59f93fa6a460dd9dab4c0e5d882f",
+  "inputBytes": 2038530,
+  "rgb8Sha256": "8d99039fee1f69f2ebccb4917ebe52f3dac185e56f543792f76d0f2ec118e322",
+  "sha256": "1e7cd054e2d5f74f0657409b82ff87034ea6410eb1bac05ba84998edcde80da9",
+  "bytes": 2488039,
+  "seconds": 2.3905,
+  "encodeSeconds": 2.0357,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Serpentine dragon / undulating flight cycle",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "3ec7513b5baa6866e850313220ba470f3f6d9b84ca1c6ac87403680ce46f217d",
+  "inputBytes": 4849680,
+  "rgb8Sha256": "a76fba168a07798aa72ffd3cb95334f59ec87065378667d672d5a5f722da102f",
+  "sha256": "36b16b0daec5ab1b1551edcd74ad2ae53dfca883c9a4291bfb33f14da5c88a84",
+  "bytes": 5854483,
+  "seconds": 4.6849,
+  "encodeSeconds": 4.2289,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

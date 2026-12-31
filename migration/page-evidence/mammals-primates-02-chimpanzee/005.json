@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Knuckle-walking cycle",
+  "sourceSha256": "468fcb54d0547b842a927d8ed125b40f35a47eb1d3741198b0d9f4fd3a608e0b",
+  "inputSha256": "960a1aea9cd49454f1502db1d777b4a4232cc802bedd5127c5202eb9d453729a",
+  "inputBytes": 2346935,
+  "rgb8Sha256": "192bc5d069d38cbf5e69e9d6b25c5178dbb10472b45c6d34dd1c4d08ded3b3cf",
+  "sha256": "d7f3c67555bd8cc85702869568db8e8664ada2250f843beaa6668d5d47cbd51c",
+  "bytes": 2751489,
+  "seconds": 2.4212,
+  "encodeSeconds": 2.0277,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

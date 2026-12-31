@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  AFRICAN ELEPHANT - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "inputSha256": "fd63e9238aa2832161523fff54f886c3124b44b4dbb3cbc2d41b1652083618d8",
+  "inputBytes": 3104060,
+  "rgb8Sha256": "d7f446210b9c4f4ad178792e39550de6b540e34b81d47831da1243340cf936be",
+  "sha256": "10b45c7027729720e519d5bc1cdef15c75bc60af6136a0d6aeceae3fc5853814",
+  "bytes": 3742904,
+  "seconds": 3.6639,
+  "encodeSeconds": 3.2376,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

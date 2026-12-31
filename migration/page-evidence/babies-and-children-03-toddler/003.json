@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  TODDLER - STATIC POSE STUDIES",
+  "sourceSha256": "84a9bfe061b3e9b69a55e7cd81ed2c84f4482c5c5726c338ad65c69d93325d12",
+  "inputSha256": "9d021690298cf3c2512a76310d0885386275752719600e2ff481b86767402df4",
+  "inputBytes": 1779248,
+  "rgb8Sha256": "c288296aac1e356868718dc0cb587256f95de44be4982717966199733e7793b8",
+  "sha256": "6051b1d687485b052e7bf5b34e060b0640a6b3752b9c552c9f4acd43378a380e",
+  "bytes": 2666796,
+  "seconds": 2.6026,
+  "encodeSeconds": 2.2402,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

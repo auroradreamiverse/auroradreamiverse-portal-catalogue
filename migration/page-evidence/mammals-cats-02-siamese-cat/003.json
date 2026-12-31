@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  SIAMESE CAT - SEATED AND GROOMING POSES",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "140670c543723de99ea94370ae56f6a63a2e7c8a8c381f5220f857ab9ffe8f83",
+  "inputBytes": 1698555,
+  "rgb8Sha256": "23c3092501b728157cb3dd8ed4f827a1ce37e9fd5645ad32feda598ebe2e9b8d",
+  "sha256": "f4060b33763da087078752faeb677b34f23d80a6b20bc0866c8fd45cabe6c8f4",
+  "bytes": 2346904,
+  "seconds": 2.4993,
+  "encodeSeconds": 2.1227,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

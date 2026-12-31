@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  DELIVERY WORKER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "62dd2b35389f5d8546ac06119ff998fd5d854dde988a9dfa47f768bed35cde0a",
+  "inputBytes": 2096307,
+  "rgb8Sha256": "225e27161df9d9bf75a6466442a07b4b23de2f9e0a593fdc357301f27bd9bcc4",
+  "sha256": "5223bbea7a2c0a1a0135d8bcf8f8957344bfc2b7b484e234c633d862d238fabf",
+  "bytes": 3189246,
+  "seconds": 3.146,
+  "encodeSeconds": 2.7941,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

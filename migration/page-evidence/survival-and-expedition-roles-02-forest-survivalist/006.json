@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: 06  FOREST SURVIVALIST - PROP & CONTACT STUDIES",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "60b7adc99bb87e68ca9e3f1e7487064c1cc2aab33666140b1d031c8b0a75a1de",
+  "inputBytes": 3280874,
+  "rgb8Sha256": "7b512a9ff9d6911487e3dbdc6e098cdbef9297fbc4544115ca5dea580652aace",
+  "sha256": "1d15b624ab2729d461384be9c059e8a71a705cd56b59626681daef5e7a133474",
+  "bytes": 4464939,
+  "seconds": 4.1975,
+  "encodeSeconds": 3.773,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

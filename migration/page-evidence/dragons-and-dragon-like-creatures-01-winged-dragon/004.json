@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Winged dragon / wingbeat flight cycle",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "1bdd5cf4fbbe61526326d74c2f878f8ee9c88fce84e208923dba6d8837238b79",
+  "inputBytes": 3486283,
+  "rgb8Sha256": "603bd190e26759c4eb46797feceffc1a4edadb7d8eec337ddddd434b493bd709",
+  "sha256": "e5ba9b332c32b2938b1cfb49202fcb2869916dfc52ce01c2c20e3c5611fe475b",
+  "bytes": 4366768,
+  "seconds": 3.5646,
+  "encodeSeconds": 3.1642,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

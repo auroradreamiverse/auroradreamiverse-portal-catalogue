@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Overarm bowling motion",
+  "sourceSha256": "c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2",
+  "inputSha256": "5d3b1e5a001df6145f96cb9ab1a5ce278a3625b6b8f01af83c4a0842c30061ea",
+  "inputBytes": 2726694,
+  "rgb8Sha256": "155f6b72cd1db4afb83732bf406819320ca09cab4cb9d519cb41c915cb7d822d",
+  "sha256": "18f0f28d7bb74eb0d5b0729c3fe9af38c569b085c29e2a03803387e613e46440",
+  "bytes": 3488082,
+  "seconds": 2.819,
+  "encodeSeconds": 2.4261,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

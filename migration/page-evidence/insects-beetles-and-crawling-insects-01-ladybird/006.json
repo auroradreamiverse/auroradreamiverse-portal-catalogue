@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Ladybird / motion timing and mechanics",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "f0dd904c7ecff8f4cdcc989d221e19fd1d07f836e06b989d166aa2b8b8227ada",
+  "inputBytes": 736610,
+  "rgb8Sha256": "2ed68b4df8922ade9824846ed510c684e5ca16c4d8f0d00141977b37c94f4dc8",
+  "sha256": "e3c23661c56d728e9422e0168b94720b8d7a2a8d5cb3bf7cb34c147b5b265e8c",
+  "bytes": 1479452,
+  "seconds": 2.5162,
+  "encodeSeconds": 2.192,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

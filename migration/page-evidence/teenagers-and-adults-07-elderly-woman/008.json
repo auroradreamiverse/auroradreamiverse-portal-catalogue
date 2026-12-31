@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  ELDERLY WOMAN - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "2a7ddf9dee7f71842ec2cd3d164a7b3a52bd8b67455a8d82875f6877acc67b55",
+  "inputSha256": "eec25a20fe5725767ceeb16d693230546d931f371720ab50d9efd99d9fa9f43e",
+  "inputBytes": 565333,
+  "rgb8Sha256": "f296ebc037e488e29c2f39ca90312fbbc937eda039ad8de1a7146cc872a2d6f1",
+  "sha256": "4ae35ac3bf72344f1dafa10bc4983379508815665d39316df30da1fa1ef8f78a",
+  "bytes": 1379217,
+  "seconds": 2.6152,
+  "encodeSeconds": 2.308,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

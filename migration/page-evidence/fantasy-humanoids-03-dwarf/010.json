@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Dwarf / catalogue coverage and acceptance",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "1533935fa721b85d82337185cc5a2556a8cce4baeaf6c597cc880654184fb33e",
+  "inputBytes": 603703,
+  "rgb8Sha256": "e35e232bc4bbe314e0c946e1cea57ffe035c503ed5f7d7c50e5e1ce30410aef5",
+  "sha256": "feba7a8ec00709a3365e31db98781b39fdec93a224821a56edd2947ce3c35667",
+  "bytes": 1880226,
+  "seconds": 2.7346,
+  "encodeSeconds": 2.3969,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

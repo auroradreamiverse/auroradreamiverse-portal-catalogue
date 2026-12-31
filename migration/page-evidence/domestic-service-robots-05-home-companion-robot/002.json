@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Home companion robot / mechanical details and materials",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "abfbf6ec60898f6e459e1fbf68e4038ffcb1e0e5be985d3834f1562cb874e6a5",
+  "inputBytes": 3772059,
+  "rgb8Sha256": "a191921b24bbb531b705ad423e2e9b713bd54d51ee4f2fd329997a8009607dfe",
+  "sha256": "e0f4e93ddcd82b3a63534b3d250bd0f92032623abb4f894cf15f1e329b08286a",
+  "bytes": 4957919,
+  "seconds": 4.0637,
+  "encodeSeconds": 3.531,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Arctic fox / Surface and technical checks",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "4b66bc20ced259453f20885309759e1a0966db6f2fe8f21c28494d8f783679be",
+  "inputBytes": 2713348,
+  "rgb8Sha256": "76867c5628a5d5f6f427375ff13b225b61b2e3ba644478572a229c347fe62acc",
+  "sha256": "f819da55d48241ea23476be33aafb296ec3a065d66ba52e0de8866ea5abefa06",
+  "bytes": 4156240,
+  "seconds": 3.1804,
+  "encodeSeconds": 2.7272,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: African wild dog / Identity and anatomy",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "a9986c5ebac8a3f0631fede79a3c7a26ad31f8792c02d9e06271057a2210cf6d",
+  "inputBytes": 3920511,
+  "rgb8Sha256": "053cc8306660b9cd617cec4066de3cce5b427966b8dd5da269b6506f81fdb11b",
+  "sha256": "791ec7624239b6bed0840d895f9b1be84a26acfac2974ab11583cba605f7d019",
+  "bytes": 4984416,
+  "seconds": 4.6273,
+  "encodeSeconds": 4.0275,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

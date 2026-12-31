@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  DOMESTIC PIG - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "deb4037314963022844074372bc2cbe49bfea44760fc06fb538d69c5670d0064",
+  "inputSha256": "0a56c8acf913a329fc28f91fd228aa3c10124757efb129b18ab837e08c6d2888",
+  "inputBytes": 458108,
+  "rgb8Sha256": "16617289187f20f00e76ffdf02a514b667c8a472e3cb1ad198f69153889ec271",
+  "sha256": "9e8f7c6454602db82b5fb0fb752138c29497fe046b9171bee2170b7c63837bc7",
+  "bytes": 998888,
+  "seconds": 1.6228,
+  "encodeSeconds": 1.4115,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

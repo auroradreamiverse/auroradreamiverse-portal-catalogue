@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Skeletal humanoid robot / visual styles 01-05",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "70b3f6862dd610c9fa6e20b559bdccf23e7280f9ab194197600f94186d2a1c53",
+  "inputBytes": 3448475,
+  "rgb8Sha256": "902febc3caf21719b2a1ae600a5feefef4916b8415151393dada60f5357a6627",
+  "sha256": "9e5397f3a3e5b51d607eb750201ad16abda9250ecc1c792cbeb11a8cd5c8378e",
+  "bytes": 4222941,
+  "seconds": 4.327,
+  "encodeSeconds": 3.8515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

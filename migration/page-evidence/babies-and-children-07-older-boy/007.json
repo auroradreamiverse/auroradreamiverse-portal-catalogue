@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  OLDER BOY - VISUAL STYLES 06-10",
+  "sourceSha256": "23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0",
+  "inputSha256": "799e1877f90a9947855dc8469f63a9be6fdaeef0778698d7df72464f1c7b2901",
+  "inputBytes": 2182696,
+  "rgb8Sha256": "16ef087d93ad5b9a2c671eb2a9cfb1a6b66ab52e164c7d93821ead085be68abf",
+  "sha256": "da0a5cb324ad8d8a87a1aa8f58aa43215a8ded70765ea03604bcffde6048a6c0",
+  "bytes": 3201857,
+  "seconds": 2.5846,
+  "encodeSeconds": 2.1864,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

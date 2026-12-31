@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Crystal alien / turnaround",
+  "sourceSha256": "94079bb492e43428c328e35930779a474d0ebbec54ec468ba0a920d64180428f",
+  "inputSha256": "2de199cb64cc1150d98ab8361072e0e7ce58d8468b181ccaced248edae57a8f2",
+  "inputBytes": 2049997,
+  "rgb8Sha256": "5fdb2698be328f786ed84822fde72d2b803443f3e434dad1aa94bef26be3e2ee",
+  "sha256": "8b063ead4b66eaaf53707d6e33f090508165e3ab566c89a90a9adb8b2ed5cb2f",
+  "bytes": 2710611,
+  "seconds": 2.5888,
+  "encodeSeconds": 2.2762,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Robotic vacuum cleaner / visual styles 06-10",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "063a155f581191a93a0f24f47874bb54ad3dc54a03cc69689ff9ea71f698d114",
+  "inputBytes": 3758116,
+  "rgb8Sha256": "f86f67cb09e36c51150219138cb76c18cb32d38bfbd240188fb62c61426d62cc",
+  "sha256": "550ca3c529e66daf7ba39f68448c7f209a93effa13e1a7297e6d630ce88486e7",
+  "bytes": 4611174,
+  "seconds": 3.5669,
+  "encodeSeconds": 3.1135,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

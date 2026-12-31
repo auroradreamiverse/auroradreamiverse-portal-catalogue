@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Food-handling pose",
+  "sourceSha256": "5bde73c88f583f3f29d950795cf184e230440b06f4bd9df187e6c5b3d28db0bc",
+  "inputSha256": "16375a074d6b984d7689f2856846c326a4d56b1275d7400f58dd34fde96945ce",
+  "inputBytes": 2011437,
+  "rgb8Sha256": "1ae1d781103fa94b42e74e48051b281630a67b641e3e06604c172171664da93c",
+  "sha256": "422a981907b7a9e264235375660d906f05836e8cef363a1051a441ce56e465de",
+  "bytes": 2549791,
+  "seconds": 2.8935,
+  "encodeSeconds": 2.5485,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

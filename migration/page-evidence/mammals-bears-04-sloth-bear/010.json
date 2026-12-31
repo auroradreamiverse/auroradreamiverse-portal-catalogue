@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Sloth bear / catalogue coverage and acceptance",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "7573d4dc488c4637e60cac700c5bfcb9a14a0144c86cee2907f04b115003ca0c",
+  "inputBytes": 538035,
+  "rgb8Sha256": "82d3e996fffe1dfa8044feb577e1a41dd3214cbf60c0cce1fa27cdf9e90fd5ec",
+  "sha256": "65c6d800a7cd756fe16aa2d9c3aaaea58546799e37c166bfc5369f3617a43ffe",
+  "bytes": 1621284,
+  "seconds": 2.1529,
+  "encodeSeconds": 1.8078,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06 BACKPACKER - VISUAL STYLES 01 - 05",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "84387be427b48c9f2bee2cd10c8c7229a99e1bd3eca3bf3cd387e8fa643a08a6",
+  "inputBytes": 3122849,
+  "rgb8Sha256": "a6a903c2f264f9682bdb76955f4a642385bbde7f07a7c479ae4a675216b2fd8b",
+  "sha256": "20b828a845c5e666736023fb58d0b533f8c8b647c61f58d107222f109742bc87",
+  "bytes": 4241871,
+  "seconds": 3.7421,
+  "encodeSeconds": 3.3333,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Whale shark / turnaround",
+  "sourceSha256": "0cc4ced087bf662eeedb65f7ee1d661adaaade8b96df8d98275e549f88960a0a",
+  "inputSha256": "b46bfab7fdded31377788dddad2805a06205277a757ccaa08105240a3fe4c90d",
+  "inputBytes": 1902885,
+  "rgb8Sha256": "64b89708fdbd751f1a8144289d900b0bc4f024f50edadb0f2f9fc7502ec6a478",
+  "sha256": "121a367f63419a6600945147af122694cc55e626b300bb494fff234827b0de99",
+  "bytes": 2442309,
+  "seconds": 2.5083,
+  "encodeSeconds": 2.1038,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

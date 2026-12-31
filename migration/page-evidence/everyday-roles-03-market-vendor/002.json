@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 MARKET VENDOR - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "0497662f4e120e099fe14310861b28338ad59c4f92b130b5a33c28599dc27f12",
+  "inputBytes": 2262853,
+  "rgb8Sha256": "805a95fd6d0a7a41172f9695850058c4e9e14bb032346a6d26e46c0e25630326",
+  "sha256": "d9054c94db3063de14f679fd8af56953d8b490148efcf30c494a76f8e84fc926",
+  "bytes": 3679678,
+  "seconds": 3.4204,
+  "encodeSeconds": 2.974,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Poison dart frog / jumping pose",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "6570f627a4017ef256590b0af6e6faf853e64eebf9d0c6fb5afe86c33ede7fae",
+  "inputBytes": 2199071,
+  "rgb8Sha256": "4e69aa9e22bf85118d02ca059817acf22a09d2692f301fb6917b239ed382349f",
+  "sha256": "638deb04905cadcbeb7f15bbecc51dcbdbdb44ca7ed353c90ee524bfcaa79ba3",
+  "bytes": 3306962,
+  "seconds": 2.8925,
+  "encodeSeconds": 2.5573,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Four visual stride concepts plus an explicit proposed hoof-contact timing schedule.",
+  "sourceSha256": "71d55f580d2e976b9c3779e40efbb01bebbde3f861f340d6041eb611c349633b",
+  "inputSha256": "1212253a48b4689f38828b8dbb1ece73b40cceb3e669a577bb026c45f922ac0c",
+  "inputBytes": 3259397,
+  "rgb8Sha256": "6e0e2119a9316c691685905fa7ef220d95a535462a8141943fd3634b256b3620",
+  "sha256": "f2a9358a5211f300604b3cb86f90a66c03df5e922fc36845811ccfd908802671",
+  "bytes": 4231823,
+  "seconds": 3.8054,
+  "encodeSeconds": 3.295,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

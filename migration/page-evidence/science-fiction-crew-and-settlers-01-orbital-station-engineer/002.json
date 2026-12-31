@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  ORBITAL STATION ENGINEER - COMPONENT DETAILS",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "a19075e5d1b44b7a0ddf93509d875061bfe1c5c036d7e8d74e7f8a6112d158bf",
+  "inputBytes": 2394484,
+  "rgb8Sha256": "164face30576eb8eeea7ede6faeb4b9744b93cb10deaf13bf32b9fee2f35be98",
+  "sha256": "f11e9cbe5ebf66e504802b705384d15dbdbf9d7c86414c3abb6f6ada70aa086f",
+  "bytes": 3137369,
+  "seconds": 3.0469,
+  "encodeSeconds": 2.6238,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

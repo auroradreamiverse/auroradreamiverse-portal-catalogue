@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Nile crocodile / high-walk cycle",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "d7c3049378249c30eee6afb5253fcb039f27f25b7380d0e4fdda0538f4aa3ea4",
+  "inputBytes": 3870185,
+  "rgb8Sha256": "de446518fdf6d24fd3a276294de2c4ef1d0e4c437bda51d37639e84f8e94797c",
+  "sha256": "f31c4c573790040f97340d367f77584987f273b4e22c7f84706d1c70f38ce617",
+  "bytes": 4708939,
+  "seconds": 4.5407,
+  "encodeSeconds": 4.1131,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

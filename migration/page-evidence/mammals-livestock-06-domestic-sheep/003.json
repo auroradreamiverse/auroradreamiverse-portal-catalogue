@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  DOMESTIC SHEEP - FEEDING AND RESTING POSES",
+  "sourceSha256": "1c92b23f9a05e1442dcff0935e103a440a2215048f4668e8b3e51a55ed1f1e28",
+  "inputSha256": "b952ea10b259ae6fbb66a5f7382870153f4adf04f87827f49d08a80a61db7a2b",
+  "inputBytes": 2654844,
+  "rgb8Sha256": "6857af61436a453265efe3a6e898811db5656cc4cf7b6683406541f16211d05e",
+  "sha256": "82bdce41024c8e8d8b37129b13c6ad869f4a1e9ad638fea0108a61834a4a11b1",
+  "bytes": 3367396,
+  "seconds": 3.3612,
+  "encodeSeconds": 2.8958,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

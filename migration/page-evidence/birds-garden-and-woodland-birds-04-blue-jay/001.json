@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Blue jay / turnaround",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "350c5e3e29d46186e13f50da3b9dd2f02fcce0dd34dd3c721a32702892755319",
+  "inputBytes": 3329946,
+  "rgb8Sha256": "1c79332a356e69d90038c538f117e35d0f7ffc6ff55614c0575887abe7b8de89",
+  "sha256": "e6a3bca7753b33bb59fce5a63e920c3c33a2ee347dfa9a392777701a8821e3b2",
+  "bytes": 4822010,
+  "seconds": 3.7456,
+  "encodeSeconds": 3.2619,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

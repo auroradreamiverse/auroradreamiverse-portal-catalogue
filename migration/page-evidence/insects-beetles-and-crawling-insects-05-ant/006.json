@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Ant / motion timing and mechanics",
+  "sourceSha256": "e7b44325c8839b41de90771817e3b0b757fc0882bdc2669523a13da6e9a1a585",
+  "inputSha256": "5b9d060a32e7f592aa4936624ba260fd94383423dfd4a8f7a27ef01c2229acb4",
+  "inputBytes": 777605,
+  "rgb8Sha256": "fa94b0e1cb722b930b0b4ad8d4fbd2917b07c9d0783bb0546203e90edaff9d69",
+  "sha256": "7ae13055e11c50f27abfc418ca3ed864ec482adc607cecc8e2f6c0aaf81d1c13",
+  "bytes": 1552038,
+  "seconds": 2.7933,
+  "encodeSeconds": 2.4655,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

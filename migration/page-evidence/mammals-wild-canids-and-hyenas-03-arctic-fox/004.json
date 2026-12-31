@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Arctic fox / Resting pose",
+  "sourceSha256": "4158dfd1c247f16727e7c9fcd7ba3ed87a40462ee3202d1312e1f253a0ec1c69",
+  "inputSha256": "95a83932b73846c529a0b9a2ddcea7c6b5cde89bd10f3f1b96d1737ade3c8dd5",
+  "inputBytes": 3691582,
+  "rgb8Sha256": "4d79c1925b6cf0d9c0f06aa97d04769f4ecaf0f88362237410a7b8f86ab7ddb3",
+  "sha256": "6f58694295110eb370f1be1e1ad6ea049741bf5413802d8f9196b3daf5d32a07",
+  "bytes": 5383697,
+  "seconds": 3.8729,
+  "encodeSeconds": 3.3616,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

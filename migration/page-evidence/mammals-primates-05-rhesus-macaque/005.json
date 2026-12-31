@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Four-limb walking cycle",
+  "sourceSha256": "25236e560d6eb6ee469584141e99093933e5fcc0452099d3c1b7e536ff77292a",
+  "inputSha256": "cb1c6cd59515c773ffbad7c8323970dd181fcca1d518656ff81c5abfc06e0f8d",
+  "inputBytes": 2047286,
+  "rgb8Sha256": "b49c1591cead33ae4510b9e5852ffc0f7f45459e85c4b4f6a82c98194de40648",
+  "sha256": "a20912634f22f2317e50b88ac3205bd1e0508591c24bf65d36d6ef82fac4364a",
+  "bytes": 2472366,
+  "seconds": 2.3094,
+  "encodeSeconds": 1.9545,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

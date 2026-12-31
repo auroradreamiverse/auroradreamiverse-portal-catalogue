@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Kraken / motion timing and mechanics",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "0b2d9a516202b14edddc0a15182f43b16e643d6f9aca4e4076dd2f8ad0d4d123",
+  "inputBytes": 778168,
+  "rgb8Sha256": "21accfa8ad8dd97af28ab6de53fe367ac01995680a2b307c8614c90c1f489ed1",
+  "sha256": "108034177a52aaecb144e97de196e78e5b393f974cee24c695dc9efbeb06cc99",
+  "bytes": 1853592,
+  "seconds": 2.8798,
+  "encodeSeconds": 2.4807,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

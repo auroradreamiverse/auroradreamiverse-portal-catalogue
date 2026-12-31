@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Bullfrog / rig and production controls",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "1d9a1b636628ea46303e55d9feb975661be2a5a1d35ce5df8e4daa6766cd15f0",
+  "inputBytes": 574370,
+  "rgb8Sha256": "bc8b01e10bf0f85d26baacdf858d1b732b42a9b432f266ccc64a59dddd26f4a4",
+  "sha256": "fcb4ee32d3f53faa218a4ebba75d29ba5ed026c3014e5111f8386901b0cffdc4",
+  "bytes": 1439115,
+  "seconds": 1.9187,
+  "encodeSeconds": 1.6413,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

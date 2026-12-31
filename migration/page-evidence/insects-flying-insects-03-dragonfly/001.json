@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Dragonfly / identity and turnaround",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "c3ab4449fa36eedde7d68cd6e69301fa129fd9171a97c49b024934cf8d2c6fc4",
+  "inputBytes": 2763452,
+  "rgb8Sha256": "8b10a341e68c787ef71e932d9adbec68df66281677c7e1d4a21e5cfef5ea3296",
+  "sha256": "6ddf4240343963fc7499fcbce7f5052882fa6cd903def458a7dbddb08c86cafd",
+  "bytes": 3604402,
+  "seconds": 4.3634,
+  "encodeSeconds": 3.848,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

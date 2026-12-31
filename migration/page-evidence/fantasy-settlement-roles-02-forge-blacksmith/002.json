@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  FORGE BLACKSMITH — COMPONENT AND FIT DETAILS",
+  "sourceSha256": "723998813abe0e904bc8ea0a140af6fdc71fb65be1c80e2aa21f385e0e5f3072",
+  "inputSha256": "014a3ca474e5f6429625d0abd9ab457aacda86cea16d43024388e826c4d1a33a",
+  "inputBytes": 1964485,
+  "rgb8Sha256": "1c014189d0d3df0f500fca4dd1535c5ea58e4263be68f82d4bbe24c471fad72a",
+  "sha256": "b1b4bd6a91ccb303b13676be56645b94884877ece2447b6689fb93dd2ebf9606",
+  "bytes": 2721509,
+  "seconds": 2.6222,
+  "encodeSeconds": 2.2095,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

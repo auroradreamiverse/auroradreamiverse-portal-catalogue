@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Goblin / visual styles 01-05",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "3a32a17032999989ffd83ed5470d31414eee2cd04589e1dcf97e73dce3197e25",
+  "inputBytes": 3355804,
+  "rgb8Sha256": "2ee9d82abfa7229dda4f96b5ae7fd8d986a30c03438410f967ab26f070c07e9e",
+  "sha256": "ea002a5172dce9bad21065700627df0bfcbc88f4123013977950336516f29f2d",
+  "bytes": 4161525,
+  "seconds": 4.0,
+  "encodeSeconds": 3.4825,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

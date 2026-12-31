@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02 PARENT - COMPONENT AND FIT DETAILS",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "1262495901d59c4c72a81681c72fd05dc63022c7bb7e8792f6dfc68eb3632fff",
+  "inputBytes": 2239514,
+  "rgb8Sha256": "a456414d2bb9e4eb73f7b953ea7e0ff19e3a60557376fcc3596a57b839885b5c",
+  "sha256": "eb421323553e2e7c0f89d34e630a409b473cff6edbb82c7f1fc16dad70e46ad0",
+  "bytes": 3628110,
+  "seconds": 4.0964,
+  "encodeSeconds": 3.5392,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

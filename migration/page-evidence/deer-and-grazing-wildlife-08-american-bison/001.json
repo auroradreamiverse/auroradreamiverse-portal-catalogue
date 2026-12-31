@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: American bison / turnaround",
+  "sourceSha256": "5f89172ec243d2a80c5bb3f7abaa431b019ed16fb16392f3b7713133247359ce",
+  "inputSha256": "ac6720176b5fd93dc5f3ba3aa4886d811ebda60caa6f2a56a5fdc1f90a585e41",
+  "inputBytes": 3250482,
+  "rgb8Sha256": "5f6d9f372fe56b50b96cd317a48e2ab17239dfc3fe40cf25ad34d0a87b8566aa",
+  "sha256": "25c5e9342ac1c20b78dc84c589dc63762d01481e5249869e1a0a0c626f0c14ef",
+  "bytes": 4462735,
+  "seconds": 3.6556,
+  "encodeSeconds": 3.1962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

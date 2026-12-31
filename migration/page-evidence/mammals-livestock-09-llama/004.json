@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  LLAMA - WALKING CYCLE",
+  "sourceSha256": "15d7100688e7b5faf9ac85fe209c0fc073d875f84c6f1f873558da7432ad0adb",
+  "inputSha256": "02df256a23060e907c2cf1824649eb561abbf1737809a995a336bd4a6a825054",
+  "inputBytes": 1662719,
+  "rgb8Sha256": "12c081adb832b4d0ecba44849f42fe9669902f6f83e540f934910c946cc811b7",
+  "sha256": "65c6a316b37a6cbfba14b77936d743e4f2e6926970ac76a6de36a95a97957e4a",
+  "bytes": 2182387,
+  "seconds": 2.6792,
+  "encodeSeconds": 2.3361,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

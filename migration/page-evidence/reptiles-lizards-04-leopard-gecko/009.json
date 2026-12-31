@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Leopard gecko / visual styles 06-10",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "18d855b55221a685626b344f453810661ec366f380028dae64e5766a425894a5",
+  "inputBytes": 3224919,
+  "rgb8Sha256": "2d32da9f0ee8cb015b703b0dba073b10450793126df87aa1ca77771162a48954",
+  "sha256": "6e9efa556e5af623f3b576dfa5458e250c17c62a6e04516b1e5430a3a62cc602",
+  "bytes": 4061567,
+  "seconds": 3.7182,
+  "encodeSeconds": 3.3321,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

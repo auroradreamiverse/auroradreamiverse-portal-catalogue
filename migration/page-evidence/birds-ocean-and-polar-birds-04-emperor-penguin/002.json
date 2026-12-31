@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Emperor penguin / anatomy and materials",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "bb684e1a5ccd1f821c813c6d8ee4ad274903ebe7b7988c0722d0aee28ff62081",
+  "inputBytes": 5570953,
+  "rgb8Sha256": "d8da552258709cce2c5c755f64dfcb9a394334c8afeab32b48438dd54557ef91",
+  "sha256": "12a3fe09c074a69f3e799e8c87ab1c3a5d49f2a9a5b761ee659c109051640759",
+  "bytes": 6793429,
+  "seconds": 4.9107,
+  "encodeSeconds": 4.3016,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

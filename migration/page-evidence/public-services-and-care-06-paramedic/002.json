@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  PARAMEDIC - BASE & COMPONENT DETAILS",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "f2a8fcf758f2464624eb3ce3b18bc59e23e6c5156b516afd065e97d9688bb48f",
+  "inputBytes": 1981751,
+  "rgb8Sha256": "d853db7791c6864bbfa0d1e6b7333d07cb38f1775381609c9d8d850a29341b6d",
+  "sha256": "715a0f97f5233b655907b99eb624701722b47e8e67f478c449c9762c3b5785ce",
+  "bytes": 2693027,
+  "seconds": 2.946,
+  "encodeSeconds": 2.5314,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

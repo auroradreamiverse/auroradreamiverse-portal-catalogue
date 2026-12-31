@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 08: 08  Exact catalogue specification",
+  "sourceSha256": "c69a1497f66183d015c3a0ae048948da1ed0294931669c9081cfafcd9302d8f2",
+  "inputSha256": "c7226bc5167e0e35bc9a157e91c2ab3b32e3a0b36cb964a87adf4857b6de97c5",
+  "inputBytes": 528500,
+  "rgb8Sha256": "29f757f273532a3635314837177fe7c958addbd1e5f97983687a1ea708b1d1ec",
+  "sha256": "8e5115f5854d51c078e56075c465284c4e59d2f77014c8818c9165af5d41b758",
+  "bytes": 1005024,
+  "seconds": 1.9514,
+  "encodeSeconds": 1.6133,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

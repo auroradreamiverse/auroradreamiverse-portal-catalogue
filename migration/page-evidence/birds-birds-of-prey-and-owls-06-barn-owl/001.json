@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Barn owl / turnaround",
+  "sourceSha256": "6cd3fca64d73059b5d5e6ffb7d170231b927c1dc7f5584c95b0a8f92ad54833e",
+  "inputSha256": "4944c121b3600535ff708fd17eb18f3a33787233f0b8bf43abb5e08747be0407",
+  "inputBytes": 3335837,
+  "rgb8Sha256": "3d414b5250ec497c1241f3fb557eb84a3eec5a4ed1d8ac8e8b5eb04d5810d34b",
+  "sha256": "1209f7fb247e799abf4e1f14abd4f1ebd2e9f1e656349c1bd8f61c1e9cfb2384",
+  "bytes": 3855402,
+  "seconds": 2.7662,
+  "encodeSeconds": 2.3357,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

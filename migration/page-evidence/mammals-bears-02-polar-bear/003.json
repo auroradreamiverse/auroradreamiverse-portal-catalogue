@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Polar bear / static body and resting poses",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "c28519ec54e35d0571696b7ee3d760228b255f0e3756b36a9280e69b6401fe9b",
+  "inputBytes": 3415304,
+  "rgb8Sha256": "3ef83d754d99cab2da4d7ec0e6bb7832fae271b7df6f72cce81d137cea88fa89",
+  "sha256": "1761829ee1cfb3891a734dee53b42ab28bc731f07480ab9773305a142469ed43",
+  "bytes": 4693782,
+  "seconds": 3.6018,
+  "encodeSeconds": 3.1242,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

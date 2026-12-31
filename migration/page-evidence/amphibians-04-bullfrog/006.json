@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Bullfrog / motion timing and mechanics",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "912843f5e9d474ac6e4296a6b583d6ddb69d506853b692b37ae4433c9fe60e7c",
+  "inputBytes": 627686,
+  "rgb8Sha256": "1b84ad50686c7e10dd6885070eddf66dbc8450a38013ffefc7da071934bca3d8",
+  "sha256": "05331072ceec41c9f719c0f051ff1600ace06ac5586f699640fa8d2bff0572ca",
+  "bytes": 1197209,
+  "seconds": 2.0405,
+  "encodeSeconds": 1.7603,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

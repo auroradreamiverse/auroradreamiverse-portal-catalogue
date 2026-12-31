@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Ladybird / walking cycle",
+  "sourceSha256": "33c962fbdb6dc5a544e208556b00e105b2670235ffe6d5702b467502ef87e8ce",
+  "inputSha256": "4a605b175027bf44597ff79015a4141a3d0be9a56ba525010e75c6aa1e9d8e56",
+  "inputBytes": 3460969,
+  "rgb8Sha256": "7cb447cf4d322cad66a3750c4dd1b8cb4729f69e37d1914a642841527cbc2bcf",
+  "sha256": "224fb934d982e8ed442b800d55d66e951d294402cc42c84a1862f4ee3ec5127a",
+  "bytes": 4035194,
+  "seconds": 3.4602,
+  "encodeSeconds": 2.9736,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

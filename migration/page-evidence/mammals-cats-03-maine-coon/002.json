@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  MAINE COON - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "e913035176c4424e43ae3350f0c43ef31914a3ee9064e8c4cea432a9677a0f55",
+  "inputSha256": "95e64838fac4fc449e11482f281a8bae7df14bc9f4723a92b3f89a31ab624109",
+  "inputBytes": 3377354,
+  "rgb8Sha256": "a0888f1e916e1eb561f6e6df411f6892360caeb17ac3dbb60977cffb41a9f753",
+  "sha256": "2105b6c3efd2f3938e46551868013ea8a977b322912117f38bd138658dfd366c",
+  "bytes": 4079500,
+  "seconds": 3.8489,
+  "encodeSeconds": 3.3285,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Raccoon / static pose library",
+  "sourceSha256": "9ad9094ce7735dcb14dfa30bd87e3516f5018bf49f789e64c9d8e788eb192af2",
+  "inputSha256": "658e86aab0c9d9d7abf7562b52b81e033157ad59e9dfdf2f4d7f8baac3dfcad4",
+  "inputBytes": 6740309,
+  "rgb8Sha256": "86d01e064ca053c9b97802846f9e2c9e6afb63f53545fd9f741c18bad7b41dfc",
+  "sha256": "bbc57c2d7f2ba096678e681eba0b674a725ee53d25682aed263346034c96ffc1",
+  "bytes": 7507513,
+  "seconds": 5.7056,
+  "encodeSeconds": 5.1843,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

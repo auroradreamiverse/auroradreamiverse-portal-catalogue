@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Breed-specific silhouette and neutral studio model references.",
+  "sourceSha256": "716e79170361427cf4050845a31d11bf798e330c123b100b146cf08f5170094d",
+  "inputSha256": "2d6d5796c6499581785d42530921ef9e59a900eedb05dfe4aa86129340ee4fd8",
+  "inputBytes": 3300822,
+  "rgb8Sha256": "4a4d4d51e73ade7b1999dfeb035bc116849d98c8fc1cf005ee32ceda5813ef5d",
+  "sha256": "3ec79f347384f33922dabe53c5648f3b09e650b0d23fae59a15049398f0954cd",
+  "bytes": 4718681,
+  "seconds": 4.1524,
+  "encodeSeconds": 3.584,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

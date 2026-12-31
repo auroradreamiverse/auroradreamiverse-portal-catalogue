@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Fin-powered swimming loop",
+  "sourceSha256": "52ffea96e7922f7b95f801f2e8629c7cdd25f5277fbcd9ad089507eff5aa7910",
+  "inputSha256": "7ffe42cd2fd5d46a0dd8eb236e223347043b5e27ac3a329fcd2e5e4a06e26020",
+  "inputBytes": 2990139,
+  "rgb8Sha256": "3113b7919aeff527711a65b5dbf69de2210145875a6a7966863e077eec4d6a9e",
+  "sha256": "a7dc3de4d9412bb2800ea6930020fbcb06e517352e634dd943b49530b9b9f2a5",
+  "bytes": 3567242,
+  "seconds": 3.386,
+  "encodeSeconds": 2.9444,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

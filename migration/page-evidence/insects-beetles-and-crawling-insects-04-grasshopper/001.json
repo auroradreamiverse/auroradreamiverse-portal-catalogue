@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Grasshopper / identity and turnaround",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "e0d4731c538403caaa0214ecda96e7023f025c985c857c979f51af876d13ed8e",
+  "inputBytes": 4578938,
+  "rgb8Sha256": "459e870c1613cd3dfcccd9a440ab58328f3e5d46c06d91b3ee3690018416599e",
+  "sha256": "6503a0cf7b0a1c8b2bf36228ebbd48fa3b54a8de0c6890a66bfa51ea63582e49",
+  "bytes": 6094312,
+  "seconds": 5.0827,
+  "encodeSeconds": 4.4333,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

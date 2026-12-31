@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Red-eyed tree frog / visual styles 01-05",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "3557fbbd39d42f1ab38ef3f5969c0e4a02fe0c73030059846494a56fd49cff25",
+  "inputBytes": 5301210,
+  "rgb8Sha256": "e7adb37301b3c1a694a26968daaaf179084c83fd9544f818f414695a5346165c",
+  "sha256": "d5605015c9850e5c9301cc005f9894a65162108923185625998864591514f346",
+  "bytes": 6704693,
+  "seconds": 4.4041,
+  "encodeSeconds": 3.8874,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

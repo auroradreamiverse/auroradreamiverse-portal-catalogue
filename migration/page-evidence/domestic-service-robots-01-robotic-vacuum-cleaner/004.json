@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Robotic vacuum cleaner / dust-bin-removed form",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "00db5d7b46bdad6c8a9b709517996518a0f00ef42656e309624370f98aef7f68",
+  "inputBytes": 2781597,
+  "rgb8Sha256": "8ed4355f4579da29e73a62cf7bf1c31e83e7b3d36b22b2f790783de6281a43b3",
+  "sha256": "eb8ad8e542f8aa6bffb46473dd0dcef1019f3d0e918571fdd21e8d0c2c773254",
+  "bytes": 3980419,
+  "seconds": 3.6006,
+  "encodeSeconds": 3.1921,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

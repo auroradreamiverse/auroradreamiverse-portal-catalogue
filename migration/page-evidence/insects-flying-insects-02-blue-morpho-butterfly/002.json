@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Blue morpho butterfly / anatomy and materials",
+  "sourceSha256": "1b7fe3d11033ae54cd1d51a4be6d2f4f6dda1b4769f1f3ce9f57d31319a65686",
+  "inputSha256": "5d9667c01d258f8be4de7f7951a31194bd4e4468d94ca086195f413ddff51a50",
+  "inputBytes": 5874044,
+  "rgb8Sha256": "a4842d6c4780a6b159ea94175c1502f5d9a9059faab776714176a807ef39ca3c",
+  "sha256": "46072443e1f5713e49a7a13fc41a99e148a4202e1807fb53f73f68f9cc997ce1",
+  "bytes": 6737831,
+  "seconds": 6.2215,
+  "encodeSeconds": 5.5949,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

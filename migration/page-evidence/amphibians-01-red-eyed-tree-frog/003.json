@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Red-eyed tree frog / jumping pose",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "6b409f751bd55d7a612f4331eb503339109c955280757dae57e925387b34c464",
+  "inputBytes": 2156275,
+  "rgb8Sha256": "d27650724c6e2dbfca5f1b6faf92ad0015db7ad46a0f3f1710863c410d0c5df1",
+  "sha256": "3999cc6d0a197204cc3925b283d7a8d2df815710e49c2e723958cbfccca037ee",
+  "bytes": 3336273,
+  "seconds": 2.7139,
+  "encodeSeconds": 2.3743,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

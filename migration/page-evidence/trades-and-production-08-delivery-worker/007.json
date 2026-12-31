@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  DELIVERY WORKER - VISUAL STYLES 06-10",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "c42fd694de6812857f3ae3aa31313b08fa058c556803212f970df78cb5a2105b",
+  "inputBytes": 2271340,
+  "rgb8Sha256": "69923d76f488eb39a28ce95ad8042810b3e0acea266c2cadebd854bdba571866",
+  "sha256": "05175b8b324aa4d6bcf8a606d7710bf12650df9e552ae1c4abfbe1df55dbd3a4",
+  "bytes": 3206581,
+  "seconds": 3.1521,
+  "encodeSeconds": 2.7805,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

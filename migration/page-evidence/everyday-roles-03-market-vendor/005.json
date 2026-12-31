@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 MARKET VENDOR - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "97a20617db4ab454356239214f9d69984de02d4ce190865a8aff9a33ee249234",
+  "inputBytes": 1997016,
+  "rgb8Sha256": "6e8f0ff85c03933db1cef8f38144c9efd4543296cef27e3a14b478c93a63a580",
+  "sha256": "19cfd1a04959128a5f07038814b7b9e35a63a8483836bf566e1f8149aa487a28",
+  "bytes": 3465477,
+  "seconds": 3.6116,
+  "encodeSeconds": 3.1077,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

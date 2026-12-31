@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  INDIAN RHINOCEROS - STANDING ALERT POSE",
+  "sourceSha256": "445a03eab912320eef322a7c00b25732cbc0486b564d6530f8fef8afe67a08e2",
+  "inputSha256": "b8373acd83c881c01d17d23c1063f516a446f285141fec20b50f49339f360f5f",
+  "inputBytes": 2336878,
+  "rgb8Sha256": "a66065ba046ab9ee430bb1443bb4382e2fa3faf224a3fbff91f6c0f784f08125",
+  "sha256": "875834364bb2da6eaf58edad2e7448952bbdb9095d2647e9b1bb5a5b8a585d6b",
+  "bytes": 3052582,
+  "seconds": 3.1095,
+  "encodeSeconds": 2.699,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

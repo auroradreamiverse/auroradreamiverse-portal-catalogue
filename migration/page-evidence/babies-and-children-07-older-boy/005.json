@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  OLDER BOY - HAND-WAVE MOTION",
+  "sourceSha256": "23fb44d6ad64b5e87481a143ed7677da204e22f0e742b3c1dfce32c9e695cca0",
+  "inputSha256": "d2fbcec3da3b324c35da41644194597645c55fa2473c6ed160d30f06aa4dac93",
+  "inputBytes": 1640085,
+  "rgb8Sha256": "1421eb9541e444386eca82c80e3c8778851dd16b70ccc7f0174fbc05477f55e3",
+  "sha256": "907eee645e10c445d56a1686b5efda9fb813d24a68224771f6bb43085d175fdf",
+  "bytes": 2572747,
+  "seconds": 2.3982,
+  "encodeSeconds": 2.026,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

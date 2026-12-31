@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Pectoral-fin swimming loop",
+  "sourceSha256": "7c28764d9909576ecf6566423ec08e1bb4602149a729e765a75ab57120fe2eb1",
+  "inputSha256": "27c3a2c96045cddcabaf53d7dec6184b1b2bda1ac2f3391fe6861e499e987eb6",
+  "inputBytes": 1187203,
+  "rgb8Sha256": "6d916f830c9599934d92cce1185a436f1eb5e94141d0e1456a72c28e5d7d894c",
+  "sha256": "a11ddfb30c454bc4d84f2383167377ff13af2a4b48e04660f2a04e1bee7f9d59",
+  "bytes": 1451438,
+  "seconds": 2.0784,
+  "encodeSeconds": 1.7994,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Gnome / anatomy and materials",
+  "sourceSha256": "e24ba1bdd1c99d38581f5c3030335f4c9e0485f473ca8dbbd7b9434692e1e8f6",
+  "inputSha256": "2b5476e61d03753f632df0d2646571784a7dd83d0747bca7d115d5bb8c2089fa",
+  "inputBytes": 5519630,
+  "rgb8Sha256": "8f0aba9dcab6445fbc9340eedca7c3a3ce0a652bf73a073963c116ddadad1657",
+  "sha256": "1e68bfefb3ac35a297fc20e4ccb7604d77507782d286ecdf1abe5cc135d31040",
+  "bytes": 6541952,
+  "seconds": 5.4059,
+  "encodeSeconds": 4.7496,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

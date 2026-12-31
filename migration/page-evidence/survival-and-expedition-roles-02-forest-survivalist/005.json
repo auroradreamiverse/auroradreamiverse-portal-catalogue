@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: 05  FOREST SURVIVALIST - KNEEL AND STAND TRANSITION",
+  "sourceSha256": "dc0f8cda19df28d440866a40c24a98ba262eb5024abd04952955981f603b4e7e",
+  "inputSha256": "86ebdda4ec0bb20ec9384838d3b1348e538d2b66352cb5b5898374f4c8b367dc",
+  "inputBytes": 2317154,
+  "rgb8Sha256": "8799ff3e000d1eb77e63d445c6d4a983419696e056c0cb1db8053a1d6772c3af",
+  "sha256": "df5ac028b4f2020bdf77c0d7312c9521a6b982e2558c4e692ca68387c4e659e9",
+  "bytes": 3424863,
+  "seconds": 3.6897,
+  "encodeSeconds": 3.2073,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

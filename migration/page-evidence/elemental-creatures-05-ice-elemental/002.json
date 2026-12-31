@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: Anatomy & material detail",
+  "sourceSha256": "6ec20d97ad3cb42229fa4b7916902c1aa69548f3517a820580ffddfeeefeaae9",
+  "inputSha256": "2fea3ed8ce09adc3404546fd01a9d201106d9fdaeb97be0c2a7ce0f07bfd524d",
+  "inputBytes": 1823155,
+  "rgb8Sha256": "f77d61d4e15c8250e95018a167821dd192c079990f4b29528705bfdc85dfe748",
+  "sha256": "571bf4a57a0330723c347b1cf920ff5138f176442c09d8cd89c4f136d90b74d4",
+  "bytes": 2200484,
+  "seconds": 2.2441,
+  "encodeSeconds": 1.9533,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

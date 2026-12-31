@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Collaborative robot arm / turnaround",
+  "sourceSha256": "ef5f907b4e19fad2bf8e0267ddefbcb3488817f9b5c8ee2b9f0c276f7a0735c3",
+  "inputSha256": "f32e01e6fff41a329ea3d474eec6b1beb5da89c6c0ba10a530cb559cc1c37838",
+  "inputBytes": 776320,
+  "rgb8Sha256": "aaaee41efab86a261cc5d34f46b26d0e5c2f0a6bf97da1781518c316af7656e2",
+  "sha256": "bfddadab76e222a66ad21cb085d71243ad38fc9dd5177ed035e8e1b0b1a99ab5",
+  "bytes": 1297777,
+  "seconds": 1.998,
+  "encodeSeconds": 1.7555,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

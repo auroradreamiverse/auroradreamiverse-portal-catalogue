@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  HIGHLAND CATTLE - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "24fbdff9f66be191eea47300b6b80e00f75bbc48abfe26ea8b186bdc09f4bb9e",
+  "inputBytes": 2619799,
+  "rgb8Sha256": "62e8b0eff2d74e8b3e8d40189f77e96ad3ea0e9328b41f60b9cd68f6d871916e",
+  "sha256": "683febc397511cc4e9880b6d094a65e2261555b9692e57fab41c0723ff084d85",
+  "bytes": 3315523,
+  "seconds": 2.9379,
+  "encodeSeconds": 2.5268,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

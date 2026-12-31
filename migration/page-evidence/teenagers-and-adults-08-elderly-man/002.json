@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  ELDERLY MAN - BASE & COMPONENT DETAILS",
+  "sourceSha256": "7fa86a0a65c2f6e4d2915d357684a9d35d8543a7e7cad87fc218cbe6fe837f80",
+  "inputSha256": "be261720d7ba7ef26cc04b0f11e9b039db20b17f385d8cb0f967e2666fa648a5",
+  "inputBytes": 2099933,
+  "rgb8Sha256": "1065be6e8caa45652bc339ad38470f5dc9001ea6494740b82ff246c18f418ee4",
+  "sha256": "ea0b15a55760ceed7cd2563d79621c6a05afc30981d006a23514ef1ba063b26d",
+  "bytes": 3186473,
+  "seconds": 3.4588,
+  "encodeSeconds": 3.0709,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

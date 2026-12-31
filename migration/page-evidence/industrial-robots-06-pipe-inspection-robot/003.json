@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Wheel-arms-expanded form",
+  "sourceSha256": "ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a",
+  "inputSha256": "3955dc77ca83f917cc4c109b4aebee8fc9ce1f5507893db96dd63500dc849114",
+  "inputBytes": 1961973,
+  "rgb8Sha256": "db4ee057c6636f4a433323177f07213cd862604fc302227fc6b2eb7cc927dd6a",
+  "sha256": "a6679815844ba53d0949355a315231b8b80f67f1ee91741158c0776f1b569fb9",
+  "bytes": 2658417,
+  "seconds": 2.4785,
+  "encodeSeconds": 2.0994,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

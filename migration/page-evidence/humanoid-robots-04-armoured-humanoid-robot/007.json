@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Armoured humanoid robot / rig and production controls",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "fe961758b7f98b946316b9fcd0b16929fdcb629a02a75558dde9df3067350efb",
+  "inputBytes": 585282,
+  "rgb8Sha256": "5e4410f9a6a7f4ae6f6fc302b61fe34692c9547077fe404faa74886c3720ca1c",
+  "sha256": "cc9f3fb1529ad9d0765ab2d80db49f437ad3daba07b80711df4d57f34543ee22",
+  "bytes": 1584092,
+  "seconds": 2.4074,
+  "encodeSeconds": 2.1113,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

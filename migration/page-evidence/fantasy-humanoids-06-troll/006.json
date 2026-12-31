@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Troll / motion timing and mechanics",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "e9fd8474df3957cd83ef89255ea512c2115d58fa33a46b5a267b007d24fd8491",
+  "inputBytes": 582926,
+  "rgb8Sha256": "6c69fc73e3c8d752b6111aeb549aa37e08ed9a3f184576847c7add56511139b5",
+  "sha256": "dd603b5d7c4e972b0b42c436796ba01bea8bbfb3250cf97b396b88b03487c44e",
+  "bytes": 1449994,
+  "seconds": 2.9021,
+  "encodeSeconds": 2.5587,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

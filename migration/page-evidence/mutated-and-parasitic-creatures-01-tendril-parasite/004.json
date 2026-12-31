@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Tendrils-extended display pose",
+  "sourceSha256": "214e031bc38b892f14b2e21364c0b52d8cf4aba0b90d993149c1dafedd51a850",
+  "inputSha256": "c99f6855c6eac412e2a27475b04d5432d62c9da4e4f818ced6eac7fc0c84c2ad",
+  "inputBytes": 1305821,
+  "rgb8Sha256": "0e7c8d1d3881261c0d41ca05ddf1ea7d02fe86ee302ab05f0aaf7c21cd6e6a1c",
+  "sha256": "be3257a92f9e338e21be0c2c6d2cfdd3d60a560d8ecb774bf851869aa2ce7d16",
+  "bytes": 1792447,
+  "seconds": 2.6143,
+  "encodeSeconds": 2.2978,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

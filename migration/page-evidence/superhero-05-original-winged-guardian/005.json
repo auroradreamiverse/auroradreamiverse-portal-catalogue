@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Wing hinges and harness clearances",
+  "sourceSha256": "455703744d9ddf6d72e495c1be4376a356c65c628f4bf6d82ef91c7f649c92c3",
+  "inputSha256": "d170f25e039377a3061583380171fc9bd7767dfe23f7dd5eee742a5c55dd669b",
+  "inputBytes": 2108114,
+  "rgb8Sha256": "7b4dd3dfa5f2ab3e7455f81e5f8cc756ce5658e83438cb6d81a71e6ec606bac7",
+  "sha256": "f47f356ef47a50bd68d15131320e329e8baad83daa817e561f70665b0172ac7d",
+  "bytes": 2759001,
+  "seconds": 3.515,
+  "encodeSeconds": 3.1705,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

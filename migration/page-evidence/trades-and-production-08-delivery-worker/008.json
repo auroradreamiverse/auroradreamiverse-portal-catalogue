@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  DELIVERY WORKER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "9da25551562e7437ee9106e8e5c847db07a035b310ee2c802ebc8ae6323d2736",
+  "inputSha256": "b9af4cce16135ebffe3fd25464f51ecce169d02cb87b026f1043ea462635d1a2",
+  "inputBytes": 594204,
+  "rgb8Sha256": "0d01546237f564bc071121e82595d671f6e2111447f15e011bcadfad7cf0e548",
+  "sha256": "bbc3b2b6973eca47a6c45f5c02e0c1ccd9f6949c5777c44ed69b39ae8c1a0bb5",
+  "bytes": 1511894,
+  "seconds": 2.3229,
+  "encodeSeconds": 2.028,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Otter / turnaround",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "0d5dbf4268c8bf1d13f00593ab2835eb4efb87af2cc7ebb1ab50324fbd5aefbb",
+  "inputBytes": 3250640,
+  "rgb8Sha256": "5e62ff8287b92b461c5a6f28cac5cb3b256142c8496396cfb6b76b1959db3bd2",
+  "sha256": "278f112a7686971d412d63c8c5cbc7562a692d8e2ba24057cffb20e2b7acf5a1",
+  "bytes": 4469604,
+  "seconds": 4.4062,
+  "encodeSeconds": 3.7717,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

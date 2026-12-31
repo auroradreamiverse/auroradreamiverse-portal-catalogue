@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Ball Holder  -  reference motion",
+  "sourceSha256": "b7955ba17e718b5c042751839fba4e3b83ea9fe588419e8a4ea2c289bc79a949",
+  "inputSha256": "115eb2dd6cf5256edf92bbeec3d00b3492b6690f2d8a8bafc241ad65516f4433",
+  "inputBytes": 2549379,
+  "rgb8Sha256": "9c79fd724a3249b325d233c83e6804ad09dd4bd26f04474af77851cae61d0c29",
+  "sha256": "0e5413172ded1687ecaed7cbcae68c57ae6d1d4a39fc747fe3e3394b82960daf",
+  "bytes": 3565113,
+  "seconds": 3.0001,
+  "encodeSeconds": 2.6231,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

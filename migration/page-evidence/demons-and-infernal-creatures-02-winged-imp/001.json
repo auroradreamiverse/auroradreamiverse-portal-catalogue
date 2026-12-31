@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Winged imp / identity and turnaround",
+  "sourceSha256": "9b7859ac30d35bbb56d061ce17a529fc5d4ed141db93e1fe2722ef70211f747b",
+  "inputSha256": "d452ccb0b6f643250f8ecb58a133b2770ec90dcbdfcbbdff660dbe398d450f21",
+  "inputBytes": 3895625,
+  "rgb8Sha256": "7fa462116ea10ffe224beb2d59409d767dca0137430650be5855d0da1fb7f51c",
+  "sha256": "8d77ac99540729a819ff40e4cd24785e3514c3b7848edb193188235c935c700a",
+  "bytes": 5374615,
+  "seconds": 3.8726,
+  "encodeSeconds": 3.356,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

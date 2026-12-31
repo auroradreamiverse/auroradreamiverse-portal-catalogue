@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Gray wolf / Surface and technical checks",
+  "sourceSha256": "46185abec870307475d0e6b820ff323891a39d85b281b9e944a61aa9668433f5",
+  "inputSha256": "ea33fc700810a00049da9656d3c38870ce9cba4d91ff158963ccd02e1b2a6f37",
+  "inputBytes": 3258048,
+  "rgb8Sha256": "082652e01d8a4ec294e1402385d6b04d6d0cc1e46486c4c629abe0dd274aa9e9",
+  "sha256": "ba5febd0c1924b5bb2775fd9f55c6bf3529523303a410f03efcacc17a7bc43a6",
+  "bytes": 4528021,
+  "seconds": 4.4998,
+  "encodeSeconds": 3.9882,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

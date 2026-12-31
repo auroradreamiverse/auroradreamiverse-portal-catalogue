@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Triceratops / turnaround",
+  "sourceSha256": "578549b86872224ed9d3a57dc99c06766d7976ced4e29242c98e307ac1393cd7",
+  "inputSha256": "c32ba029607f588ff2bcae7ca0ae22c7f648948e85f68dad2b9f1b22257339c6",
+  "inputBytes": 2207383,
+  "rgb8Sha256": "1ece5e3b75c3c2d1bdacfba4b574abba9f6edbc84abbef877baafe89e279457d",
+  "sha256": "22092474780339c2b758dcee8a4d8ee83013073c45de48958b2099c326bc4b16",
+  "bytes": 2780968,
+  "seconds": 3.0261,
+  "encodeSeconds": 2.6372,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

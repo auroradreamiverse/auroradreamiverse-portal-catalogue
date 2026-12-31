@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Green anaconda / turnaround",
+  "sourceSha256": "b9e2996ab704bc1abac3bba918b4232b64bc90c8dd3758a20169a88a347a1565",
+  "inputSha256": "427f21889613d1fc4b88c91f70b643cd6384dcfbd1019fd1e0ff6ba63b14ff7c",
+  "inputBytes": 2516257,
+  "rgb8Sha256": "ab1da16b97f34a788cf6afd369fe5e9f0c2a04e10364186bd295b13f7d384ba6",
+  "sha256": "50facb79dbfd020f3e0ddf89e3486ce2d988c9636701257aae0ea96269f2020b",
+  "bytes": 2921319,
+  "seconds": 3.3424,
+  "encodeSeconds": 2.9178,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

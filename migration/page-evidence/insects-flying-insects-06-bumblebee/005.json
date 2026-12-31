@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Bumblebee / surface walking cycle",
+  "sourceSha256": "515b30e13b0f1079d12553a330c27044cdd2e73c3fa690eff35929a29fa8e951",
+  "inputSha256": "23fee4c3fab2f0b15a86ff4334f2b8e26c4b33961ff0100a948ed74852005949",
+  "inputBytes": 3501191,
+  "rgb8Sha256": "413622890cedcf53690dcff030048a2dd3065f591bcc4cd3e4b43743be02eeaa",
+  "sha256": "c0db69765418f3c93445d0316c72984347a4a3902e9ff4cfb9c1e53fd522eaa6",
+  "bytes": 4102766,
+  "seconds": 4.2012,
+  "encodeSeconds": 3.7962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

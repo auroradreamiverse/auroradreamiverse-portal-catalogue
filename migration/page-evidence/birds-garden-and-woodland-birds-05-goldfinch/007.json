@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Goldfinch / rig and production controls",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "df5b333862c63839bdb8b6768d6e1a6d9e8f50e465dbf0af2397d19be66fe350",
+  "inputBytes": 602870,
+  "rgb8Sha256": "f4a9d35a1978db8725106eb7db1f702ce18f72d63cb50e96a4d3de619a6a730e",
+  "sha256": "ffb0fc55819dfa6dd11b4f6ab919d6d0b0a538f76183016b549c0ac736afbfa1",
+  "bytes": 1641608,
+  "seconds": 2.7966,
+  "encodeSeconds": 2.5442,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

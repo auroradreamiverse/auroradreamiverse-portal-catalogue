@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  ROMAN LEGIONARY - CHARACTER ASSEMBLY",
+  "sourceSha256": "843eda42c5caf9b5657d03d3d9c30a10c4739ceb442e4c671cd0b4f46519da69",
+  "inputSha256": "adb0f50529e0c4db0ea800bb4814e2d2c310be16c2a7dc645a4330aa4d091517",
+  "inputBytes": 2093761,
+  "rgb8Sha256": "175c680c2478466631e3180228412d07c0a7ea745e1f8b6c9a01554352a9e124",
+  "sha256": "61292333cbeb9c8b2f4fa4af39dbb2524abafc610aac47a9158841edbef2e588",
+  "bytes": 3375222,
+  "seconds": 3.78,
+  "encodeSeconds": 3.3465,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

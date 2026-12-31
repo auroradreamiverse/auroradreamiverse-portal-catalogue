@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Rock-seated pose",
+  "sourceSha256": "980fda4e5bd967f55d996ec7672137d605e2a70c6899fa53e296ad66803351dc",
+  "inputSha256": "73f0ae8abf25f116a62faa754e58af0c830cb925c31535594c7d82c76340def5",
+  "inputBytes": 1784317,
+  "rgb8Sha256": "ef597d202f754dfaf01d6ca46ca18a63b7944b9f16c13bb02e89f11c28430c4c",
+  "sha256": "23bd1a6193d65029a6f51a51f1cd3045249caf5f0c9593248d4bb4b4900b679c",
+  "bytes": 2517531,
+  "seconds": 2.7758,
+  "encodeSeconds": 2.4667,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

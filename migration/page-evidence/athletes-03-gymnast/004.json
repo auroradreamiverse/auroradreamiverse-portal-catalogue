@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Floor cartwheel motion",
+  "sourceSha256": "2c32de6888ce2849c5c95ba510ab523e7faaa8f0f766ecb6c186327d42345b6d",
+  "inputSha256": "25ba7efd83a3ae22652ca533f8b6a84e27536c99dad0a30abf175da481a696fd",
+  "inputBytes": 1702626,
+  "rgb8Sha256": "451f973af3c3fef0cb4dfdd00cc38ef5da74df6c22ab83e99bc619143ec1c692",
+  "sha256": "e652a108ec851f17b00e8b137edd1779b115015ea1b6d97a3ffcb66fa56110de",
+  "bytes": 2308202,
+  "seconds": 2.3903,
+  "encodeSeconds": 2.0649,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

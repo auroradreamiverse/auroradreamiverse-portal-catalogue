@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Wildebeest / turnaround",
+  "sourceSha256": "5274f7b90ab2033cac7970a952f97308f3541aef33e551db433919fdf54966f7",
+  "inputSha256": "576752d713c913baf2940dcf85b06074e2fca41c4b115057cf8d149a5eaf30d9",
+  "inputBytes": 2714317,
+  "rgb8Sha256": "3e8e153802f582a613f72b0ecb99118a627f937e6a61f55f724d6c89d3e24c2e",
+  "sha256": "a378c8eb6d0e1bd0a54fc583bbc86045c0a166dd2a5150407a2d611af5e9c580",
+  "bytes": 3958803,
+  "seconds": 3.6143,
+  "encodeSeconds": 3.1685,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

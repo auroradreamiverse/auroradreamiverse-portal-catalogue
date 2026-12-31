@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Giant / catalogue coverage and acceptance",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "a8f319a199ba8fc300e4c725a4abb675afe1004be66474b5430898c2811c6fce",
+  "inputBytes": 611454,
+  "rgb8Sha256": "dfd0f0990c43b6a543019819729ccc287fc6e13437649f4495cbba192afdd072",
+  "sha256": "4cc0b8b22e584646a6140b84c9437518fb21e52593da3874f4225d2b7eb034cc",
+  "bytes": 1873293,
+  "seconds": 2.6532,
+  "encodeSeconds": 2.352,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

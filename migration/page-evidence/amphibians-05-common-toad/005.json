@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Common toad / shallow-water swimming loop",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "c946e1f322e95c0a635e8048ec048d0030e132609416efff88bd89ea47ecb226",
+  "inputBytes": 3925792,
+  "rgb8Sha256": "f24601264784e6f8c75b0316924f0a8d211108c688569a44bfd9b3a1840acc47",
+  "sha256": "59730f3f129ce37cb277ba1230a4f9342f96bd500cca74e8be20fb2c1ac300ed",
+  "bytes": 4538832,
+  "seconds": 3.2158,
+  "encodeSeconds": 2.8308,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

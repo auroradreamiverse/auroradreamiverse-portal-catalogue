@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Surface breathing pose",
+  "sourceSha256": "b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb",
+  "inputSha256": "4f4005051486740cd60f904175252301c28e4855deaddc01a81889dd19fbf27d",
+  "inputBytes": 1326364,
+  "rgb8Sha256": "6972f770f8d8b0336c4e0adf46603cfaa358914d70625c3a1f12c151137c3fbd",
+  "sha256": "c5ba23de2dac36c39dd755ba97d28dae7241abe9beb468fdbe2443dd8ddd1f6b",
+  "bytes": 1768064,
+  "seconds": 1.9114,
+  "encodeSeconds": 1.6184,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  CONSTRUCTION WORKER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "da172f9d6c1bdd1a08d33add6e0254e9aa2b2c24ad15f3c690b39a72aa6948f3",
+  "inputBytes": 583165,
+  "rgb8Sha256": "9a989be9b50ee40c53af9b6ee328f2e93fdc9eb5e0e8907f925dc10dcaf473a1",
+  "sha256": "2ab0a8fde7665cf5746ec66738c8645e0589c247772e8679d1b6dc9167aeb647",
+  "bytes": 1512266,
+  "seconds": 2.6572,
+  "encodeSeconds": 2.2071,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

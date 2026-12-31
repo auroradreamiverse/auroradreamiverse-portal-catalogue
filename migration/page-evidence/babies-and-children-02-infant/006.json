@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  INFANT - VISUAL STYLES 01-05",
+  "sourceSha256": "0060cce5ee16e2e246865613fa92ffaa8d16904028f7ea67097e2b18868e2ca8",
+  "inputSha256": "8214867a25b21d8c02f439c88ea1b709e6861fc4df5897652c9338b8f15639b4",
+  "inputBytes": 2977033,
+  "rgb8Sha256": "c9bccbe15b1d901d14add9d3f8e5943172086ebfdb7249486b12fcf8d8c255fa",
+  "sha256": "1d29c4075a910d4294efbd529042e2166f7507162d9fccea16da5bffabdfa7da",
+  "bytes": 4003562,
+  "seconds": 3.0937,
+  "encodeSeconds": 2.7533,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

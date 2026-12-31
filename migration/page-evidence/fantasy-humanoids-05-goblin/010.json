@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Goblin / catalogue coverage and acceptance",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "60c6f618b5021820f3d43878c6670c3e4ce280e526ee1febfb948d197cfeccc5",
+  "inputBytes": 610906,
+  "rgb8Sha256": "8509522425b347072122147787c619b9fa965a06c810befaef7aeac454abe042",
+  "sha256": "a3fd56a8f4d534e60dfc4e9358ccfa809575e24391f7a2ef7d961efbcaafa296",
+  "bytes": 1873723,
+  "seconds": 2.6816,
+  "encodeSeconds": 2.3515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Common toad / anatomy and materials",
+  "sourceSha256": "562fbbbf13ba8c1e8eed0557013b73f53692c6f564bb11863eedcf964fe34785",
+  "inputSha256": "6f9c91c9854eaadd569f8327ecf3b39d5c34978bfd3dcdbb9b9b49a29cd23018",
+  "inputBytes": 5063452,
+  "rgb8Sha256": "11e95d2d5e803710be6ffda4668ff0f6a2fec7f7b7a9d02d0fea835dd98b8086",
+  "sha256": "ef8d4ae3ccd81b87f9e3eac8e9bbcfbabe86684193bec9d6d5a9bf5d888d0dd4",
+  "bytes": 5908006,
+  "seconds": 4.7147,
+  "encodeSeconds": 4.2053,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

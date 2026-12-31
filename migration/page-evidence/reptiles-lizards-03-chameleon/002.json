@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Chameleon / anatomy and materials",
+  "sourceSha256": "836e7752ba2f40c15054f76fe2c1c4e56b0f4d35478124d4a8f772364be03f5a",
+  "inputSha256": "5962314246272113710b21f60643ffdc6908dadf85f3cc0afae53c67167fe224",
+  "inputBytes": 7350735,
+  "rgb8Sha256": "4f93c511de16606f5592865ee20a2db4a3fe767c773288983d231a4fa5b79aa1",
+  "sha256": "0aff3e59d23bc5454f224d3698396ce0ed80e534e522df15dc0f74f1b644a669",
+  "bytes": 8291082,
+  "seconds": 7.1146,
+  "encodeSeconds": 6.3772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

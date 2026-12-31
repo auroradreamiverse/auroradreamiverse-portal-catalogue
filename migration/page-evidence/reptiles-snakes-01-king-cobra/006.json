@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Locomotion mechanics and body contact",
+  "sourceSha256": "810fd09cc7b2f93437ba8e32be6de6211d02ca5027ba485ad168d1a0ba780f74",
+  "inputSha256": "5b195866792d6146882c637c1560cdf9ec580713b28e94c30094c0b37f4804c2",
+  "inputBytes": 685442,
+  "rgb8Sha256": "892d65b9ddbc8d91a0c9fda4fb259d6a3749a3893f4d9de8e6a31a3718ee2e23",
+  "sha256": "47fc0acdda9b17a0da1c3dbdafb2e2c7902cf542a845f9ece9b703f4847f4fcd",
+  "bytes": 1192007,
+  "seconds": 1.8015,
+  "encodeSeconds": 1.5349,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

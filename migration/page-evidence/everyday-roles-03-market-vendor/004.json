@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 MARKET VENDOR - HANDING OVER GOODS MOTION",
+  "sourceSha256": "9a8d3c00a7d1e7a184175a24b24815ff66ab4f006102bf4495c4149d5351ac1a",
+  "inputSha256": "8335151c1f38bba95099316cc7c8a332666ee0f7b8cac92f73812327e3ea45b5",
+  "inputBytes": 4521605,
+  "rgb8Sha256": "adc9e575d0fb8081e034e9170a9778afd40ee2ea77cc7d31f0dc69cdcaab5164",
+  "sha256": "2c2edeb17105bc213fda3a6540cb6ab543adefe739f1efc15f929faa3d81b92b",
+  "bytes": 5624806,
+  "seconds": 4.0452,
+  "encodeSeconds": 3.587,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

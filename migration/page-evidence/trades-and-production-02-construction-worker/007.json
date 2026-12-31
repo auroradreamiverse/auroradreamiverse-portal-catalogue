@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 07: 07  CONSTRUCTION WORKER - VISUAL STYLES 06-10",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "1fe8d99021261847cd3b3d90209fe50d8948aade3d890ab26a268ef118b7dd21",
+  "inputBytes": 2258133,
+  "rgb8Sha256": "36ec7e242cd53991748609b997894b2119044d8d08818effd0918a16181bfd91",
+  "sha256": "99e4ffbc0b40315328a41818e196d37e87458e551671b38bbda19d62d36b96d4",
+  "bytes": 3156257,
+  "seconds": 3.376,
+  "encodeSeconds": 2.9733,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

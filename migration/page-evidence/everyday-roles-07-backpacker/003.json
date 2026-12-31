@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 BACKPACKER - STATIC ROLE POSES",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "bab1ccd3af82c3ed4c3b2e502258216ddd221e069884c469ee5e121f0267a7d0",
+  "inputBytes": 2555384,
+  "rgb8Sha256": "b2ed6d70c3de89697ffdaf29dbaf02aa3df0bdef516540826fb6742766842515",
+  "sha256": "20d3ae8ecea131e58c4034aece59b4325db917d8cbaa01787ebe88b4a8b969d3",
+  "bytes": 3573888,
+  "seconds": 3.9122,
+  "encodeSeconds": 3.443,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

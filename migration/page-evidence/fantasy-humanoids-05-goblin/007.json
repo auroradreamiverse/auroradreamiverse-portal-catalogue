@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Goblin / rig and production controls",
+  "sourceSha256": "bfc6ed8955607e5f4ef39f8eb7ff612e7684fde47f48e6b735a075ee3adb312c",
+  "inputSha256": "f1fd27f3c83eeddd49939a10f117568b60d27d0989159937962981c2cf0e47e4",
+  "inputBytes": 530630,
+  "rgb8Sha256": "c0e985ccb3da147654e957bf3f3ac68db99303e5732e45e254a0c7a38c415be5",
+  "sha256": "6d73b3a08088eb3e1646e5b2f13c9b89cedb042af73cef228823d7cf5fc02031",
+  "bytes": 1530150,
+  "seconds": 2.3508,
+  "encodeSeconds": 2.0022,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

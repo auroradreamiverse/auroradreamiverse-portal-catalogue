@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 PARENT - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "fed2ed5448146e8cd303a994fef998d6c798c737cd572b0ba90048e1d1cbd046",
+  "inputSha256": "8fb30ff0560fd5c0523208c7c301b5ed275d37da1629ee65104d986f32723338",
+  "inputBytes": 2132620,
+  "rgb8Sha256": "50c700e539e67cb278058223e66db8b04c2fcb161c4c5920cfab10b5f3d91af1",
+  "sha256": "fd595d4336fe1cdf72e49c2aeb6924406ba61bdb8c13d6896c249e4660944997",
+  "bytes": 3532321,
+  "seconds": 3.7896,
+  "encodeSeconds": 3.3713,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Red-eyed tree frog / anatomy and materials",
+  "sourceSha256": "b6a3e160c38cbf9c05cdd04d5a39eff221aa9ab1620e495f10199f6be4f3e455",
+  "inputSha256": "422950fcbba8445fae2df8527a574390f7c7dcf93307a8c3ef128c7666c5950d",
+  "inputBytes": 4128806,
+  "rgb8Sha256": "d27a151aef17aa251c4c79f02e6d4b100bf4f85b138355f3dbcf2dbb94f658f3",
+  "sha256": "8b446922c492c10c5dfa215d142e7a0cbd7f3e0218699f21d9a67192c1e48d47",
+  "bytes": 5076855,
+  "seconds": 3.5957,
+  "encodeSeconds": 3.1665,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Underwater swimming loop",
+  "sourceSha256": "5b9f1b4321758d8d099b96bd25386f01a9477acabf3b0c9d40ed21b88cf04342",
+  "inputSha256": "854ef86c6f1bc9ee00cf160ebfcce9c9833e742e98229373e0812cea8067ba12",
+  "inputBytes": 2175889,
+  "rgb8Sha256": "555ed44ce4f2205fa6526c64e67ed62e5f3fd5baf8844d6ba39c2b6fcfa01811",
+  "sha256": "0b82e6b1afa5a6d6ff8b9c3fda064113d8994123b19c26d7e966fb66e22b4d25",
+  "bytes": 2672487,
+  "seconds": 2.5933,
+  "encodeSeconds": 2.271,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

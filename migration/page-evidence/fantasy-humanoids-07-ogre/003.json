@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Ogre / seated resting pose",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "0a82d3e619510d541997b5752d9db86db46680a3e79f68bf60690273604fb5e4",
+  "inputBytes": 2505549,
+  "rgb8Sha256": "daf4d442754bf846ef6402712e44dffcfefbb37e6b0cb8cce525a8a4b5cb4bcd",
+  "sha256": "7d71d6b4e229c9c496c0a768a7755d0723136045b93a1d94e43a2daddc456058",
+  "bytes": 3621513,
+  "seconds": 3.8037,
+  "encodeSeconds": 3.3641,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

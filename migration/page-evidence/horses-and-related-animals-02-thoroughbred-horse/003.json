@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Lower the head naturally while keeping the equine and vegetation separately editable.",
+  "sourceSha256": "f4cf7baf708e98a148602e45a3776ae9c0d1ac8dd45311b5daf578875df5ec08",
+  "inputSha256": "d0f3c5fa9b4149ba3e9bb8706badfb7d6945503c9827205de898e95c59bac02d",
+  "inputBytes": 2208487,
+  "rgb8Sha256": "96e9acb52c92edec84841ca787f3ac59edbda4c0452f3ace889bfd266d772a87",
+  "sha256": "c5dc6e1b99335652a45a7a32534a7eb0b8e3d9fba75cc1fd58ef8c0fffe6d958",
+  "bytes": 3451592,
+  "seconds": 3.4075,
+  "encodeSeconds": 2.9763,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

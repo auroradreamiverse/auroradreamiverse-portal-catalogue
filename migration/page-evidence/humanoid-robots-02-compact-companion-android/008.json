@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Compact companion android / visual styles 01-05",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "754d233477e153c501783d39beff12b30fa294146181c7f73be8ef85fee1b334",
+  "inputBytes": 3668305,
+  "rgb8Sha256": "ed33fd6cbec7dba1388b93344f7c9e6fbd538b049441770721e711472dfb7d77",
+  "sha256": "5fae9b81f082c0e7d26b6752965b4be9b6e3303e8a9d2755a944e86ad6245684",
+  "bytes": 4472863,
+  "seconds": 4.1136,
+  "encodeSeconds": 3.5956,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

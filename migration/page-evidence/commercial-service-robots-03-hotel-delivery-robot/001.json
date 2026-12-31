@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Hotel delivery robot / turnaround",
+  "sourceSha256": "46eaae42f5b603fa16f3c0df238adbea4360c1506a56a0a52104fa6bf7d78c85",
+  "inputSha256": "2e45f6fe4eb9a56bf789fe204d0db11404ec9b2323f16fae7aeef660d68730fd",
+  "inputBytes": 826454,
+  "rgb8Sha256": "71134ada79c79780da8027d292e5d99e72da882d9fb04794775f4185d925d4cb",
+  "sha256": "5b45edafb0ea630ab8d3215fe58c0d7413196edae43b35d84f8e8d8375d88438",
+  "bytes": 1325896,
+  "seconds": 1.9609,
+  "encodeSeconds": 1.7002,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

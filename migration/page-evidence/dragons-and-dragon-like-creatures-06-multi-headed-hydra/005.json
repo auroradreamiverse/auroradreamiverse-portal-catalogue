@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Multi-headed hydra / coiled-neck rest pose",
+  "sourceSha256": "c052f78c550f8eb8804caede37ad3616d19d2affce3154726310560b466c71d9",
+  "inputSha256": "ae7f63b2cd3dbc5507c9cd1a071fe7b90f6740351a571f2e7743d87a55014425",
+  "inputBytes": 4063781,
+  "rgb8Sha256": "46f8af9556d743948f08bb15184b0cf4b420849f52ba6edc9c3748b2b735ce83",
+  "sha256": "f3ebd3944411f72942b136008b96bfa86b6d1efeddc351df4fe8b22d28600d71",
+  "bytes": 5268665,
+  "seconds": 4.2633,
+  "encodeSeconds": 3.8252,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

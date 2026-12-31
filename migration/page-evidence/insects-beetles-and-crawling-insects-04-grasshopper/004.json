@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Grasshopper / walking cycle",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "fa632240ec93dc32377c691f08d2b2712f600d31253ad814f1914377e9dc648c",
+  "inputBytes": 4676529,
+  "rgb8Sha256": "4758a67b07fc1a92174ac299ab0e02e90a9b10bd1d21f3b4042902dd15400912",
+  "sha256": "00f6f2896474d024a20336f16d550fb0be38437219cdd182f09b8ba9b34ff096",
+  "bytes": 5419843,
+  "seconds": 4.4614,
+  "encodeSeconds": 3.9007,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Spotted hyena / Rig and contact design",
+  "sourceSha256": "97704e884edcffacbba20bef56943952cecd016e4c8e2c58ffd3c52b58ccaec2",
+  "inputSha256": "284bd6198e3683afbf4d55b99bafbcb455dee2715fb8ae0a3ddd54f1719545c9",
+  "inputBytes": 667342,
+  "rgb8Sha256": "5eab1f579ab8bf0d4b0e99b37b48dfc0494452f8dba51fb20bb4f838ce7ef3f0",
+  "sha256": "ee9a7d7e1a39ccc723d0f0d76eecd318c6832f08fb165e65f3203f4d7988166e",
+  "bytes": 1456999,
+  "seconds": 2.9507,
+  "encodeSeconds": 2.6581,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

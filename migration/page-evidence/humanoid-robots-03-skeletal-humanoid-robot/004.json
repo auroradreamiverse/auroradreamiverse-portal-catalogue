@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Skeletal humanoid robot / arm-extended reach pose",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "f21bd07127c7c8ff0b314ba885eac98926a3803e4bc9336df12867f310dbc12f",
+  "inputBytes": 2199767,
+  "rgb8Sha256": "bef91816c50ac53e36147acfc69916ffef1f6f603891506f9d81fc3620102f8f",
+  "sha256": "752c5a3936e92836c0cbaf136ebf8ebb91130d12351a6a9bf61c261ae5e3ec3a",
+  "bytes": 3193101,
+  "seconds": 3.8921,
+  "encodeSeconds": 3.4259,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Slithering cycle",
+  "sourceSha256": "7d370ec2717716b1e7d9a62591d828bfbb8fd093990b9516286b75446e33b341",
+  "inputSha256": "e54276ad68c5fc0dda935045e82373f11b6afa0e1e9a6304b78ff61d72317d95",
+  "inputBytes": 1405876,
+  "rgb8Sha256": "ef3f82c2c4e1d9a32a34b065b10026991ee76fa14542f4c9bd700a0671afb92e",
+  "sha256": "64a48b2969de4abd53547a868c8c9b0a462ffdc265c24940b11b399ebd886da0",
+  "bytes": 1706412,
+  "seconds": 2.4782,
+  "encodeSeconds": 2.2238,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Gardening robot / mechanical details and materials",
+  "sourceSha256": "530c6f1b54dc472f4d65d0673f8f4ee2563b4ed3036af247df61ef2f8e7acf12",
+  "inputSha256": "6996ced14fc898169c7f2ae1e56be7af71428c595817448f28051f221dd80275",
+  "inputBytes": 4840875,
+  "rgb8Sha256": "ee6fb9e2b399b0fdffd1c0b644b83950fc2f9c9a63fd467cf3b23f54ce35e341",
+  "sha256": "38c44038c2e23d84f5382bba531a1f32de789464d441cc425d9d87a124c0331c",
+  "bytes": 5972868,
+  "seconds": 4.9433,
+  "encodeSeconds": 4.3979,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

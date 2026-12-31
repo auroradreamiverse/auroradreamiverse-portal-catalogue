@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Ground-feeding pose",
+  "sourceSha256": "98ddf87fe8cba744cd51e5f8a4cf14b246f892780a5b88ca75df2a044c1fa15d",
+  "inputSha256": "7f981f480cffa9d5d49e942170319d01e46837d24e739abb783d4c60962d8773",
+  "inputBytes": 2274438,
+  "rgb8Sha256": "e95466d725bff8e637228fface35615cce51b23c8a3a0c101737d61a20f526fb",
+  "sha256": "f49c8d12a20bb550632ebba1243c277af8792c64479aeff8e1f6b14707f59bc6",
+  "bytes": 2830764,
+  "seconds": 2.2183,
+  "encodeSeconds": 1.8665,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

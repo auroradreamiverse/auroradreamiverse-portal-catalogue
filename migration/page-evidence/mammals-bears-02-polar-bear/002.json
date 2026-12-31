@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Polar bear / anatomy and materials",
+  "sourceSha256": "8ba9227c4cc316623126e52d7783c8f2f9364926a0a3a36fdcbf4e3bfa86c7f4",
+  "inputSha256": "41ab7557416582304683893c314e85171e35612595cd5f374054324b1a52ea4c",
+  "inputBytes": 4433709,
+  "rgb8Sha256": "0ebbb3327528d3e962097710281bcc22a15a3b0a23a232d76adb20cd511dad70",
+  "sha256": "99611b3d6238146dcfcfeed6a06c74291b2afad3ec1e728fd255ee5ad245fb74",
+  "bytes": 5512812,
+  "seconds": 5.3079,
+  "encodeSeconds": 4.6265,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

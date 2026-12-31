@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Skeletal humanoid robot / mechanical details and materials",
+  "sourceSha256": "983f64ac6d4e6c31bc89d1839b75dea77e69c0b06fbfd02b85d988868de7868e",
+  "inputSha256": "9839f9b0542f9b70bf9d4d49cbf358ef5d6c0ce5a620f199ef9898af4084096d",
+  "inputBytes": 4800994,
+  "rgb8Sha256": "73815bab6d8f123acd304fc3a223ca2dcf7f9cb8c3a2fb742914d4c9df935e48",
+  "sha256": "e90f2495efe33917814090c236d803a5feae454262a3771a372e55da9d601dd5",
+  "bytes": 5969530,
+  "seconds": 5.469,
+  "encodeSeconds": 4.8049,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

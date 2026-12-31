@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Manta ray / turnaround",
+  "sourceSha256": "7c28764d9909576ecf6566423ec08e1bb4602149a729e765a75ab57120fe2eb1",
+  "inputSha256": "d695182b7cebea25dfbfdec3737ea80dced30398d3c68ec282fc9645e8245588",
+  "inputBytes": 937114,
+  "rgb8Sha256": "41b6587dea98556e165de54d9724105fc40824f6c56601c8a13eec9f8095c71b",
+  "sha256": "d94cf8bd7c3dcbc05b3096e7df8f343954ef25e84d0356e6899e8390b1330b06",
+  "bytes": 1314046,
+  "seconds": 1.8138,
+  "encodeSeconds": 1.5643,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

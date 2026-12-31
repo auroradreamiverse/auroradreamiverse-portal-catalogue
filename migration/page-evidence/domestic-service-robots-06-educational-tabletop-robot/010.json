@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Educational tabletop robot / catalogue coverage and acceptance",
+  "sourceSha256": "df18dd96417d381ecc31d706ce495ab64c731e21dcf22138ebb5f62b19c15cc9",
+  "inputSha256": "f0fd104900dd69e6112053c651c4aeb26c9a7eff28877058365fe14fc70c33d6",
+  "inputBytes": 648581,
+  "rgb8Sha256": "c9fffb1b7f637b9b0e409e93abdfe067ec9aa9b5fa2b4df2cc5fee604fb19408",
+  "sha256": "ffe08ee6a2b48b3dd9c25bd062590125eb8a885b8bb307fe466145db1b31d833",
+  "bytes": 1982406,
+  "seconds": 2.9529,
+  "encodeSeconds": 2.5821,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

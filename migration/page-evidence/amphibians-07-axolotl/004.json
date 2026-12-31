@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Axolotl / tail-propelled swimming loop",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "e53f54ce34a8d3ac94947e89cb19a8d0b2ece6aedf126091b9a073694e2a4893",
+  "inputBytes": 3818522,
+  "rgb8Sha256": "2a467f4866dfe3384e14d4ea9da334bde74b460b5935a6f819da0f8d5457edd9",
+  "sha256": "280d57f9726a3fa73062f19d324cbb1f3a9562503a8b1b2c2e62cb97b41249e7",
+  "bytes": 4642944,
+  "seconds": 2.9142,
+  "encodeSeconds": 2.4808,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

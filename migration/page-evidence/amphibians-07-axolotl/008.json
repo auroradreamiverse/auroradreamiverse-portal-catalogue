@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Axolotl / visual styles 01-05",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "34582c44e5f625fd6e293eb1456afe352ae8974b3ee7a343541f2133516a7037",
+  "inputBytes": 3836852,
+  "rgb8Sha256": "303d23889a6ff4244c079a4ded809d7e4c4c4b78fcdea730c0ab6ba05c8e523f",
+  "sha256": "040e8120d539766ad119a00033f7b9a43212d4491c6faec4dc8c46bfbc076553",
+  "bytes": 5159121,
+  "seconds": 3.5474,
+  "encodeSeconds": 3.0368,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

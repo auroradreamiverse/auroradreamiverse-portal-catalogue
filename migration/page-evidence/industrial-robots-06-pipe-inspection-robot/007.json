@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: Contact, clearance & attachments",
+  "sourceSha256": "ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a",
+  "inputSha256": "d91f73ba2d3d624dd0d587934841bbf48849f4f472c19744dbefe83197328c7d",
+  "inputBytes": 1214567,
+  "rgb8Sha256": "608ca5729bffe9c0c13a415ec56e13d2aeed644b8b642ed398cfbd6383ac356d",
+  "sha256": "9402144a872ffb913bc38d8603b586786f30f1f0a15be516fdc709c680d01c53",
+  "bytes": 1805677,
+  "seconds": 2.7146,
+  "encodeSeconds": 2.4055,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

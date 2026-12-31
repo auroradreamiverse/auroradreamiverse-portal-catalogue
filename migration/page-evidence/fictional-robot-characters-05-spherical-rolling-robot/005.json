@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Forward rolling loop",
+  "sourceSha256": "353faaf5db5d107c614e5f2e1cf938a6eecadaffd833e613dabc0409c3823cf8",
+  "inputSha256": "ec9ef73c391d706c70d178e3c620ff8e2fe809bf482bd5611eb4ed7a5252da46",
+  "inputBytes": 1224965,
+  "rgb8Sha256": "7a0761f363939f35e00847df30826e39240a073c852b1b81c7619a53ed40ad88",
+  "sha256": "540c52fc4e384831097d1c74c738cb3bdb7e1f50ce000903ecd7c0880542abc3",
+  "bytes": 1636139,
+  "seconds": 2.1206,
+  "encodeSeconds": 1.8672,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

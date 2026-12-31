@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  YOUNG GIRL - WALKING CYCLE",
+  "sourceSha256": "df49db184e7ee26eaaef8c658c46088a75140577bf15bb28d0e3750a3525a87e",
+  "inputSha256": "f320f493c7f137f74cfdbca1cbbb02a885edbfc56f86d1b9ea4585f3d23588e4",
+  "inputBytes": 2269247,
+  "rgb8Sha256": "d1e646fa707d58f7751a9b4e6eab20831a55427ef68989dbf162003d2c08166c",
+  "sha256": "2f22d0e30ed2f12bf56dfc0e452cb2861eb923176fa20ee8ef3f740452995c19",
+  "bytes": 3453911,
+  "seconds": 2.8814,
+  "encodeSeconds": 2.5092,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

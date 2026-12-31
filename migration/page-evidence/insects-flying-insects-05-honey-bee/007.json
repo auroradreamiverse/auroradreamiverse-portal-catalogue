@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Honey bee / rig and production controls",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "9f8e894033be3c9017b62f2656aab0a6c8c7d619cf7b5ba852b70836c01852de",
+  "inputBytes": 633536,
+  "rgb8Sha256": "5e394c7d78c7e48d007e0f79122d867872ab09313357cb011964608fae17efc2",
+  "sha256": "40dfd50c480997519cd982b51079840460282f9696b7df2ad2fc9fd8d7ebf133",
+  "bytes": 1474532,
+  "seconds": 2.8791,
+  "encodeSeconds": 2.5887,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

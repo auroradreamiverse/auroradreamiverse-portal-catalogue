@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Armoured humanoid robot / visual styles 01-05",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "845636eda6871a5c07e3016e7f043a26380831e3c04331dac4c34337e6e2c261",
+  "inputBytes": 4158163,
+  "rgb8Sha256": "36f123e261e4c2a015162e2b576a2cfeeb09d1014eb30a4a5b13e1eacceb61ac",
+  "sha256": "d205cc7f4b7bce2197f358ed2dbd0b9a1daf2a85bb66d648a14291f23a4db544",
+  "bytes": 4977539,
+  "seconds": 4.3298,
+  "encodeSeconds": 3.8954,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

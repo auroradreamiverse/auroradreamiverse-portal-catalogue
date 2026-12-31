@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Green iguana / catalogue coverage and acceptance",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "7b892cfcea11993d90cb454604c1660714530d6de20351ce8d968825ae20a9c2",
+  "inputBytes": 618783,
+  "rgb8Sha256": "41016355f0590aaa8d2556de1df589927b9ef4cf3397f7888369550aeb10c88c",
+  "sha256": "b9e96cd91cf2e9f4582ef4be1ab535b3813652003a310fa22c684b99921971ba",
+  "bytes": 1607455,
+  "seconds": 2.5854,
+  "encodeSeconds": 2.2068,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

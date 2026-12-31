@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Komodo dragon / contact and independent props",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "68638fec428e364754bcb6f89c2c632649856fd8431ab8a70ae3e04ae81125f1",
+  "inputBytes": 3273304,
+  "rgb8Sha256": "1e6b700e7ee9cf7c4c2c354d9c059f0504c1c545eca3a3ccada2dc3d60d6ef91",
+  "sha256": "878320d62b4914d76344134b9dc16522fe80f095e12104dc303c16f470df8dc4",
+  "bytes": 4423121,
+  "seconds": 4.418,
+  "encodeSeconds": 3.9046,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

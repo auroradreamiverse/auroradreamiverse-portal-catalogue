@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Beaver / catalogue coverage and acceptance",
+  "sourceSha256": "7ff34d0db2a835890924bb1f6b2103deea164b6d14bb2a899a6f0c49f011ec9e",
+  "inputSha256": "c9a9cb4dfb32c11a12a93d4525575829d47863ea6e0cc98ad4c38075f2e9f966",
+  "inputBytes": 537315,
+  "rgb8Sha256": "d3cfcb0363c6066c4898454d035d7dd67177206be898cdca584c9b6c3d0d2e7a",
+  "sha256": "74d5b7a089ad47ab3bf2fdb9fe112502e45d68499a1653d936c8a607ff40d23f",
+  "bytes": 1445331,
+  "seconds": 2.5075,
+  "encodeSeconds": 2.169,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

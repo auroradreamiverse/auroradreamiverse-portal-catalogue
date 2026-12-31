@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: Stair-climbing motion",
+  "sourceSha256": "95f11f31904294088a472fba721cf58c5bcf8827aceed2daf49eeda1688346f8",
+  "inputSha256": "a81b214aa9db6f2a318271d6985d89af11f88e4e4c53f64aa10fd03e34889a6c",
+  "inputBytes": 1461804,
+  "rgb8Sha256": "d607333d520449e071fb9c7971948a28cb33941197502ca5515eba170b4e7264",
+  "sha256": "a217f4ceb3f7b260b17e5a475588cc01db020899a7d82a6ed6f2ab4a5d6c40fd",
+  "bytes": 1906755,
+  "seconds": 2.0254,
+  "encodeSeconds": 1.7498,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

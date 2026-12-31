@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  OLDER GIRL - STATIC POSE STUDIES",
+  "sourceSha256": "eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7",
+  "inputSha256": "0118d88a5794e17b8f33cafbca2faac52421de54aa0a92e253b58beabe613d6b",
+  "inputBytes": 2320535,
+  "rgb8Sha256": "b4466837fb139252598e5c569e31cddfd4ddde9129983ae2e4815af6f76d834d",
+  "sha256": "96bababed9ec7e471889624f09e5780632f6209867f13d90906de3f3f440cfcf",
+  "bytes": 3492023,
+  "seconds": 2.6756,
+  "encodeSeconds": 2.3538,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

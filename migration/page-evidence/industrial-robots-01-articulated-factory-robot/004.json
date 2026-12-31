@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Wrist-rotated tool pose",
+  "sourceSha256": "1e62f78d4dc62c05a939df09414d1aa97aa0759d97e384032dcc735228b42082",
+  "inputSha256": "7a1216dde50f6f839af01321f46d2e58f72e74ee35695de7064ef02364a74095",
+  "inputBytes": 1136711,
+  "rgb8Sha256": "14fe91a50a325b1c5a1dff9be6e91bd1af9ff37d3ecdee0a48b9eb6c0895a0f9",
+  "sha256": "5e1b0c6d92c23af762ae2a9e2248854c2a0a9abddf408853ee636a5fc59ac7f3",
+  "bytes": 1580301,
+  "seconds": 2.0184,
+  "encodeSeconds": 1.7025,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 BACKPACKER - TRAIL WALKING CYCLE",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "099a7169464925b6452e5d68218f058e6b89c171715a8ce1487fe0c86b626df8",
+  "inputBytes": 3939677,
+  "rgb8Sha256": "514aef2b5c39a5a470d49eab5873364dbe91f8ba6a1112ab19c352819c37b8d9",
+  "sha256": "33622513e7d337bf5a66c8f66d585163cea4d825fbd6caca2d48cb43d78783da",
+  "bytes": 4960236,
+  "seconds": 4.1608,
+  "encodeSeconds": 3.7303,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

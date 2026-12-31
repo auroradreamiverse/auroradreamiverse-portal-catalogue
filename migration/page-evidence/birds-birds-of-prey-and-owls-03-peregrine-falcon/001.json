@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Peregrine falcon / turnaround",
+  "sourceSha256": "f10f01977d9cf640662f01d899b6391f273baef45776d966719ee7a6e647e6fa",
+  "inputSha256": "b4629e937e93ca44223b061a096d7a5f571d4f9da70654325ee909fad9321cc4",
+  "inputBytes": 2594628,
+  "rgb8Sha256": "7fe44b67f6f16e066ad6b1493aabc1a850bc8a7a211d81983546bda27e1f5c85",
+  "sha256": "cf4a0a5f185ab408b5512ff7aac0efc82f54f30fe8235ee2f225adf249ed41f9",
+  "bytes": 3139534,
+  "seconds": 2.6577,
+  "encodeSeconds": 2.2368,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

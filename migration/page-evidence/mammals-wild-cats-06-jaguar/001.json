@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Jaguar",
+  "sourceSha256": "3408757fd2b342268e900b2da3c7b24bf042262297d6e68263a5399c2cc47610",
+  "inputSha256": "6c29cf1c33900d8a146a05b25ce9c503fe711ce43cd3b1cb8afd60b7e8a0e260",
+  "inputBytes": 3835325,
+  "rgb8Sha256": "3d737f5dbe88de764c772ef2bc92db547a0d33921dd2af33baa065225d2564b4",
+  "sha256": "92d0fe8e078e1326391ad2910073ca5e6bc9fa1baa0c7ec5a38f798916625e8d",
+  "bytes": 5013124,
+  "seconds": 4.562,
+  "encodeSeconds": 4.1069,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

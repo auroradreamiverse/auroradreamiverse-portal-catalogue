@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  FIREFIGHTER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "c4818fcb939d88a868e9632df7f2444bb3ccd1106ef1556e3e89ca256f7121a9",
+  "inputBytes": 2258412,
+  "rgb8Sha256": "52bae8cc5092b86059dbbecf5a445588434e9c729930ce05e43ae5700e92bd38",
+  "sha256": "a63312dfb40cb1e07da0fb53d6f9319bfdd2a275a59c7147c37725e1d717380e",
+  "bytes": 3017947,
+  "seconds": 3.4645,
+  "encodeSeconds": 3.0877,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

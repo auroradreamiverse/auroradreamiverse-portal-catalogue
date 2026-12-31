@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: 03  URBAN SCAVENGER - SEARCH-LIGHT POSE",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "7b2de84b9135b06031aeee5372635bc3c27325920b1b813d4176825b35673573",
+  "inputBytes": 2085081,
+  "rgb8Sha256": "4b615ae09b7a5285a4185465f882d38491b6ba8a6a2b337a6982474b4d559205",
+  "sha256": "0ed5afafde573e8ad820af2702a0869ec9750502f6be4406b28b7ce979550f67",
+  "bytes": 3075581,
+  "seconds": 3.7213,
+  "encodeSeconds": 3.3062,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

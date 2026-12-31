@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Wing deployment motion",
+  "sourceSha256": "455703744d9ddf6d72e495c1be4376a356c65c628f4bf6d82ef91c7f649c92c3",
+  "inputSha256": "72d353a4884f286f4cd2758b32bd275f5aeee6098644ee93aa8753162c0df1e0",
+  "inputBytes": 1599975,
+  "rgb8Sha256": "d715879d5646f852d327bfd62a63c32e432e0b960e5fbd3688e93cad8431c3d1",
+  "sha256": "aaa3ac47fbd0a6fed383272c4951352690f7c0e3bdc1c36ce75b9d1811e17351",
+  "bytes": 2052717,
+  "seconds": 2.8251,
+  "encodeSeconds": 2.4515,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

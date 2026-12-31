@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Horned infernal brute / roar performance",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "af85cddb3a5cae9dbfacfc08b1e064bc84d6c0b0153175aa306a3b20633b9689",
+  "inputBytes": 2854437,
+  "rgb8Sha256": "2e57f624a25fc7cea60dccc1532b78754341d21197e6af5a2ccf5a028160e879",
+  "sha256": "fd8c3c9a86c3c8f20f40d1bfd75ca4c955f5ec59e75ad5d30033bb8b29fbc983",
+  "bytes": 3694230,
+  "seconds": 3.4357,
+  "encodeSeconds": 3.0595,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

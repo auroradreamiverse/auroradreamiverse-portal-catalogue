@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Wyvern / motion timing and mechanics",
+  "sourceSha256": "697c62a114763f263d10e4d40512d9bbda952a677929216add29bb7795d6851f",
+  "inputSha256": "d1fff083bdba25f9949e0709042e07aeb6fd41c8aa0b7cfd1837c013a232d9bc",
+  "inputBytes": 668664,
+  "rgb8Sha256": "cdeaa37ce96771cc9db533b49d5b82b0cd158270470251915c922a2746701163",
+  "sha256": "76accd0f1bff99285311fafab45687a8f9ad1c1d575d46de300f0ca4cf68c40b",
+  "bytes": 1533917,
+  "seconds": 2.0624,
+  "encodeSeconds": 1.7244,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

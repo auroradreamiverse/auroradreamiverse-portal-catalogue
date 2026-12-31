@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Walking cycle",
+  "sourceSha256": "81d44d4b29f429346977de9db28fc1b64c194f086c334328769906270ece155e",
+  "inputSha256": "bf946679aaf1a8e2ce28ed09b23775e9857a1349d0ade14dc3bb26d684e8581b",
+  "inputBytes": 1006433,
+  "rgb8Sha256": "ef5e6bc435f60ada8f29da7faa4a03847e56682e58f57bf9b7ace78f5ed02b44",
+  "sha256": "691e3166b781abf65ca279fdcd518fc95704c51cd4af82a994801eb0316739a0",
+  "bytes": 1361091,
+  "seconds": 1.9289,
+  "encodeSeconds": 1.6915,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

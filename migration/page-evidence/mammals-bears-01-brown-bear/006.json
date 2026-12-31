@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Brown bear / gait timing and contact",
+  "sourceSha256": "0e90591e455a1c29aa2e5c85dfde5a7c09efacd2243b54c5236b7182e1c7c7a7",
+  "inputSha256": "2f9d9f8e8004002635cfb439bb28b828af083c4017f3d176c1ebb7184867ba0f",
+  "inputBytes": 488534,
+  "rgb8Sha256": "d0f69526109ecb4b956a1f8d062a91e0a9275ad258d66f441083d1ec8d6396fd",
+  "sha256": "5b05561a3516cfa62b1f46298ba3e31cbeab1cafe4237744bdf66867cadc4e5a",
+  "bytes": 995775,
+  "seconds": 2.2333,
+  "encodeSeconds": 1.9175,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

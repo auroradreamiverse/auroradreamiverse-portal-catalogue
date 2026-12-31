@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 05: 05  Sit down, transfer support and rise",
+  "sourceSha256": "ae48df437ee2396eb5420369525828146a586fad03fad3e2ca5c2d1570cddd41",
+  "inputSha256": "9e5888cec7f99426ac026f973bda5c65899027c2a942ebc1cf53d882d399b21a",
+  "inputBytes": 2101515,
+  "rgb8Sha256": "41412133c829b1d7904ebc91b0718e82f9d9f3ba6d550923165776835dc32649",
+  "sha256": "6ecfdbff341c681a73acf9d13c760ceb6a4bb3b52a98f2d7756353d9ceb1faaa",
+  "bytes": 2861290,
+  "seconds": 3.2375,
+  "encodeSeconds": 2.8781,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

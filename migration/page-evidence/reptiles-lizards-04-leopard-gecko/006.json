@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Leopard gecko / gait timing and contact mechanics",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "702de6c9b83f9f7e49f793703ddf91b0d26b25efc7c4ee97402dca666017d469",
+  "inputBytes": 860141,
+  "rgb8Sha256": "3979113e494621a0b21a599bb739dfcfd4118822ed093dee4e6461bf10f83a2e",
+  "sha256": "fa62739d7c477fd8a8e050fc3e31738420f1d62eb6c1f7bdb7fe46312b12a98c",
+  "bytes": 1865333,
+  "seconds": 2.713,
+  "encodeSeconds": 2.37,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  ALPACA - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "71e00c5a13a44fe2e913a06387e91d2cf68022ca3480c5d784efcf854f578964",
+  "inputBytes": 453015,
+  "rgb8Sha256": "f9f6519355bd3206d84a02d837cbe6d99721dfc7452f7abab086d6bdb1a4bf22",
+  "sha256": "83da6d95ecf9a9f5b4a6cfcdcb078ca2db30250d63933fd64788ab593df7b596",
+  "bytes": 978908,
+  "seconds": 1.4554,
+  "encodeSeconds": 1.209,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

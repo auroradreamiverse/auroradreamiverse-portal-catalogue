@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08 INFANTRY PATROL SOLDIER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "ecd1df64a660b18afc3036fcd6b7f6d0b1af5ef7ebfb59dbc9e94c47ea2ed5de",
+  "inputBytes": 458114,
+  "rgb8Sha256": "a12aa667f6a9691e685c3a1d02486809eb22be5c1fbd7d78ba4339701c947a29",
+  "sha256": "9094cd06b19dba7a98d2a5102fb68300a43bb29d2443004f4f07d593c4eecfd4",
+  "bytes": 1419600,
+  "seconds": 2.5201,
+  "encodeSeconds": 2.2721,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

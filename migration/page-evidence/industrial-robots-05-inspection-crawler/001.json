@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Inspection crawler / turnaround",
+  "sourceSha256": "f2f88c609d37129e36b9de56c75b74da5dd936a2a41f0317b670d0ee1a676421",
+  "inputSha256": "ef6fc4f80a6f7849458bd75b06d7f471cf4acb9884a0ac76eb5d3dca68ba9fd5",
+  "inputBytes": 1856398,
+  "rgb8Sha256": "c311b1a86f5ed6d6b0f9049d83b0156c1396ca02a31942e4d9f0ea7e2e6eb37c",
+  "sha256": "8d9101e4246dbf147de19036f1087deb31959ffae1ca12326f5f443c3b89d73a",
+  "bytes": 2483014,
+  "seconds": 2.7665,
+  "encodeSeconds": 2.3608,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

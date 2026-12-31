@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Woodpecker / anatomy and materials",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "2cca6f91e7cee3c9bb43c1c3e0a6976b2be933e1464bbec92a2d223ca450a020",
+  "inputBytes": 5685616,
+  "rgb8Sha256": "eabc86f12b3c519e11a506a50f715f745fbdb3d0d2eb9c0ad28e7a332973008a",
+  "sha256": "1e2a5a56af7078dd790a0416e6e45b1af8c6832aa4d1fdc4c2f281e83944446b",
+  "bytes": 6763651,
+  "seconds": 4.8319,
+  "encodeSeconds": 4.211,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

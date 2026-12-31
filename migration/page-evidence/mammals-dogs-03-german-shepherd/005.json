@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Suggested asset structure and production checks, independent of style.",
+  "sourceSha256": "0db2e49852fc44eb194848f129c9474f0e07dee29627310c88ee09ce654522a6",
+  "inputSha256": "f6436d8654bc932939e71745568270fb9d1d441104b8c9d0b8bc1a51279fd0f9",
+  "inputBytes": 2400253,
+  "rgb8Sha256": "ffbe2cd241d3e3c17f1da71bd2d0f99903fe85c0d519b0bde4d61abd2c8b92b4",
+  "sha256": "9b200872c123931301742ffa255cbc6e8b7735a9b279cc36d4af2c9000f0ef36",
+  "bytes": 3383153,
+  "seconds": 3.6909,
+  "encodeSeconds": 3.2889,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

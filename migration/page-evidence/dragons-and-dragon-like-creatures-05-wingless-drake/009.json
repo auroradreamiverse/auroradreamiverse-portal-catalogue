@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Wingless drake / visual styles 06-10",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "1937f09c8923e55cf9ab4f342fe1edd9539b193b3dc036b0e107d3206144778d",
+  "inputBytes": 4825787,
+  "rgb8Sha256": "ec06590e43afefa07b292acf3b29571102861bc77c2cf56a7a8a88d4f6ea6641",
+  "sha256": "c4c1782c57799ccf4e0d49c5445d2d4c845a696ed4fa17aeb5d8520474c83504",
+  "bytes": 5671507,
+  "seconds": 3.8711,
+  "encodeSeconds": 3.3584,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 09: 09  Catalogue requirements and coverage",
+  "sourceSha256": "ae48df437ee2396eb5420369525828146a586fad03fad3e2ca5c2d1570cddd41",
+  "inputSha256": "7b0afdf0e5f6c3bf64fc96074c8cb6f7105f0c98f7f46c875a1dd8fdb1955371",
+  "inputBytes": 607870,
+  "rgb8Sha256": "d21431129c7e3c7612f17a2f6c7f7411b659102ff4ce8aba12319ecfe599ec98",
+  "sha256": "e8442752fca8be5e03805dba543b05b00e8d91f1dc1937d7e077395b47a01b09",
+  "bytes": 2116224,
+  "seconds": 2.9367,
+  "encodeSeconds": 2.4885,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

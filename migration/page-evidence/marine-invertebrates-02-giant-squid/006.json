@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Mantle contraction / jet timing",
+  "sourceSha256": "a15f9319b0f584f248fa64ef76978c627e759122ab6892be7b4f22f75d978860",
+  "inputSha256": "fe784cffb5bb485ced7c42289cc78846991b1a1ed67a18bf509eecdc2d4b5484",
+  "inputBytes": 698911,
+  "rgb8Sha256": "c96785bd1da1aa3ca6c08b2a11ad4edcb1b91db237ec2509ec1eb6298c2e5b71",
+  "sha256": "5f55de573d2493f950f203f8e83ae2763f4c60972847364037637c6bac729a70",
+  "bytes": 1261044,
+  "seconds": 2.4136,
+  "encodeSeconds": 2.0969,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

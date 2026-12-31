@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Nile crocodile / identity and turnaround",
+  "sourceSha256": "1f7723bfdb095cec8199b5b2056d395d756e1efa7b9583ca45a02c3521303b7c",
+  "inputSha256": "0305c6d879913e4fb50768f2fa7354467ff5fe381c61df4bf6de2d7aafaad557",
+  "inputBytes": 3885283,
+  "rgb8Sha256": "952f797efa3752dffe2b5364643ff0b259fd920b8dfac6c310d045a25671d373",
+  "sha256": "7396f9fb3ab6b215749bbc360426d1798866cd199284b2c0f38317f68c90ebe6",
+  "bytes": 4997584,
+  "seconds": 5.1831,
+  "encodeSeconds": 4.6162,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

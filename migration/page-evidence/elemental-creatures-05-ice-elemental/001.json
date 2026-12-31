@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Ice elemental / turnaround",
+  "sourceSha256": "6ec20d97ad3cb42229fa4b7916902c1aa69548f3517a820580ffddfeeefeaae9",
+  "inputSha256": "da19c92b96201678ef8f7ade09823b040e21ae76b1c9d89dbcf1830d4aeb1069",
+  "inputBytes": 1971757,
+  "rgb8Sha256": "d67aa578d133b4e84a71af497b2ab776b658ee787b366e6e27c731bdf99a5f4e",
+  "sha256": "963fe6f37a2aaea48387d0127225b4f727d624b1ded17f6efcb16ea232c87f82",
+  "bytes": 2556882,
+  "seconds": 2.4937,
+  "encodeSeconds": 2.1156,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

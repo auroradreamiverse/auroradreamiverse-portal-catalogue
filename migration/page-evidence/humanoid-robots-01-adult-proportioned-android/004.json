@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Adult-proportioned android / open-hand greeting pose",
+  "sourceSha256": "06b5bbbcec307c26aa56ac59daf90a72b25f447bb6344a7f5b15d06f94896c56",
+  "inputSha256": "b894276c2d2d7c4d149d5f3c90286a5f02734415c55bb763df0c76220b9e07b1",
+  "inputBytes": 1914549,
+  "rgb8Sha256": "5e5d76c72b7a31e6862c528d45be370c890badaf2865f837243dbe34e6862e73",
+  "sha256": "5e82b971f2ebd27d889e80cd061d132d55273b1baac633153eceb900830a8507",
+  "bytes": 2920821,
+  "seconds": 3.6169,
+  "encodeSeconds": 3.2062,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

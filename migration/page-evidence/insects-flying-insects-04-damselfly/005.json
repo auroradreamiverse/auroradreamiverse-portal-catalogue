@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Damselfly / surface walking cycle",
+  "sourceSha256": "892d27d0aa2f042001046a3ca6fa2bb53b92fb7ad18fb851c638df93c43b7aea",
+  "inputSha256": "5d508da1c5966df9d13b105d01f99c9c6f3fb096d490006f51e2f0d9d38fba8c",
+  "inputBytes": 2702704,
+  "rgb8Sha256": "38013f4b7274d69b582bc20a38aa894bed0c798f3a42ed54afd51b0d87fd45c7",
+  "sha256": "44974103798e9060eebe53ae1874b8d8f749c225065f5f6367f9d799554f0674",
+  "bytes": 3314760,
+  "seconds": 3.3305,
+  "encodeSeconds": 2.8576,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

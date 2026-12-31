@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  MIDDLE-AGED MAN - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "d922f559927b158fb9500d816eefc40c620e7205385751d83cf9526f08619ff3",
+  "inputBytes": 564104,
+  "rgb8Sha256": "1770bb1f09f2e56f985e6c9851f3b131ede736eefb36d7cd18586a9fc9a34eb3",
+  "sha256": "036570592863f0c6dffe3b29e0f3b4f0aa8e2cdfff3d04f3ed006f7c8c9a6f21",
+  "bytes": 1383918,
+  "seconds": 2.6845,
+  "encodeSeconds": 2.38,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

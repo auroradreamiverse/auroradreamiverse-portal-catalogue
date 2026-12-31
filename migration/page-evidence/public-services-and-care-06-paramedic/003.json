@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  PARAMEDIC - STATIC POSE STUDIES",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "6cac5f1e72237f7ec255a11975b5fc7453963ed9f578513cae50c2de029908f6",
+  "inputBytes": 2460207,
+  "rgb8Sha256": "1aa3544b80458f26faec393b5fd6c106076e43a8426ebf56cd686e0a40fc50e7",
+  "sha256": "169395efafc3dbe2fa0d969cf4a0f4bde4056c09ff78beb9546228e16628cca3",
+  "bytes": 3498022,
+  "seconds": 3.3517,
+  "encodeSeconds": 2.9756,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

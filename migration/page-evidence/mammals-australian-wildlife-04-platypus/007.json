@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 07: Rig, modules & export specification",
+  "sourceSha256": "6bd91ae5780af8dd6dff55c366bcc82c8618c104fd59bd04c25a71723e791588",
+  "inputSha256": "845f5d847293c456bfa8c1fd4ba7450506f3de9639b68415308b36a8be108cc4",
+  "inputBytes": 1657238,
+  "rgb8Sha256": "a8318e55c5c435d3c6c8a01aaa7f0ea788dc45dc2aac3d3311411142d6dc222e",
+  "sha256": "c336ab669f68a109d2ba43b40f36f89fca186a7f4d4a523b35e1dc785b238b3d",
+  "bytes": 2654321,
+  "seconds": 3.2172,
+  "encodeSeconds": 2.8111,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

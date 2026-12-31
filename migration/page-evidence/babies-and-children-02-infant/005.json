@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  INFANT - SUPPORT AND CLEARANCES",
+  "sourceSha256": "0060cce5ee16e2e246865613fa92ffaa8d16904028f7ea67097e2b18868e2ca8",
+  "inputSha256": "79b1e1157f80080d7679f35300c4c6bcdac0495e62c6f48cb2a8705dfd803bad",
+  "inputBytes": 1681524,
+  "rgb8Sha256": "925eafeba0338087cb12dfba7a7e6e4290ed78f4b144fed1ae6cb0b070115aa2",
+  "sha256": "859b65b09510f36bc71d246d2ef0a01e605df0f845d4a251dc585099b4254394",
+  "bytes": 2292953,
+  "seconds": 2.6824,
+  "encodeSeconds": 2.3137,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

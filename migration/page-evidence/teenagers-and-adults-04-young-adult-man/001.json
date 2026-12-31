@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  YOUNG ADULT MAN - CHARACTER ASSEMBLY",
+  "sourceSha256": "c74f9872be09ad04f7bdd38d9277ad148b7550465816933aea7304c8bf9658f6",
+  "inputSha256": "2cb7abc11934a6d15aacc6c5895a4d8d11dd76553943f86b74f942299ebb3876",
+  "inputBytes": 1830985,
+  "rgb8Sha256": "4765765d2f0a5d872731d7133e36a203b8960ca7ad85b39a87e0a9782723b4d2",
+  "sha256": "d1b11774c200f129ead84391c8edb1826290e3abdd9c2ec98462039c0252108a",
+  "bytes": 2888582,
+  "seconds": 3.3489,
+  "encodeSeconds": 2.9616,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

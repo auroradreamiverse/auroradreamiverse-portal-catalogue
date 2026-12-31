@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Wingless drake / catalogue coverage and acceptance",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "a50eadff23e9ff53d50eb8ef9aef52834fd60654231d5ed87fa7f4278b4c3d02",
+  "inputBytes": 628006,
+  "rgb8Sha256": "c7eae96351df969075ae74e87f0cb905ad1ea1867438fd222d50a77a0a12cfef",
+  "sha256": "7e79f6f3f9b4b1ac0c4e2bd4fd98af7729c59718b465e1b802e7d2ecbb33412a",
+  "bytes": 1960594,
+  "seconds": 2.2098,
+  "encodeSeconds": 1.898,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

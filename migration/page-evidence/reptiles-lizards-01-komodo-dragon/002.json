@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Komodo dragon / anatomy and materials",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "ac702444b5cd865e589462dd50ca27552ebf9c8e1049a84514ee22fe94327f42",
+  "inputBytes": 6167492,
+  "rgb8Sha256": "9e995219f59214906523d4ba7c0b94e03a068ec05d9bb1ccd3a0b53ff0755b89",
+  "sha256": "91a627ea2b35ad32c2b4222c159dd115b60c2ba46ccda2991305b6ea503d98a5",
+  "bytes": 7156841,
+  "seconds": 6.5019,
+  "encodeSeconds": 5.6288,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

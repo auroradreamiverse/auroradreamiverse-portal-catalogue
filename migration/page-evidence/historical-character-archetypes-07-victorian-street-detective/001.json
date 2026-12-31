@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  VICTORIAN STREET DETECTIVE - CHARACTER ASSEMBLY",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "a0eb2e97528e56bc0e06a8cf7f269bc7eed858cec4e25c53b133cfc592a9b445",
+  "inputBytes": 1921582,
+  "rgb8Sha256": "42a456b76e21cb4bb37f4756eea0c2e82bc35724b03b163bd9651a8998a8bbcc",
+  "sha256": "f6fa317da6bba5dde4734147814292cd0ca8674b806041d894e5a96d930c02ec",
+  "bytes": 3303704,
+  "seconds": 3.4864,
+  "encodeSeconds": 3.0935,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

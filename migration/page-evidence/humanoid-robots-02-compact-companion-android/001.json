@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Compact companion android / chassis identity and turnaround",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "667bfd8a87066325e71525c13d5ddd390805b1c646e1903ce2cb0611b0257bb5",
+  "inputBytes": 3251320,
+  "rgb8Sha256": "e99b15b3297ff44e3fe0d8924a5f9bef9702f391d50d59ed7c226a04b7fafbf0",
+  "sha256": "22b47259bb6fd356b2c59e8dc8b4eac4e258b1c5c94e62530c57d0ee80f07c52",
+  "bytes": 4598239,
+  "seconds": 4.2159,
+  "encodeSeconds": 3.6792,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

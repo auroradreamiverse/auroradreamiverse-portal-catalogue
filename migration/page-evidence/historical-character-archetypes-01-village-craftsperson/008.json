@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  VILLAGE CRAFTSPERSON - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "f3338235c017b0dab9bdd8fa5d52a73a05952a1726c5278ea7174c4f01922ed6",
+  "inputSha256": "1ae1b20773eab61963bd628d2bf93bf63661dd58cb70b920a2ccfbce02703bdb",
+  "inputBytes": 588378,
+  "rgb8Sha256": "4441a29312a959510379b6a9a9ffdd2490ddec4eec894a99473347c2250a14d3",
+  "sha256": "b603216e624850a9f015168db93d0bcba9f19939e23cec6c3ee02141cd9cb952",
+  "bytes": 1370149,
+  "seconds": 2.6871,
+  "encodeSeconds": 2.4365,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

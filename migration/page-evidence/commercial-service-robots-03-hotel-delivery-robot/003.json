@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Cargo-door-open form",
+  "sourceSha256": "46eaae42f5b603fa16f3c0df238adbea4360c1506a56a0a52104fa6bf7d78c85",
+  "inputSha256": "6dc62a843f601052a660b79a2afbbc9359c0cca7e8f07e94eb92dfa88648a85c",
+  "inputBytes": 1190544,
+  "rgb8Sha256": "4d90151042fcafe00c29d5e204b96e85ce27ca07559a091ced33164f10a0f80c",
+  "sha256": "7e4eaa625c05557cdb40ae530ffc131eaca81122c2bf389edbed66f01ca28d74",
+  "bytes": 1729308,
+  "seconds": 1.9734,
+  "encodeSeconds": 1.6554,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

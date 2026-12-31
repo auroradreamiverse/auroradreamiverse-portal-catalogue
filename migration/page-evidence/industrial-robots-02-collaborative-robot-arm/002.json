@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: Mechanical & material details",
+  "sourceSha256": "ef5f907b4e19fad2bf8e0267ddefbcb3488817f9b5c8ee2b9f0c276f7a0735c3",
+  "inputSha256": "529874e661ac62fd8248cc26afe6b65359a4ab4307a4729e6f86c47dfec78204",
+  "inputBytes": 876449,
+  "rgb8Sha256": "a23eda104df8650edffe3673d789b5939a16892eb72a23a9ef363d83e716059b",
+  "sha256": "e13556b1d792191d70d4cfd22cbe38e8630b270ea4af851a4e547a3278735480",
+  "bytes": 1246475,
+  "seconds": 1.7662,
+  "encodeSeconds": 1.4862,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

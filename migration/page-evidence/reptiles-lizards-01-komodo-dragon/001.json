@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Komodo dragon / identity and turnaround",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "7b56882fa10f3af2582197375016d171f236d6db605a00aac2b971b3362146d7",
+  "inputBytes": 4138564,
+  "rgb8Sha256": "22966ab48fe0fdb298099de254cc0a55299c9a7ad413f7713bee2c1a08b13f60",
+  "sha256": "8a338bb1d6b8a0567ba57e8a47bd97c57d4a030a5100953884a38a5cc49a54cf",
+  "bytes": 5552476,
+  "seconds": 5.3594,
+  "encodeSeconds": 4.681,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: 06 RECONNAISSANCE FIELD SCOUT - VISUAL STYLES 01 - 05",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "cb133f9bf17dc62761e378bb6686491040930199fcf3fa052c52d7d45ac81647",
+  "inputBytes": 2133135,
+  "rgb8Sha256": "e4add6eafd6db8d2332e2bc7e6108e582e9f1a22e661fde846a705a005b05289",
+  "sha256": "6bd8adf0c00f8beb5c54358a5bd36a38ca1758bc42d28558f3c03838447f468c",
+  "bytes": 2711019,
+  "seconds": 3.1396,
+  "encodeSeconds": 2.7937,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

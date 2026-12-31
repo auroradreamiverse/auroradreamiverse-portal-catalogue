@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Welding robot / turnaround",
+  "sourceSha256": "2e1c02bc3bf128489ba18b7cc857fb8884bf1a91f2d33744f3e41da43b0cf34d",
+  "inputSha256": "d5ce75323e969f63a13ad67547bac3e1dc61b99d5e903b92a55196190cdcd5ec",
+  "inputBytes": 1014016,
+  "rgb8Sha256": "4c93c138a5ad87d59a04cddaefebfcec15c1f27b6133ee1a62632825ff2922e7",
+  "sha256": "b606d5072841bee9d854c9fbe54b5d2ee40928e9805452e341e610d067da8fef",
+  "bytes": 1479300,
+  "seconds": 2.0638,
+  "encodeSeconds": 1.7755,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

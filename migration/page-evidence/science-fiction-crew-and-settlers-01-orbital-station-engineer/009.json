@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 09: 09  ORBITAL STATION ENGINEER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "25a95267813e0a34047c7317471645f2567aa751a0e52b8ef2daa7053bb209e2",
+  "inputSha256": "d1b6a672f7e328a56a6ea5dc88582e66bc19b134affb359caf947a12b48c8060",
+  "inputBytes": 502209,
+  "rgb8Sha256": "867e526401e73a24ee970ef05a0a214f167580864e0341e93e04399e0017749b",
+  "sha256": "e68b0f0d31807e4026995a8a60c8fdb53d5a4cfa821e3b7b46af81d7bf5145cf",
+  "bytes": 1239803,
+  "seconds": 2.5935,
+  "encodeSeconds": 2.2936,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

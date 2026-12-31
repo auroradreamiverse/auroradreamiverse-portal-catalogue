@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Phoenix / catalogue coverage and acceptance",
+  "sourceSha256": "4d3da8df6b4987656f7e98fe1c6ee595c7ec47ab3456b0684eed2892be9db610",
+  "inputSha256": "72b797f3b7ae7abdc5207afb5c7c058dab6e6b15315f9a4834b2aad93f0008c3",
+  "inputBytes": 642130,
+  "rgb8Sha256": "d57acb75b3d7706ed0ea1878de07b6c808e6442b22cd62a6f433bc63c1a0a9f8",
+  "sha256": "01cde4e0918609b097bacb175f5333337741af94b52208f23e0b5d4ce7bbd4f6",
+  "bytes": 1728989,
+  "seconds": 2.7155,
+  "encodeSeconds": 2.2974,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

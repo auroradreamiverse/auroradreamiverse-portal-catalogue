@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 03: 03 BHARATANATYAM - BASE POSE AND FIT DETAILS",
+  "sourceSha256": "bcffd44f163b8539466ec490e01183f6f54207047233f018ed6e5ec1b5be691c",
+  "inputSha256": "f46e67692b2051c9e6b723b22d03f3113a2842ec73c2d8a7680c9f5a9baecdc6",
+  "inputBytes": 5242776,
+  "rgb8Sha256": "5f0a1341954f3685adb88c15a6ce96dc98a4fc1afdc4f883550f3c56bce4dbe2",
+  "sha256": "50e22dacfed31accd269620a028099b6a9930ff6af926792a8884607b29ec731",
+  "bytes": 6014027,
+  "seconds": 4.9666,
+  "encodeSeconds": 4.5081,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

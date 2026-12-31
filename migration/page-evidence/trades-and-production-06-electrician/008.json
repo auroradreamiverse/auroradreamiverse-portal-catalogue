@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  ELECTRICIAN - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "f2c4766f0a357597cccbf9dae61e9838c0f9a4b8b923e35cf9d169619bb18124",
+  "inputBytes": 565350,
+  "rgb8Sha256": "ac4d2aab7c6699dabff43fc6737f80335d6df5490696b4dbc7e8c69b3ec803be",
+  "sha256": "8caffc5a9bb4dcdd843dba8c9f3338befd971d74a9243c825731ecfd6c9c7c81",
+  "bytes": 1485227,
+  "seconds": 2.3513,
+  "encodeSeconds": 2.0067,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

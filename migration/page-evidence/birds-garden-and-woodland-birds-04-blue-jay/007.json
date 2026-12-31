@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Blue jay / rig and production controls",
+  "sourceSha256": "aeb8d8f8ad16d12f207dea3afb525206f40bb6f5c5df5ca24430a92b4e4e8d2b",
+  "inputSha256": "1c366e5ab21d987779caf1c21f2e0378e38ef2cbd66917de8fb58d52285cc6f1",
+  "inputBytes": 608388,
+  "rgb8Sha256": "ce0457716708fc4154cc94a6b7c7c9fe06697478d92ac6ed3369dc816dface18",
+  "sha256": "219cd1922353b5d705854d493d1b416681d91ee53edb9a5ca4301b56cd01830c",
+  "bytes": 1658802,
+  "seconds": 2.4633,
+  "encodeSeconds": 2.1967,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

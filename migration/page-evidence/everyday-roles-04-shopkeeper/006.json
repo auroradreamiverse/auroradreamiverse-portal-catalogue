@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06 SHOPKEEPER - VISUAL STYLES 01 - 05",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "6eb16f0e8e591b522b8e856eecb31c689c942715b66c372e272657146e8cf720",
+  "inputBytes": 2676405,
+  "rgb8Sha256": "7e40435333646f44b5acb4a160b949e1af767386378b593672970fb3f18483a6",
+  "sha256": "a96700e828e6d962d619918d9d256e00c7707a31a15a3b0376d693d2e49157b3",
+  "bytes": 3777668,
+  "seconds": 3.6588,
+  "encodeSeconds": 3.2508,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

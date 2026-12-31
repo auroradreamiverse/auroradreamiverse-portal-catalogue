@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: House sparrow / timing and motion controls",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "9d06db6789796fc05b9f5e22b50ba2159cabded2f277b3a7ebc000191ecc1e54",
+  "inputBytes": 869768,
+  "rgb8Sha256": "f7a32e871f84c3116e8b18801a469843ba523e7d3653fea0fb49884ee1c3e7f2",
+  "sha256": "363e938873e8db466b8a6b0978d65a707737ed46e2a75a327f3b54bde30eb361",
+  "bytes": 1774067,
+  "seconds": 2.4276,
+  "encodeSeconds": 2.1338,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

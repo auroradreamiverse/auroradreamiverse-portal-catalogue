@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Komodo dragon / rig and production controls",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "8e37b76877a8c397907c7dd9e0c5377848266ccef98de2f014d3205490adbb87",
+  "inputBytes": 607937,
+  "rgb8Sha256": "be61f1aaf868faf1cfd24cbf3811e1150dd75650960e1dc62aa62a3e4e6805a0",
+  "sha256": "ed32cdff96c7c5dcf0aaec0c949c62918a73aecd50a7f3885d2534e50bb5a85a",
+  "bytes": 1591172,
+  "seconds": 2.5009,
+  "encodeSeconds": 2.0782,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

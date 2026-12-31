@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Dragonfly / anatomy and materials",
+  "sourceSha256": "18dff1f042ae10b0149e5163bc4032960c20d843957482ebcd770920ffcaed8a",
+  "inputSha256": "dc361c8676fe3c82a53d96ae9bef85b1cf596041fb0aa3083768afd2edb0a519",
+  "inputBytes": 4209281,
+  "rgb8Sha256": "cca8a8d33f5f05fab83daa1e1b205ea42412488ad980ec152613a039aecfcd26",
+  "sha256": "d44773738670d6d081c3540091b541e4db7265696555e47619bd6935748af24e",
+  "bytes": 5120172,
+  "seconds": 5.254,
+  "encodeSeconds": 4.7337,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

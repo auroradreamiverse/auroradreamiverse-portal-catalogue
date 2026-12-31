@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  WHITE RHINOCEROS - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "4aa323f25eeabb85f7f2f56bf38232878c2b42f7e2111bd361fea6ac5b8ed935",
+  "inputBytes": 477916,
+  "rgb8Sha256": "51d51cf1d5b47ffca4338db37018099a42e0f33f3b031e9d5d150f94b46b8eb6",
+  "sha256": "9ad9d3e64499ec7c229801893b3dea3dc58d4c63e426479b0d409765ef811775",
+  "bytes": 914627,
+  "seconds": 1.492,
+  "encodeSeconds": 1.2432,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

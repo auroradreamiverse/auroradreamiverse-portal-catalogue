@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 06: Animation timing and support mechanics",
+  "sourceSha256": "24dbe2699b1a7e0541b30e249f160a18cb3c06829820db67555eced759f7f635",
+  "inputSha256": "c93aeb59c1eb3918d7a499b6dcc90056adb2205ae65619c21f75700ac4218c08",
+  "inputBytes": 546175,
+  "rgb8Sha256": "44b1ad1ce7b826264ba27ade9e60775caecb01014e969d18ae8b8223c007c530",
+  "sha256": "2266af0828cfbcc36fa202404d98de2855dcdf20157485dd3ac81495e5384a79",
+  "bytes": 1391899,
+  "seconds": 1.997,
+  "encodeSeconds": 1.6897,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

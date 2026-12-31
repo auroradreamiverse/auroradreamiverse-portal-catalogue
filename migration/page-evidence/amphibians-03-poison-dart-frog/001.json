@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Poison dart frog / identity and turnaround",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "df583b1b6ec414bf71871e35309d7ebf9f9f5a10c55b6dba3f9f7b29eaa7729c",
+  "inputBytes": 3398173,
+  "rgb8Sha256": "5ea4e479e939d0e64a5d3eaea2f3d0b2b6d2cc23a0ce5cbb5969575302ef71db",
+  "sha256": "6e77d6bb31665c5034efe8b6145654c1f1c73e8a0bff7311f0c14a9717d23c6e",
+  "bytes": 4526801,
+  "seconds": 3.7721,
+  "encodeSeconds": 3.2169,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

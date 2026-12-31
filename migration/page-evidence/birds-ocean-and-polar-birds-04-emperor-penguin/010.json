@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Emperor penguin / catalogue coverage and acceptance",
+  "sourceSha256": "24a447710ca534907beb6bc22b4631a155690fb37c06b55aaf3d574bcece9c40",
+  "inputSha256": "71475f12d1592a8f1a16efeafb441bb9eb318a3bf6b06725154c9504e4364b5c",
+  "inputBytes": 509278,
+  "rgb8Sha256": "fab8304e9cb99b4a92874b92e5b63224492590fb3f4cecf962096c99f3cc17a2",
+  "sha256": "97dd769fa70b9b15e9c8d2426ac2bf51c1dd08926c1ff9ac2cb64ea70030c70d",
+  "bytes": 1590429,
+  "seconds": 1.9684,
+  "encodeSeconds": 1.6725,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Underwater exploration robot / turnaround",
+  "sourceSha256": "f17a627d456c47526d6cf2f3599f049469ec64eb4179e99706e133ccc2e20aef",
+  "inputSha256": "97d9578bbee1fbaa20dfb09cefea3f31d684e0b67ecf4742efd7e2e736dd1a76",
+  "inputBytes": 1461716,
+  "rgb8Sha256": "be487f11643cf9bbdb9a3f4ca3750dedc0822ee0aa390a833754dcc2d27a2515",
+  "sha256": "e762cff9a2b0519852d5e1a95d0eb8620bb779305d316c512e8077e907206829",
+  "bytes": 1914961,
+  "seconds": 2.6033,
+  "encodeSeconds": 2.2702,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

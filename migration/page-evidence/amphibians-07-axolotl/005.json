@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Axolotl / contact and independent surfaces",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "1f47f3f20fae5027be99cc26880ea10768d1486d904d2e494649ffde3a028cc2",
+  "inputBytes": 2635838,
+  "rgb8Sha256": "1dddb65869f188a68379024c25f61fea923686438db553bf99e9fca53314fbef",
+  "sha256": "db20df241c2598960aad600645f667166aa90a0b2fd4cd226c8979f44a7c3460",
+  "bytes": 3459697,
+  "seconds": 2.8599,
+  "encodeSeconds": 2.4686,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

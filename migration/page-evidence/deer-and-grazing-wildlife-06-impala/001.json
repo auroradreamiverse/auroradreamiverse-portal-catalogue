@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 01: Impala / turnaround",
+  "sourceSha256": "398b9a1aec3b12c80314c8ead93965831353514415ca786ee67e51c3200c2652",
+  "inputSha256": "44d01324e4027325b568a28efc348ee0f8c50e38d1d1a6c1d0725a5a05c6240e",
+  "inputBytes": 1887695,
+  "rgb8Sha256": "9cfd6514c3c4c07020eccd90b4a3b5feb6c51dde0abb513e6bbb0d5ce3c19070",
+  "sha256": "3ab25907ac4e19c4096c6aa726f24c73fbecf358f37d9c5fe8f0cda74d0f4ab8",
+  "bytes": 2973000,
+  "seconds": 2.7493,
+  "encodeSeconds": 2.3798,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

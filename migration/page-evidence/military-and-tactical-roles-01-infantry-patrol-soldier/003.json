@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03 INFANTRY PATROL SOLDIER - STATIC CONFIGURATIONS",
+  "sourceSha256": "462e322adf328c5b3fc7519f714fc33ff2f5980ccef83eb4727178cb5b5608e8",
+  "inputSha256": "2b56b308a2e909d7871f621cbed552a2b701b0d6cf9500df8543c265123f0343",
+  "inputBytes": 1478207,
+  "rgb8Sha256": "a012ae0ff63fca6dbe93f0fa0b010df4805727fcf80bedaf08b4d38e02d6a7d5",
+  "sha256": "0537f283a0be9a10a66f5459ecf417ad8f2485b92bc8ce4d4a03e8283cef29f5",
+  "bytes": 1966270,
+  "seconds": 2.5897,
+  "encodeSeconds": 2.3054,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

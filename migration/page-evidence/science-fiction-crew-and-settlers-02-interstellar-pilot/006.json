@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  INTERSTELLAR PILOT - RIG & MOTION TARGETS",
+  "sourceSha256": "f6d9f7d282e9f7586d50e9f7fac1f5f2645f3e3245158aaac0c12fee9e25e60b",
+  "inputSha256": "8c5c69bd012e71ddbe8dc7606428f83f68f0109f7827108f5b5febbf42afab3c",
+  "inputBytes": 529632,
+  "rgb8Sha256": "b0398bf3aefbaf9819443d5f7c8391f5392669c8d334425e47d0d437ecf3a062",
+  "sha256": "1d840926d9c2081d665d2d1faa56d65a3a74cdd9989c2935a6a5a803f2ca7773",
+  "bytes": 1252583,
+  "seconds": 2.5309,
+  "encodeSeconds": 2.2539,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

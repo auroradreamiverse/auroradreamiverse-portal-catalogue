@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  CHEF - PROP & CONTACT STUDIES",
+  "sourceSha256": "e513ef7e223b51811b7886e044415e582781740cb5a9c959a484e7937cb01764",
+  "inputSha256": "1eac589e2bb5080329257b28582569d3b66a82dc2307fc94b7e2523a74cca5d7",
+  "inputBytes": 2225437,
+  "rgb8Sha256": "3df42f635dd49fc68cac693c7fc6dfb1a18e1dfd7a8ae2c691704f34e921b0d7",
+  "sha256": "590c8c5f2bb42d14d8c20189d7d7a04f10a6d913eb05192aba2c162165c16d42",
+  "bytes": 3194664,
+  "seconds": 3.6403,
+  "encodeSeconds": 3.2357,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

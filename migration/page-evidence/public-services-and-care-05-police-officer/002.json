@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  POLICE OFFICER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "08ddd072e12b62696c6cfda1516fc8367a3ad1f03a772558919c6535886d788c",
+  "inputSha256": "a0c31416857b9d3fa49a4d043e30b1eb214aa6a1da589b5e1431c78df0d5d6fe",
+  "inputBytes": 2324467,
+  "rgb8Sha256": "b70d9a16c4c18dc297e1d7edbe02f652652ec18a5202acf88d42de44b4ef030b",
+  "sha256": "c12caaf10b54f1159242cc7813c81d44ff4f1d99634b4afae62d77047c606564",
+  "bytes": 3027270,
+  "seconds": 3.3395,
+  "encodeSeconds": 2.9455,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

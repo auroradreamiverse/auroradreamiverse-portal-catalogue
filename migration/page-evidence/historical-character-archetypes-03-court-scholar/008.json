@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  COURT SCHOLAR - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "b7a9904ddb894ad2bd5061a5fe415c3fbc89b1ca8924c7678d3084e778b74feb",
+  "inputSha256": "972a591e65478e65c6eecab6c508634aa316184c7b34df3d833d74f936889c2d",
+  "inputBytes": 552977,
+  "rgb8Sha256": "20460b9fadbcef7c9351bd10c719245ef4fe5f897839d5b05e42fe55ca0e5893",
+  "sha256": "1869fb484cfbe441ce63abb68bb091767e87dcdca4843d4267b999679946e2b7",
+  "bytes": 1333491,
+  "seconds": 2.5098,
+  "encodeSeconds": 2.2133,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

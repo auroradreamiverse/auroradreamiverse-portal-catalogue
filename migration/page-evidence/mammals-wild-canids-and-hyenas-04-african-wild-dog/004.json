@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: African wild dog / Resting pose",
+  "sourceSha256": "ca2878d42abf11fd95733443b5bad3ac9136361ff56fb70a62416f84d64caa4c",
+  "inputSha256": "937fcd5c6be0e710259cbf9b2c5fbd880c3068c64a5bc2050a243e6b10d6c246",
+  "inputBytes": 3453055,
+  "rgb8Sha256": "b425abd12a89f68661f289049ed789b25b05a1da20a70be3d663df81929aaf75",
+  "sha256": "0acfe7b93a21bb5d46bd6ecf61aae33a7d6692664d75ad41c52bc31f9432275f",
+  "bytes": 4940632,
+  "seconds": 4.4317,
+  "encodeSeconds": 3.951,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

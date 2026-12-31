@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  ALPACA - FEEDING AND RESTING POSES",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "78ae35132ce631993b2b55e9e31e28cec71ae19592b13343220020bf26ac8575",
+  "inputBytes": 2401671,
+  "rgb8Sha256": "825308f4e5fa860a57e405d8ee97d1af2c911543c4211b12cd0f7b44e07f3dda",
+  "sha256": "ebf9df7a74294750234fc8f4fd5ac3d322302d43b34eff18631f71a7292f04b9",
+  "bytes": 3220056,
+  "seconds": 3.0434,
+  "encodeSeconds": 2.5709,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

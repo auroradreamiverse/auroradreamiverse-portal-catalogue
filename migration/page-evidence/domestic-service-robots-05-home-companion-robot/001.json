@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Home companion robot / chassis identity and turnaround",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "491951f3fb2fb06c00af4371fc182afe23e1dce746a722a46d171af9070dff40",
+  "inputBytes": 2559428,
+  "rgb8Sha256": "ddb96a70c80f9f8538d694ac0c808a34b8184ea6c75021a64b418af20feee31a",
+  "sha256": "1003a3994c7c15d157a09f8ba0aae24486686b1f575012bc497ab5634b499066",
+  "bytes": 3715503,
+  "seconds": 3.6119,
+  "encodeSeconds": 3.1329,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

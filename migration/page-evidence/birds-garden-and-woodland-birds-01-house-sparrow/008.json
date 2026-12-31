@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: House sparrow / visual styles 01-05",
+  "sourceSha256": "f14184d379222104feafc13ae92c95d419d0cb801be16c5ce2524aa3aef77c98",
+  "inputSha256": "35f4596a244805e90ca287b153b319220247d61c0e1580293e620352c88af4ab",
+  "inputBytes": 4183480,
+  "rgb8Sha256": "a2d698311028dbd752c8bd390534e03895ec895ba018d7755524aa49c8f7fc66",
+  "sha256": "2ff8878929c1dd9d43343c1e016294b71cd2a8c316dbb6fb217780a18db10697",
+  "bytes": 5085333,
+  "seconds": 3.9132,
+  "encodeSeconds": 3.4177,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

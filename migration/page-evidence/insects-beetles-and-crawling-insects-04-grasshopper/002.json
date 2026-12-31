@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Grasshopper / anatomy and materials",
+  "sourceSha256": "3f3c43e528b6296f1aac2cd1bbc1f8ab2bfe82198e6a09ad24b77aca28222018",
+  "inputSha256": "76504108dd31ee6d03bf4550705d52e067fa66c01953b60e7142a5a2724c848f",
+  "inputBytes": 4853963,
+  "rgb8Sha256": "bb398fed96f8ae85b30eaacb08dab28588ce2693038c474e51118284a0c12ef8",
+  "sha256": "187fc7ea8212b4fe74719dec7a29bc32c7fd87c0f94367b40c81328002f568c7",
+  "bytes": 5759308,
+  "seconds": 5.168,
+  "encodeSeconds": 4.389,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

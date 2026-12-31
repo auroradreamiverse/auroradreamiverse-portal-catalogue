@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Baby dragon / visual styles 06-10",
+  "sourceSha256": "8374a4e9de02c49faaeb55c6ea2b793eca538392e050f98fe2c911a9837c6183",
+  "inputSha256": "7f4a0807ff68c18ff7643993c0c15705267a81ac38186e3f631f7ca7a2617321",
+  "inputBytes": 2922156,
+  "rgb8Sha256": "44be1dddba781cdd8034a24ad97aa6623fa229b33c679418465930388b673be5",
+  "sha256": "0ff9b5cdbfa6c708812e0ac358fb0bd4624faf73b72591ae66192282dbe173ce",
+  "bytes": 3789861,
+  "seconds": 3.2321,
+  "encodeSeconds": 2.8297,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

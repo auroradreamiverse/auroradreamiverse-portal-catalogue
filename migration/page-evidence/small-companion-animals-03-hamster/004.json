@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: Wheel running cycle",
+  "sourceSha256": "331c9a196b7a8083336b2c9b3878b8c976158762e297bd23d90633a43065338e",
+  "inputSha256": "61bf1d80cf572500bfcaf0137c1eccaa06318d7fb13635486169457e815508a2",
+  "inputBytes": 3107241,
+  "rgb8Sha256": "5d74df0ec1d87bb8912c216eead949216f619dc484e968eddaa0ccf0e968a80c",
+  "sha256": "87af1f0689c19c59bcdf6572d1914c65c75a11c4b5090db93ea5cb7f474cfd8a",
+  "bytes": 4036549,
+  "seconds": 3.7134,
+  "encodeSeconds": 3.2955,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

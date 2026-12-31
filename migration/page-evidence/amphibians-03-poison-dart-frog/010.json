@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Poison dart frog / catalogue coverage and acceptance",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "b8807a9c5671acea642a16cd4d856aab0616d86f6635c037da201735210b0743",
+  "inputBytes": 611300,
+  "rgb8Sha256": "c2e3eeba2d11191d81496745f6c02aa0ce582fd9fce8a8dcf6fd1c72eadd058b",
+  "sha256": "d31e2036b6c1ea32cae3e9c999ea9b699cd4eef4231c906a9bf595453e0da3ac",
+  "bytes": 1533722,
+  "seconds": 2.1938,
+  "encodeSeconds": 1.886,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

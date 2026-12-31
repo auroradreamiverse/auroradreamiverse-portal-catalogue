@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 07: Rig, constraints & component architecture",
+  "sourceSha256": "2450b67eb79e9f05141b584f5f0b8ac769dc06fc0d3b0f7754e20965bb218039",
+  "inputSha256": "25b1d291a545ae871361d6b6e385193946a80d1e42e6976887232feb5e2d3a96",
+  "inputBytes": 756543,
+  "rgb8Sha256": "acb2767b966ddca7fee9a472ab87a99669d7169c42db3b4f7b0f5fa8d8acabb2",
+  "sha256": "94caca26e5472e2c79aaa7ef6720957573955fc9fdc77058ba68d5f2dcb86c36",
+  "bytes": 1757776,
+  "seconds": 2.3636,
+  "encodeSeconds": 2.0531,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

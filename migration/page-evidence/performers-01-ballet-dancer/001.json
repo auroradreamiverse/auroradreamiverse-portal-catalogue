@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01 BALLET DANCER - FITTED CHARACTER ASSEMBLY",
+  "sourceSha256": "a30d80f961cc168ff9fae322589bf20ec49c32e60a6e21d8f94cae4140cfe557",
+  "inputSha256": "8e8a12b1cfc531722f9d47613e5552de0bf071b961421bfa8c10c61e17b59f38",
+  "inputBytes": 3222869,
+  "rgb8Sha256": "e3b2f3dde643f7b922a10087fe4bedc0c56bbbda00f12bd71ec5101a555aa81a",
+  "sha256": "c3a23da5327ebaa9f07d5cd7a966ef5a7c854ed47fecadd58f4042905fff8fb0",
+  "bytes": 3882978,
+  "seconds": 3.2444,
+  "encodeSeconds": 2.8256,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

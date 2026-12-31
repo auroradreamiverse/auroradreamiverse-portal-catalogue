@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Sloth bear / gait timing and contact",
+  "sourceSha256": "92d97634a45a90e2858c17a0da867452783ecc6427ae4406f25a3e878a1d2bf6",
+  "inputSha256": "d690efa4d82d89af3ab497a971d601fd5ad7dc49107a22e05e64719fb2970065",
+  "inputBytes": 478955,
+  "rgb8Sha256": "19525254f997652db3266aa78edad27d1e35c5ea37d233f5f09186809139625f",
+  "sha256": "9cebe7775b3f9e1efa4b48572fa8df86e559381bb0af1dc3b6d78e40df136bae",
+  "bytes": 992195,
+  "seconds": 2.2332,
+  "encodeSeconds": 1.9453,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

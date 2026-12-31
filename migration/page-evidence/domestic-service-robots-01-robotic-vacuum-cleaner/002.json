@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Robotic vacuum cleaner / mechanical details and materials",
+  "sourceSha256": "0913e10ec0ab9971f5335ec67c90c43ffd41b0c9cc8ab761269611bd72623d4a",
+  "inputSha256": "b63b29ea1923ef1add7a3e39c49d34338288a0d945ef82aee78d4c35586d4f33",
+  "inputBytes": 3684298,
+  "rgb8Sha256": "a8cdc03030fd336ff369c69874f0ba3d17a0b5f06b1d182754cdcbce05574ff0",
+  "sha256": "98240fad50ab73a0796d0e68806f7e6aba8e761028b18a4b1a14cd8e6e9c6099",
+  "bytes": 4904510,
+  "seconds": 4.2744,
+  "encodeSeconds": 3.7813,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

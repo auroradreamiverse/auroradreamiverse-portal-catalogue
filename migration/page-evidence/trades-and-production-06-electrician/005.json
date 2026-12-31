@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  ELECTRICIAN - PROP & CONTACT STUDIES",
+  "sourceSha256": "1ad941204beb69292d6c6a4a38484cd8fced4c6ef908fa6989bd479541a9ebbd",
+  "inputSha256": "58538ec078ef13bce2042d05e3ddb5cfe86b6f2e85a86ddafd8ed802c04f6803",
+  "inputBytes": 2323442,
+  "rgb8Sha256": "ddae6d8b35915020048825f84cfc2a8c25f64b087c7812758d406fbc44f1a05d",
+  "sha256": "c3b0937110ed40d81429153f64d1d5ba96ff907609b77def7f6f4e129d0e5046",
+  "bytes": 3266294,
+  "seconds": 3.4301,
+  "encodeSeconds": 2.9543,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

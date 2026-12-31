@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  SIAMESE CAT - EXACT CATALOGUE BRIEF",
+  "sourceSha256": "9eca16b89a3b9abce99a4f0dfecc1344e35c9c4d97b954e4ee69b2d9f5fa2444",
+  "inputSha256": "da1799bd63666a352cc23178eda8448390abbf761f879c560e07ae3b863facf9",
+  "inputBytes": 428472,
+  "rgb8Sha256": "119ab37e81440ba166e745bf0555eb725e76cf0deefd13fdb75de6ad65ef380f",
+  "sha256": "45e3aa188fdeb09e5dca2fc210951a119b7fa4e61c7f9c268c3c3267ba4ede64",
+  "bytes": 973351,
+  "seconds": 1.6719,
+  "encodeSeconds": 1.4393,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

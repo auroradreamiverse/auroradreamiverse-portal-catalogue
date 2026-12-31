@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Komodo dragon / walking cycle",
+  "sourceSha256": "542a47877e1aa2a6c93018a06e86db8cb2bd0673b4690b3d69e2ee3e16c11d64",
+  "inputSha256": "b915aba9b8cbb66e1721c005407e6e1590522c96e2293da9feb0f182b9b68533",
+  "inputBytes": 4481147,
+  "rgb8Sha256": "1d8ad7107c9019caa3a43b1d4a8eb200a20a89a89b63f32fd41b7bd64fd9f2f7",
+  "sha256": "3ceb3ae234bf1d20a0c27a06ba00544509290d2f7446c130007fea9efbdb720d",
+  "bytes": 5680253,
+  "seconds": 5.0192,
+  "encodeSeconds": 4.4175,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

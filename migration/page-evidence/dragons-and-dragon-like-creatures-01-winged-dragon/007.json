@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Winged dragon / rig and production controls",
+  "sourceSha256": "822b68d201e8e87e77b6c608117c35e227d432038de8acdc11cdfbf5fcd9aa77",
+  "inputSha256": "13a3b53d7bd236896da4c324c14c498c5a12d7226255c41f180bb8d9d48ebfd8",
+  "inputBytes": 600109,
+  "rgb8Sha256": "dbfe1467d877e13b3e47aa443fa4bb40d94ef1393d3efb1f34204f074ba92194",
+  "sha256": "481d7ed53c93b8c3f40981edac8e162dab82d573e2ea0dafb1001ccca1323ce6",
+  "bytes": 1655070,
+  "seconds": 2.307,
+  "encodeSeconds": 1.9693,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

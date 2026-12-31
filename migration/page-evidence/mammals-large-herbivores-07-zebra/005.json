@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05  ZEBRA - CONTACT AND RIG PLAN",
+  "sourceSha256": "6d15e9709db2d3489859c673125bf3204372dd75cabed4a98996c2cb69dcf642",
+  "inputSha256": "e34db50a2f85eb310d1bcbaca3ac5b94af3209bc7295a9d05093f0b5f32302f5",
+  "inputBytes": 1107521,
+  "rgb8Sha256": "54a9443f08133b973299f8bebba2c93739f4dc12f4dd7a5d6230badee76fdf92",
+  "sha256": "c1855e7062356ac80634386026d46dd9c06eefb6d6012102e1e69462aa5dee0c",
+  "bytes": 1877065,
+  "seconds": 2.2625,
+  "encodeSeconds": 1.9347,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

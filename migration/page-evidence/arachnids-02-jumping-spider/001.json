@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Jumping spider / turnaround",
+  "sourceSha256": "de80a7e9b62bb5ac8b352fe9b60b6c28292b6d3bed0c97b137c1b8adfa706351",
+  "inputSha256": "d18a29fbc0ee3c79a18d633c0727751bfe7499d108c764a377a027bee3495330",
+  "inputBytes": 2362500,
+  "rgb8Sha256": "9af29cc4eacd42372946a2158ee3f8977f4d843b6dd9d9bd81117b406dc8e03b",
+  "sha256": "a688edf22d28f04054a25cee6b407191cd6a28a817df06208ff17fafacee69bc",
+  "bytes": 2953025,
+  "seconds": 2.7134,
+  "encodeSeconds": 2.3785,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,36 @@
+{
+  "speed4": {
+    "boards": 406,
+    "pages": 3864,
+    "avifBytes": 8522303690,
+    "firstStarted": "2026-12-29T17:32:59+01:00",
+    "completed": "2026-12-30T06:06:41+01:00",
+    "elapsedIncludingInterruptionsSeconds": 45222.0,
+    "sumRecordedPageSeconds": 132204.32
+  },
+  "speed8": {
+    "boards": 406,
+    "pages": 3864,
+    "avifBytes": 11650310567,
+    "runStarted": "2026-12-30T16:19:26+01:00",
+    "completed": "2026-12-30T16:47:11+01:00",
+    "runElapsedSeconds": 1665.38,
+    "encodingAndVerificationPhaseSeconds": 1508.64,
+    "sumRecordedPageSeconds": 11789.5086,
+    "sumEncoderSeconds": 10286.1288,
+    "directPages": 3864,
+    "fallbackPages": 0,
+    "workers": 8
+  },
+  "quality": {
+    "exactRGB8Matches": 3864,
+    "resolutionMatches": 3864,
+    "missingPages": 0
+  },
+  "inputIntegrity": {
+    "original": true,
+    "sharpBackup": true,
+    "speed4": true
+  },
+  "timeQualification": "Speed4 wall-clock includes interruptions, and the original workflow had PNG intermediates and PDF rendering for additional boards. Speed8 reads verified AVIF input directly. For fair encoder-only speed comparison use the controlled 28-page benchmark. If resumed, speed8 runElapsedSeconds is the final run only; history and page timings remain available."
+}

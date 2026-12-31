@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03  ROYAL ATTENDANT - STATIC POSE STUDIES",
+  "sourceSha256": "4bb4ce1e3f7def2add10b38095926fd7fa2b7d9c8188b01b57240fbb4f5147ba",
+  "inputSha256": "37161260cb38a64607144acaeb45bebe4e260a7b08f0c4021dd70556c357c682",
+  "inputBytes": 2216127,
+  "rgb8Sha256": "27f2fed50e3ff8e604efcd6bddfb4c031927d451eb3c1ec39b29ab90717c3ee7",
+  "sha256": "9359d3ccd922c0721c5176955c2fcbe15c07608465d28b9287683110d0caafe4",
+  "bytes": 3104342,
+  "seconds": 3.7673,
+  "encodeSeconds": 3.356,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

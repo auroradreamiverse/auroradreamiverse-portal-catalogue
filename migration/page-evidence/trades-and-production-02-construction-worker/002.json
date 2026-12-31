@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  CONSTRUCTION WORKER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "8f135408338bc64f8632d138ae9081d4024181cd8b36ca072a9e593989bcdd90",
+  "inputSha256": "c1269f30af7e64c3f753ee99ef39dd88840267bf35fdf53166822b7a30c4a440",
+  "inputBytes": 2190260,
+  "rgb8Sha256": "6697e9a92f54f543e1c8179164993190e50b49d04c238eada0910521431a1342",
+  "sha256": "a6b6b8b60b6838bbe7c75ad2acff66a79d28452230245105a123de2ae00b06a0",
+  "bytes": 3276635,
+  "seconds": 3.3724,
+  "encodeSeconds": 2.8297,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

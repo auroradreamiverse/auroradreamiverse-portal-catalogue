@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Woodpecker / motion key-pose studies",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "9814ae684f92a36b38872f9c48a700daeb6123ac7b14eee8565d435a518c8013",
+  "inputBytes": 3068210,
+  "rgb8Sha256": "b61deeb9f0f5049824d8ffda3d0a5383eb82c7639ab9033ad834c87c70f302d5",
+  "sha256": "2bc07b8d66a3820369c4347a8f10492c418c40b955f1f6a9a0c9b0dc50f9ae4c",
+  "bytes": 4110603,
+  "seconds": 3.6377,
+  "encodeSeconds": 3.1955,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Regal tang / turnaround",
+  "sourceSha256": "ea3a9add09e29bbfc8d2c972df0bb0e6fb3deac5399347ad3f93d8b6efed74da",
+  "inputSha256": "5b97d291ae39465d71e3e570f21e3e69db6bcdb39c003de88e307bb6c67f51aa",
+  "inputBytes": 1685215,
+  "rgb8Sha256": "8f6695f15b971f89f25a9bee9b924e9c6c77f61a32bf54cca2ba59d6cc29a62b",
+  "sha256": "6bbb858318463ffcf2f9918ee3d1941b9d623b426e78101eaadc5ff1d66c2814",
+  "bytes": 2153777,
+  "seconds": 2.3925,
+  "encodeSeconds": 1.9977,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

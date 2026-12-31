@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Compact companion android / waving-hand motion",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "7dd141ce22cdd407d6bcaed57cdaab89f303f0fdcd289314eed42767129f07c6",
+  "inputBytes": 2329596,
+  "rgb8Sha256": "4a8a848588f0781e4386dd4d843351e854b6f66efea50d85b6ff8bf152e1a191",
+  "sha256": "c7dfbb02c90c936d7f8a24ed27d7e20133d27f9189a04d74eed46b1c99e8def8",
+  "bytes": 3068055,
+  "seconds": 3.4079,
+  "encodeSeconds": 3.0017,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Otter / catalogue coverage and acceptance",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "8f208980350f3e3b4cd3916e092ba3c6ac3d234ff85e8a9a6a4e87972e90bc47",
+  "inputBytes": 542291,
+  "rgb8Sha256": "54655ff7319ea99c1e070f6ac2ab9a4c99a9c806daefa0928e7287aadb445d15",
+  "sha256": "4e513fb4abbd86ec3eb1a0643debf6b980c9c1ef234eff5957ca4a59709ce659",
+  "bytes": 1436673,
+  "seconds": 2.6338,
+  "encodeSeconds": 2.2626,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

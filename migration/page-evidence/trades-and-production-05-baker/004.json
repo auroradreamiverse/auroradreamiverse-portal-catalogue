@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04  BAKER - DOUGH KNEADING LOOP",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "551cd70cf38415b454836b6cf6dd583d84202de2dab43d8ae4dc3fd9231c205b",
+  "inputBytes": 3360729,
+  "rgb8Sha256": "1d074a781ac698e2fecebdf11ff798d857765f1f074a43caa4a787481ba3a2c9",
+  "sha256": "8d5e5ce037b80ecb467a5eac0a64e241ca17e36f5aa12217cd377e3e06a10c35",
+  "bytes": 4559962,
+  "seconds": 4.2589,
+  "encodeSeconds": 3.7585,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

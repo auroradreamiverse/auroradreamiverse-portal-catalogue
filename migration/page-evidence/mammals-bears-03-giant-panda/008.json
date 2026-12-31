@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Giant panda / visual styles 01-05",
+  "sourceSha256": "1306523943c623ee6d3540a502c00efe499663b590b09159ff4020c9d8589d68",
+  "inputSha256": "28b9e6de6a737fea3a3813a12258443b4da6053afc804cf7e339bca91fe03efb",
+  "inputBytes": 4370583,
+  "rgb8Sha256": "9777e7b6fc2639261df6891bfe3b7e75b9c30636002cc7594625d6cad829ad97",
+  "sha256": "50f8ab1e713ce284c9ceaddeac67be44b383d17ccccd2e707ff08abcf3bbf08e",
+  "bytes": 5351184,
+  "seconds": 3.8439,
+  "encodeSeconds": 3.3426,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

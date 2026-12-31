@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Honey bee / identity and turnaround",
+  "sourceSha256": "6e20c7f98d590f300179fd490aeb2495ae070429b96dde4259f3935f53b228ff",
+  "inputSha256": "46ed4ddb96dc7543a8a4ee62c00bfaf942e40dc091a39b063c924e5c6f7744a6",
+  "inputBytes": 2929838,
+  "rgb8Sha256": "bf01496ff70b233321319be132011c932897203acdfa1f9fb89fa24b377e4239",
+  "sha256": "eb048670cdc80ae557c2b46c5d600c2e6fde8db0609008e7028d66a62ae9cf3d",
+  "bytes": 3762285,
+  "seconds": 4.4979,
+  "encodeSeconds": 3.9003,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

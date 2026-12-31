@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Troll / catalogue coverage and acceptance",
+  "sourceSha256": "e4a5413fdbbc4fbee455ab2d681126617ebf53fe4de1cd4561fefcf493d5452b",
+  "inputSha256": "33ce9c1f3481a169f4415482feb38ce1aaf9ef5f8ed216bf63cf9b19f22d6cce",
+  "inputBytes": 597186,
+  "rgb8Sha256": "6a40d1a540e311fb51932cdb6312652fd1be122d4cb21f7d0ee91471409b35e6",
+  "sha256": "3fde4f4d230298dd6be53f8d9119b1c46d42c5c7d52c23921ea083c656459143",
+  "bytes": 1855440,
+  "seconds": 2.4966,
+  "encodeSeconds": 2.1697,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

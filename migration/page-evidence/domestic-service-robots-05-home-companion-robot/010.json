@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Home companion robot / catalogue coverage and acceptance",
+  "sourceSha256": "e2dbeccd7387938e90037500640670de604bc0438cbe45b2d65df8e3ef36281f",
+  "inputSha256": "330231e38f90fb5a96e45735f3996d59cf5221f576949f8374093eccee1d1122",
+  "inputBytes": 655462,
+  "rgb8Sha256": "cdd06ce8a4494cd23de2fa05c29aced673f1650f3a9285dcad0cdc081796610f",
+  "sha256": "850b213245b013b0292a523261168be19ccf643af9f8217ec75ab7496af8a5c4",
+  "bytes": 1950858,
+  "seconds": 2.521,
+  "encodeSeconds": 2.2129,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

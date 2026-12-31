@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Horned infernal brute / standing challenge pose",
+  "sourceSha256": "4150ebc1bd14490d88653890a71685e833372670daea29f1e3f1b0192fcadfc4",
+  "inputSha256": "02711ccc3c892e4ece3462a3d49d8d2a4a6692346747f9d6961fcff58f21197b",
+  "inputBytes": 3562089,
+  "rgb8Sha256": "1c39c204c6a472616a7e4a84a06e22fd5d0f1dc780f8c44f78a3b8c13dbd2bb3",
+  "sha256": "5b85c54846655f4dc232c7e640ea716236a97984de8a1497d1628a485baf20da",
+  "bytes": 4637616,
+  "seconds": 3.9414,
+  "encodeSeconds": 3.4482,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

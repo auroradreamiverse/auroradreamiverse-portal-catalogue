@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Sloth / turnaround",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "7ea4b6760b1346c8ab55ab2c83bbbf9a60ee5e4857835916db6c0129edd96540",
+  "inputBytes": 4863621,
+  "rgb8Sha256": "5108667f373450f8ead84e51490526c99f3d19bfd8fee325f6d9cfe196c29323",
+  "sha256": "2f621e82b9ea2f9b5af9104707d1e0bbdec89e790406ec9052f6b0f744b9938f",
+  "bytes": 6008596,
+  "seconds": 5.1907,
+  "encodeSeconds": 4.6401,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

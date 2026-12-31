@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  TEACHER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "3debeb4b38791c9ad4b4d4ad132366977f3bb14105c5027b37cad0c0f2c450f4",
+  "inputSha256": "1daaa7af1d60b4ab70f22fb7365e997d2a68a082a7958224b96c23d8d41e3ea7",
+  "inputBytes": 494041,
+  "rgb8Sha256": "5bfd66c3ae9505599aee190e8aa1e41650463b076bf60a1e1971e332f5725ac2",
+  "sha256": "c4a1deb068816546476d8da4dacfc1982f2b382d46d3c17983edd3e3d2246ea3",
+  "bytes": 1176710,
+  "seconds": 2.0709,
+  "encodeSeconds": 1.8133,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

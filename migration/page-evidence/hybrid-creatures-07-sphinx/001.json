@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Sphinx / turnaround",
+  "sourceSha256": "f8091903a75f72ebf6d65afbd9e5ff299bcbd45068df92b6bf2780c54467bbdb",
+  "inputSha256": "b882ea80817a235d57f12bea81ef9156edcd1e2da4e91622e4105217a57c7026",
+  "inputBytes": 2090593,
+  "rgb8Sha256": "ca3733d288d97ba56a76a337aa08eb65dd19bbee721535fb1ab13465ba6eeaba",
+  "sha256": "293926700e0079ae9c237c8335e95eddb3963142e88dbeacb31db16b171090e4",
+  "bytes": 2621632,
+  "seconds": 2.6986,
+  "encodeSeconds": 2.314,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

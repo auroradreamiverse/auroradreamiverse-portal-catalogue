@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 SHOPKEEPER - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "ce59cfe65c1cf6f61651bdd4f7e0758c1fd371b9a2b77bf41eb78376b1b32848",
+  "inputBytes": 1806475,
+  "rgb8Sha256": "efbc68e0795db7d7a874322a4c239e6e53331e83c1381ba898c42778a0f18f04",
+  "sha256": "45dff1504e9f93ba3c279a9b8b9e862e46abf2a0b985de3d4de05770f95da183",
+  "bytes": 3166483,
+  "seconds": 3.803,
+  "encodeSeconds": 3.3641,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,8 @@
+{
+  "status": "verified",
+  "id": "mammals-primates-01-gorilla",
+  "pageCount": 10,
+  "reportSha256": "642d0910e9ef48b3d351f481e8b442922793802a5d9827906640c8e4b437dc73",
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "checkedAt": "2026-12-30T16:37:32+01:00"
+}

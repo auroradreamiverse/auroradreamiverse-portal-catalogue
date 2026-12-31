@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 07: 07  WHITE RHINOCEROS - VISUAL STYLES 06-10",
+  "sourceSha256": "4693514469c5ae71a3d9c51e814029d15375770a87bd3a643dc536ad05606adf",
+  "inputSha256": "a3a1d6da7d3607e81cf8977fe24c66fb90604bc628ef2a93eebbf7bc55719d6d",
+  "inputBytes": 1834114,
+  "rgb8Sha256": "5a4ec25340e8ecc743068b0973a5409f92009ffed7baa8d42ca68571dca38e87",
+  "sha256": "c2e9c27883bb30699d9fb87fe90ef703b61437b4815e9bb15bce2af0b1593cda",
+  "bytes": 2335647,
+  "seconds": 2.4598,
+  "encodeSeconds": 2.1193,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

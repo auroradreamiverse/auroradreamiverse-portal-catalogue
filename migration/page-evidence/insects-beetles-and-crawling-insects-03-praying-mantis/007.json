@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Praying mantis / rig and production controls",
+  "sourceSha256": "b9df68bf07866975e0600e0fa44c7898b9cb293a6b33649ea86c4b94a399b3ec",
+  "inputSha256": "88f6b4c49cafd5b6de1b4f7d40470ead3229fb1971ad5362452bc3b27d608554",
+  "inputBytes": 643429,
+  "rgb8Sha256": "1557e0e7b228d56406cfe0c4c4546bc606882ea0dd18febfc31e20b2eab0fdd2",
+  "sha256": "96a4c20866bf5104b24cbce0ce8b6db66a216a0b83dbde7b0514b0fd541780e9",
+  "bytes": 1507032,
+  "seconds": 2.8825,
+  "encodeSeconds": 2.5554,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

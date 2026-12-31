@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Flight phase and perch contact logic",
+  "sourceSha256": "78b39430a04aac259ac29285d8aaa225f49ff66621e7e1475165cf1f6902096b",
+  "inputSha256": "a08458b632f8a4c9e28efeaaca567aa36f3c6ca4362ca999314d500cd415b3b3",
+  "inputBytes": 1682962,
+  "rgb8Sha256": "c4fc738d1a0d5247187dc17d4e40013363b13cb34f23fcac6ab300eefe2177d2",
+  "sha256": "5daaccf0b60f8ce713b166c6c4247afbec3414cc3e81a2e288b2be4a8b440ff4",
+  "bytes": 2076844,
+  "seconds": 2.4341,
+  "encodeSeconds": 2.1597,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: 05 RECONNAISSANCE FIELD SCOUT - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "7965eeaf5a7c94107c4e5c73e933821a5bc6ea56338e02ba700268e2886af024",
+  "inputSha256": "adbd25ca65bd9f4d250563efae25c8ded14904a23767ba536631a85727ad201e",
+  "inputBytes": 1464124,
+  "rgb8Sha256": "0dd77e3598578d0f91cc02f692de2c0ade66c55a30b45fbe7e26b6bc08091134",
+  "sha256": "0de0d23191807ee965633bb1bdb6bc18967fe9e9ffa18bdc82fd9a16a9440949",
+  "bytes": 2280103,
+  "seconds": 2.3963,
+  "encodeSeconds": 2.0538,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

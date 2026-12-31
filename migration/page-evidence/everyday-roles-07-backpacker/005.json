@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05 BACKPACKER - PROP FIT AND CONTACT PLAN",
+  "sourceSha256": "12bf8e2994cba72d214a7888c6465df7ee834bd44d0bb544cb925bbf17288fb2",
+  "inputSha256": "40f197c06bd1001f57df98f453a10c60a43e3d16ba50176f5fffdc2a73e460e2",
+  "inputBytes": 2096729,
+  "rgb8Sha256": "123b9394d342cda5606e2d72876b0939cda8e9d33b8e7ab2d0e073b76c5110fc",
+  "sha256": "e5249270ee5ce807f594f1ea558640ee683dfb78dcf95f78c73342676478a122",
+  "bytes": 3393963,
+  "seconds": 3.6783,
+  "encodeSeconds": 3.1943,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

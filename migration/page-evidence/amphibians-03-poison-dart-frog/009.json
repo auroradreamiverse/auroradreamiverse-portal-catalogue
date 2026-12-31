@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Poison dart frog / visual styles 06-10",
+  "sourceSha256": "9b536675d3e6211adcc1c645dc12a8fd38ff8340852eff3957b75dfc843db482",
+  "inputSha256": "cb50230aa2d15865151daa938def31d34a5488a6b6fdc6dcd15b47a8d03be1f1",
+  "inputBytes": 4969155,
+  "rgb8Sha256": "2a9e06baa4ad2275c3c4e7c6e3f7a32cafaa4c6f2cc3ebd5cfb8f0473c50c5b0",
+  "sha256": "21e742b96f7d8083aaeec3ebc1dd29abeee4cf1a17b115a3469ccca38c7bd3a3",
+  "bytes": 6275253,
+  "seconds": 3.8795,
+  "encodeSeconds": 3.4508,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

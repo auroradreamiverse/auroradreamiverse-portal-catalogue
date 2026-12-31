@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Expressive display-face robot / question-screen head-tilt pose",
+  "sourceSha256": "7c97cb0b8eee4a37f8819df21e62619de7ae699395a75c56e848836dfe7fdf5b",
+  "inputSha256": "dc11bfad032169edbba4aaedff230bbacefd7034c95c83555b71c5064c46228f",
+  "inputBytes": 2086920,
+  "rgb8Sha256": "02583bb804f99163864fbf9851316dd2a21ee7c1ddf70a5cb1d6a11e5a2bf169",
+  "sha256": "8cf5719b2022dd7feaae42977b2718358e8ba1641611b576cb155f1d5fe11e1c",
+  "bytes": 3147492,
+  "seconds": 3.5468,
+  "encodeSeconds": 3.1269,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

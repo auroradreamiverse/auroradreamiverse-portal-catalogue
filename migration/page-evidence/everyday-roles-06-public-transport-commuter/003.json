@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 03: 03 PUBLIC-TRANSPORT COMMUTER - STATIC ROLE POSES",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "9d9b0e91ec729d2e965d62d593a137df05409415191f2107be1433a34b5c0f2c",
+  "inputBytes": 2135145,
+  "rgb8Sha256": "a6de86cfd60965fbaac281ba26be2c220f356a208c3ebca68104fc5e82e93bab",
+  "sha256": "8753070f1809adabdd6d36eb4960f3a05911e575ef87ac75e4a319de203deafa",
+  "bytes": 3156844,
+  "seconds": 3.3057,
+  "encodeSeconds": 2.8452,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

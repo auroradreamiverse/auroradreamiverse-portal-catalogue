@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 08: Woodpecker / visual styles 01-05",
+  "sourceSha256": "80f7579068513e900c33b76923ad1c9fc2c3ed1e9a368b78fecd371d63f9bcde",
+  "inputSha256": "d394e38726c358b481f6a17f33f6397815ae17f9f58188c723cf95148d4826a0",
+  "inputBytes": 4930726,
+  "rgb8Sha256": "bbd06829ca1cf527aae1e398bc7eb4bb00b85683192a30c4df6ab9b7048e0565",
+  "sha256": "d928b1825540a3fbddfbe3c01b4361e0d4dd82ae42992eab90390bce90327d59",
+  "bytes": 5752038,
+  "seconds": 4.3383,
+  "encodeSeconds": 3.9,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

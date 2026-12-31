@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Sloth / timing and motion controls",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "5a0ea2e4c462470674f0cfcc4e1135f68fb786e74b7471c312deef4c02ca6d5f",
+  "inputBytes": 1817171,
+  "rgb8Sha256": "23b69a08ed229dfe7bdcf517402460e86c046ac00de8ff0a25409174acd7411f",
+  "sha256": "187915dee7e9332bc1bc1c2ecf67bfe9b4637a6a8d2f7775ab9f52311d8ee970",
+  "bytes": 2527134,
+  "seconds": 3.1928,
+  "encodeSeconds": 2.6821,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

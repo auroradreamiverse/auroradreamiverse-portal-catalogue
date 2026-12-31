@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Compact companion android / short-step walking cycle",
+  "sourceSha256": "09ee6a1feec5fa6e3434cb01867e12f0d63ccc668a5369a5cb9cbb24e0c195dd",
+  "inputSha256": "57b51c976e510033374e945df1963f23d543d4bfb98036cc18ee5187198a0c85",
+  "inputBytes": 2385338,
+  "rgb8Sha256": "0758936d2e0d0c3e603bd184f04a2b10ba4769fb009cff4919195fd91bb72e8c",
+  "sha256": "0810291680d9e2ee4bc44ae3aef218bcc30887dc52074784cc22ef6ce39227a6",
+  "bytes": 3299133,
+  "seconds": 3.6926,
+  "encodeSeconds": 3.2554,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

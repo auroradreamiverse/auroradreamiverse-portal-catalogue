@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 02: 02  SCOTTISH FOLD - ANATOMY AND SURFACE DETAILS",
+  "sourceSha256": "00db783a5462f13f63378b5fd80f1abb90376e6bf41a17e4026bf92ed138b562",
+  "inputSha256": "56f4b46c6935bb882f9eae3fc77e50e7f053855bf7b3f512cb100e27e1053f08",
+  "inputBytes": 3404458,
+  "rgb8Sha256": "ffef4c76a01433ef3a7c854f455e3d74cf6d22e0b6c46e9faca9dea7077b64b0",
+  "sha256": "369d382a2524d600eb52f1cc1b9ef6e44eb3f2ecdf020c652a8d890751520f92",
+  "bytes": 4033457,
+  "seconds": 3.678,
+  "encodeSeconds": 3.1992,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

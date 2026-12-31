@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Sloth / motion key-pose studies",
+  "sourceSha256": "82371d67be71ed6dbfd823c9921fb6d19f710aa887681cb2199d2a836b5d5e10",
+  "inputSha256": "5df2a4b7236dd2ed09e18b13bef3a645711825c33d2da454b0f306b6c2969adf",
+  "inputBytes": 5239109,
+  "rgb8Sha256": "13f94c26d5cf01df1f238ec6764d6b2a8ea3978591b83db25b73865d04d51e14",
+  "sha256": "67cf9a9acbe0e58816ee67ae6720818e0400258658baa742eda91911f6db4703",
+  "bytes": 6172285,
+  "seconds": 5.5755,
+  "encodeSeconds": 4.9694,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

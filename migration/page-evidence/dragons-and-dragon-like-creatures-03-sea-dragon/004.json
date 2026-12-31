@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Sea dragon / tail-propelled swim loop",
+  "sourceSha256": "764523369318faf866f69b97be5f82f7e51073e1961e4f49761f73904761aa15",
+  "inputSha256": "8c4e1168244137ee580bfaa0308f8487078220160cac899fdda885858b7d6087",
+  "inputBytes": 3000751,
+  "rgb8Sha256": "11a08a05caf9e49bade1cfc075b3a574b1340674ddff4337379f07dae8f04c55",
+  "sha256": "8ef2eaac131f14d2218eeb69e814804c3a2a3eae38bfcbb18a1ecff9423eea57",
+  "bytes": 3949974,
+  "seconds": 3.5274,
+  "encodeSeconds": 3.1539,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

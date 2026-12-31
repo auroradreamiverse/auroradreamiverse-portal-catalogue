@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Axolotl / motion timing and mechanics",
+  "sourceSha256": "f8597ca47af1e558ea32499a32e7c0ecca57b95189f57c76f09419162b28a953",
+  "inputSha256": "74783979af3d6a2342f4fc1dc2489c33477b24e66b740bb0affa28cc1ec1fa27",
+  "inputBytes": 633414,
+  "rgb8Sha256": "f691400009d88999b363952af164483cf57b3848e7e965630e90ca302e5a6d76",
+  "sha256": "266eae8853c5f4d47b722a0e8a52162af3de715d6b01e692cb1271aee0180b12",
+  "bytes": 1324174,
+  "seconds": 2.1018,
+  "encodeSeconds": 1.8517,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  PARAMEDIC - CHARACTER ASSEMBLY",
+  "sourceSha256": "5b5aeb6688e5397bfe7e84598198163eaf94b756a6b24c831c1957208429d98d",
+  "inputSha256": "173f03cb59ec1682014115945ecbca2acf5d17c41ea03c01fc26f090ad60a4bb",
+  "inputBytes": 2787098,
+  "rgb8Sha256": "447fbb89ee8a068836148bb8b06197c716b43df51ab89d99564a2d0aea9669fe",
+  "sha256": "7ebf8a60ede2068a7457f923ea258a115cf2864839e7a6f2b0620dd588ba5268",
+  "bytes": 3630778,
+  "seconds": 3.5261,
+  "encodeSeconds": 3.0499,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

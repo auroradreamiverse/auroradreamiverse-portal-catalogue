@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 04: 04  Dribbling motion",
+  "sourceSha256": "ea54d0125cac9300f77b0f4ddf8596065c5037950da95e130401cce14332b3d6",
+  "inputSha256": "d1b0afc0cde40cb1666ea8a60f81cf4f08a976a7c6155858fde56d34c292ce7d",
+  "inputBytes": 2823513,
+  "rgb8Sha256": "cbd4f99bbf8e0e4b12bdda0e50e0a4248bda19196ce55ad705eb0e629e56cf00",
+  "sha256": "d606d594cdb99815d76ce0087dab23f578cb5de57900f7f7ded106cb2747cd79",
+  "bytes": 3593913,
+  "seconds": 2.9648,
+  "encodeSeconds": 2.6129,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

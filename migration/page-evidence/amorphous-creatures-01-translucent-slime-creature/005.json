@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Hopping locomotion loop",
+  "sourceSha256": "c95fffbb237f93cd018540538f963225fdaba9f0f83488fcb26d4301bf22d637",
+  "inputSha256": "bf8a8a6334ff84472a2e2bdcdab9ca27197e3515201b86ccfd227ce29980f551",
+  "inputBytes": 1650195,
+  "rgb8Sha256": "f948e5a4ce5bb1dca217a7ee54e8d9940090805c26cfbb224512778d2712790e",
+  "sha256": "0b165485a8a1d712a82e531707b880ae1d184fb093d177a3138dcb128bbbcf0d",
+  "bytes": 2301487,
+  "seconds": 2.0104,
+  "encodeSeconds": 1.7131,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

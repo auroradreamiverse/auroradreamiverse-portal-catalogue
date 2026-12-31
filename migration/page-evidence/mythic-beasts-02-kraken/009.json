@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Kraken / visual styles 06-10",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "e2c5e8b7c187264382eb04983f3794dd3cdbe2c2a0a6a3c5872fd5b927c635fa",
+  "inputBytes": 4560662,
+  "rgb8Sha256": "3d3597aa97e902b94fa3ce1b1be4396d86bf717c11b7cdad8fb2c92cb981aa74",
+  "sha256": "3ca4b69f83615b5b3057c402966f0d45e60af77e7980750c22c41e35d13744d2",
+  "bytes": 5352028,
+  "seconds": 4.5637,
+  "encodeSeconds": 3.9741,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 06: Propulsion, phase and contact logic",
+  "sourceSha256": "b662f01cbf359106d7352820e70ce8095f8170c1ed897ac71b66b84478ec5acb",
+  "inputSha256": "b245b1cdf44f1ab15763248e77653871f7c9a43507ba93a44afdadd475d92011",
+  "inputBytes": 1139464,
+  "rgb8Sha256": "d0c0a9b65919aa9a669c8b2d58687e1e4d0dadb429aa58b07960c28272a729af",
+  "sha256": "21bace654d168d92616a430bd80572e88a200af2c6433a5661747160717b15c2",
+  "bytes": 1673473,
+  "seconds": 1.9544,
+  "encodeSeconds": 1.6704,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

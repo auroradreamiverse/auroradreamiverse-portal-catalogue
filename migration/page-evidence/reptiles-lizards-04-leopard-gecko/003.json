@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Leopard gecko / rock-basking pose",
+  "sourceSha256": "bcade16529f4000b4cbe0ee05cfd0f56fb8fbf2154428971378bd89017d1fe6f",
+  "inputSha256": "4e58c0df337d19e5d91b7043a8ec3a1c2938291ed71b188992483fcb7e2c847b",
+  "inputBytes": 3734130,
+  "rgb8Sha256": "9a008a2b57c48d3cbead3ade5a61790cbd8f1823acccfcef782127ccae75213a",
+  "sha256": "5c45fa37960ca98c70dc307745d16d8dc64f816ce44f451b10a7e055cde6cb2f",
+  "bytes": 4828627,
+  "seconds": 4.986,
+  "encodeSeconds": 4.5154,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Giant / motion timing and mechanics",
+  "sourceSha256": "4897a948ffd9c7a3f7cff6f0409f832d51191e10987ee4095a987a06228617ab",
+  "inputSha256": "025509907bf7849c4cf9a232c40b831c9f8afc3f3ada6d1233f8e8290cc9e53b",
+  "inputBytes": 587872,
+  "rgb8Sha256": "5e6a13edede28a574ebe9ed684c2639cc5f13fda902aded4996f44fb51ad7767",
+  "sha256": "4f099118ad2aab46135d2890e208d09bab684971485000aec5fb61960fff53ee",
+  "bytes": 1422950,
+  "seconds": 2.553,
+  "encodeSeconds": 2.2051,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

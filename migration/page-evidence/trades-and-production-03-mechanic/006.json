@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  MECHANIC - VISUAL STYLES 01-05",
+  "sourceSha256": "3b5ce1064bc2e3fc43a18736bc950a7ca97db8e0df011e5fab19d9f763ace758",
+  "inputSha256": "afb53c828be84a19ab60a41021635dc053dfe1264f186d1541becfb39d115b58",
+  "inputBytes": 2288329,
+  "rgb8Sha256": "6c38c4b53df929b3dc6956a56511c52cb9342853dea7f1826821f25b2b65c5f1",
+  "sha256": "6239ceb1fcc113de81e443de30941d36a3f34792e80e20dda890f630eca96702",
+  "bytes": 3242368,
+  "seconds": 3.405,
+  "encodeSeconds": 2.8916,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

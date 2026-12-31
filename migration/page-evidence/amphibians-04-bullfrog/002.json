@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Bullfrog / anatomy and materials",
+  "sourceSha256": "92d8511290c48bd614f0704915dbee7ba8c7265bb71e4b472fc0bb4cdb98f4a0",
+  "inputSha256": "a08d85d54a3e84e75f1f78a5f83b93cb278b08facfe91c62b872754252a37d7c",
+  "inputBytes": 4654829,
+  "rgb8Sha256": "d4b01076b6929f8a3794d1fe434596fe59a16320a8880a8c29ac385a46d12b81",
+  "sha256": "f1e7a74922060ecbcb9cc7c371e2fecf2dc6b83ee94c3c602de1b4b82db804e0",
+  "bytes": 5511822,
+  "seconds": 4.5371,
+  "encodeSeconds": 4.0369,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

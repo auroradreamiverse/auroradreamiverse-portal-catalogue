@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Otter / motion key-pose studies",
+  "sourceSha256": "0a7f242ae1b4064390f53928feb015729327c91396316c2040b901687cbd6290",
+  "inputSha256": "2192846f08a9a626c4218589f5cb24acce90b8223b464b60b05d56fc3504522c",
+  "inputBytes": 4478910,
+  "rgb8Sha256": "ed34d4b1351c377641ab4d91c9488ba9c146848a67090e813323d545f7948558",
+  "sha256": "fbc99df2453f340ef11bca8e44b35c5ee527b57addc13cf8fece965e03195993",
+  "bytes": 5352478,
+  "seconds": 4.8006,
+  "encodeSeconds": 4.3175,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

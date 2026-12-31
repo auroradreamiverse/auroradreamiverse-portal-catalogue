@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Bald eagle / turnaround",
+  "sourceSha256": "16a394dc073ea1b8534d3c9bb75e341dbedd4a8ae54ed73fe97d5585c6db6e3d",
+  "inputSha256": "d878a9fe071f0a4a156dcbe87588ac719f2018675a18cae1bb31992b955fa407",
+  "inputBytes": 3004483,
+  "rgb8Sha256": "a2c4afe8f77093188867ca3a929e8841e9f8e172cf97b00531ab9f8b37dc0520",
+  "sha256": "6ae08945a204af4b019311ddac8329c1c249dec6c5736506a7417d452f375f95",
+  "bytes": 3587832,
+  "seconds": 2.5835,
+  "encodeSeconds": 2.1862,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 04: Secondary poses & component contact",
+  "sourceSha256": "b694aff06e0f79fc98b88bd53631e67818e979357c384a9fc6ebaba443f7fda2",
+  "inputSha256": "85e62126009ba0440e712661e2aba30da557b25935cd94adb9060d3eeac63086",
+  "inputBytes": 5527161,
+  "rgb8Sha256": "b664c7b64a222767e5c4002da21bcf597b6d89657535a583111a0af3697a0107",
+  "sha256": "d11ef2ecc3c804b0b4029bd93d053df196f7afc5a9f5e8bacae172baa2db060b",
+  "bytes": 6735213,
+  "seconds": 4.4981,
+  "encodeSeconds": 3.9133,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

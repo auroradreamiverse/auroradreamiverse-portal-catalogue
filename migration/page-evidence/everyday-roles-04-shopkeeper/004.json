@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 04: 04 SHOPKEEPER - CHECKOUT SCANNING MOTION",
+  "sourceSha256": "1826b559f4a6af3d3eebb67f936dd0f23ee149ff8b60d5e7ccbe3ec60cc39958",
+  "inputSha256": "4e63029e958dfc9498fc218f782f1010fdde29994a62045cf001a0a1f66f1671",
+  "inputBytes": 3135354,
+  "rgb8Sha256": "e2328b804d09504f0bdafa4e913a3e75b17c9f74bee79a7904af5b3bf0ad3d40",
+  "sha256": "fee40ac3b8aa4933204738f9184f1e1d5f40db41525121d1b8e75e0699c3cef1",
+  "bytes": 4210955,
+  "seconds": 3.6315,
+  "encodeSeconds": 3.2379,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  ALPACA - WALKING CYCLE",
+  "sourceSha256": "09558afc423a1384cf1ce4e2cc03c9e57dc17eefd3b1ff46464239a6c6c4f1d3",
+  "inputSha256": "84460452d35af4d2085e99c383fdbdc2b2e8ce58707e3fa63355b02f5e4554a1",
+  "inputBytes": 1731966,
+  "rgb8Sha256": "fec3d5d4b4c0b2e23374c23bf7928e1a46c1a519416b172e62a646e74edc72ff",
+  "sha256": "e668149fd8cfab8e92d3e2404ccd0cc01ecc943aba4343d754570bec702f216c",
+  "bytes": 2310548,
+  "seconds": 2.3152,
+  "encodeSeconds": 2.0077,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

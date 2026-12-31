@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Kitchen assistant robot / chassis identity and turnaround",
+  "sourceSha256": "851787ce5dea1bcb8883b92d879403132e847dcc8004f076a481970805b3078d",
+  "inputSha256": "aaf47900c7e1bb1508d8e220a8027307d5eb1afb53c443010715212b7eb9af82",
+  "inputBytes": 3201226,
+  "rgb8Sha256": "6eaad0efe6b1c46e78c5b050281e9f6be38f820106267bfc81a6ac8c484c07b5",
+  "sha256": "90b91bd72aa467c78d9fc567f2fe919a3bbe54a1bb359c158df6afaf0f8cb0b7",
+  "bytes": 4488577,
+  "seconds": 3.3366,
+  "encodeSeconds": 2.8649,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

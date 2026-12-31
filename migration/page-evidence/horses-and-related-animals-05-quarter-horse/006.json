@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Suggested rig and geometry groups; verify all components across both cycles and static poses.",
+  "sourceSha256": "71d55f580d2e976b9c3779e40efbb01bebbde3f861f340d6041eb611c349633b",
+  "inputSha256": "fa45b867d128c8568317d26098814415ef263241565d22faa5419569ce349eae",
+  "inputBytes": 2112316,
+  "rgb8Sha256": "873285cac5aa0000977bc29fe9cbd28c6518dd229e5572a5bf2b2a76a3ad2fb6",
+  "sha256": "b99fcb6958e742ce96003b0d072860e07fd933edeff5735f32f2f688a6a478a4",
+  "bytes": 3275043,
+  "seconds": 3.358,
+  "encodeSeconds": 2.9734,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

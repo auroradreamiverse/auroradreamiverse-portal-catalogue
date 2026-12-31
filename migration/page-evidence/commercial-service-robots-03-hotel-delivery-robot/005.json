@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Hallway travel loop",
+  "sourceSha256": "46eaae42f5b603fa16f3c0df238adbea4360c1506a56a0a52104fa6bf7d78c85",
+  "inputSha256": "613daa83071fee1d3e11efd0e81cbc9c55b776ae1963b40c2cd050792b7c2ec1",
+  "inputBytes": 1788165,
+  "rgb8Sha256": "c8db482a626b06ad0bc07a8ba991d500c13407e26ed2088d4df1de998fdd6217",
+  "sha256": "38c6d0df62f6369621f4aec807fc44b8b9c07039c9f5916de83fb6f85c91c110",
+  "bytes": 2311735,
+  "seconds": 2.3236,
+  "encodeSeconds": 2.0288,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

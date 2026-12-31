@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  INFANT - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "0060cce5ee16e2e246865613fa92ffaa8d16904028f7ea67097e2b18868e2ca8",
+  "inputSha256": "eb9126fcdf44fae8330d8f7587ef69266abab75246f04a3ee4b4764f2ec7e62e",
+  "inputBytes": 457309,
+  "rgb8Sha256": "913864b02a025e077353293a20b3fbf7ab0c18bd88d90e07b6e8144d094146fd",
+  "sha256": "8a3b90213ce3392ac85f77d2ea407186937b9b2140995a3522b530663a0d4f58",
+  "bytes": 1041060,
+  "seconds": 2.024,
+  "encodeSeconds": 1.767,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

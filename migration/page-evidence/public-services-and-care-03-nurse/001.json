@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  NURSE - CHARACTER ASSEMBLY",
+  "sourceSha256": "9df6f1f5f019635077234c0ee7d81a68bbaa1091bf67449c485bb4a6af8aae78",
+  "inputSha256": "9080ab9b6fd770d595f4d290b4b0de6dc6143c569ce8994983520fcc0d4ca744",
+  "inputBytes": 3029967,
+  "rgb8Sha256": "b7ebcd1dc4cd9a21050f4f4cb834b6046c225422e46cf3d8a98718d8fdeba14e",
+  "sha256": "d55f3025e9b6fcc9f61dd21f4d6e1b82d649acae6a31415089156cfbba6aa2a3",
+  "bytes": 3867462,
+  "seconds": 3.7004,
+  "encodeSeconds": 3.2059,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  MIDDLE-AGED MAN - VISUAL STYLES 01-05",
+  "sourceSha256": "56a43e6c59e6ff81c81758d3fc10bd55459b132c2cc305a25a3f2af302770293",
+  "inputSha256": "db05b0cab1a046caafcb6b83beb96cd46f27c0b63d1ba309a0a86413c501be83",
+  "inputBytes": 2339185,
+  "rgb8Sha256": "629404d5af91d755cbe79ba7e24f971a108c94aa3fb0532756c78636dd37aa10",
+  "sha256": "0428cf1f81d031700b2ee8c51f6a96c94f78de540d838a2134718ab9cecab6e7",
+  "bytes": 3215728,
+  "seconds": 3.2026,
+  "encodeSeconds": 2.7432,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

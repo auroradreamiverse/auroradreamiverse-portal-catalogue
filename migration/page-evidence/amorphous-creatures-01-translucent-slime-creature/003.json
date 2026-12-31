@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Resting pooled shape",
+  "sourceSha256": "c95fffbb237f93cd018540538f963225fdaba9f0f83488fcb26d4301bf22d637",
+  "inputSha256": "32051f21995cec83e5c36f9548bcb1139bd55dda98262154023e113d8319f1a6",
+  "inputBytes": 1307715,
+  "rgb8Sha256": "971fc85b2587ac6e2bd7e258177b7c1a1b04b026add6f48c5dd205a0cf08a3ce",
+  "sha256": "08af7225b15815b28d33ba74a2cab9450d23b2deac2c2bf6ee720408a9f45c7f",
+  "bytes": 1848312,
+  "seconds": 1.8493,
+  "encodeSeconds": 1.4906,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

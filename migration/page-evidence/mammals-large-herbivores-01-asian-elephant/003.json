@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  ASIAN ELEPHANT - STATIC POSE STUDIES",
+  "sourceSha256": "2ca9e6424971115c73e229ce56ca02f6a8ece6638945c947caa93c21603351e8",
+  "inputSha256": "8695aabef5083d89b9cfb9a997ca0eedfbe0d2106c037dd956f2a9afed7f4131",
+  "inputBytes": 2446582,
+  "rgb8Sha256": "347b08ec7d01e7bd02fba83794b8a4246a954718daca0b7854ab5f3517d3eba8",
+  "sha256": "5dfa876ea0109673ae1b7fb9880d295ae68bb51811407ea9fd170c613b865fe1",
+  "bytes": 3152951,
+  "seconds": 3.0905,
+  "encodeSeconds": 2.6526,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

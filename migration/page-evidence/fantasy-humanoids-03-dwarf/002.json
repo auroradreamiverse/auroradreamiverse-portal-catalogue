@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Dwarf / anatomy and materials",
+  "sourceSha256": "4654e836144e67bf45cea1efd739ed31900e390df0a37a84f22809a42ebc7fa8",
+  "inputSha256": "048b3208d5afafe30647fa7322d677d1a8d8b9952fcb9b0febc4f8864292be07",
+  "inputBytes": 5407299,
+  "rgb8Sha256": "e1437b369e03789bb63e44640193dc91057b2714783949e5d0e30cb6732411aa",
+  "sha256": "54facdbfb6f28ddf4139b34215cc3840d99820b1c24eb001a97322eb4f0b442c",
+  "bytes": 6412803,
+  "seconds": 4.8784,
+  "encodeSeconds": 4.2401,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

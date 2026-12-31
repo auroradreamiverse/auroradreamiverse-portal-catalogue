@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: Mammals > Wild cats | Original turnaround and species identity",
+  "sourceSha256": "133e9842db292f6a89499d613d65be6a618c7c91cf2642bfe5e714029e96b4f9",
+  "inputSha256": "367e5cb2041896096e41c41de5a95caf45f48529d8e60bd56394e375fbe273c3",
+  "inputBytes": 3416037,
+  "rgb8Sha256": "d7a06b7ac327f004eb5769d9a789c8b0b7a183b20dc5c468db6c2f8bac98680a",
+  "sha256": "ddbbf205fabdcb57968d34a11bdeae3458748b09489b62be456ab3d575a697e4",
+  "bytes": 4874680,
+  "seconds": 4.2084,
+  "encodeSeconds": 3.7043,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

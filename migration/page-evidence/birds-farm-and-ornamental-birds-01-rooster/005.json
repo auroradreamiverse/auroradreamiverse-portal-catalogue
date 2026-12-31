@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Ground-pecking motion",
+  "sourceSha256": "0d8537b4096773c4e9111943776b28326ecb25cf5efc93c13ebf5892ce3ec981",
+  "inputSha256": "fe07557f0053e986245924a530cfe1ba27c9c93594bc5d31c384109b050572b3",
+  "inputBytes": 3871038,
+  "rgb8Sha256": "5d3c6244c0197a0c170ed7c8ac13a9f2c5de66e269b5723927e8805bcb1883fd",
+  "sha256": "af115d2c1ecf640ae29f02a75871c6ec681f1cc95b82033975e449d6fc8ef3e0",
+  "bytes": 4809075,
+  "seconds": 3.829,
+  "encodeSeconds": 3.3962,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

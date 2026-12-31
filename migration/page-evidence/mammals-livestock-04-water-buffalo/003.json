@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03  WATER BUFFALO - FEEDING AND RESTING POSES",
+  "sourceSha256": "0e235d638aacc8c6772bcb7db20b4db562ae5575a7662d781d49f53a5b92aafc",
+  "inputSha256": "ad9610062ef695c0349e0c3c296d475f5d82cfaac7f3c41a89e06d15ec1a4351",
+  "inputBytes": 2262494,
+  "rgb8Sha256": "235fadd2c12334548d08a4c4c5135872f12d7cb67f658d8caeb76b71312a3a84",
+  "sha256": "5920fcdbbe191f16f74b5fbb1e9c70fbd7cfe80e20dbfd92da5ad418423fadb1",
+  "bytes": 3035088,
+  "seconds": 2.6589,
+  "encodeSeconds": 2.2969,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

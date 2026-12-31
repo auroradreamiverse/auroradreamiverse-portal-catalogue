@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Fairy / seated flower pose",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "2b8f47ac6512b8f37e20d07497f14d4ce375135cefbf854cc41f9dd57cba5173",
+  "inputBytes": 3352210,
+  "rgb8Sha256": "b69125ab64ae5f1502742b54b724477b8464685190021713c5ca09d81d57fa47",
+  "sha256": "8ec398d747c5996d2bbb7d1f95d939b8c591d1cd077ea70e9a9b843210d13b1b",
+  "bytes": 4421867,
+  "seconds": 4.3404,
+  "encodeSeconds": 3.7882,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

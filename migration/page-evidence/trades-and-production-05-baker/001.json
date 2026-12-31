@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  BAKER - CHARACTER ASSEMBLY",
+  "sourceSha256": "e9138605223741a21573b288aeb1654358ffc6dbe55cacd06c6c0cc55ec032fa",
+  "inputSha256": "95339222589125eb1a727d5a1e7273d4d428f2832f1877b67022f753268b8f3a",
+  "inputBytes": 2043249,
+  "rgb8Sha256": "311aeb95a9653b1eae74e86249e0c9c985fcdaf0bd70ae7f5b39951a328a8a82",
+  "sha256": "05eb493e412a4e487e99d9450637f64f08e39bfc3c15536eb6203c51b7b952e7",
+  "bytes": 3164026,
+  "seconds": 3.2419,
+  "encodeSeconds": 2.6612,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Meerkat / catalogue coverage and acceptance",
+  "sourceSha256": "e648edaa2b50dd9bdd27dab9d798f5471538bbaa137eb8e7d05075c6f0e6281a",
+  "inputSha256": "8a715d9c6542aac8b1cf8694f71f14e468583710067a7e896ee881573f1efa23",
+  "inputBytes": 540901,
+  "rgb8Sha256": "e9af1f99ad64e9a06e80c6da406ee72e33c24ce5e9303a43e930bb5ccd09d0cd",
+  "sha256": "366a3d94c599e6d14262036605327b2a06535d9f629b7f3384af2a5ff47dd1d1",
+  "bytes": 1479122,
+  "seconds": 2.4061,
+  "encodeSeconds": 2.0737,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Kraken / underwater jet-swim loop",
+  "sourceSha256": "4e3c4f808ba9dd09e35744c2458b22779e32726de4b34df84a9dd90aa354c515",
+  "inputSha256": "e582fdbc8e336bd633336b93e47706598d2ad5657ba044d7103213b63f886c6c",
+  "inputBytes": 5033580,
+  "rgb8Sha256": "ee9aa3b1744ca37884266c1f6a7ed81af5088712e361c0ed2f637af2429ebebc",
+  "sha256": "051ffb6a8a2b7c2850b5a69d2b395f462c894f1149c51a66bee3ef6e6ecb04e1",
+  "bytes": 5851513,
+  "seconds": 4.459,
+  "encodeSeconds": 3.9123,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

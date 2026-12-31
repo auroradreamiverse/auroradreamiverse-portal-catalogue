@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  OLDER GIRL - VISUAL STYLES 01-05",
+  "sourceSha256": "eee5ed6b5e1c519805754639bb34ce10dcceb2eee81f6275175547ccf5d1fcc7",
+  "inputSha256": "9027970e1acceb91e243a58944902f2545ea5687d220494a2433d84f9d81471d",
+  "inputBytes": 2160986,
+  "rgb8Sha256": "de2fe722bdcf49ba82c795da83f63a92c63c16bea8f7686c3503b5979e0cafdf",
+  "sha256": "0890326d0687a43dfe8711a83c9152313ceaaf625f351d0927a5691a649e3700",
+  "bytes": 3184811,
+  "seconds": 2.5792,
+  "encodeSeconds": 2.266,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 7,
+  "media": "media/page-007.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 07: Orc / rig and production controls",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "87c50b0fcccb46e0f1d92910fb14c0632b807ceffce12854831a83acbdff6ca6",
+  "inputBytes": 524057,
+  "rgb8Sha256": "d157b0eedf7bdc3f80a7321a4f6a13395fb0f9d68a2060405a10c6dab2d774e5",
+  "sha256": "e024db52d6f239a67bf80cbd2455e6b2ae6382ee9b90c8dd05db138addb9f4da",
+  "bytes": 1519427,
+  "seconds": 2.5618,
+  "encodeSeconds": 2.2592,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

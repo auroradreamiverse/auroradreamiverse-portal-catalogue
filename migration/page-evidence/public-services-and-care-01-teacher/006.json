@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  TEACHER - VISUAL STYLES 01-05",
+  "sourceSha256": "3debeb4b38791c9ad4b4d4ad132366977f3bb14105c5027b37cad0c0f2c450f4",
+  "inputSha256": "321f42609cbc5c508add3f22d1b9b9a048752de3c72b69a0b6607d7648e2bd9f",
+  "inputBytes": 2518148,
+  "rgb8Sha256": "9eaccce54508ee36a7c3edd3e0159c6a7a5ca235f8189e7796ce1026591572e2",
+  "sha256": "3f7b9609b402dfbeb47122479a960f5216dd209a12765be68624e8832698d554",
+  "bytes": 3533383,
+  "seconds": 3.5211,
+  "encodeSeconds": 3.0287,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

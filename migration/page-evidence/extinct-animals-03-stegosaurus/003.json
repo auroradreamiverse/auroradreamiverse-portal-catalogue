@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: Feeding pose",
+  "sourceSha256": "46253f61b034b244d59a6d9de75efafb14a144a871dc955a027859a8c1f7b1cc",
+  "inputSha256": "7804c037de5f4b67770e782cf5c153c76c86dc28f69cc20b9fc50515277c8760",
+  "inputBytes": 1849359,
+  "rgb8Sha256": "eba13a50d79181693c37583ced1602286217643bda2e36b4402f2e0e291db041",
+  "sha256": "f60bfcfd696156692b3d11f5e44c0ddf5ddaa710c361c99b815bcb5ffe3966a1",
+  "bytes": 2306715,
+  "seconds": 2.4126,
+  "encodeSeconds": 2.0991,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

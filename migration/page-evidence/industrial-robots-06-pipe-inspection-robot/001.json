@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Pipe-inspection robot / turnaround",
+  "sourceSha256": "ef8473e26d4eebb7cd48e2b70e54b19acc72b16907c9b3f6a9bfb88f67b1499a",
+  "inputSha256": "65531866de481f70f62331b80f2528b6d0b40c7b82e3878de15287319a01d602",
+  "inputBytes": 1164609,
+  "rgb8Sha256": "b26af5279f41e4d83bff166e926c92c1e3dbc607194720bdf8cd1e0b30873f21",
+  "sha256": "88663126faaca161705479061be34422248e0d59933ab2c5d68378773d84b224",
+  "bytes": 1594034,
+  "seconds": 2.1156,
+  "encodeSeconds": 1.8532,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

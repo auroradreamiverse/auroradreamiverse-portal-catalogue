@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Retail guide robot / turnaround",
+  "sourceSha256": "f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c",
+  "inputSha256": "12581d4f02209f8cdd1e50690509bce06782d1fb244bcf6474d91749a1020065",
+  "inputBytes": 656788,
+  "rgb8Sha256": "8d186bd14cb091a0168f53500f042fe9894f151881ac39d8d85ce530c1bf62bb",
+  "sha256": "2d7fcf70708e68815047e70f33f9558d00d9c013f7d5b4db940f5c1593144374",
+  "bytes": 1150065,
+  "seconds": 1.7453,
+  "encodeSeconds": 1.4673,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

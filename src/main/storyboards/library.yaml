@@ -1,0 +1,5011 @@
+---
+schemaVersion: 2
+library:
+  id: artwork.aurora.product-catalogue.storyboards
+  title: Aurora Dreamiverse — Product Catalogue
+modules:
+- id: characters/athletes
+  title: Athletes
+- id: characters/babies-and-children
+  title: Babies and Children
+- id: characters/everyday-roles
+  title: Everyday Roles
+- id: characters/fantasy-humanoids
+  title: Fantasy humanoids
+- id: characters/fantasy-settlement-roles
+  title: Fantasy Settlement Roles
+- id: characters/heroes
+  title: Heroes
+- id: characters/historical-character-archetypes
+  title: Historical Character Archetypes
+- id: characters/military-and-tactical-roles
+  title: Military and Tactical Roles
+- id: characters/modular-character-components
+  title: Modular Character Components
+- id: characters/performers
+  title: Performers
+- id: characters/public-services-and-care
+  title: Public Services and Care
+- id: characters/science-fiction-crew-and-settlers
+  title: Science Fiction Crew and Settlers
+- id: characters/superhero
+  title: SuperHero
+- id: characters/survival-and-expedition-roles
+  title: Survival and Expedition Roles
+- id: characters/teenagers-and-adults
+  title: Teenagers and Adults
+- id: characters/trades-and-production
+  title: Trades and Production
+- id: creatures/alien-creatures
+  title: Alien creatures
+- id: creatures/amorphous-creatures
+  title: Amorphous creatures
+- id: creatures/amphibians
+  title: Amphibians
+- id: creatures/arachnids
+  title: Arachnids
+- id: creatures/birds/birds-of-prey-and-owls
+  title: Birds Birds of Prey and Owls
+- id: creatures/birds/farm-and-ornamental-birds
+  title: Birds Farm and Ornamental Birds
+- id: creatures/birds/flightless-land-birds
+  title: Birds Flightless Land Birds
+- id: creatures/birds/forest-and-urban-birds
+  title: Birds Forest and Urban Birds
+- id: creatures/birds/garden-and-woodland-birds
+  title: Birds Garden and Woodland Birds
+- id: creatures/birds/ocean-and-polar-birds
+  title: Birds Ocean and Polar Birds
+- id: creatures/birds/parrots-and-pet-birds
+  title: Birds Parrots and Pet Birds
+- id: creatures/birds/wetland-and-coastal-birds
+  title: Birds Wetland and Coastal Birds
+- id: creatures/deer-and-grazing-wildlife
+  title: Deer and Grazing Wildlife
+- id: creatures/demons-and-infernal-creatures
+  title: Demons and infernal creatures
+- id: creatures/dragons-and-dragon-like-creatures
+  title: Dragons and dragon like creatures
+- id: creatures/elemental-creatures
+  title: Elemental creatures
+- id: creatures/extinct-animals
+  title: Extinct animals
+- id: creatures/fish/freshwater-and-aquarium-fish
+  title: Fish Freshwater and Aquarium Fish
+- id: creatures/fish/reef-and-ocean-fish
+  title: Fish Reef and Ocean Fish
+- id: creatures/fish/sharks-and-rays
+  title: Fish Sharks and Rays
+- id: creatures/horses-and-related-animals
+  title: Horses and Related Animals
+- id: creatures/hybrid-creatures
+  title: Hybrid creatures
+- id: creatures/insects/beetles-and-crawling-insects
+  title: Insects Beetles and crawling insects
+- id: creatures/insects/flying-insects
+  title: Insects Flying insects
+- id: creatures/mammals/australian-wildlife
+  title: Mammals Australian Wildlife
+- id: creatures/mammals/bears
+  title: Mammals Bears
+- id: creatures/mammals/cats
+  title: Mammals Cats
+- id: creatures/mammals/dogs
+  title: Mammals Dogs
+- id: creatures/mammals/large-herbivores
+  title: Mammals Large Herbivores
+- id: creatures/mammals/livestock
+  title: Mammals Livestock
+- id: creatures/mammals/marine-mammals
+  title: Mammals Marine Mammals
+- id: creatures/mammals/primates
+  title: Mammals Primates
+- id: creatures/mammals/small-and-medium-wildlife
+  title: Mammals Small and Medium Wildlife
+- id: creatures/mammals/wild-canids-and-hyenas
+  title: Mammals Wild Canids and Hyenas
+- id: creatures/mammals/wild-cats
+  title: Mammals Wild Cats
+- id: creatures/marine-invertebrates
+  title: Marine Invertebrates
+- id: creatures/mutated-and-parasitic-creatures
+  title: Mutated and parasitic creatures
+- id: creatures/mythic-beasts
+  title: Mythic beasts
+- id: creatures/reptiles/crocodilians
+  title: Reptiles Crocodilians
+- id: creatures/reptiles/lizards
+  title: Reptiles Lizards
+- id: creatures/reptiles/snakes
+  title: Reptiles Snakes
+- id: creatures/reptiles/turtles-and-tortoises
+  title: Reptiles Turtles and Tortoises
+- id: creatures/small-companion-animals
+  title: Small Companion Animals
+- id: creatures/undead-and-spectral-creatures
+  title: Undead and spectral creatures
+- id: robots/commercial-service-robots
+  title: Commercial service robots
+- id: robots/domestic-service-robots
+  title: Domestic service robots
+- id: robots/exploration-robots
+  title: Exploration robots
+- id: robots/fictional-robot-characters
+  title: Fictional robot characters
+- id: robots/humanoid-robots
+  title: Humanoid robots
+- id: robots/industrial-robots
+  title: Industrial robots
+boards:
+- moduleId: creatures/alien-creatures
+  id: alien-creatures-01-insectoid-alien
+  title: Insectoid alien
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: alien-creatures-01-insectoid-alien
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/alien-creatures/alien-creatures-01-insectoid-alien/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/alien-creatures
+  id: alien-creatures-02-amphibious-alien
+  title: Amphibious alien
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: alien-creatures-02-amphibious-alien
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/alien-creatures/alien-creatures-02-amphibious-alien/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/alien-creatures
+  id: alien-creatures-03-tentacled-alien
+  title: Tentacled alien
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: alien-creatures-03-tentacled-alien
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/alien-creatures/alien-creatures-03-tentacled-alien/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/alien-creatures
+  id: alien-creatures-04-crystal-alien
+  title: Crystal alien
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: alien-creatures-04-crystal-alien
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/alien-creatures/alien-creatures-04-crystal-alien/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amorphous-creatures
+  id: amorphous-creatures-01-translucent-slime-creature
+  title: Translucent slime creature
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amorphous-creatures-01-translucent-slime-creature
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amorphous-creatures/amorphous-creatures-01-translucent-slime-creature/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amorphous-creatures
+  id: amorphous-creatures-02-tar-crawler-creature
+  title: Tar crawler creature
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amorphous-creatures-02-tar-crawler-creature
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amorphous-creatures/amorphous-creatures-02-tar-crawler-creature/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-01-red-eyed-tree-frog
+  title: Red-eyed tree frog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-01-red-eyed-tree-frog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-01-red-eyed-tree-frog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-02-common-frog
+  title: Common frog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-02-common-frog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-02-common-frog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-03-poison-dart-frog
+  title: Poison dart frog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-03-poison-dart-frog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-03-poison-dart-frog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-04-bullfrog
+  title: Bullfrog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-04-bullfrog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-04-bullfrog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-05-common-toad
+  title: Common toad
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-05-common-toad
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-05-common-toad/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-06-fire-salamander
+  title: Fire salamander
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-06-fire-salamander
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-06-fire-salamander/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/amphibians
+  id: amphibians-07-axolotl
+  title: Axolotl
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: amphibians-07-axolotl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/amphibians/amphibians-07-axolotl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/arachnids
+  id: arachnids-01-tarantula
+  title: Tarantula
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: arachnids-01-tarantula
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/arachnids/arachnids-01-tarantula/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/arachnids
+  id: arachnids-02-jumping-spider
+  title: Jumping spider
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: arachnids-02-jumping-spider
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/arachnids/arachnids-02-jumping-spider/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/arachnids
+  id: arachnids-03-scorpion
+  title: Scorpion
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: arachnids-03-scorpion
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/arachnids/arachnids-03-scorpion/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/athletes
+  id: athletes-01-football-player
+  title: Football player
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-01-football-player
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/athletes/athletes-01-football-player/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/athletes
+  id: athletes-02-cricket-player
+  title: Cricket player
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-02-cricket-player
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/athletes/athletes-02-cricket-player/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/athletes
+  id: athletes-03-gymnast
+  title: Gymnast
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-03-gymnast
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/athletes/athletes-03-gymnast/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/athletes
+  id: athletes-04-male-polo-player
+  title: Male polo player
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: athletes-04-male-polo-player
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/athletes/athletes-04-male-polo-player/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-01-newborn-baby
+  title: Newborn baby
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-01-newborn-baby
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-01-newborn-baby/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-02-infant
+  title: Infant
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-02-infant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-02-infant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-03-toddler
+  title: Toddler
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-03-toddler
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-03-toddler/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-04-young-girl
+  title: Young girl
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-04-young-girl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-04-young-girl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-05-young-boy
+  title: Young boy
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-05-young-boy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-05-young-boy/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-06-older-girl
+  title: Older girl
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-06-older-girl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-06-older-girl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/babies-and-children
+  id: babies-and-children-07-older-boy
+  title: Older boy
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: babies-and-children-07-older-boy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/babies-and-children/babies-and-children-07-older-boy/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-01-bald-eagle
+  title: Bald eagle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-01-bald-eagle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-01-bald-eagle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-02-golden-eagle
+  title: Golden eagle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-02-golden-eagle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-02-golden-eagle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-03-peregrine-falcon
+  title: Peregrine falcon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-03-peregrine-falcon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-03-peregrine-falcon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-04-red-tailed-hawk
+  title: Red-tailed hawk
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-04-red-tailed-hawk
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-04-red-tailed-hawk/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-05-black-kite
+  title: Black kite
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-05-black-kite
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-05-black-kite/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-06-barn-owl
+  title: Barn owl
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-06-barn-owl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-06-barn-owl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-07-great-horned-owl
+  title: Great horned owl
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-07-great-horned-owl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-07-great-horned-owl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/birds-of-prey-and-owls
+  id: birds-birds-of-prey-and-owls-08-griffon-vulture
+  title: Griffon vulture
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-birds-of-prey-and-owls-08-griffon-vulture
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/birds-of-prey-and-owls/birds-birds-of-prey-and-owls-08-griffon-vulture/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-01-rooster
+  title: Rooster
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-01-rooster
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-01-rooster/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-02-hen
+  title: Hen
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-02-hen
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-02-hen/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-03-peacock
+  title: Peacock
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-03-peacock
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-03-peacock/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-04-turkey
+  title: Turkey
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-04-turkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-04-turkey/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-05-guinea-fowl
+  title: Guinea fowl
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-05-guinea-fowl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-05-guinea-fowl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-06-domestic-goose
+  title: Domestic goose
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-06-domestic-goose
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-06-domestic-goose/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/farm-and-ornamental-birds
+  id: birds-farm-and-ornamental-birds-07-domestic-duck
+  title: Domestic duck
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-farm-and-ornamental-birds-07-domestic-duck
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/farm-and-ornamental-birds/birds-farm-and-ornamental-birds-07-domestic-duck/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/flightless-land-birds
+  id: birds-flightless-land-birds-01-ostrich
+  title: Ostrich
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-flightless-land-birds-01-ostrich
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/flightless-land-birds/birds-flightless-land-birds-01-ostrich/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/flightless-land-birds
+  id: birds-flightless-land-birds-02-emu
+  title: Emu
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-flightless-land-birds-02-emu
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/flightless-land-birds/birds-flightless-land-birds-02-emu/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/flightless-land-birds
+  id: birds-flightless-land-birds-03-cassowary
+  title: Cassowary
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-flightless-land-birds-03-cassowary
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/flightless-land-birds/birds-flightless-land-birds-03-cassowary/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/flightless-land-birds
+  id: birds-flightless-land-birds-04-kiwi
+  title: Kiwi
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-flightless-land-birds-04-kiwi
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/flightless-land-birds/birds-flightless-land-birds-04-kiwi/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/forest-and-urban-birds
+  id: birds-forest-and-urban-birds-01-hornbill
+  title: Hornbill
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-01-hornbill
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/forest-and-urban-birds/birds-forest-and-urban-birds-01-hornbill/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/forest-and-urban-birds
+  id: birds-forest-and-urban-birds-02-toucan
+  title: Toucan
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-02-toucan
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/forest-and-urban-birds/birds-forest-and-urban-birds-02-toucan/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/forest-and-urban-birds
+  id: birds-forest-and-urban-birds-03-hoopoe
+  title: Hoopoe
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-03-hoopoe
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/forest-and-urban-birds/birds-forest-and-urban-birds-03-hoopoe/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/forest-and-urban-birds
+  id: birds-forest-and-urban-birds-04-magpie
+  title: Magpie
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-04-magpie
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/forest-and-urban-birds/birds-forest-and-urban-birds-04-magpie/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/forest-and-urban-birds
+  id: birds-forest-and-urban-birds-05-crow
+  title: Crow
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-05-crow
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/forest-and-urban-birds/birds-forest-and-urban-birds-05-crow/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/forest-and-urban-birds
+  id: birds-forest-and-urban-birds-06-rock-pigeon
+  title: Rock pigeon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-forest-and-urban-birds-06-rock-pigeon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/forest-and-urban-birds/birds-forest-and-urban-birds-06-rock-pigeon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-01-house-sparrow
+  title: House sparrow
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-01-house-sparrow
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-01-house-sparrow/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-02-european-robin
+  title: European robin
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-02-european-robin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-02-european-robin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-03-common-blackbird
+  title: Common blackbird
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-03-common-blackbird
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-03-common-blackbird/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-04-blue-jay
+  title: Blue jay
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-04-blue-jay
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-04-blue-jay/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-05-goldfinch
+  title: Goldfinch
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-05-goldfinch
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-05-goldfinch/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-06-swallow
+  title: Swallow
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-06-swallow
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-06-swallow/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-07-hummingbird
+  title: Hummingbird
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-07-hummingbird
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-07-hummingbird/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-08-woodpecker
+  title: Woodpecker
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-08-woodpecker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-08-woodpecker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/garden-and-woodland-birds
+  id: birds-garden-and-woodland-birds-09-kingfisher
+  title: Kingfisher
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-garden-and-woodland-birds-09-kingfisher
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/garden-and-woodland-birds/birds-garden-and-woodland-birds-09-kingfisher/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/ocean-and-polar-birds
+  id: birds-ocean-and-polar-birds-01-atlantic-puffin
+  title: Atlantic puffin
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-01-atlantic-puffin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/ocean-and-polar-birds/birds-ocean-and-polar-birds-01-atlantic-puffin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/ocean-and-polar-birds
+  id: birds-ocean-and-polar-birds-02-wandering-albatross
+  title: Wandering albatross
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-02-wandering-albatross
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/ocean-and-polar-birds/birds-ocean-and-polar-birds-02-wandering-albatross/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/ocean-and-polar-birds
+  id: birds-ocean-and-polar-birds-03-common-tern
+  title: Common tern
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-03-common-tern
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/ocean-and-polar-birds/birds-ocean-and-polar-birds-03-common-tern/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/ocean-and-polar-birds
+  id: birds-ocean-and-polar-birds-04-emperor-penguin
+  title: Emperor penguin
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-ocean-and-polar-birds-04-emperor-penguin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/ocean-and-polar-birds/birds-ocean-and-polar-birds-04-emperor-penguin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-01-african-grey-parrot
+  title: African grey parrot
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-01-african-grey-parrot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-01-african-grey-parrot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-02-blue-and-yellow-macaw
+  title: Blue-and-yellow macaw
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-02-blue-and-yellow-macaw
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-02-blue-and-yellow-macaw/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-03-scarlet-macaw
+  title: Scarlet macaw
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-03-scarlet-macaw
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-03-scarlet-macaw/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-04-budgerigar
+  title: Budgerigar
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-04-budgerigar
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-04-budgerigar/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-05-cockatiel
+  title: Cockatiel
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-05-cockatiel
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-05-cockatiel/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-06-sulphur-crested-cockatoo
+  title: Sulphur-crested cockatoo
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-06-sulphur-crested-cockatoo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-06-sulphur-crested-cockatoo/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-07-lovebird
+  title: Lovebird
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-07-lovebird
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-07-lovebird/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-08-canary
+  title: Canary
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-08-canary
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-08-canary/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/parrots-and-pet-birds
+  id: birds-parrots-and-pet-birds-09-zebra-finch
+  title: Zebra finch
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-parrots-and-pet-birds-09-zebra-finch
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/parrots-and-pet-birds/birds-parrots-and-pet-birds-09-zebra-finch/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-01-mallard-duck
+  title: Mallard duck
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-01-mallard-duck
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-01-mallard-duck/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-02-mute-swan
+  title: Mute swan
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-02-mute-swan
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-02-mute-swan/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-03-pelican
+  title: Pelican
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-03-pelican
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-03-pelican/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-04-flamingo
+  title: Flamingo
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-04-flamingo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-04-flamingo/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-05-heron
+  title: Heron
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-05-heron
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-05-heron/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-06-crane
+  title: Crane
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-06-crane
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-06-crane/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-07-stork
+  title: Stork
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-07-stork
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-07-stork/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/birds/wetland-and-coastal-birds
+  id: birds-wetland-and-coastal-birds-08-herring-gull
+  title: Herring gull
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: birds-wetland-and-coastal-birds-08-herring-gull
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/birds/wetland-and-coastal-birds/birds-wetland-and-coastal-birds-08-herring-gull/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/commercial-service-robots
+  id: commercial-service-robots-01-reception-robot
+  title: Reception robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-01-reception-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/commercial-service-robots/commercial-service-robots-01-reception-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/commercial-service-robots
+  id: commercial-service-robots-02-restaurant-serving-robot
+  title: Restaurant serving robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-02-restaurant-serving-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/commercial-service-robots/commercial-service-robots-02-restaurant-serving-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/commercial-service-robots
+  id: commercial-service-robots-03-hotel-delivery-robot
+  title: Hotel delivery robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-03-hotel-delivery-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/commercial-service-robots/commercial-service-robots-03-hotel-delivery-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/commercial-service-robots
+  id: commercial-service-robots-04-retail-guide-robot
+  title: Retail guide robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-04-retail-guide-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/commercial-service-robots/commercial-service-robots-04-retail-guide-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/commercial-service-robots
+  id: commercial-service-robots-05-warehouse-delivery-robot
+  title: Warehouse delivery robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-05-warehouse-delivery-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/commercial-service-robots/commercial-service-robots-05-warehouse-delivery-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/commercial-service-robots
+  id: commercial-service-robots-06-hospital-transport-robot
+  title: Hospital transport robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: commercial-service-robots-06-hospital-transport-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/commercial-service-robots/commercial-service-robots-06-hospital-transport-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-01-red-deer
+  title: Red deer
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-01-red-deer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-01-red-deer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-02-moose
+  title: Moose
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-02-moose
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-02-moose/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-03-elk
+  title: Elk
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-03-elk
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-03-elk/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-04-reindeer
+  title: Reindeer
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-04-reindeer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-04-reindeer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-05-gazelle
+  title: Gazelle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-05-gazelle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-05-gazelle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-06-impala
+  title: Impala
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-06-impala
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-06-impala/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-07-african-buffalo
+  title: African buffalo
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-07-african-buffalo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-07-african-buffalo/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-08-american-bison
+  title: American bison
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-08-american-bison
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-08-american-bison/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-09-wildebeest
+  title: Wildebeest
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-09-wildebeest
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-09-wildebeest/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/deer-and-grazing-wildlife
+  id: deer-and-grazing-wildlife-10-wild-boar
+  title: Wild boar
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: deer-and-grazing-wildlife-10-wild-boar
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/deer-and-grazing-wildlife/deer-and-grazing-wildlife-10-wild-boar/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/demons-and-infernal-creatures
+  id: demons-and-infernal-creatures-01-horned-infernal-brute
+  title: Horned infernal brute
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: demons-and-infernal-creatures-01-horned-infernal-brute
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/demons-and-infernal-creatures/demons-and-infernal-creatures-01-horned-infernal-brute/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/demons-and-infernal-creatures
+  id: demons-and-infernal-creatures-02-winged-imp
+  title: Winged imp
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: demons-and-infernal-creatures-02-winged-imp
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/demons-and-infernal-creatures/demons-and-infernal-creatures-02-winged-imp/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/domestic-service-robots
+  id: domestic-service-robots-01-robotic-vacuum-cleaner
+  title: Robotic vacuum cleaner
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-01-robotic-vacuum-cleaner
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/domestic-service-robots/domestic-service-robots-01-robotic-vacuum-cleaner/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/domestic-service-robots
+  id: domestic-service-robots-02-window-cleaning-robot
+  title: Window-cleaning robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-02-window-cleaning-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/domestic-service-robots/domestic-service-robots-02-window-cleaning-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/domestic-service-robots
+  id: domestic-service-robots-03-kitchen-assistant-robot
+  title: Kitchen assistant robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-03-kitchen-assistant-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/domestic-service-robots/domestic-service-robots-03-kitchen-assistant-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/domestic-service-robots
+  id: domestic-service-robots-04-gardening-robot
+  title: Gardening robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-04-gardening-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/domestic-service-robots/domestic-service-robots-04-gardening-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/domestic-service-robots
+  id: domestic-service-robots-05-home-companion-robot
+  title: Home companion robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-05-home-companion-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/domestic-service-robots/domestic-service-robots-05-home-companion-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/domestic-service-robots
+  id: domestic-service-robots-06-educational-tabletop-robot
+  title: Educational tabletop robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: domestic-service-robots-06-educational-tabletop-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/domestic-service-robots/domestic-service-robots-06-educational-tabletop-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-01-winged-dragon
+  title: Winged dragon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-01-winged-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-01-winged-dragon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-02-serpentine-dragon
+  title: Serpentine dragon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-02-serpentine-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-02-serpentine-dragon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-03-sea-dragon
+  title: Sea dragon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-03-sea-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-03-sea-dragon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-04-wyvern
+  title: Wyvern
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-04-wyvern
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-04-wyvern/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-05-wingless-drake
+  title: Wingless drake
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-05-wingless-drake
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-05-wingless-drake/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-06-multi-headed-hydra
+  title: Multi headed hydra
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-06-multi-headed-hydra
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-06-multi-headed-hydra/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/dragons-and-dragon-like-creatures
+  id: dragons-and-dragon-like-creatures-07-baby-dragon
+  title: Baby dragon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: dragons-and-dragon-like-creatures-07-baby-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/dragons-and-dragon-like-creatures/dragons-and-dragon-like-creatures-07-baby-dragon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/elemental-creatures
+  id: elemental-creatures-01-stone-golem
+  title: Stone golem
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-01-stone-golem
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/elemental-creatures/elemental-creatures-01-stone-golem/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/elemental-creatures
+  id: elemental-creatures-02-tree-guardian
+  title: Tree guardian
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-02-tree-guardian
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/elemental-creatures/elemental-creatures-02-tree-guardian/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/elemental-creatures
+  id: elemental-creatures-03-water-elemental
+  title: Water elemental
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-03-water-elemental
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/elemental-creatures/elemental-creatures-03-water-elemental/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/elemental-creatures
+  id: elemental-creatures-04-fire-elemental
+  title: Fire elemental
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-04-fire-elemental
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/elemental-creatures/elemental-creatures-04-fire-elemental/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/elemental-creatures
+  id: elemental-creatures-05-ice-elemental
+  title: Ice elemental
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-05-ice-elemental
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/elemental-creatures/elemental-creatures-05-ice-elemental/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/elemental-creatures
+  id: elemental-creatures-06-lightning-elemental
+  title: Lightning elemental
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: elemental-creatures-06-lightning-elemental
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/elemental-creatures/elemental-creatures-06-lightning-elemental/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-01-university-student
+  title: University student
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-01-university-student
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-01-university-student/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-02-office-worker
+  title: Office worker
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-02-office-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-02-office-worker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-03-market-vendor
+  title: Market vendor
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-03-market-vendor
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-03-market-vendor/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-04-shopkeeper
+  title: Shopkeeper
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-04-shopkeeper
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-04-shopkeeper/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-05-tourist
+  title: Tourist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-05-tourist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-05-tourist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-06-public-transport-commuter
+  title: Public-transport commuter
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-06-public-transport-commuter
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-06-public-transport-commuter/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-07-backpacker
+  title: Backpacker
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-07-backpacker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-07-backpacker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/everyday-roles
+  id: everyday-roles-08-parent
+  title: Parent
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: everyday-roles-08-parent
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/everyday-roles/everyday-roles-08-parent/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/exploration-robots
+  id: exploration-robots-01-underwater-exploration-robot
+  title: Underwater exploration robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: exploration-robots-01-underwater-exploration-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/exploration-robots/exploration-robots-01-underwater-exploration-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/exploration-robots
+  id: exploration-robots-02-cave-exploration-robot
+  title: Cave exploration robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: exploration-robots-02-cave-exploration-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/exploration-robots/exploration-robots-02-cave-exploration-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/exploration-robots
+  id: exploration-robots-03-bomb-disposal-robot
+  title: Bomb-disposal robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: exploration-robots-03-bomb-disposal-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/exploration-robots/exploration-robots-03-bomb-disposal-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/exploration-robots
+  id: exploration-robots-04-quadruped-inspection-robot
+  title: Quadruped inspection robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: exploration-robots-04-quadruped-inspection-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/exploration-robots/exploration-robots-04-quadruped-inspection-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/extinct-animals
+  id: extinct-animals-01-tyrannosaurus-rex
+  title: Tyrannosaurus rex
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-01-tyrannosaurus-rex
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/extinct-animals/extinct-animals-01-tyrannosaurus-rex/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/extinct-animals
+  id: extinct-animals-02-triceratops
+  title: Triceratops
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-02-triceratops
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/extinct-animals/extinct-animals-02-triceratops/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/extinct-animals
+  id: extinct-animals-03-stegosaurus
+  title: Stegosaurus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-03-stegosaurus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/extinct-animals/extinct-animals-03-stegosaurus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/extinct-animals
+  id: extinct-animals-04-brachiosaurus
+  title: Brachiosaurus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-04-brachiosaurus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/extinct-animals/extinct-animals-04-brachiosaurus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/extinct-animals
+  id: extinct-animals-05-woolly-mammoth
+  title: Woolly mammoth
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: extinct-animals-05-woolly-mammoth
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/extinct-animals/extinct-animals-05-woolly-mammoth/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-01-elf
+  title: Elf
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-01-elf
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-01-elf/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-02-dark-elf
+  title: Dark elf
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-02-dark-elf
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-02-dark-elf/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-03-dwarf
+  title: Dwarf
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-03-dwarf
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-03-dwarf/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-04-orc
+  title: Orc
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-04-orc
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-04-orc/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-05-goblin
+  title: Goblin
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-05-goblin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-05-goblin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-06-troll
+  title: Troll
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-06-troll
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-06-troll/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-07-ogre
+  title: Ogre
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-07-ogre
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-07-ogre/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-08-giant
+  title: Giant
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-08-giant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-08-giant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-09-fairy
+  title: Fairy
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-09-fairy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-09-fairy/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-humanoids
+  id: fantasy-humanoids-10-gnome
+  title: Gnome
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-humanoids-10-gnome
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-humanoids/fantasy-humanoids-10-gnome/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-settlement-roles
+  id: fantasy-settlement-roles-01-village-innkeeper
+  title: Village innkeeper
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-settlement-roles-01-village-innkeeper
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-settlement-roles/fantasy-settlement-roles-01-village-innkeeper/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-settlement-roles
+  id: fantasy-settlement-roles-02-forge-blacksmith
+  title: Forge blacksmith
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-settlement-roles-02-forge-blacksmith
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-settlement-roles/fantasy-settlement-roles-02-forge-blacksmith/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/fantasy-settlement-roles
+  id: fantasy-settlement-roles-03-apothecary-alchemist
+  title: Apothecary alchemist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: fantasy-settlement-roles-03-apothecary-alchemist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/fantasy-settlement-roles/fantasy-settlement-roles-03-apothecary-alchemist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/fictional-robot-characters
+  id: fictional-robot-characters-01-giant-piloted-mech
+  title: Giant piloted mech
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-01-giant-piloted-mech
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/fictional-robot-characters/fictional-robot-characters-01-giant-piloted-mech/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/fictional-robot-characters
+  id: fictional-robot-characters-02-spider-robot
+  title: Spider robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-02-spider-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/fictional-robot-characters/fictional-robot-characters-02-spider-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/fictional-robot-characters
+  id: fictional-robot-characters-03-bird-like-robot
+  title: Bird-like robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-03-bird-like-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/fictional-robot-characters/fictional-robot-characters-03-bird-like-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/fictional-robot-characters
+  id: fictional-robot-characters-04-snake-robot
+  title: Snake robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-04-snake-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/fictional-robot-characters/fictional-robot-characters-04-snake-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/fictional-robot-characters
+  id: fictional-robot-characters-05-spherical-rolling-robot
+  title: Spherical rolling robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-05-spherical-rolling-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/fictional-robot-characters/fictional-robot-characters-05-spherical-rolling-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/fictional-robot-characters
+  id: fictional-robot-characters-06-multi-purpose-utility-robot
+  title: Multi-purpose utility robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: fictional-robot-characters-06-multi-purpose-utility-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/fictional-robot-characters/fictional-robot-characters-06-multi-purpose-utility-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-01-goldfish
+  title: Goldfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-01-goldfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-01-goldfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-02-koi
+  title: Koi
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-02-koi
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-02-koi/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-03-betta-fish
+  title: Betta fish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-03-betta-fish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-03-betta-fish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-04-guppy
+  title: Guppy
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-04-guppy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-04-guppy/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-05-angelfish
+  title: Angelfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-05-angelfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-05-angelfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-06-catfish
+  title: Catfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-06-catfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-06-catfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/freshwater-and-aquarium-fish
+  id: fish-freshwater-and-aquarium-fish-07-piranha
+  title: Piranha
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-freshwater-and-aquarium-fish-07-piranha
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/freshwater-and-aquarium-fish/fish-freshwater-and-aquarium-fish-07-piranha/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-01-clownfish
+  title: Clownfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-01-clownfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-01-clownfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-02-regal-tang
+  title: Regal tang
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-02-regal-tang
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-02-regal-tang/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-03-lionfish
+  title: Lionfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-03-lionfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-03-lionfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-04-seahorse
+  title: Seahorse
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-04-seahorse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-04-seahorse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-05-moray-eel
+  title: Moray eel
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-05-moray-eel
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-05-moray-eel/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-06-pufferfish
+  title: Pufferfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-06-pufferfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-06-pufferfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-07-flying-fish
+  title: Flying fish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-07-flying-fish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-07-flying-fish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-08-tuna
+  title: Tuna
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-08-tuna
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-08-tuna/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/reef-and-ocean-fish
+  id: fish-reef-and-ocean-fish-09-salmon
+  title: Salmon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-reef-and-ocean-fish-09-salmon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/reef-and-ocean-fish/fish-reef-and-ocean-fish-09-salmon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/sharks-and-rays
+  id: fish-sharks-and-rays-01-great-white-shark
+  title: Great white shark
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-sharks-and-rays-01-great-white-shark
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/sharks-and-rays/fish-sharks-and-rays-01-great-white-shark/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/sharks-and-rays
+  id: fish-sharks-and-rays-02-hammerhead-shark
+  title: Hammerhead shark
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-sharks-and-rays-02-hammerhead-shark
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/sharks-and-rays/fish-sharks-and-rays-02-hammerhead-shark/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/sharks-and-rays
+  id: fish-sharks-and-rays-03-whale-shark
+  title: Whale shark
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-sharks-and-rays-03-whale-shark
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/sharks-and-rays/fish-sharks-and-rays-03-whale-shark/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/sharks-and-rays
+  id: fish-sharks-and-rays-04-manta-ray
+  title: Manta ray
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-sharks-and-rays-04-manta-ray
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/sharks-and-rays/fish-sharks-and-rays-04-manta-ray/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/fish/sharks-and-rays
+  id: fish-sharks-and-rays-05-stingray
+  title: Stingray
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: fish-sharks-and-rays-05-stingray
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/fish/sharks-and-rays/fish-sharks-and-rays-05-stingray/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/heroes
+  id: heroes-01-everyday-story-protagonist
+  title: Everyday story protagonist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-01-everyday-story-protagonist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/heroes/heroes-01-everyday-story-protagonist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/heroes
+  id: heroes-02-adventure-protagonist
+  title: Adventure protagonist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-02-adventure-protagonist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/heroes/heroes-02-adventure-protagonist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/heroes
+  id: heroes-03-child-adventure-protagonist
+  title: Child adventure protagonist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-03-child-adventure-protagonist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/heroes/heroes-03-child-adventure-protagonist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/heroes
+  id: heroes-04-fantasy-guardian
+  title: Fantasy guardian
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-04-fantasy-guardian
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/heroes/heroes-04-fantasy-guardian/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/heroes
+  id: heroes-05-travelling-spellcaster
+  title: Travelling spellcaster
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-05-travelling-spellcaster
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/heroes/heroes-05-travelling-spellcaster/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/heroes
+  id: heroes-06-science-fiction-explorer
+  title: Science fiction explorer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: heroes-06-science-fiction-explorer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/heroes/heroes-06-science-fiction-explorer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-01-village-craftsperson
+  title: Village craftsperson
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-01-village-craftsperson
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-01-village-craftsperson/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-02-travelling-merchant
+  title: Travelling merchant
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-02-travelling-merchant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-02-travelling-merchant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-03-court-scholar
+  title: Court scholar
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-03-court-scholar
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-03-court-scholar/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-04-royal-attendant
+  title: Royal attendant
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-04-royal-attendant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-04-royal-attendant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-05-roman-legionary
+  title: Roman legionary
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-05-roman-legionary
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-05-roman-legionary/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-06-medieval-longbow-archer
+  title: Medieval longbow archer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-06-medieval-longbow-archer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-06-medieval-longbow-archer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/historical-character-archetypes
+  id: historical-character-archetypes-07-victorian-street-detective
+  title: Victorian street detective
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: historical-character-archetypes-07-victorian-street-detective
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/historical-character-archetypes/historical-character-archetypes-07-victorian-street-detective/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-01-arabian-horse
+  title: Arabian horse
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-01-arabian-horse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-01-arabian-horse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-02-thoroughbred-horse
+  title: Thoroughbred horse
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-02-thoroughbred-horse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-02-thoroughbred-horse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-03-clydesdale-horse
+  title: Clydesdale horse
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-03-clydesdale-horse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-03-clydesdale-horse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-04-friesian-horse
+  title: Friesian horse
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-04-friesian-horse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-04-friesian-horse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-05-quarter-horse
+  title: Quarter horse
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-05-quarter-horse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-05-quarter-horse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-06-shetland-pony
+  title: Shetland pony
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-06-shetland-pony
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-06-shetland-pony/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-07-donkey
+  title: Donkey
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-07-donkey
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-07-donkey/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/horses-and-related-animals
+  id: horses-and-related-animals-08-mule
+  title: Mule
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: horses-and-related-animals-08-mule
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/horses-and-related-animals/horses-and-related-animals-08-mule/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/humanoid-robots
+  id: humanoid-robots-01-adult-proportioned-android
+  title: Adult-proportioned android
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-01-adult-proportioned-android
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/humanoid-robots/humanoid-robots-01-adult-proportioned-android/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/humanoid-robots
+  id: humanoid-robots-02-compact-companion-android
+  title: Compact companion android
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-02-compact-companion-android
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/humanoid-robots/humanoid-robots-02-compact-companion-android/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/humanoid-robots
+  id: humanoid-robots-03-skeletal-humanoid-robot
+  title: Skeletal humanoid robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-03-skeletal-humanoid-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/humanoid-robots/humanoid-robots-03-skeletal-humanoid-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/humanoid-robots
+  id: humanoid-robots-04-armoured-humanoid-robot
+  title: Armoured humanoid robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-04-armoured-humanoid-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/humanoid-robots/humanoid-robots-04-armoured-humanoid-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/humanoid-robots
+  id: humanoid-robots-05-retro-tin-robot
+  title: Retro tin robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-05-retro-tin-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/humanoid-robots/humanoid-robots-05-retro-tin-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/humanoid-robots
+  id: humanoid-robots-06-expressive-display-face-robot
+  title: Expressive display-face robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: humanoid-robots-06-expressive-display-face-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/humanoid-robots/humanoid-robots-06-expressive-display-face-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-01-griffin
+  title: Griffin
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-01-griffin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-01-griffin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-02-hippogriff
+  title: Hippogriff
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-02-hippogriff
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-02-hippogriff/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-03-pegasus
+  title: Pegasus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-03-pegasus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-03-pegasus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-04-unicorn
+  title: Unicorn
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-04-unicorn
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-04-unicorn/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-05-centaur
+  title: Centaur
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-05-centaur
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-05-centaur/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-06-minotaur
+  title: Minotaur
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-06-minotaur
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-06-minotaur/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-07-sphinx
+  title: Sphinx
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-07-sphinx
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-07-sphinx/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-08-manticore
+  title: Manticore
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-08-manticore
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-08-manticore/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-09-chimera
+  title: Chimera
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-09-chimera
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-09-chimera/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/hybrid-creatures
+  id: hybrid-creatures-10-merfolk
+  title: Merfolk
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: hybrid-creatures-10-merfolk
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/hybrid-creatures/hybrid-creatures-10-merfolk/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/industrial-robots
+  id: industrial-robots-01-articulated-factory-robot
+  title: Articulated factory robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-01-articulated-factory-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/industrial-robots/industrial-robots-01-articulated-factory-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/industrial-robots
+  id: industrial-robots-02-collaborative-robot-arm
+  title: Collaborative robot arm
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-02-collaborative-robot-arm
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/industrial-robots/industrial-robots-02-collaborative-robot-arm/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/industrial-robots
+  id: industrial-robots-03-welding-robot
+  title: Welding robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-03-welding-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/industrial-robots/industrial-robots-03-welding-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/industrial-robots
+  id: industrial-robots-04-packaging-robot
+  title: Packaging robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-04-packaging-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/industrial-robots/industrial-robots-04-packaging-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/industrial-robots
+  id: industrial-robots-05-inspection-crawler
+  title: Inspection crawler
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-05-inspection-crawler
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/industrial-robots/industrial-robots-05-inspection-crawler/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: robots/industrial-robots
+  id: industrial-robots-06-pipe-inspection-robot
+  title: Pipe-inspection robot
+  subject:
+    namespace: artwork.aurora.product-catalogue.robots
+    id: industrial-robots-06-pipe-inspection-robot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: robots/industrial-robots/industrial-robots-06-pipe-inspection-robot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/beetles-and-crawling-insects
+  id: insects-beetles-and-crawling-insects-01-ladybird
+  title: Ladybird
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-01-ladybird
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/beetles-and-crawling-insects/insects-beetles-and-crawling-insects-01-ladybird/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/beetles-and-crawling-insects
+  id: insects-beetles-and-crawling-insects-02-stag-beetle
+  title: Stag beetle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-02-stag-beetle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/beetles-and-crawling-insects/insects-beetles-and-crawling-insects-02-stag-beetle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/beetles-and-crawling-insects
+  id: insects-beetles-and-crawling-insects-03-praying-mantis
+  title: Praying mantis
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-03-praying-mantis
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/beetles-and-crawling-insects/insects-beetles-and-crawling-insects-03-praying-mantis/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/beetles-and-crawling-insects
+  id: insects-beetles-and-crawling-insects-04-grasshopper
+  title: Grasshopper
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-04-grasshopper
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/beetles-and-crawling-insects/insects-beetles-and-crawling-insects-04-grasshopper/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/beetles-and-crawling-insects
+  id: insects-beetles-and-crawling-insects-05-ant
+  title: Ant
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-beetles-and-crawling-insects-05-ant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/beetles-and-crawling-insects/insects-beetles-and-crawling-insects-05-ant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-01-monarch-butterfly
+  title: Monarch butterfly
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-01-monarch-butterfly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-01-monarch-butterfly/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-02-blue-morpho-butterfly
+  title: Blue morpho butterfly
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-02-blue-morpho-butterfly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-02-blue-morpho-butterfly/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-03-dragonfly
+  title: Dragonfly
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-03-dragonfly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-03-dragonfly/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-04-damselfly
+  title: Damselfly
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-04-damselfly
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-04-damselfly/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-05-honey-bee
+  title: Honey bee
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-05-honey-bee
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-05-honey-bee/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-06-bumblebee
+  title: Bumblebee
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-06-bumblebee
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-06-bumblebee/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/insects/flying-insects
+  id: insects-flying-insects-07-wasp
+  title: Wasp
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: insects-flying-insects-07-wasp
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/insects/flying-insects/insects-flying-insects-07-wasp/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/australian-wildlife
+  id: mammals-australian-wildlife-01-red-kangaroo
+  title: Red kangaroo
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-australian-wildlife-01-red-kangaroo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/australian-wildlife/mammals-australian-wildlife-01-red-kangaroo/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/australian-wildlife
+  id: mammals-australian-wildlife-02-koala
+  title: Koala
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-australian-wildlife-02-koala
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/australian-wildlife/mammals-australian-wildlife-02-koala/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/australian-wildlife
+  id: mammals-australian-wildlife-03-wombat
+  title: Wombat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-australian-wildlife-03-wombat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/australian-wildlife/mammals-australian-wildlife-03-wombat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/australian-wildlife
+  id: mammals-australian-wildlife-04-platypus
+  title: Platypus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-australian-wildlife-04-platypus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/australian-wildlife/mammals-australian-wildlife-04-platypus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/bears
+  id: mammals-bears-01-brown-bear
+  title: Brown bear
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-bears-01-brown-bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/bears/mammals-bears-01-brown-bear/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/bears
+  id: mammals-bears-02-polar-bear
+  title: Polar bear
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-bears-02-polar-bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/bears/mammals-bears-02-polar-bear/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/bears
+  id: mammals-bears-03-giant-panda
+  title: Giant panda
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-bears-03-giant-panda
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/bears/mammals-bears-03-giant-panda/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/bears
+  id: mammals-bears-04-sloth-bear
+  title: Sloth bear
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-bears-04-sloth-bear
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/bears/mammals-bears-04-sloth-bear/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-01-persian-cat
+  title: Persian cat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-01-persian-cat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-01-persian-cat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-02-siamese-cat
+  title: Siamese cat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-02-siamese-cat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-02-siamese-cat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-03-maine-coon
+  title: Maine Coon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-03-maine-coon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-03-maine-coon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-04-bengal-cat
+  title: Bengal cat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-04-bengal-cat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-04-bengal-cat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-05-british-shorthair
+  title: British Shorthair
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-05-british-shorthair
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-05-british-shorthair/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-06-sphynx-cat
+  title: Sphynx cat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-06-sphynx-cat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-06-sphynx-cat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-07-ragdoll
+  title: Ragdoll
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-07-ragdoll
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-07-ragdoll/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-08-scottish-fold
+  title: Scottish Fold
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-08-scottish-fold
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-08-scottish-fold/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-09-russian-blue
+  title: Russian Blue
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-09-russian-blue
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-09-russian-blue/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/cats
+  id: mammals-cats-10-abyssinian-cat
+  title: Abyssinian cat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-cats-10-abyssinian-cat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/cats/mammals-cats-10-abyssinian-cat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-01-labrador-retriever
+  title: Labrador retriever
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-01-labrador-retriever
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-01-labrador-retriever/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-02-golden-retriever
+  title: Golden retriever
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-02-golden-retriever
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-02-golden-retriever/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-03-german-shepherd
+  title: German shepherd
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-03-german-shepherd
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-03-german-shepherd/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-04-border-collie
+  title: Border collie
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-04-border-collie
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-04-border-collie/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-05-beagle
+  title: Beagle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-05-beagle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-05-beagle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-06-boxer
+  title: Boxer
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-06-boxer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-06-boxer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-07-bulldog
+  title: Bulldog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-07-bulldog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-07-bulldog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-08-french-bulldog
+  title: French bulldog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-08-french-bulldog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-08-french-bulldog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-09-poodle
+  title: Poodle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-09-poodle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-09-poodle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-10-dachshund
+  title: Dachshund
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-10-dachshund
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-10-dachshund/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-11-chihuahua
+  title: Chihuahua
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-11-chihuahua
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-11-chihuahua/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-12-pug
+  title: Pug
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-12-pug
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-12-pug/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-13-siberian-husky
+  title: Siberian husky
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-13-siberian-husky
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-13-siberian-husky/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-14-alaskan-malamute
+  title: Alaskan malamute
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-14-alaskan-malamute
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-14-alaskan-malamute/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-15-doberman
+  title: Doberman
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-15-doberman
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-15-doberman/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-16-rottweiler
+  title: Rottweiler
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-16-rottweiler
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-16-rottweiler/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-17-dalmatian
+  title: Dalmatian
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-17-dalmatian
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-17-dalmatian/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/dogs
+  id: mammals-dogs-18-great-dane
+  title: Great Dane
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-dogs-18-great-dane
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/dogs/mammals-dogs-18-great-dane/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-01-asian-elephant
+  title: Asian elephant
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-01-asian-elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-01-asian-elephant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-02-african-elephant
+  title: African elephant
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-02-african-elephant
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-02-african-elephant/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-03-white-rhinoceros
+  title: White rhinoceros
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-03-white-rhinoceros
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-03-white-rhinoceros/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-04-indian-rhinoceros
+  title: Indian rhinoceros
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-04-indian-rhinoceros
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-04-indian-rhinoceros/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-05-hippopotamus
+  title: Hippopotamus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-05-hippopotamus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-05-hippopotamus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-06-giraffe
+  title: Giraffe
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-06-giraffe
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-06-giraffe/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-07-zebra
+  title: Zebra
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-07-zebra
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-07-zebra/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-08-dromedary-camel
+  title: Dromedary camel
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-08-dromedary-camel
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-08-dromedary-camel/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-09-bactrian-camel
+  title: Bactrian camel
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-09-bactrian-camel
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-09-bactrian-camel/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/large-herbivores
+  id: mammals-large-herbivores-10-okapi
+  title: Okapi
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-large-herbivores-10-okapi
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/large-herbivores/mammals-large-herbivores-10-okapi/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-01-holstein-cow
+  title: Holstein cow
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-01-holstein-cow
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-01-holstein-cow/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-02-highland-cattle
+  title: Highland cattle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-02-highland-cattle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-02-highland-cattle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-03-zebu-cattle
+  title: Zebu cattle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-03-zebu-cattle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-03-zebu-cattle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-04-water-buffalo
+  title: Water buffalo
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-04-water-buffalo
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-04-water-buffalo/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-05-domestic-goat
+  title: Domestic goat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-05-domestic-goat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-05-domestic-goat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-06-domestic-sheep
+  title: Domestic sheep
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-06-domestic-sheep
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-06-domestic-sheep/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-07-domestic-pig
+  title: Domestic pig
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-07-domestic-pig
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-07-domestic-pig/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-08-alpaca
+  title: Alpaca
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-08-alpaca
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-08-alpaca/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/livestock
+  id: mammals-livestock-09-llama
+  title: Llama
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-livestock-09-llama
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/livestock/mammals-livestock-09-llama/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/marine-mammals
+  id: mammals-marine-mammals-01-bottlenose-dolphin
+  title: Bottlenose dolphin
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-01-bottlenose-dolphin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/marine-mammals/mammals-marine-mammals-01-bottlenose-dolphin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/marine-mammals
+  id: mammals-marine-mammals-02-orca
+  title: Orca
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-02-orca
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/marine-mammals/mammals-marine-mammals-02-orca/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/marine-mammals
+  id: mammals-marine-mammals-03-humpback-whale
+  title: Humpback whale
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-03-humpback-whale
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/marine-mammals/mammals-marine-mammals-03-humpback-whale/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/marine-mammals
+  id: mammals-marine-mammals-04-blue-whale
+  title: Blue whale
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-04-blue-whale
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/marine-mammals/mammals-marine-mammals-04-blue-whale/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/marine-mammals
+  id: mammals-marine-mammals-05-harbor-seal
+  title: Harbor seal
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-05-harbor-seal
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/marine-mammals/mammals-marine-mammals-05-harbor-seal/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/marine-mammals
+  id: mammals-marine-mammals-06-walrus
+  title: Walrus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-marine-mammals-06-walrus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/marine-mammals/mammals-marine-mammals-06-walrus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/primates
+  id: mammals-primates-01-gorilla
+  title: Gorilla
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-01-gorilla
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/primates/mammals-primates-01-gorilla/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/primates
+  id: mammals-primates-02-chimpanzee
+  title: Chimpanzee
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-02-chimpanzee
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/primates/mammals-primates-02-chimpanzee/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/primates
+  id: mammals-primates-03-orangutan
+  title: Orangutan
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-03-orangutan
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/primates/mammals-primates-03-orangutan/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/primates
+  id: mammals-primates-04-baboon
+  title: Baboon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-04-baboon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/primates/mammals-primates-04-baboon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/primates
+  id: mammals-primates-05-rhesus-macaque
+  title: Rhesus macaque
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-05-rhesus-macaque
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/primates/mammals-primates-05-rhesus-macaque/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/primates
+  id: mammals-primates-06-ring-tailed-lemur
+  title: Ring-tailed lemur
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-primates-06-ring-tailed-lemur
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/primates/mammals-primates-06-ring-tailed-lemur/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-01-red-squirrel
+  title: Red squirrel
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-01-red-squirrel
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-01-red-squirrel/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-02-hedgehog
+  title: Hedgehog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-02-hedgehog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-02-hedgehog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-03-red-panda
+  title: Red panda
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-03-red-panda
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-03-red-panda/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-04-sloth
+  title: Sloth
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-04-sloth
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-04-sloth/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-05-raccoon
+  title: Raccoon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-05-raccoon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-05-raccoon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-06-beaver
+  title: Beaver
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-06-beaver
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-06-beaver/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-07-meerkat
+  title: Meerkat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-07-meerkat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-07-meerkat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-08-otter
+  title: Otter
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-08-otter
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-08-otter/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/small-and-medium-wildlife
+  id: mammals-small-and-medium-wildlife-09-flying-fox
+  title: Flying fox
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-small-and-medium-wildlife-09-flying-fox
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/small-and-medium-wildlife/mammals-small-and-medium-wildlife-09-flying-fox/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-canids-and-hyenas
+  id: mammals-wild-canids-and-hyenas-01-gray-wolf
+  title: Gray wolf
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-canids-and-hyenas-01-gray-wolf
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-canids-and-hyenas/mammals-wild-canids-and-hyenas-01-gray-wolf/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-canids-and-hyenas
+  id: mammals-wild-canids-and-hyenas-02-red-fox
+  title: Red fox
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-canids-and-hyenas-02-red-fox
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-canids-and-hyenas/mammals-wild-canids-and-hyenas-02-red-fox/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-canids-and-hyenas
+  id: mammals-wild-canids-and-hyenas-03-arctic-fox
+  title: Arctic fox
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-canids-and-hyenas-03-arctic-fox
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-canids-and-hyenas/mammals-wild-canids-and-hyenas-03-arctic-fox/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-canids-and-hyenas
+  id: mammals-wild-canids-and-hyenas-04-african-wild-dog
+  title: African wild dog
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-canids-and-hyenas-04-african-wild-dog
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-canids-and-hyenas/mammals-wild-canids-and-hyenas-04-african-wild-dog/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-canids-and-hyenas
+  id: mammals-wild-canids-and-hyenas-05-spotted-hyena
+  title: Spotted hyena
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-canids-and-hyenas-05-spotted-hyena
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-canids-and-hyenas/mammals-wild-canids-and-hyenas-05-spotted-hyena/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-01-lion
+  title: Lion
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-01-lion
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-01-lion/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-02-tiger
+  title: Tiger
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-02-tiger
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-02-tiger/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-03-leopard
+  title: Leopard
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-03-leopard
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-03-leopard/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-04-snow-leopard
+  title: Snow leopard
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-04-snow-leopard
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-04-snow-leopard/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-05-cheetah
+  title: Cheetah
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-05-cheetah
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-05-cheetah/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-06-jaguar
+  title: Jaguar
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-06-jaguar
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-06-jaguar/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-07-caracal
+  title: Caracal
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-07-caracal
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-07-caracal/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-08-lynx
+  title: Lynx
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-08-lynx
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-08-lynx/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mammals/wild-cats
+  id: mammals-wild-cats-09-ocelot
+  title: Ocelot
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mammals-wild-cats-09-ocelot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mammals/wild-cats/mammals-wild-cats-09-ocelot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-01-common-octopus
+  title: Common octopus
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-01-common-octopus
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-01-common-octopus/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-02-giant-squid
+  title: Giant squid
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-02-giant-squid
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-02-giant-squid/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-03-moon-jellyfish
+  title: Moon jellyfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-03-moon-jellyfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-03-moon-jellyfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-04-crab
+  title: Crab
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-04-crab
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-04-crab/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-05-lobster
+  title: Lobster
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-05-lobster
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-05-lobster/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-06-shrimp
+  title: Shrimp
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-06-shrimp
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-06-shrimp/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-07-starfish
+  title: Starfish
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-07-starfish
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-07-starfish/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/marine-invertebrates
+  id: marine-invertebrates-08-sea-urchin
+  title: Sea urchin
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: marine-invertebrates-08-sea-urchin
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/marine-invertebrates/marine-invertebrates-08-sea-urchin/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/military-and-tactical-roles
+  id: military-and-tactical-roles-01-infantry-patrol-soldier
+  title: Infantry patrol soldier
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: military-and-tactical-roles-01-infantry-patrol-soldier
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/military-and-tactical-roles/military-and-tactical-roles-01-infantry-patrol-soldier/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/military-and-tactical-roles
+  id: military-and-tactical-roles-02-reconnaissance-field-scout
+  title: Reconnaissance field scout
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: military-and-tactical-roles-02-reconnaissance-field-scout
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/military-and-tactical-roles/military-and-tactical-roles-02-reconnaissance-field-scout/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/military-and-tactical-roles
+  id: military-and-tactical-roles-03-field-combat-medic
+  title: Field combat medic
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: military-and-tactical-roles-03-field-combat-medic
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/military-and-tactical-roles/military-and-tactical-roles-03-field-combat-medic/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/military-and-tactical-roles
+  id: military-and-tactical-roles-04-armoured-vehicle-crewperson
+  title: Armoured vehicle crewperson
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: military-and-tactical-roles-04-armoured-vehicle-crewperson
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/military-and-tactical-roles/military-and-tactical-roles-04-armoured-vehicle-crewperson/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/modular-character-components
+  id: modular-character-components-01-adult-bare-first-person-hands-and-forearms
+  title: Adult bare first-person hands and forearms
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-01-adult-bare-first-person-hands-and-forearms
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  document: characters/modular-character-components/modular-character-components-01-adult-bare-first-person-hands-and-forearms/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/modular-character-components
+  id: modular-character-components-02-adult-gloved-first-person-hands-and-forearms
+  title: Adult gloved first-person hands and forearms
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-02-adult-gloved-first-person-hands-and-forearms
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  document: characters/modular-character-components/modular-character-components-02-adult-gloved-first-person-hands-and-forearms/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/modular-character-components
+  id: modular-character-components-03-adult-broad-jaw-head-module
+  title: Adult broad-jaw head module
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-03-adult-broad-jaw-head-module
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  document: characters/modular-character-components/modular-character-components-03-adult-broad-jaw-head-module/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/modular-character-components
+  id: modular-character-components-04-adult-narrow-jaw-head-module
+  title: Adult narrow-jaw head module
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-04-adult-narrow-jaw-head-module
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  document: characters/modular-character-components/modular-character-components-04-adult-narrow-jaw-head-module/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/modular-character-components
+  id: modular-character-components-05-adult-lean-modular-body
+  title: Adult lean modular body
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-05-adult-lean-modular-body
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  document: characters/modular-character-components/modular-character-components-05-adult-lean-modular-body/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/modular-character-components
+  id: modular-character-components-06-adult-broad-modular-body
+  title: Adult broad modular body
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: modular-character-components-06-adult-broad-modular-body
+    version: 1.0.0
+  type: sarga.storyboard.technical-design
+  aspect: design/whole
+  document: characters/modular-character-components/modular-character-components-06-adult-broad-modular-body/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mutated-and-parasitic-creatures
+  id: mutated-and-parasitic-creatures-01-tendril-parasite
+  title: Tendril parasite
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mutated-and-parasitic-creatures-01-tendril-parasite
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mutated-and-parasitic-creatures/mutated-and-parasitic-creatures-01-tendril-parasite/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mutated-and-parasitic-creatures
+  id: mutated-and-parasitic-creatures-02-fungal-quadruped
+  title: Fungal quadruped
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mutated-and-parasitic-creatures-02-fungal-quadruped
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mutated-and-parasitic-creatures/mutated-and-parasitic-creatures-02-fungal-quadruped/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mythic-beasts
+  id: mythic-beasts-01-phoenix
+  title: Phoenix
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mythic-beasts-01-phoenix
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mythic-beasts/mythic-beasts-01-phoenix/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mythic-beasts
+  id: mythic-beasts-02-kraken
+  title: Kraken
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mythic-beasts-02-kraken
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mythic-beasts/mythic-beasts-02-kraken/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/mythic-beasts
+  id: mythic-beasts-03-basilisk
+  title: Basilisk
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: mythic-beasts-03-basilisk
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/mythic-beasts/mythic-beasts-03-basilisk/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/performers
+  id: performers-01-ballet-dancer
+  title: Ballet dancer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: performers-01-ballet-dancer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/performers/performers-01-ballet-dancer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/performers
+  id: performers-02-classical-indian-dancer
+  title: Classical Indian dancer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: performers-02-classical-indian-dancer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/performers/performers-02-classical-indian-dancer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/public-services-and-care
+  id: public-services-and-care-01-teacher
+  title: Teacher
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-01-teacher
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/public-services-and-care/public-services-and-care-01-teacher/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/public-services-and-care
+  id: public-services-and-care-02-doctor
+  title: Doctor
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-02-doctor
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/public-services-and-care/public-services-and-care-02-doctor/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/public-services-and-care
+  id: public-services-and-care-03-nurse
+  title: Nurse
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-03-nurse
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/public-services-and-care/public-services-and-care-03-nurse/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/public-services-and-care
+  id: public-services-and-care-04-firefighter
+  title: Firefighter
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-04-firefighter
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/public-services-and-care/public-services-and-care-04-firefighter/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/public-services-and-care
+  id: public-services-and-care-05-police-officer
+  title: Police officer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-05-police-officer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/public-services-and-care/public-services-and-care-05-police-officer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/public-services-and-care
+  id: public-services-and-care-06-paramedic
+  title: Paramedic
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: public-services-and-care-06-paramedic
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/public-services-and-care/public-services-and-care-06-paramedic/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/crocodilians
+  id: reptiles-crocodilians-01-nile-crocodile
+  title: Nile crocodile
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-crocodilians-01-nile-crocodile
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/crocodilians/reptiles-crocodilians-01-nile-crocodile/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/crocodilians
+  id: reptiles-crocodilians-02-american-alligator
+  title: American alligator
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-crocodilians-02-american-alligator
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/crocodilians/reptiles-crocodilians-02-american-alligator/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/lizards
+  id: reptiles-lizards-01-komodo-dragon
+  title: Komodo dragon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-01-komodo-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/lizards/reptiles-lizards-01-komodo-dragon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/lizards
+  id: reptiles-lizards-02-green-iguana
+  title: Green iguana
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-02-green-iguana
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/lizards/reptiles-lizards-02-green-iguana/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/lizards
+  id: reptiles-lizards-03-chameleon
+  title: Chameleon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-03-chameleon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/lizards/reptiles-lizards-03-chameleon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/lizards
+  id: reptiles-lizards-04-leopard-gecko
+  title: Leopard gecko
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-04-leopard-gecko
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/lizards/reptiles-lizards-04-leopard-gecko/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/lizards
+  id: reptiles-lizards-05-bearded-dragon
+  title: Bearded dragon
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-05-bearded-dragon
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/lizards/reptiles-lizards-05-bearded-dragon/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/lizards
+  id: reptiles-lizards-06-water-monitor
+  title: Water monitor
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-lizards-06-water-monitor
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/lizards/reptiles-lizards-06-water-monitor/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/snakes
+  id: reptiles-snakes-01-king-cobra
+  title: King cobra
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-01-king-cobra
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/snakes/reptiles-snakes-01-king-cobra/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/snakes
+  id: reptiles-snakes-02-indian-python
+  title: Indian python
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-02-indian-python
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/snakes/reptiles-snakes-02-indian-python/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/snakes
+  id: reptiles-snakes-03-boa-constrictor
+  title: Boa constrictor
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-03-boa-constrictor
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/snakes/reptiles-snakes-03-boa-constrictor/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/snakes
+  id: reptiles-snakes-04-green-anaconda
+  title: Green anaconda
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-04-green-anaconda
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/snakes/reptiles-snakes-04-green-anaconda/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/snakes
+  id: reptiles-snakes-05-rattlesnake
+  title: Rattlesnake
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-snakes-05-rattlesnake
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/snakes/reptiles-snakes-05-rattlesnake/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/turtles-and-tortoises
+  id: reptiles-turtles-and-tortoises-01-green-sea-turtle
+  title: Green sea turtle
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-turtles-and-tortoises-01-green-sea-turtle
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/turtles-and-tortoises/reptiles-turtles-and-tortoises-01-green-sea-turtle/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/turtles-and-tortoises
+  id: reptiles-turtles-and-tortoises-02-galapagos-tortoise
+  title: Galapagos tortoise
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-turtles-and-tortoises-02-galapagos-tortoise
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/turtles-and-tortoises/reptiles-turtles-and-tortoises-02-galapagos-tortoise/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/reptiles/turtles-and-tortoises
+  id: reptiles-turtles-and-tortoises-03-red-eared-slider
+  title: Red-eared slider
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: reptiles-turtles-and-tortoises-03-red-eared-slider
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/reptiles/turtles-and-tortoises/reptiles-turtles-and-tortoises-03-red-eared-slider/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/science-fiction-crew-and-settlers
+  id: science-fiction-crew-and-settlers-01-orbital-station-engineer
+  title: Orbital station engineer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: science-fiction-crew-and-settlers-01-orbital-station-engineer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/science-fiction-crew-and-settlers/science-fiction-crew-and-settlers-01-orbital-station-engineer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/science-fiction-crew-and-settlers
+  id: science-fiction-crew-and-settlers-02-interstellar-pilot
+  title: Interstellar pilot
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: science-fiction-crew-and-settlers-02-interstellar-pilot
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/science-fiction-crew-and-settlers/science-fiction-crew-and-settlers-02-interstellar-pilot/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/science-fiction-crew-and-settlers
+  id: science-fiction-crew-and-settlers-03-vacuum-maintenance-astronaut
+  title: Vacuum maintenance astronaut
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: science-fiction-crew-and-settlers-03-vacuum-maintenance-astronaut
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/science-fiction-crew-and-settlers/science-fiction-crew-and-settlers-03-vacuum-maintenance-astronaut/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/science-fiction-crew-and-settlers
+  id: science-fiction-crew-and-settlers-04-off-world-colonist
+  title: Off-world colonist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: science-fiction-crew-and-settlers-04-off-world-colonist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/science-fiction-crew-and-settlers/science-fiction-crew-and-settlers-04-off-world-colonist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/small-companion-animals
+  id: small-companion-animals-01-domestic-rabbit
+  title: Domestic rabbit
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: small-companion-animals-01-domestic-rabbit
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/small-companion-animals/small-companion-animals-01-domestic-rabbit/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/small-companion-animals
+  id: small-companion-animals-02-guinea-pig
+  title: Guinea pig
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: small-companion-animals-02-guinea-pig
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/small-companion-animals/small-companion-animals-02-guinea-pig/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/small-companion-animals
+  id: small-companion-animals-03-hamster
+  title: Hamster
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: small-companion-animals-03-hamster
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/small-companion-animals/small-companion-animals-03-hamster/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/small-companion-animals
+  id: small-companion-animals-04-domestic-ferret
+  title: Domestic ferret
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: small-companion-animals-04-domestic-ferret
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/small-companion-animals/small-companion-animals-04-domestic-ferret/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/small-companion-animals
+  id: small-companion-animals-05-pet-rat
+  title: Pet rat
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: small-companion-animals-05-pet-rat
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/small-companion-animals/small-companion-animals-05-pet-rat/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/superhero
+  id: superhero-03-original-armoured-rescuer
+  title: Original armoured rescuer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: superhero-03-original-armoured-rescuer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/superhero/superhero-03-original-armoured-rescuer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/superhero
+  id: superhero-04-original-speed-powered-hero
+  title: Original speed powered hero
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: superhero-04-original-speed-powered-hero
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/superhero/superhero-04-original-speed-powered-hero/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/superhero
+  id: superhero-05-original-winged-guardian
+  title: Original winged guardian
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: superhero-05-original-winged-guardian
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/superhero/superhero-05-original-winged-guardian/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/survival-and-expedition-roles
+  id: survival-and-expedition-roles-01-urban-scavenger
+  title: Urban scavenger
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-01-urban-scavenger
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/survival-and-expedition-roles/survival-and-expedition-roles-01-urban-scavenger/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/survival-and-expedition-roles
+  id: survival-and-expedition-roles-02-forest-survivalist
+  title: Forest survivalist
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-02-forest-survivalist
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/survival-and-expedition-roles/survival-and-expedition-roles-02-forest-survivalist/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/survival-and-expedition-roles
+  id: survival-and-expedition-roles-03-desert-salvage-trader
+  title: Desert salvage trader
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-03-desert-salvage-trader
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/survival-and-expedition-roles/survival-and-expedition-roles-03-desert-salvage-trader/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/survival-and-expedition-roles
+  id: survival-and-expedition-roles-04-winter-expedition-leader
+  title: Winter expedition leader
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: survival-and-expedition-roles-04-winter-expedition-leader
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/survival-and-expedition-roles/survival-and-expedition-roles-04-winter-expedition-leader/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-01-teenage-girl
+  title: Teenage girl
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-01-teenage-girl
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-01-teenage-girl/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-02-teenage-boy
+  title: Teenage boy
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-02-teenage-boy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-02-teenage-boy/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-03-young-adult-woman
+  title: Young adult woman
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-03-young-adult-woman
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-03-young-adult-woman/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-04-young-adult-man
+  title: Young adult man
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-04-young-adult-man
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-04-young-adult-man/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-05-middle-aged-woman
+  title: Middle-aged woman
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-05-middle-aged-woman
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-05-middle-aged-woman/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-06-middle-aged-man
+  title: Middle-aged man
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-06-middle-aged-man
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-06-middle-aged-man/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-07-elderly-woman
+  title: Elderly woman
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-07-elderly-woman
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-07-elderly-woman/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/teenagers-and-adults
+  id: teenagers-and-adults-08-elderly-man
+  title: Elderly man
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: teenagers-and-adults-08-elderly-man
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/teenagers-and-adults/teenagers-and-adults-08-elderly-man/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-01-farmer
+  title: Farmer
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-01-farmer
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-01-farmer/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-02-construction-worker
+  title: Construction worker
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-02-construction-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-02-construction-worker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-03-mechanic
+  title: Mechanic
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-03-mechanic
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-03-mechanic/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-04-chef
+  title: Chef
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-04-chef
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-04-chef/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-05-baker
+  title: Baker
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-05-baker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-05-baker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-06-electrician
+  title: Electrician
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-06-electrician
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-06-electrician/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-07-warehouse-worker
+  title: Warehouse worker
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-07-warehouse-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-07-warehouse-worker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: characters/trades-and-production
+  id: trades-and-production-08-delivery-worker
+  title: Delivery worker
+  subject:
+    namespace: artwork.aurora.product-catalogue.characters
+    id: trades-and-production-08-delivery-worker
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: characters/trades-and-production/trades-and-production-08-delivery-worker/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/undead-and-spectral-creatures
+  id: undead-and-spectral-creatures-01-skeleton-warrior
+  title: Skeleton warrior
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-01-skeleton-warrior
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/undead-and-spectral-creatures/undead-and-spectral-creatures-01-skeleton-warrior/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/undead-and-spectral-creatures
+  id: undead-and-spectral-creatures-02-zombie
+  title: Zombie
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-02-zombie
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/undead-and-spectral-creatures/undead-and-spectral-creatures-02-zombie/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/undead-and-spectral-creatures
+  id: undead-and-spectral-creatures-03-vampire
+  title: Vampire
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-03-vampire
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/undead-and-spectral-creatures/undead-and-spectral-creatures-03-vampire/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/undead-and-spectral-creatures
+  id: undead-and-spectral-creatures-04-mummy
+  title: Mummy
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-04-mummy
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/undead-and-spectral-creatures/undead-and-spectral-creatures-04-mummy/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/undead-and-spectral-creatures
+  id: undead-and-spectral-creatures-05-ghost
+  title: Ghost
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-05-ghost
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/undead-and-spectral-creatures/undead-and-spectral-creatures-05-ghost/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif
+- moduleId: creatures/undead-and-spectral-creatures
+  id: undead-and-spectral-creatures-06-wraith
+  title: Wraith
+  subject:
+    namespace: artwork.aurora.product-catalogue.creatures
+    id: undead-and-spectral-creatures-06-wraith
+    version: 1.0.0
+  type: sarga.storyboard.character-design
+  aspect: design/whole
+  document: creatures/undead-and-spectral-creatures/undead-and-spectral-creatures-06-wraith/1.0.0/storyboard.yaml
+  version: 1.0.0
+  cover: media/page-001.avif

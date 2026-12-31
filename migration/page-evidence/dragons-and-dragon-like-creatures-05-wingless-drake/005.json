@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Wingless drake / open-jaw display pose",
+  "sourceSha256": "f43599adb1a270dbebfdd8ee51dde08f1914ba77caf019918829b99b1de02015",
+  "inputSha256": "2792933d4ad47a78258e7233ce742ed1967841dbb7598d54c6ca5a17ac6b42f3",
+  "inputBytes": 3409550,
+  "rgb8Sha256": "2ff14d1f0d08e9d0d315ecbf50ed10f8043197d99fd077c4130feec9783dc2bc",
+  "sha256": "ff61ea41a6315628fba7a4bf59faa7f57a79fb80f9478fa2da16b298640f4541",
+  "bytes": 4455056,
+  "seconds": 4.1047,
+  "encodeSeconds": 3.7109,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

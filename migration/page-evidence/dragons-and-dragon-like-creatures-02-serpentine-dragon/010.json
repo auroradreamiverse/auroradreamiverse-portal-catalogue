@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Serpentine dragon / catalogue coverage and acceptance",
+  "sourceSha256": "579ddbec264bec073b1e48391731ae3c7eb102a7c4598ace7a71b323633c841f",
+  "inputSha256": "a60ed1b09e9af30dffb1bb73248e1d1a469f2353b37faa9252c85a5c52024f51",
+  "inputBytes": 630838,
+  "rgb8Sha256": "78bf882f5a8db92019132745e9e514a3466ab33f66878efed3008daf6a04ca64",
+  "sha256": "5e99a3dd6a6e752d859242c1dde0aaf56aabc891b1e014a6eadeb0c5b1dc0cae",
+  "bytes": 1947838,
+  "seconds": 2.1584,
+  "encodeSeconds": 1.8679,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

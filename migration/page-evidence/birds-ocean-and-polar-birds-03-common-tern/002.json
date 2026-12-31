@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Common tern / anatomy and materials",
+  "sourceSha256": "394a69551729a344eec8f24e89fd42e77d98ba818011148f6e9b1db6bb693bf9",
+  "inputSha256": "cfe5f6164f26cfbbf37b37772afe0c97b3bcc1c3423ea85774d47507b6cd0428",
+  "inputBytes": 4393333,
+  "rgb8Sha256": "74dc9783ab797c96bbbd468fea03eadae01ce4bba0edd8a0393d6286a76a683c",
+  "sha256": "70b18db9115beea8f68dc9f15d6c7c97a23d9d96103ec3b96b3870ce82dbc0f6",
+  "bytes": 5602873,
+  "seconds": 4.2324,
+  "encodeSeconds": 3.7648,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

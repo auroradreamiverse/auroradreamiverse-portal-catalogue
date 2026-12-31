@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01 PUBLIC-TRANSPORT COMMUTER - CHARACTER ASSEMBLY",
+  "sourceSha256": "8d9629101fd81542c1ecd3d1fe511a9b6561d19058fdb56b4b44a88e912e761e",
+  "inputSha256": "5292c7074de0ca55b4102db4ff3b516735215bc880092ca31c60435a34ae48a7",
+  "inputBytes": 1931732,
+  "rgb8Sha256": "97c45958e5181b87412f0e9cd321345506929aa2e1f6a26bf1a31c3a984a290d",
+  "sha256": "20620fdc5a299856b5034bec9ae80a9f1983cfed641b0baf40ad355200bea9d2",
+  "bytes": 3113420,
+  "seconds": 3.1683,
+  "encodeSeconds": 2.7138,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

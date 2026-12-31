@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Ogre / motion timing and mechanics",
+  "sourceSha256": "cafbe61719856799793d8e6757205823e500b8206a9bcc1c84ea62bf6a7082fd",
+  "inputSha256": "98ee4842aaa8524ec9e74d802e8155f91f60399aefc658760c6b7d8b85cd6f5c",
+  "inputBytes": 602547,
+  "rgb8Sha256": "56fea8e0818cdb504705670ad3695c6789d6da1afa3542d108f8484101d62496",
+  "sha256": "bbded50ff0170a6e51c76e3cce7aff781b980e9d5b535025949a7b35b18ecd40",
+  "bytes": 1474814,
+  "seconds": 2.7365,
+  "encodeSeconds": 2.4035,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

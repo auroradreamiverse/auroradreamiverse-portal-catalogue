@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 08: 08  MEDIEVAL LONGBOW ARCHER - EXACT CATALOGUE BRIEFS",
+  "sourceSha256": "96ca3435a73f58947066c44724ce9c6d664c9f322f86d4817d4582a5a5539680",
+  "inputSha256": "b5fe78eef82334c8b87f8e72d5ff20c3b5d7758fb2a8dd00101cc4238a5c569d",
+  "inputBytes": 663557,
+  "rgb8Sha256": "80c285bfdd2752bef30a483acbf828354369af5f9027a1e98e346d66d1427377",
+  "sha256": "070f26a26f253189e86f4161071f09c2db83bf9ee63d16d5a8db60e2e9c53392",
+  "bytes": 1504239,
+  "seconds": 2.591,
+  "encodeSeconds": 2.2367,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

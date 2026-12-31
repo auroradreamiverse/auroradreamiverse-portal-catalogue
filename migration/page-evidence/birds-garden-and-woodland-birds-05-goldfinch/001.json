@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Goldfinch / turnaround",
+  "sourceSha256": "65a000505d2390845a53cc7cf888b94b9aa095a31e0058148dd7d03215fe40a9",
+  "inputSha256": "96e51c5efe24cc537e4f2b0c65182b2e924153905cb2b58f2d4ec1bf65c43245",
+  "inputBytes": 3408893,
+  "rgb8Sha256": "873871a72504818b6b3eeebc9b7b4bcf41cbf85c4f4751c282580526bbc2dc43",
+  "sha256": "7e0737ea92778dcd52a260e684f944959e5ad0474f322d57edd3f27d01b55bbf",
+  "bytes": 4892952,
+  "seconds": 3.7536,
+  "encodeSeconds": 3.2159,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

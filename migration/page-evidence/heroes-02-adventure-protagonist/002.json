@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 02: 02  Base pose, expressions and fitted details",
+  "sourceSha256": "ae48df437ee2396eb5420369525828146a586fad03fad3e2ca5c2d1570cddd41",
+  "inputSha256": "1a67b207f8167e3cad4cc8149f1e66b381ff0f624392f0ffefcb4eeeb3c72728",
+  "inputBytes": 4457004,
+  "rgb8Sha256": "568c08befa6bd14744880422209287f5251ebf98f9c4afd555eef0cd0a856f99",
+  "sha256": "7f6617f66cfeb0a955e3862c1dc0aed6091cb7721363d06ed141f2275d81b14f",
+  "bytes": 5276853,
+  "seconds": 3.9612,
+  "encodeSeconds": 3.4825,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

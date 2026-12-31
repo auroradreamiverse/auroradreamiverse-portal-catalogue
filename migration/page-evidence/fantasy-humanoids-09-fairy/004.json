@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 04: Fairy / wingbeat hovering loop",
+  "sourceSha256": "30aa31803fb40bbd3f8dea8537298e4dea704251e6d2b40a001f5043db896838",
+  "inputSha256": "8b3a1ff4990a796f6620ee7048d92de3cd74d9b1e2a7ec988a20412d586c49a7",
+  "inputBytes": 2238298,
+  "rgb8Sha256": "f8925ac16b578309efdb97dc6240891fda3aafa5e7cf9df296b83c4477323cae",
+  "sha256": "40df5ad57c148fdd04884e75525dbc688483209de2e47183a6d0ae2b6b11780b",
+  "bytes": 2963192,
+  "seconds": 3.2146,
+  "encodeSeconds": 2.764,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

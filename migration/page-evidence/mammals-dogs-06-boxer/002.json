@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Use consistent proportions and markings across all reference views.",
+  "sourceSha256": "d24319720ce76a88ecd0397053732356b37c6f0f44dcd5501c4b926b8fd762cb",
+  "inputSha256": "de0d24ad63bcc83f3ba9669aa023db68cf3a25dcbc906bdd864878880f00e6b8",
+  "inputBytes": 2995939,
+  "rgb8Sha256": "cab1a4a2e9d8fc36d854eba3374c379c883400e82d265a24379ab1bad4adbc1b",
+  "sha256": "b94ae97828a6d39ebe4fef21fcb9faa21a874b63fe24399adec858206a1df788",
+  "bytes": 3916678,
+  "seconds": 3.431,
+  "encodeSeconds": 3.0573,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

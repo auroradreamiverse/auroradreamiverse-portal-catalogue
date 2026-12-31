@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  PERSIAN CAT - SLOW WALK CYCLE",
+  "sourceSha256": "bbfdfa50454cd506b48ab7d4efca6ec73abfa204c01f7e75ebb77bc3446a872a",
+  "inputSha256": "515b6408e20a20ae12aecc95b8c9fb53237bdf2cec7253a33be66c9963fda0ee",
+  "inputBytes": 2208391,
+  "rgb8Sha256": "500c98d87c7fd388951d092db98a449155604d89e52635bc1517551110be892b",
+  "sha256": "233efd786bc768c0e1f072054d5005453dba6229bde2669bbe818ea1f7b4f17c",
+  "bytes": 2890777,
+  "seconds": 2.5246,
+  "encodeSeconds": 2.0367,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

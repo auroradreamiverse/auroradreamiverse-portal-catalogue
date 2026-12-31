@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: 04  AFRICAN ELEPHANT - WALKING CYCLE",
+  "sourceSha256": "4b447384015f5039eefcfc35113b9788007ac607821ef9cdd96a2b87fa32a50b",
+  "inputSha256": "cb029ee854f7cb05b21e1297970ee6cb262edbaf58dfc553616655c65444ea90",
+  "inputBytes": 2975352,
+  "rgb8Sha256": "721976e8afb0511556a6ef24b14cefecf8d4a478b637793ddf41ae10fa53c682",
+  "sha256": "b8a40ca95fddac7c3c7c389242806192e88b18f2ba9de497fc469d8d6f38cea0",
+  "bytes": 3383277,
+  "seconds": 3.3132,
+  "encodeSeconds": 2.8876,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

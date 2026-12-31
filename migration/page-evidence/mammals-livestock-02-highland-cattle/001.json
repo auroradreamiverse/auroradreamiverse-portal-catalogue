@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: 01  HIGHLAND CATTLE - STANDING ALERT POSE",
+  "sourceSha256": "585eff787a33b67df70896435fe8ead0a0449eded50868b358704877c02c793a",
+  "inputSha256": "45a167ddc15805ab5ae7b602a2c56d5477a53e551e718e693c9783ca1719f8af",
+  "inputBytes": 2086180,
+  "rgb8Sha256": "737a0506b417eefac5a88f1db8e0f2b42f50cb8fd92f7c9934e7168ae20ca4ff",
+  "sha256": "a9ca96c22b6be16443f60fba968b13c946378c500cb8dd895f71e3f378373b61",
+  "bytes": 2762566,
+  "seconds": 2.7818,
+  "encodeSeconds": 2.4108,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

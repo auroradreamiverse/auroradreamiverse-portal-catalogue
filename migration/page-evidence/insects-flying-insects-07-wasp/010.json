@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Wasp / catalogue coverage and acceptance",
+  "sourceSha256": "497cf0c6dbb7c7392d8713cce8cf87c5338419ceb86c8675326f978d9c1af764",
+  "inputSha256": "f962783424108ce6e7f194d729870bd414e8cacbe535a9cdb99ab2ac39470da1",
+  "inputBytes": 501978,
+  "rgb8Sha256": "1fc887c29ef2e44472f8cc08e8cc1be78ba2ee86ffe28f95c6747bb0d3eadf04",
+  "sha256": "05632ad4771fe085e0b86b3e71131e32d5b0fc346a297386efa88295c4e3e320",
+  "bytes": 1239070,
+  "seconds": 2.3609,
+  "encodeSeconds": 2.0109,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

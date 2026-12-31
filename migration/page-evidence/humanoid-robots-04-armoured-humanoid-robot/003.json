@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Armoured humanoid robot / heavy walking cycle",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "018f4543dbf898164d90d685f6b19c7e1dd522cd1805fb26fbc568dbad79b6a9",
+  "inputBytes": 2692224,
+  "rgb8Sha256": "c97c6fc17940d89967536c3f4dab93219799ad485da91a632d6c16c6de2d633b",
+  "sha256": "17482fc7c1ec7c163b102d24c75d04ea6193008902ea26bd28d7cf1364ef16fd",
+  "bytes": 3392513,
+  "seconds": 4.0439,
+  "encodeSeconds": 3.6635,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06 UNIVERSITY STUDENT - VISUAL STYLES 01 - 05",
+  "sourceSha256": "8dcfa83784b3a2e2f0ecc308012d547b7f7f5bf529c84960f3c0f6efcab850b8",
+  "inputSha256": "2c142a680098d96255128dda9e40b4d65826b19533426fc24a8b141a2bf4579b",
+  "inputBytes": 2602633,
+  "rgb8Sha256": "b23e35d22fb305271bb64e849845044201d6f69c18b6c02c65ffb5a1322a5cba",
+  "sha256": "e7eb6a9482d3d8201c14be4d147a8f90d25e31525eb82989c2f8a99fec1b05d9",
+  "bytes": 3537960,
+  "seconds": 3.3882,
+  "encodeSeconds": 2.9468,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

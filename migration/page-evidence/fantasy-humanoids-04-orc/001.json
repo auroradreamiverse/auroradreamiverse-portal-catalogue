@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Orc / identity and turnaround",
+  "sourceSha256": "416d7f3e05420d4128e798816cac7a3a4b2cd3fedee3ed0d3a88a235c6bad423",
+  "inputSha256": "a1b48b419d28e03f78acc3a62117023a2a7bbd6915a382fc97c14aedbbff6a4f",
+  "inputBytes": 2958571,
+  "rgb8Sha256": "e7d09f0bef1309eab4163b8a84d904591949b242f2e1feacc9a16c9b95e23c80",
+  "sha256": "181f784f6fa329bc0fa75f446b172b6c03220ac0fe3b176d87c4dcda641b4ada",
+  "bytes": 4268040,
+  "seconds": 3.4445,
+  "encodeSeconds": 2.9832,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

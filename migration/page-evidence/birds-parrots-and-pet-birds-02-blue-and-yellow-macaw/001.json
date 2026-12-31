@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 01: Blue-and-yellow macaw / turnaround",
+  "sourceSha256": "4a35d5b86add630df7103e24b9da4e1192adbc96eed727e031c1660dee33c0fe",
+  "inputSha256": "3c39734aded261fd9ec4b73ea38670e4882dabab91e3474387554bad7fa465df",
+  "inputBytes": 1845223,
+  "rgb8Sha256": "d52e125864db5746a50808694d9242a686703c58be73edfb138549de851e670f",
+  "sha256": "79a152d0bfabb7660a4481974f5842df9beb276cbde282d8735057b25f3423ac",
+  "bytes": 2285568,
+  "seconds": 2.3287,
+  "encodeSeconds": 2.0084,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

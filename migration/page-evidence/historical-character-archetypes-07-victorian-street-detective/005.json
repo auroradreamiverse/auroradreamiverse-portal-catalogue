@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 05: 05  VICTORIAN STREET DETECTIVE - PROP & CONTACT STUDIES",
+  "sourceSha256": "6473d8bd32db80e206116edb17172344d54ed8288a467f50413089ea896da4cd",
+  "inputSha256": "f857395508871b6e7acb25bfe083ec87291758daa539ebddb0308da0d7e6080e",
+  "inputBytes": 3021278,
+  "rgb8Sha256": "fb100a171475ff519611213aef941bea2e8860c75c01a607d0dbc32d406239d2",
+  "sha256": "4b8247d34c40d441db711f00e6e1c26fe54d27b5a8424d109a57efbb0dd139ce",
+  "bytes": 4333380,
+  "seconds": 3.6785,
+  "encodeSeconds": 3.2485,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

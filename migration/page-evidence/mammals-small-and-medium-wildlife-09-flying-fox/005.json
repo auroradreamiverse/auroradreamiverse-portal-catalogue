@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Flying fox / motion key-pose studies",
+  "sourceSha256": "6409a52c3e7bda5a0940e16c32cc42dc6845dcfbccc2a4f470e361a8f90ef57c",
+  "inputSha256": "9a7cee30a05cedf881bbd40522e7c9951e9aff1da0dd5d33ed531c43c86b4275",
+  "inputBytes": 3313412,
+  "rgb8Sha256": "dce42796aff884d8e0b77914443146c8905faa3dfef50f084f1ab8c80dd7b1ae",
+  "sha256": "feab9ff7a46ded85bb40ed3a7498b63a8b3b1035ea82f0dfb2f77ccef603eeac",
+  "bytes": 4311186,
+  "seconds": 3.6089,
+  "encodeSeconds": 3.1051,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 03: Red fox / Feeding pose",
+  "sourceSha256": "4bb7950ee4846644c9b884e5e349f3e703d67ff0a7ea6bedd1b25db4e81440de",
+  "inputSha256": "da3a634418047d1ca97f676a9a995215529f98548f1a728084dc703a11d8bb52",
+  "inputBytes": 2422557,
+  "rgb8Sha256": "5d22b3cac96b2d4e130a790549468670b6e41442b1e8bd0c83fca7d38d40fe4d",
+  "sha256": "bcdd802b929023eb150f88aa311989336533bf1f69107247c066aa048a9c7c56",
+  "bytes": 3567086,
+  "seconds": 4.0297,
+  "encodeSeconds": 3.4624,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

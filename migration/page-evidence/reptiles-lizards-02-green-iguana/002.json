@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Green iguana / anatomy and materials",
+  "sourceSha256": "4479720abd136ea0215ee629f774764c86f7cdf78c313fde75eccab460d05a67",
+  "inputSha256": "59dca1c635687db699d0e8db5f958ced910ed964379fd559a52c996bfc1bda1f",
+  "inputBytes": 6280097,
+  "rgb8Sha256": "82ec6ff413deed446ae571190320f729d036025f53faca6fb38965c15e6d6036",
+  "sha256": "2a8b5bfd53b4f93677e7434072b4237f81284652e056c3483894735d8c2a72d3",
+  "bytes": 7240879,
+  "seconds": 6.4515,
+  "encodeSeconds": 5.6847,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

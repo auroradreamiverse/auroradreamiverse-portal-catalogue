@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 01: Retro tin robot / chassis identity and turnaround",
+  "sourceSha256": "c1658a37036d90c7ed78943f609d82725a4b85436ddb29e5c655a466dbd14023",
+  "inputSha256": "db28edf4076b4d0d5cd65173e430540eb0d2fa2c07ac6138f1dd41690ed916ae",
+  "inputBytes": 3134646,
+  "rgb8Sha256": "c0409770cb01c30bf1e572c71c477c7d340f21c697b651cf2c960740d2a9c3c1",
+  "sha256": "dd4449f0efcdd2d7cc33ca9e6870099e67b7dbe705d8c2a1f5d889f160d9d1a7",
+  "bytes": 4439137,
+  "seconds": 4.1897,
+  "encodeSeconds": 3.7091,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

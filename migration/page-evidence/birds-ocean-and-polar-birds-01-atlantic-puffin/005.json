@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 05: Atlantic puffin / motion key-pose studies",
+  "sourceSha256": "f8bfae7eec5b35fd6a16cd17c279ab324ba27f124e9f2e8d54c57bc6cac22ed8",
+  "inputSha256": "9a651f338a010f0d57a716c24bf458d94b8adea61741fd089ff7c8aff00f5a4a",
+  "inputBytes": 3923217,
+  "rgb8Sha256": "be86e092307d73654791530e8b88860541c897365af999f0b9ca9d41904467ad",
+  "sha256": "8bd99e5359efdc14a54f57e53086bfab58f5b3c1175ebc279310af07ba97faf0",
+  "bytes": 4880570,
+  "seconds": 3.4761,
+  "encodeSeconds": 2.9578,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

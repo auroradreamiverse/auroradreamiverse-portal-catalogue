@@ -1,0 +1,18 @@
+{
+  "page": 8,
+  "media": "media/page-008.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 08: 08  APOTHECARY ALCHEMIST — EXACT CATALOGUE BRIEF",
+  "sourceSha256": "89d6cc62acc81b81c1d77718fb419009aaa5087117a2ef6095e27b7bfeef3341",
+  "inputSha256": "341c0efd0b318e08bcf1dad56c08076e527d547bc4bcb47764476c26f733d8bf",
+  "inputBytes": 421229,
+  "rgb8Sha256": "4c4ea4869e38c2d87102a0972416ac9016174c1588a1741504e1bd7f1d02ed11",
+  "sha256": "bd0bcc9514f5b6aef912466896e3ff88f2c54dc62ddfda41d7b309ecfa8eaccf",
+  "bytes": 1212774,
+  "seconds": 1.7868,
+  "encodeSeconds": 1.5529,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

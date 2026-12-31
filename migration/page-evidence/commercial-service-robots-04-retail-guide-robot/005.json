@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Aisle-guidance travel loop",
+  "sourceSha256": "f1d8460deb7684fa36d9bc09ad43a57c44b62a2af69fe698b4a6b05d6c08cc8c",
+  "inputSha256": "5e73b9216948308a092bb895867d16d0eacf4c45975993898f5f95a6a420004d",
+  "inputBytes": 1805619,
+  "rgb8Sha256": "fc480138d99056b4be9f81976fd1c7677b02e31a05efc45d186f35f6848f7730",
+  "sha256": "e86b2ae556cc452b427f11bb69bd5827b3db98a50cc4b18fca7b86669700d5a6",
+  "bytes": 2305487,
+  "seconds": 2.142,
+  "encodeSeconds": 1.8101,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

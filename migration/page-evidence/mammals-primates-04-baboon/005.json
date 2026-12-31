@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Palm-supported walking cycle",
+  "sourceSha256": "5bde73c88f583f3f29d950795cf184e230440b06f4bd9df187e6c5b3d28db0bc",
+  "inputSha256": "f1fd85e2d86ee83b6c2a403e797394d19ff52df18a13f654079d97993e09b4a4",
+  "inputBytes": 2444491,
+  "rgb8Sha256": "43a75b6c62b166f47de05d670bf3e153b8a66360288bacf1ebceb276e20c6f95",
+  "sha256": "3958eff19b6318cf00fd13bea03b95d8a2c65a9ff80a26a11248b92ba0f16134",
+  "bytes": 2804214,
+  "seconds": 2.8686,
+  "encodeSeconds": 2.4739,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

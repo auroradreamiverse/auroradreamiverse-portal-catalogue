@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 02: Wandering albatross / anatomy and materials",
+  "sourceSha256": "ce25668c56f65a2a04dc4d35f4566b6dd4782c6a151a3d044f633cd82789c8b2",
+  "inputSha256": "66decdeb7faac6e090036d53ca96c085a1d25d91095c5e7ebeb9a1091ea1db5a",
+  "inputBytes": 4267078,
+  "rgb8Sha256": "05656efe04d9eaa33b0d997bfa0e9b6ba3f9e173917b3e0ac236ba8c06b1ff55",
+  "sha256": "87f09d6252e8219c1308f12fc3bc302739ca37727cd14a4b534ae80e570ef4b9",
+  "bytes": 5481136,
+  "seconds": 4.208,
+  "encodeSeconds": 3.6366,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

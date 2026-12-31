@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  WAREHOUSE WORKER - CHARACTER ASSEMBLY",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "2d2ea1e814ac2daea05458944d3493e318b2311c3ff20400a12fcebe357b633a",
+  "inputBytes": 2009335,
+  "rgb8Sha256": "f8c65b7e274d9c25f6a240bf52ca2475684a04860eac22e80b3b99ef9e51911c",
+  "sha256": "c3748a22bc1c7958f3cc87e7821a01cd7ebeb8f6c48bc9673669537c4226cddf",
+  "bytes": 3195177,
+  "seconds": 3.7996,
+  "encodeSeconds": 3.3276,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

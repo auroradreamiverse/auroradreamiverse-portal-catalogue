@@ -1,0 +1,18 @@
+{
+  "page": 2,
+  "media": "media/page-002.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 02: 02  WAREHOUSE WORKER - BASE & COMPONENT DETAILS",
+  "sourceSha256": "7ef57db75e716397e26e55b7c440e04c01f70300764f71e735c7879a956f27d6",
+  "inputSha256": "a0830e58bd319fd1d902b03ced10d93c4f88a1321533864ee8f48b773bfcf1e3",
+  "inputBytes": 2175032,
+  "rgb8Sha256": "25682003f56c720da0e7325c340ade486f61c32e9c2205f7273454a6babfd9ec",
+  "sha256": "1b5816ae2223d816b865a0d09b6c7b3c7ec538d259e649c156313559bdbc8866",
+  "bytes": 3287434,
+  "seconds": 3.245,
+  "encodeSeconds": 2.8906,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

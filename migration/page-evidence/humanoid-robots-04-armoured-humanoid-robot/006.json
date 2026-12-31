@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: Armoured humanoid robot / motion timing and mechanics",
+  "sourceSha256": "a5475539d60bf82b614b4f033757a5c38b9d4aa837197f28b89622f662cb0f6c",
+  "inputSha256": "88d0c01d5095d210d813e131f3b76eeedb10bb0d2861b96bf32cad8db2bd3a39",
+  "inputBytes": 589660,
+  "rgb8Sha256": "e0cd9835bec32b69875b011ca39fa88a3d6b88d8d4b8dbfb1b5c631ce9f9c914",
+  "sha256": "53880be157bb50cae3865b660957dedf6ca9966ad0f41f53ecffe4d5c700b3ff",
+  "bytes": 1343982,
+  "seconds": 2.4761,
+  "encodeSeconds": 2.1818,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

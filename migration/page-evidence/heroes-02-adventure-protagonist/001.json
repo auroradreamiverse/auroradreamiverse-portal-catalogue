@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5100,
+  "height": 3400,
+  "title": "Page 01: 01  Adventure protagonist — fitted assembly",
+  "sourceSha256": "ae48df437ee2396eb5420369525828146a586fad03fad3e2ca5c2d1570cddd41",
+  "inputSha256": "84492de8682571bb0de88de6a26183696a39791fc4aaea946e4d3840a954f65f",
+  "inputBytes": 3878227,
+  "rgb8Sha256": "6eb0709a897a0f1f69433250f27be6e5e8c766795c8e80f55b7459fad78d7c93",
+  "sha256": "94d2518d3b3f35bfe6f6d7da6447ea2b4da240789ae7c79b2f675c5266e4c010",
+  "bytes": 4945898,
+  "seconds": 3.7246,
+  "encodeSeconds": 3.2989,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 06: 06  URBAN SCAVENGER - PROP & CONTACT STUDIES",
+  "sourceSha256": "5675e8f1d530ad90eb113c5f5f40726dad83796942b616742cd9c11b91a905d4",
+  "inputSha256": "348b02ae5cfe5b3b12b87d88c48bf758c21772e6fd13b77e4b654a7604af130b",
+  "inputBytes": 3042429,
+  "rgb8Sha256": "9ac012f92816d1311b80735b64640c796f2e623bd75685f2508a0cbee2e830b3",
+  "sha256": "58ca627798286a037964b3f2b664d26516644a39032c4f9bc4a3d34576de6bad",
+  "bytes": 4290519,
+  "seconds": 4.1308,
+  "encodeSeconds": 3.5772,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

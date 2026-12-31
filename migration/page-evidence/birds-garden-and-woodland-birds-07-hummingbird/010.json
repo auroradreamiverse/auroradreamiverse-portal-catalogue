@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "media": "media/page-010.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 10: Hummingbird / catalogue coverage and acceptance",
+  "sourceSha256": "e43e775945e28cd9f4df709bdf81e6c529ef062b1a8a49705bae4dca13caddc1",
+  "inputSha256": "38b00d0252c870d4f4c6f0b90b1e8bc7dec76cff3698d8d9ad94bb7426566be4",
+  "inputBytes": 556987,
+  "rgb8Sha256": "c9a7e2177577dc651fa928e06aaef9b08a6f73790714357d6f8664c633cd030c",
+  "sha256": "a769211bcd80eac0d8e4973a5a3de9fd9a3d80d3ae512df2725176cdf24475b4",
+  "bytes": 1496570,
+  "seconds": 2.4194,
+  "encodeSeconds": 2.1186,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 9,
+  "media": "media/page-009.avif",
+  "width": 5000,
+  "height": 3542,
+  "title": "Page 09: Elf / visual styles 06-10",
+  "sourceSha256": "899d2dd0dcca93edc3a47fe8e46597bd8e7c362937ecbc78ba9b4ed7ef757bbf",
+  "inputSha256": "2d79e07f898381a161863d3ee21205cde3c7ab8b3273270748063ce3c3bcaf23",
+  "inputBytes": 2749125,
+  "rgb8Sha256": "916115986b40ea4fc4e227ebcb3d7259c34b840f1207b5b06f1f765fb399498e",
+  "sha256": "a2117fd56064692c9e0c963ed36fb81bac5e24e05d0d6e3746bab073d5a534c7",
+  "bytes": 3560192,
+  "seconds": 3.736,
+  "encodeSeconds": 3.2701,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

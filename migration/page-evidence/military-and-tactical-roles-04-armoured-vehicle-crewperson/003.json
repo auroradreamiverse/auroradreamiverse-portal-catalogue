@@ -1,0 +1,18 @@
+{
+  "page": 3,
+  "media": "media/page-003.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 03: 03 ARMOURED VEHICLE CREWPERSON - STATIC CONFIGURATIONS",
+  "sourceSha256": "d4ae1b4d68c0b7f55e99e8e2a41d976994da1cfac6d34eca039a870d124bcb47",
+  "inputSha256": "c57419ac11c5e064207967aa51f84849fa4dca57db154707b02605f3a5f1699f",
+  "inputBytes": 1467459,
+  "rgb8Sha256": "b6fe9e640e4ea6bbbbc6dacede8200a6a93c42fb9fac95ca29c43045d771b596",
+  "sha256": "759a6edc20daa9d02652fb789f128d508e1cca432502f1c8cc565460c341c1c5",
+  "bytes": 2021795,
+  "seconds": 2.4732,
+  "encodeSeconds": 2.0603,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

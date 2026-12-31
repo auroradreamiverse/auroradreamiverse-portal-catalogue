@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 05: Hand-and-foot branch traversal",
+  "sourceSha256": "bf2c05756e4dde7ede2acc7ede88c09f63cb80d628c6b07e3bff0b5ccde72e91",
+  "inputSha256": "fe335bc875f4856d061c9688d4a2a7e786678d2cdc51d81fd380fd3b9d2b5838",
+  "inputBytes": 2460031,
+  "rgb8Sha256": "2789695df2e6b66e87bee5ebca0c00d1591ead4cf20647c483b1b5c0b5f72190",
+  "sha256": "d2a58524605509687845ac0f202da4d712818df7164aa9ab061b2b0a200d3307",
+  "bytes": 2893167,
+  "seconds": 2.6807,
+  "encodeSeconds": 2.2825,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

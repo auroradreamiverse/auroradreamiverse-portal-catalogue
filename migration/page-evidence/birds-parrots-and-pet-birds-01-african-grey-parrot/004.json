@@ -1,0 +1,18 @@
+{
+  "page": 4,
+  "media": "media/page-004.avif",
+  "width": 3508,
+  "height": 2481,
+  "title": "Page 04: Preening pose",
+  "sourceSha256": "42d5dade3c1f9b80e5342b86bafb8b7b7fc9aa95011e90ead4950c108513c6e8",
+  "inputSha256": "618770c2b342e968f125f4960eab8d250ac194f5c90abec5620d592f36952e53",
+  "inputBytes": 1912370,
+  "rgb8Sha256": "9b04fec9b1b41937ecfc25d81f61c6f226643f6243d3fd1142315404200ab822",
+  "sha256": "6973ea63e7bf8e3289e3b95203a14a335bbce1ee95d098014da002211e710f0e",
+  "bytes": 2372393,
+  "seconds": 2.6691,
+  "encodeSeconds": 2.3205,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

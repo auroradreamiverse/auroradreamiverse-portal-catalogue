@@ -1,0 +1,18 @@
+{
+  "page": 1,
+  "media": "media/page-001.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 01: 01  FIREFIGHTER - CHARACTER ASSEMBLY",
+  "sourceSha256": "59199b70c7dc06224e988eb1fdba83b9f5cc7420bdbfd433bd1488825b2feda0",
+  "inputSha256": "a10fe1d58626ede39d43a284368f20d8395e836fe382edbc27a057f03799ccda",
+  "inputBytes": 3049638,
+  "rgb8Sha256": "72cdb4364b4ea13ca9f55c0d5cc5b1fb7ce51e14dc4db8d526b12e7a285702a5",
+  "sha256": "38fcfe24b555841154e439d965c1d8b1b9af17e80ce0fdcd1d23b9ad6345def6",
+  "bytes": 3915026,
+  "seconds": 3.6475,
+  "encodeSeconds": 3.2054,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

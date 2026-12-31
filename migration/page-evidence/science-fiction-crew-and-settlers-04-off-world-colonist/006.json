@@ -1,0 +1,18 @@
+{
+  "page": 6,
+  "media": "media/page-006.avif",
+  "width": 5000,
+  "height": 3334,
+  "title": "Page 06: 06  OFF-WORLD COLONIST - RIG & MOTION TARGETS",
+  "sourceSha256": "3c470918d4022352fb67c1887b7471779d1afce86195af7a0f62ac6e0c1a0535",
+  "inputSha256": "eb99f257b2a2c9ce25f25e92749cc0836be1d0718d93212d2d39e4808a6ee0b6",
+  "inputBytes": 550817,
+  "rgb8Sha256": "21b5193b81359c20355c7c2e8a3f56b63cf73a0a5561b2c90427f2d39fbcc9aa",
+  "sha256": "62074fa345adbaca679115c5c7683291ef6390db232a42bc52a965cadeb9127e",
+  "bytes": 1365146,
+  "seconds": 2.2897,
+  "encodeSeconds": 1.9476,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}

@@ -1,0 +1,18 @@
+{
+  "page": 5,
+  "media": "media/page-005.avif",
+  "width": 5000,
+  "height": 3417,
+  "title": "Page 05: Surface paddling loop",
+  "sourceSha256": "8a77116554919cbddc3dc5cb78c0a0118e0356f65ebe2432f4b99a1e79c9e883",
+  "inputSha256": "c200667d691b1a15d1b2b5c55311350fdbe14f069cd1a4f4de56370781dd1141",
+  "inputBytes": 3864845,
+  "rgb8Sha256": "44013f95b0fcf98dd7720aa76e5ce584528efc0b3c1d6a94285c94b4ee5a7e17",
+  "sha256": "43df690d0d6fe42633d34443273aa775c975e233cd36308f4ed7ffa289b4320e",
+  "bytes": 4601826,
+  "seconds": 3.2913,
+  "encodeSeconds": 2.88,
+  "decoder": "Pillow 13.0.0 / libavif 1.4.2",
+  "encoder": "ImageMagick 7.1.2-36 / libheif 1.23.7 (lossless quality 100, speed 8, chroma 444, RGB identity CICP 1/13/0/1, depth 8)",
+  "inputMode": "direct from verified speed4 AVIF"
+}
